@@ -1,7 +1,7 @@
 ---
 name: athletics-entries
 description: Pipeline stage. Tracks announced elite fields and withdrawals (with reasons) for the season's races - upcoming ones first, then earlier races as a backlog - in data/entries/<raceId>.json, keeping an append-only history. Run by the athletics-weekly skill, or alone for named races.
-argument-hint: "[week such as 2026-W47, or race ids]"
+argument-hint: "[week such as 2026-W47, or race ids] [discipline, default road-running]"
 context: fork
 agent: athletics-researcher
 ---
@@ -10,23 +10,29 @@ agent: athletics-researcher
 
 Arguments: `$ARGUMENTS`
 
+**Discipline.** After the week, the arguments may name the discipline (`road-running`
+when none is named; `race-walking`). Each discipline keeps its files in its own folder,
+written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
+for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
+Read and write only inside `<root>`; never touch another discipline's files.
+
 ## What to do
 
 1. Find your work list. If the arguments name race ids, do those. Otherwise read
-   `pipeline/runs/<week>/worklist.json`: `entries.upcoming` (races in the next six weeks,
+   `<root>pipeline/runs/<week>/worklist.json`: `entries.upcoming` (races in the next six weeks,
    nearest first), `entries.just_run` (races run this week that have an entry list) and
    `entries.backlog` (races of the season already run whose announced field was never
-   researched; Majors and Platinum first, most recent first). Upcoming races come first;
+   researched; most important first, as ordered in the work list). Upcoming races come first;
    work on the backlog with the time left.
 2. For each upcoming race, find who is announced and who has withdrawn. Look at the race's
    official website and press releases first, then World Athletics previews (recent ones
-   are saved under `.cache/reports/`), the athlete's own verified social media for
+   are saved under `.cache/reports/` (`.cache/<discipline>/reports/` for disciplines other than road running)), the athlete's own verified social media for
    withdrawals, then major or specialist press.
-3. Update `data/entries/<raceId>.json`, creating it if it does not exist. The model is
-   `data/entries/7235578.json`; the full rules are in section 3 of
+3. Update `<root>data/entries/<raceId>.json`, creating it if it does not exist. The model is
+   `data/entries/7235578.json` (a road running file; the format is the same in every discipline); the full rules are in section 3 of
    `docs/DATA_GATHERING.md`.
 4. For each race in `just_run`: compare the announced list with
-   `data/results/<raceId>.json` (it holds the top 20 only). For an announced athlete who
+   `<root>data/results/<raceId>.json` (it holds the top 20 only). For an announced athlete who
    is missing and has no withdrawal recorded, search once for the reason and append a
    `withdrawn` event, or add to the file's `note` that they did not appear in the top 20,
    reason unknown.
@@ -74,4 +80,4 @@ Arguments: `$ARGUMENTS`
 - `pb` is the athlete's best at the race distance, or "debut".
 - Set `checked` to today on every file you review, even when nothing changed.
 
-You may write only files matching `data/entries/<number>.json`.
+You may write only files matching `<root>data/entries/<number>.json`.

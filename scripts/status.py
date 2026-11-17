@@ -4,6 +4,7 @@ Usage: python scripts/status.py            every race
        python scripts/status.py --missing  only races with something missing
        python scripts/status.py --json [--out FILE]
                                            the work list for the pipeline stages
+Add --discipline race-walking for another discipline (default road running).
 """
 import datetime
 import glob
@@ -22,13 +23,16 @@ TEAM_VERIFY_PER_RUN = 5
 
 
 def race_rows():
-    prize = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})["races"]
+    prize = wa.load_json(os.path.join(wa.DCONFIG, "prize_money.json"), {"races": {}})["races"]
     today = wa.today()
     rows = []
     for r in wa.all_races():
         rid = str(r["id"])
-        run = os.path.exists(os.path.join(wa.DATA, "results", rid + ".json"))
+        res = wa.load_json(os.path.join(wa.DATA, "results", rid + ".json"))
+        run = res is not None
         rows.append(dict(r, rid=rid, run=run,
+                         # held, but without any event the discipline follows: nothing to research
+                         followed=bool(res and res.get("events")),
                          upcoming=not run and r["endDate"] >= today,
                          has_prize=rid in prize,
                          has_report=os.path.exists(os.path.join(wa.DATA, "reports", rid + ".json")),
@@ -50,18 +54,29 @@ def brief(r):
             "major": bool(r.get("major")), "distance": r["distance"], "venue": r.get("venue")}
 
 
+def priority(r):
+    """Backlog order: Marathon Majors first, then the tier groups in research_priority
+    (discipline settings), then everything else."""
+    if r.get("major"):
+        return 0
+    groups = wa.config().get("research_priority") or [["Platinum", "Championship"]]
+    for i, tiers in enumerate(groups):
+        if r["tier"] in tiers:
+            return i + 1
+    return len(groups) + 1
+
+
 def work_list():
     """What each research stage should look at in this run: this week's items first,
     then a few from the backlog (most important and most recent first)."""
     today = datetime.date.today()
     day = lambda n: (today + datetime.timedelta(days=n)).isoformat()  # noqa: E731
     rows = race_rows()
-    recent = [r for r in rows if r["run"] and r["startDate"] >= day(-RECENT_DAYS)]
+    recent = [r for r in rows if r["followed"] and r["startDate"] >= day(-RECENT_DAYS)]
 
     def backlog(flag):
-        older = [r for r in rows if r["run"] and not r[flag] and r["startDate"] < day(-RECENT_DAYS)]
-        older.sort(key=lambda r: (0 if r.get("major") else 1 if r["tier"] in ("Platinum", "Championship") else 2,
-                                  -int(r["startDate"].replace("-", ""))))
+        older = [r for r in rows if r["followed"] and not r[flag] and r["startDate"] < day(-RECENT_DAYS)]
+        older.sort(key=lambda r: (priority(r), -int(r["startDate"].replace("-", ""))))
         return [brief(r) for r in older[:BACKLOG_PER_RUN]]
 
     profiles = sorted(os.path.splitext(os.path.basename(f))[0] for f in glob.glob(os.path.join(wa.DATA, "athletes", "*.json")))
@@ -76,14 +91,19 @@ def work_list():
             unverified.append({"athleteId": aid, "name": name, "checked": team.get("checked")})
     unverified.sort(key=lambda t: t.get("checked") or "")
 
+    prize_on = wa.config().get("prize_money", True)
     return {
+        "discipline": wa.DISCIPLINE,
+        # every path a stage reads or writes is relative to this folder ("" = repository root)
+        "root": wa.DROOT_REL + "/" if wa.DROOT_REL else "",
         "today": today.isoformat(),
         "week": "%04d-W%02d" % today.isocalendar()[:2],
         "seasons": [s for s, _ in wa.calendars()],
         "races_last_7_days": [brief(r) for r in recent],
         "races_next_10_days": [brief(r) for r in rows if r["upcoming"] and r["startDate"] <= day(NEXT_DAYS)],
         "reports": {"this_week": [brief(r) for r in recent if not r["has_report"]], "backlog": backlog("has_report")},
-        "prize-money": {"this_week": [brief(r) for r in recent if not r["has_prize"]], "backlog": backlog("has_prize")},
+        "prize-money": {"this_week": [brief(r) for r in recent if not r["has_prize"]] if prize_on else [],
+                        "backlog": backlog("has_prize") if prize_on else []},
         "entries": {
             "upcoming": [dict(brief(r), has_file=r["has_entries"]) for r in rows
                          if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS)],
@@ -119,7 +139,11 @@ def main():
         totals["entries"] += r["upcoming"] and r["has_entries"]
         totals["past_entries"] += r["run"] and r["has_field"]
         missing = []
-        if r["run"] and not r["has_prize"]:
+        if r["run"] and not r["followed"]:
+            lines.append("%s  %-8s %-16s %-14s %-44s %s" % (r["startDate"], r["rid"], r["tier"], r["distance"], r["name"][:44],
+                                                            "held without followed events"))
+            continue
+        if r["run"] and not r["has_prize"] and wa.config().get("prize_money", True):
             missing.append("prize money")
         if r["run"] and not r["has_report"]:
             missing.append("race report")

@@ -2,14 +2,18 @@
 name: athletics-fetch
 description: Pipeline stage. Runs the project's fetch scripts to bring in the latest calendar, race results, season top lists, athlete profiles and report texts from World Athletics. Runs fixed scripts only; no research. Run by the athletics-weekly skill, or alone to refresh the data.
 argument-hint: "[discipline, default road-running]"
-allowed-tools: Bash(python scripts/fetch_calendar.py), Bash(python scripts/fetch_results.py), Bash(python scripts/fetch_toplists.py), Bash(python scripts/update_focus.py), Bash(python scripts/fetch_athletes.py), Bash(python scripts/fetch_reports.py), Read
+allowed-tools: Bash(python scripts/fetch_calendar.py), Bash(python scripts/fetch_results.py), Bash(python scripts/fetch_toplists.py), Bash(python scripts/update_focus.py), Bash(python scripts/fetch_athletes.py), Bash(python scripts/fetch_reports.py), Bash(python scripts/fetch_calendar.py --discipline *), Bash(python scripts/fetch_results.py --discipline *), Bash(python scripts/fetch_toplists.py --discipline *), Bash(python scripts/update_focus.py --discipline *), Bash(python scripts/fetch_athletes.py --discipline *), Bash(python scripts/fetch_reports.py --discipline *), Read
 ---
 
 # Stage: fetch
 
 This stage only runs fixed scripts. It never opens web pages itself and never edits a
-file by hand. The discipline is road running (the scripts read
-`config/disciplines/road-running.json`); other disciplines are not built yet.
+file by hand. The scripts read the discipline's settings,
+`config/disciplines/<discipline>.json`, and write only into the discipline's folder.
+
+For road running (the default) run the commands below as they are. For another
+discipline, add `--discipline <discipline>` to each, for example
+`python scripts/fetch_calendar.py --discipline race-walking`.
 
 Run these, one at a time, from the project folder, in this order:
 
@@ -34,4 +38,5 @@ Rules:
 - "label calendar not published yet" for a future season is normal.
 
 Report in a few lines: what each script printed as its summary line, and any refusal or
-failure. The caller then runs the checker (`python scripts/check_stage.py gate fetch`).
+failure. The caller then runs the checker (`python scripts/check_stage.py gate fetch`, with the
+same `--discipline` if one was given).

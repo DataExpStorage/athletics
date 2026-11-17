@@ -1,7 +1,7 @@
 ---
 name: athletics-weekly
 description: Runs the whole weekly Athletics tracker update as a pipeline of stages (fetch, race reports, prize money, entries, athlete teams, news, newsletter, publish), with a checker after every stage. Use when asked to run the weekly update, the weekly pipeline, or to produce this week's newsletter.
-argument-hint: "[no-fetch]"
+argument-hint: "[discipline, default road-running] [no-fetch]"
 allowed-tools: Bash(python scripts/check_stage.py *), Bash(python scripts/status.py *), Skill, Read
 ---
 
@@ -10,6 +10,23 @@ allowed-tools: Bash(python scripts/check_stage.py *), Bash(python scripts/status
 You are the coordinator. You do no research and write no data yourself. You run each
 stage, hand its output to the checker, and record the outcome. The stages, their order,
 what each may write and what each needs are defined in `pipeline/stages.json`.
+
+## The discipline
+
+The arguments may name the discipline: `road-running` (the default when none is named)
+or `race-walking`. Each discipline has its own folder, its own data and its own
+newsletter; a run works on one discipline only.
+
+- For road running, run every `python scripts/...` command below exactly as written.
+- For another discipline, add `--discipline <discipline>` to every `python scripts/...`
+  command (for example `python scripts/check_stage.py start --discipline race-walking`),
+  and pass the discipline after the week to every stage skill and to the reviewer (for
+  example `athletics-reports 2026-W47 race-walking`, `athletics-check reports 2026-W47
+  race-walking`).
+- `<root>` below is the folder that `check_stage.py start` prints: nothing for road
+  running, `RaceWalking/` for race walking.
+- Some stages are not used for some disciplines (prize money for race walking).
+  `check_stage.py start` records them as skipped, and `can-start` says so; go on.
 
 ## Rules for you
 
@@ -40,7 +57,7 @@ what each may write and what each needs are defined in `pipeline/stages.json`.
    `python scripts/check_stage.py gate fetch`.
    If the gate fails, run `python scripts/check_stage.py summary` and stop.
 
-3. **Work list.** `python scripts/status.py --json --out pipeline/runs/<week>/worklist.json`
+3. **Work list.** `python scripts/status.py --json --out <root>pipeline/runs/<week>/worklist.json`
    Read that file. It says what each research stage has to do this week.
 
 4. **Research stages**, in this order: `reports`, `prize-money`, `entries`, `team`, `news`.
@@ -71,7 +88,7 @@ what each may write and what each needs are defined in `pipeline/stages.json`.
    issue already exists, record `skip newsletter already written` instead.
    If the newsletter fails its gate or review, do not publish: run the summary and stop.
 
-6. **Publish.** Run the `athletics-publish` skill with the week.
+6. **Publish.** Run the `athletics-publish` skill with the week (and the discipline).
 
 7. **Report** to the person, briefly:
    - the output of `python scripts/check_stage.py summary`;

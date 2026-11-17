@@ -1,13 +1,17 @@
 ---
 name: athletics-publish
 description: Pipeline stage. Final step of the weekly run - re-validates everything that was accepted, rebuilds the dashboard data, commits the accepted files and pushes. Never reads web content and never edits data. Run by the athletics-weekly skill.
-argument-hint: "<week such as 2026-W47>"
-allowed-tools: Bash(python scripts/check_stage.py *), Bash(python scripts/validate.py), Bash(python scripts/build_index.py), Bash(git status *), Bash(git diff --cached --name-only), Bash(git add pipeline/runs/*), Bash(git commit -m *), Bash(git remote), Bash(git pull --rebase), Bash(git rebase --abort), Bash(git push), Read
+argument-hint: "<week such as 2026-W47> [discipline, default road-running]"
+allowed-tools: Bash(python scripts/check_stage.py *), Bash(python scripts/validate.py), Bash(python scripts/validate.py --discipline *), Bash(python scripts/build_index.py), Bash(python scripts/build_index.py --discipline *), Bash(git status *), Bash(git diff --cached --name-only), Bash(git add pipeline/runs/*), Bash(git add RaceWalking/pipeline/runs/*), Bash(git commit -m *), Bash(git remote), Bash(git pull --rebase), Bash(git rebase --abort), Bash(git push), Read
 ---
 
 # Stage: publish
 
-Arguments: `$ARGUMENTS` (the ISO week)
+Arguments: `$ARGUMENTS` (the ISO week; optionally the discipline, default road running)
+
+For a discipline other than road running, add `--discipline <discipline>` to every
+`python scripts/...` command below. `<root>` is the discipline's folder: nothing for
+road running, `RaceWalking/` for race walking.
 
 Everything accepted by the checkers during this run is staged in git. This stage turns it
 into one commit. It does not look at web content, does not edit any data file, and does
@@ -22,9 +26,10 @@ not stage anything itself except the run's handoff records.
    Keep its output for the report.
 4. `git diff --cached --name-only`
    If nothing is staged, there is nothing to publish: report that and stop.
-5. `git add pipeline/runs/<week>`
-6. `git commit -m "Weekly update <week>"`
-   Use exactly this message, with the week filled in.
+5. `git add <root>pipeline/runs/<week>`
+6. `git commit -m "Weekly update <week>"` for road running, or
+   `git commit -m "Weekly update <week> (<discipline>)"` for another discipline.
+   Use exactly this message, with the week (and discipline) filled in.
 7. `git remote`. If it prints nothing, the project has no online repository yet: report
    "committed locally, not pushed" and stop.
 8. `git pull --rebase`. GitHub Actions commits athlete profiles and fetched data to the

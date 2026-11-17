@@ -1,15 +1,23 @@
-"""Season calendars of priority road races -> data/calendar/<season>.json
+"""Season calendars of priority races -> data/calendar/<season>.json
 
-The World Athletics page serves a single season (its latest). Each run stores that
-season if it is active (see wa.active_seasons); calendars already stored for other
-seasons are kept as they are.
+Two sources, chosen by 'calendar' in the discipline settings:
+
+  label-road-races (road running): the World Athletics label road races page. It serves a
+    single season (its latest). Each run stores that season if it is active (see
+    wa.active_seasons); calendars already stored for other seasons are kept as they are.
+  calendar-search (race walking): the World Athletics calendar search, which takes any
+    date range and filter. Each active season is read with the queries listed in
+    'calendar_queries' (a series such as the Race Walking Tour, and championships by
+    ranking category), so every active season is refreshed on every run.
 """
 import os
+import re
 import unicodedata
 
 import wa
 
 LABEL_PAGE = "/competitions/world-athletics-label-road-races"
+SEARCH_PAGE = "/competition/calendar-results?startDate=%d-01-01&endDate=%d-12-31&%s&offset=%d"
 
 
 def is_major(cfg, name, tier, distance):
@@ -97,7 +105,7 @@ def add_extras(cfg, season):
     extras = [dict(e) for e in cfg.get("extra_races", []) if str(e.get("startDate", "")).startswith(str(season))]
     if not extras:
         return
-    cal = wa.load_json(wa.calendar_path(season)) or {"season": season, "source": "config/disciplines/road-running.json", "labelRaceCounts": {}, "races": []}
+    cal = wa.load_json(wa.calendar_path(season)) or {"season": season, "source": "config/disciplines/%s.json" % wa.DISCIPLINE, "labelRaceCounts": {}, "races": []}
     have = set(r["id"] for r in cal["races"])
     added = [e for e in extras if e["id"] not in have]
     if not added:
@@ -111,11 +119,104 @@ def add_extras(cfg, season):
     print("Season %s: added %d hand-listed race(s)." % (season, len(added)))
 
 
+def search(season, query):
+    """Every event the calendar search lists for one season and one query string."""
+    events, offset = [], 0
+    if not re.match(r"^[A-Za-z0-9=&_-]{1,200}$", query):
+        raise RuntimeError("Bad calendar query in the settings: %r" % query)
+    while True:
+        found = wa.page_props(wa.fetch(SEARCH_PAGE % (season, season, query, offset)))["initialEvents"]
+        events += found.get("results") or []
+        offset += 100
+        if offset >= (found.get("hits") or 0) or not found.get("results") or offset > 1000:
+            return events
+
+
+def championship_class(cfg, event):
+    """'global' or 'area' for a championship (by World Athletics ranking category)."""
+    return "global" if event.get("rankingCategory") in cfg.get("global_categories", ["OW", "GW"]) else "area"
+
+
+def save_search_season(cfg, season):
+    """calendar-search: tour races by their subgroup (Gold/Silver/Bronze), championships by
+    ranking category; a race in both is a championship unless it is a tour race only."""
+    found = {}
+    for q in cfg["calendar_queries"]:
+        for e in search(season, q["query"]):
+            try:
+                e["id"] = int(e["id"])  # the id becomes a file name and a link: numbers only
+            except (KeyError, TypeError, ValueError):
+                continue
+            if not str(e.get("startDate", "")).startswith(str(season)):
+                continue
+            if "Race Walking" not in (e.get("disciplines") or "") and q.get("needs_discipline", True):
+                continue
+            found.setdefault(e["id"], {"event": e, "kinds": set()})["kinds"].add(q["kind"])
+    tour_counts = {}
+    races = []
+    for rid, item in found.items():
+        e, kinds = item["event"], item["kinds"]
+        group = e.get("competitionGroup") or ""
+        sub = e.get("competitionSubgroup")
+        if "tour" in kinds and sub:
+            tour_counts[sub] = tour_counts.get(sub, 0) + 1
+        area_champ = any(k in group for k in cfg.get("championship_groups", []))
+        # an area championship held as a tour meeting (e.g. the Asian Race Walking Championships)
+        named = bool(cfg.get("championship_name") and re.search(cfg["championship_name"], e.get("name") or "", re.I))
+        if named or ("championship" in kinds and ("tour" not in kinds or area_champ or e.get("rankingCategory") in ("OW", "GW"))):
+            tier, champ = "Championship", championship_class(cfg, e)
+        elif "tour" in kinds and sub in cfg["tiers"]:
+            tier, champ = sub, None
+        else:
+            continue
+        extra = match_extra(cfg, e) if tier not in ("Championship", "Gold") else None
+        if extra:
+            tier = "Extra"
+        race = {
+            "id": e["id"],
+            "name": e["name"],
+            "venue": e.get("venue"),
+            "country": e.get("countryCode") or e.get("country"),
+            "startDate": e["startDate"],
+            "endDate": e.get("endDate") or e["startDate"],
+            "tier": tier,
+            "major": False,
+            "distance": (extra or {}).get("distance") or "multi",
+        }
+        if champ:
+            race["championship"] = champ
+        if tier == "Extra" and sub:
+            race["label"] = sub
+        races.append(race)
+    for extra in cfg.get("extra_races", []):
+        if str(extra.get("startDate", "")).startswith(str(season)) and extra["id"] not in found:
+            race = dict(extra)
+            race.setdefault("major", False)
+            races.append(race)
+    races.sort(key=lambda r: (r["startDate"], r["name"]))
+    wa.save_json(wa.calendar_path(season), {
+        "season": season,
+        "updated": wa.today(),
+        "source": wa.BASE + "/competition/calendar-results",
+        "labelRaceCounts": tour_counts,
+        "races": races,
+    })
+    summary = {}
+    for r in races:
+        summary[r["tier"]] = summary.get(r["tier"], 0) + 1
+    print("Season %s: %d races saved %s; series meetings %s" % (season, len(races), summary, tour_counts))
+
+
 def main():
     cfg = wa.config()
     seasons = wa.active_seasons(cfg)
+    settings = "config/disciplines/%s.json" % wa.DISCIPLINE
     if not seasons:
-        print("No active season in config/disciplines/road-running.json ('seasons'). Add the new season there.")
+        print("No active season in %s ('seasons'). Add the new season there." % settings)
+        return
+    if cfg.get("calendar") == "calendar-search":
+        for season in seasons:
+            save_search_season(cfg, season)
         return
     # The page serves one season only (the site's own season switch needs a browser),
     # so each run stores the season the site is currently showing.
@@ -125,7 +226,7 @@ def main():
     if served in seasons:
         save_season(cfg, served, cal)
     else:
-        print("The site is showing season %s, which is not an active season in config/disciplines/road-running.json." % served)
+        print("The site is showing season %s, which is not an active season in %s." % (served, settings))
     for season in seasons:
         if season == served:
             continue
@@ -136,7 +237,7 @@ def main():
             print("Season %s: site now shows %s; keeping the stored calendar." % (season, served))
         else:
             print("Season %s: published, but the site is showing %s. Add its races by hand "
-                  "(extra_races in config/disciplines/road-running.json) until the site switches." % (season, served))
+                  "(extra_races in %s) until the site switches." % (season, served, settings))
 
 
 if __name__ == "__main__":

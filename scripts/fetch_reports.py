@@ -1,6 +1,8 @@
-"""World Athletics race reports and previews for road races -> .cache/reports/{slug}.txt
+"""World Athletics race reports and previews -> .cache[/<discipline>]/reports/{slug}.txt
 
-The label road races page carries its recent news articles in full. This script saves
+The discipline's World Athletics series page (the label road races page for road
+running, the Race Walking Tour page for race walking; 'reports_page' in the discipline
+settings) carries its recent news articles in full. This script saves
 them as plain text for reading; they are World Athletics' copyright, so they stay in the
 local cache and are never committed or published. The summaries written from them go in
 data/reports/{raceId}.json (see routine/newsletter_prompt.md).
@@ -15,7 +17,7 @@ import sys
 
 import wa
 
-LABEL_PAGE = "/competitions/world-athletics-label-road-races"
+LABEL_PAGE = wa.config().get("reports_page") or "/competitions/world-athletics-label-road-races"
 OUT = os.path.join(wa.CACHE, "reports")
 KIND = {2: "preview", 3: "report"}
 

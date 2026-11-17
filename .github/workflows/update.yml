@@ -6,7 +6,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["site/**", "scripts/**", "config/**", "newsletters/**", "data/entries/**", "data/reports/**", "data/team/**", "data/news/**"]
+    paths: ["site/**", "scripts/**", "config/**", "newsletters/**", "data/entries/**", "data/reports/**", "data/team/**", "data/news/**",
+            "RaceWalking/newsletters/**", "RaceWalking/config/**", "RaceWalking/data/entries/**", "RaceWalking/data/reports/**",
+            "RaceWalking/data/team/**", "RaceWalking/data/news/**"]
 
 permissions:
   contents: write
@@ -20,7 +22,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -33,21 +35,27 @@ jobs:
         if: github.event_name != 'push'
         run: |
           cd scripts
-          python fetch_calendar.py
-          python fetch_results.py
-          python fetch_toplists.py
-          python update_focus.py
-          python fetch_athletes.py
+          # one discipline after the other; each writes only into its own folder
+          for d in road-running race-walking; do
+            echo "== $d"
+            python fetch_calendar.py --discipline $d
+            python fetch_results.py --discipline $d
+            python fetch_toplists.py --discipline $d
+            python update_focus.py --discipline $d
+            python fetch_athletes.py --discipline $d
+          done
       - name: Commit data
         if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          git add data RaceWalking/data
           git diff --cached --quiet || git commit -m "Weekly data update"
           git push
       - name: Build site data
-        run: python scripts/build_index.py
+        run: |
+          python scripts/build_index.py --discipline road-running
+          python scripts/build_index.py --discipline race-walking
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

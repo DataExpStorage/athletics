@@ -11,7 +11,9 @@ import os
 import update_focus
 import wa
 
-ROAD_WORDS = ("marathon", "kilometres", "road", "mile")
+# events whose progression of season bests is kept ('progression_words' in the settings)
+ROAD_WORDS = tuple(wa.config().get("progression_words") or ("marathon", "kilometres", "road", "mile"))
+EXCLUDE_WORDS = tuple(wa.config().get("progression_exclude") or ())
 
 
 def wanted(cfg):
@@ -84,7 +86,7 @@ def parse_profile(props):
     progression = []
     for p in c.get("progressionOfSeasonsBests") or []:
         name = (p.get("discipline") or "").lower()
-        if any(w in name for w in ROAD_WORDS):
+        if any(w in name for w in ROAD_WORDS) and not any(w in name for w in EXCLUDE_WORDS):
             progression.append({
                 "discipline": p.get("discipline"),
                 "results": slim_results(p.get("results"), ("season", "mark", "venue", "date")),

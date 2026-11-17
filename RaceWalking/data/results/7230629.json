@@ -1,0 +1,322 @@
+{
+ "id": 7230629,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7230629",
+ "events": [
+  {
+   "event": "Women's 10,000 Metres Race Walk",
+   "eventId": 10229639,
+   "gender": "W",
+   "distance": "10000m-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "42:50.13",
+     "name": "Elizabeth MCMILLEN",
+     "nat": "AUS",
+     "athleteId": "14771862",
+     "slug": "australia/elizabeth-mcmillen-14771862",
+     "birthDate": "10 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "43:26.86",
+     "name": "Rebecca HENDERSON",
+     "nat": "AUS",
+     "athleteId": "14636668",
+     "slug": "australia/rebecca-henderson-14636668",
+     "birthDate": "04 JUL 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "44:46.41",
+     "name": "Olivia SANDERY",
+     "nat": "AUS",
+     "athleteId": "14815270",
+     "slug": "australia/olivia-sandery-14815270",
+     "birthDate": "22 JAN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "46:44.01",
+     "name": "Chelsea ROBERTS",
+     "nat": "AUS",
+     "athleteId": "15008729",
+     "slug": "australia/chelsea-roberts-15008729",
+     "birthDate": "25 OCT 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "48:19.86",
+     "name": "Alexandra GRIFFIN",
+     "nat": "AUS",
+     "athleteId": "14827998",
+     "slug": "australia/alexandra-griffin-14827998",
+     "birthDate": "10 JUN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "48:46.24",
+     "name": "Samantha FINDLAY",
+     "nat": "AUS",
+     "athleteId": "14766085",
+     "slug": "australia/samantha-findlay-14766085",
+     "birthDate": "23 AUG 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "50:50.21",
+     "name": "Kaitlyn SIVIOUR",
+     "nat": "AUS",
+     "athleteId": "15018222",
+     "slug": "australia/kaitlyn-siviour-15018222",
+     "birthDate": "19 DEC 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "52:07.88",
+     "name": "Maddison NASH",
+     "nat": "AUS",
+     "athleteId": "14978291",
+     "slug": "australia/maddison-nash-14978291",
+     "birthDate": "01 DEC 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "53:43.31",
+     "name": "Hana JUGOVIC",
+     "nat": "AUS",
+     "athleteId": "15115161",
+     "slug": "australia/hana-jugovic-15115161",
+     "birthDate": "09 SEP 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "56:24.70",
+     "name": "Phoebe CHADWICK",
+     "nat": "AUS",
+     "athleteId": "15081926",
+     "slug": "australia/phoebe-chadwick-15081926",
+     "birthDate": "31 MAY 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Nellie LANGFORD",
+     "nat": "AUS",
+     "athleteId": "14960631",
+     "slug": "australia/nellie-langford-14960631",
+     "birthDate": "01 JUN 2005",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 10
+  },
+  {
+   "event": "Men's 10,000 Metres Race Walk",
+   "eventId": 10229637,
+   "gender": "M",
+   "distance": "10000m-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "38:54.11",
+     "name": "Isaac BEACROFT",
+     "nat": "AUS",
+     "athleteId": "14963962",
+     "slug": "australia/isaac-beacroft-14963962",
+     "birthDate": "18 JUL 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "39:13.93",
+     "name": "Declan TINGAY",
+     "nat": "AUS",
+     "athleteId": "14619618",
+     "slug": "australia/declan-tingay-14619618",
+     "birthDate": "06 FEB 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "39:28.76",
+     "name": "Tim FRASER",
+     "nat": "AUS",
+     "athleteId": "14733124",
+     "slug": "australia/tim-fraser-14733124",
+     "birthDate": "22 FEB 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "39:42.06",
+     "name": "Will THOMPSON",
+     "nat": "AUS",
+     "athleteId": "14730466",
+     "slug": "australia/will-thompson-14730466",
+     "birthDate": "18 NOV 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "39:46.16",
+     "name": "Rhydian COWLEY",
+     "nat": "AUS",
+     "athleteId": "14940604",
+     "slug": "australia/rhydian-cowley-14940604",
+     "birthDate": "04 JAN 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "40:16.61",
+     "name": "Kyle SWAN",
+     "nat": "AUS",
+     "athleteId": "14611740",
+     "slug": "australia/kyle-swan-14611740",
+     "birthDate": "28 MAR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "40:55.48",
+     "name": "Marcus WAKIM",
+     "nat": "AUS",
+     "athleteId": "14977868",
+     "slug": "australia/marcus-wakim-14977868",
+     "birthDate": "03 MAY 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "41:12.68",
+     "name": "Evan DUNFEE",
+     "nat": "CAN",
+     "athleteId": "14174336",
+     "slug": "canada/evan-dunfee-14174336",
+     "birthDate": "28 SEP 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "41:40.65",
+     "name": "Mitchell BAKER",
+     "nat": "AUS",
+     "athleteId": "14730461",
+     "slug": "australia/mitchell-baker-14730461",
+     "birthDate": "06 JUL 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "43:14.69",
+     "name": "Jonah CROPP",
+     "nat": "NZL",
+     "athleteId": "14962208",
+     "slug": "new-zealand/jonah-cropp-14962208",
+     "birthDate": "08 JUN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "44:05.58",
+     "name": "Jack MCGINNISKIN",
+     "nat": "AUS",
+     "athleteId": "14820667",
+     "slug": "australia/jack-mcginniskin-14820667",
+     "birthDate": "26 DEC 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "51:29.48",
+     "name": "Cooper RECH",
+     "nat": "AUS",
+     "athleteId": "15075950",
+     "slug": "australia/cooper-rech-15075950",
+     "birthDate": "26 SEP 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "52:28.13",
+     "name": "Alejandro STEPHENS",
+     "nat": "AUS",
+     "athleteId": "15167269",
+     "slug": "australia/alejandro-stephens-15167269",
+     "birthDate": "30 JUN 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "53:10.13",
+     "name": "Tristan CAMILLERI",
+     "nat": "AUS",
+     "athleteId": "14733208",
+     "slug": "australia/tristan-camilleri-14733208",
+     "birthDate": "14 FEB 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "54:01.29",
+     "name": "Brendan POSPISCHIL",
+     "nat": "AUS",
+     "athleteId": "15118506",
+     "slug": "australia/brendan-pospischil-15118506",
+     "birthDate": "24 MAR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Alex BRADLEY",
+     "nat": "AUS",
+     "athleteId": "14965356",
+     "slug": "australia/alex-bradley-14965356",
+     "birthDate": "23 NOV 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 15
+  }
+ ]
+}

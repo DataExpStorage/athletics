@@ -1,0 +1,593 @@
+{
+ "id": 7237756,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7237756",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:28:45",
+     "name": "Ricardo ORTIZ",
+     "nat": "MEX",
+     "athleteId": "14464937",
+     "slug": "mexico/ricardo-ortiz-14464937",
+     "birthDate": "07 FEB 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:28:52",
+     "name": "Perseus KARLSTRÖM",
+     "nat": "SWE",
+     "athleteId": "14227638",
+     "slug": "sweden/perseus-karlstrom-14227638",
+     "birthDate": "02 MAY 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:29:04",
+     "name": "Noel CHAMA",
+     "nat": "MEX",
+     "athleteId": "14539114",
+     "slug": "mexico/noel-chama-14539114",
+     "birthDate": "15 SEP 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:32:11",
+     "name": "Isaac PALMA",
+     "nat": "MEX",
+     "athleteId": "14213147",
+     "slug": "mexico/isaac-palma-14213147",
+     "birthDate": "26 OCT 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:32:24",
+     "name": "Brandon SEGURA",
+     "nat": "MEX",
+     "athleteId": "14663118",
+     "slug": "mexico/brandon-segura-14663118",
+     "birthDate": "30 APR 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:40:40",
+     "name": "Ismael BERNAL",
+     "nat": "MEX",
+     "athleteId": "14753765",
+     "slug": "mexico/ismael-bernal-14753765",
+     "birthDate": "06 MAR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:40:54",
+     "name": "Alejandro Ignacio GONZÁLEZ",
+     "nat": "MEX",
+     "athleteId": "14816684",
+     "slug": "mexico/alejandro-ignacio-gonzalez-014816684",
+     "birthDate": "22 JAN 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:46:08",
+     "name": "Marco Antonio RODRIGUEZ",
+     "nat": "BOL",
+     "athleteId": "14410000",
+     "slug": "bolivia/marco-antonio-rodriguez-14410000",
+     "birthDate": "24 JAN 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:46:45",
+     "name": "Angel Jesus PEROZA",
+     "nat": "VEN",
+     "athleteId": "15071703",
+     "slug": "venezuela/angel-jesus-peroza-15071703",
+     "birthDate": "24 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:52:12",
+     "name": "Jesus Alexis CAMPOS ARRIAGA",
+     "nat": "MEX",
+     "athleteId": "14985870",
+     "slug": "mexico/jesus-alexis-campos-arriaga-14985870",
+     "birthDate": "04 MAR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:58:06",
+     "name": "Josue VARGAS",
+     "nat": "MEX",
+     "athleteId": "15296904",
+     "slug": "mexico/josue-vargas-15296904",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:03:04",
+     "name": "Juan Manuel GONZALEZ",
+     "nat": "MEX",
+     "athleteId": "15296905",
+     "slug": "mexico/juan-manuel-gonzalez-15296905",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:04:31",
+     "name": "Angel VAZQUEZ",
+     "nat": "MEX",
+     "athleteId": "15296906",
+     "slug": "mexico/angel-vazquez-15296906",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Carlos Gabriel GONZALEZ ORTA",
+     "nat": "MEX",
+     "athleteId": "15013706",
+     "slug": "mexico/carlos-gabriel-gonzalez-orta-15013706",
+     "birthDate": "24 SEP 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Hugo Alexis REYES VERA",
+     "nat": "MEX",
+     "athleteId": "14992787",
+     "slug": "mexico/hugo-alexis-reyes-vera-14992787",
+     "birthDate": "15 OCT 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Brandon PÉREZ",
+     "nat": "MEX",
+     "athleteId": "15069469",
+     "slug": "mexico/brandon-perez-15069469",
+     "birthDate": "14 OCT 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Cristhian JUÁREZ LÓPEZ",
+     "nat": "MEX",
+     "athleteId": "14831734",
+     "slug": "mexico/cristhian-juarez-lopez-14831734",
+     "birthDate": "02 DEC 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Roberto VASQUEZ",
+     "nat": "MEX",
+     "athleteId": "15037682",
+     "slug": "mexico/roberto-vasquez-15037682",
+     "birthDate": "05 JUN 1998",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 13
+  },
+  {
+   "event": "Men's Marathon Race Walk",
+   "eventId": 10230474,
+   "gender": "M",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:10:41",
+     "name": "Andres Eduardo OLIVAS NÚÑEZ",
+     "nat": "MEX",
+     "athleteId": "14690230",
+     "slug": "mexico/andres-eduardo-olivas-nunez-14690230",
+     "birthDate": "27 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:11:23",
+     "name": "Julio César SALAZAR",
+     "nat": "MEX",
+     "athleteId": "14365572",
+     "slug": "mexico/julio-cesar-salazar-14365572",
+     "birthDate": "08 JUL 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:14:55",
+     "name": "José Luis DOCTOR",
+     "nat": "MEX",
+     "athleteId": "14515965",
+     "slug": "mexico/jose-luis-doctor-14515965",
+     "birthDate": "14 JUN 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "3:17:46",
+     "name": "Josafat SÁNCHEZ PEÑA",
+     "nat": "MEX",
+     "athleteId": "14854050",
+     "slug": "mexico/josafat-sanchez-pena-14854050",
+     "birthDate": "20 MAR 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "3:20:20",
+     "name": "Carlos MERCENARIO",
+     "nat": "MEX",
+     "athleteId": "14753762",
+     "slug": "mexico/carlos-mercenario-14753762",
+     "birthDate": "26 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "3:21:51",
+     "name": "César CÓRDOVA FERNÁNDEZ",
+     "nat": "MEX",
+     "athleteId": "14801319",
+     "slug": "mexico/cesar-cordova-fernandez-014801319",
+     "birthDate": "20 OCT 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Isaac VÁZQUEZ",
+     "nat": "MEX",
+     "athleteId": "14213342",
+     "slug": "mexico/isaac-vazquez-14213342",
+     "birthDate": "28 FEB 1985",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Lorenzo Antonio DAVILA RUIZ",
+     "nat": "MEX",
+     "athleteId": "14976259",
+     "slug": "mexico/lorenzo-antonio-davila-ruiz-14976259",
+     "birthDate": "04 JAN 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Jefferson SEGURA",
+     "nat": "MEX",
+     "athleteId": "14753767",
+     "slug": "mexico/jefferson-segura-14753767",
+     "birthDate": "08 DEC 1998",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 6
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:38:16",
+     "name": "Alejandra ORTEGA",
+     "nat": "MEX",
+     "athleteId": "14291173",
+     "slug": "mexico/alejandra-ortega-14291173",
+     "birthDate": "08 JUL 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:38:45",
+     "name": "Evelyn INGA",
+     "nat": "PER",
+     "athleteId": "14546586",
+     "slug": "peru/evelyn-inga-14546586",
+     "birthDate": "16 APR 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:41:00",
+     "name": "Karla Ximena SERRANO",
+     "nat": "MEX",
+     "athleteId": "14842752",
+     "slug": "mexico/karla-ximena-serrano-14842752",
+     "birthDate": "14 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:42:18",
+     "name": "Valeria ORTUÑO",
+     "nat": "MEX",
+     "athleteId": "14635886",
+     "slug": "mexico/valeria-ortuno-14635886",
+     "birthDate": "27 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:44:08",
+     "name": "Nadia Lizeth GONZALEZ MANJARREZ",
+     "nat": "MEX",
+     "athleteId": "14690224",
+     "slug": "mexico/nadia-lizeth-gonzalez-manjarrez-14690224",
+     "birthDate": "21 MAR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:44:39",
+     "name": "Vivian CASTILLO",
+     "nat": "MEX",
+     "athleteId": "14635885",
+     "slug": "mexico/vivian-castillo-14635885",
+     "birthDate": "10 JUN 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:48:04",
+     "name": "Ilse GUERRERO",
+     "nat": "MEX",
+     "athleteId": "14365568",
+     "slug": "mexico/ilse-guerrero-14365568",
+     "birthDate": "24 MAR 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:54:31",
+     "name": "Arely ENRÍQUEZ",
+     "nat": "MEX",
+     "athleteId": "15095178",
+     "slug": "mexico/arely-enriquez-15095178",
+     "birthDate": "16 NOV 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:58:19",
+     "name": "Maria Fernanda SANTIAGO",
+     "nat": "MEX",
+     "athleteId": "14818727",
+     "slug": "mexico/maria-fernanda-santiago-14818727",
+     "birthDate": "13 FEB 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:58:51",
+     "name": "Dana Paola ACEVES",
+     "nat": "MEX",
+     "athleteId": "14795516",
+     "slug": "mexico/dana-paola-aceves-14795516",
+     "birthDate": "21 SEP 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:00:36",
+     "name": "Zinahi HERNANDEZ",
+     "nat": "MEX",
+     "athleteId": "15069457",
+     "slug": "mexico/zinahi-hernandez-15069457",
+     "birthDate": "16 MAY 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:00:51",
+     "name": "Stephanie GIRON",
+     "nat": "MEX",
+     "athleteId": "15246924",
+     "slug": "mexico/stephanie-giron-15246924",
+     "birthDate": "2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:04:36",
+     "name": "Hilda ESCALONA",
+     "nat": "MEX",
+     "athleteId": "15296902",
+     "slug": "mexico/hilda-escalona-15296902",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "2:07:08",
+     "name": "Karol Noemi SANCHEZ",
+     "nat": "MEX",
+     "athleteId": "15296903",
+     "slug": "mexico/karol-noemi-sanchez-15296903",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "2:09:09",
+     "name": "Yéssica Anahi REYES",
+     "nat": "MEX",
+     "athleteId": "14689714",
+     "slug": "mexico/yessica-anahi-reyes-14689714",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "2:10:18",
+     "name": "Zarahi ABREGO",
+     "nat": "MEX",
+     "athleteId": "15021659",
+     "slug": "mexico/zarahi-abrego-15021659",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "2:13:07",
+     "name": "Melanie LOPEZ",
+     "nat": "MEX",
+     "athleteId": "15037640",
+     "slug": "mexico/melanie-lopez-15037640",
+     "birthDate": "2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Ana Raquel RODRIGUEZ",
+     "nat": "MEX",
+     "athleteId": "15135098",
+     "slug": "mexico/ana-raquel-rodriguez-15135098",
+     "birthDate": "24 APR 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 17
+  },
+  {
+   "event": "Women's Marathon Race Walk",
+   "eventId": 10230475,
+   "gender": "W",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:54:53",
+     "name": "Renata CORTES",
+     "nat": "MEX",
+     "athleteId": "14990164",
+     "slug": "mexico/renata-cortes-14990164",
+     "birthDate": "12 MAR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:56:19",
+     "name": "Arisay CRUZ SALINAS",
+     "nat": "MEX",
+     "athleteId": "14854047",
+     "slug": "mexico/arisay-cruz-salinas-14854047",
+     "birthDate": "26 JAN 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "4:03:36",
+     "name": "Mariela SÁNCHEZ TERÁN",
+     "nat": "MEX",
+     "athleteId": "14414715",
+     "slug": "mexico/mariela-sanchez-teran-14414715",
+     "birthDate": "23 AUG 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "4:17:02",
+     "name": "Zayra JAUREGUI AGUILAR",
+     "nat": "MEX",
+     "athleteId": "14515951",
+     "slug": "mexico/zayra-jauregui-aguilar-14515951",
+     "birthDate": "29 JUL 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Sofia RAMOS RODRÍGUEZ",
+     "nat": "MEX",
+     "athleteId": "14795513",
+     "slug": "mexico/sofia-ramos-rodriguez-14795513",
+     "birthDate": "25 AUG 2002",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 4
+  }
+ ]
+}

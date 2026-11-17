@@ -1,7 +1,7 @@
 """Check the hand-written and agent-written files before they are built, published or sent.
 
 These files (config/prize_money.json, config/agencies.json, data/entries, data/reports,
-data/team, newsletters) are written from web research, so their content is treated as
+data/team, newsletters; all inside the discipline's folder) are written from web research, so their content is treated as
 untrusted: the dashboard must never receive markup, non-web links or
 malformed values from them.
 
@@ -9,6 +9,7 @@ The files the fetch scripts store from World Athletics are checked by the same r
 
 Usage: python scripts/validate.py              run every check
        python scripts/validate.py reports team run only the named checks
+       add --discipline race-walking to check another discipline (default road running)
 Exits 1 and lists every problem if any is found.
 """
 import glob
@@ -17,7 +18,10 @@ import os
 import re
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import wa
+
+ROOT = wa.ROOT
+DATA = wa.DATA
 RELIABILITY = ("official", "reported", "unconfirmed")
 CONFIDENCE = ("high", "medium", "low")
 EVENT_TYPES = ("announced", "confirmed", "withdrawn")
@@ -92,7 +96,7 @@ class Checker(object):
 
 
 def load(c, path):
-    c.where = os.path.relpath(path, ROOT).replace("\\", "/")
+    c.where = wa.rel(path)
     try:
         with open(path, encoding="utf-8") as f:
             data = json.load(f)
@@ -104,7 +108,7 @@ def load(c, path):
 
 
 def check_prize_money(c):
-    path = os.path.join(ROOT, "config", "prize_money.json")
+    path = os.path.join(wa.DCONFIG, "prize_money.json")
     data = load(c, path) if os.path.exists(path) else None
     if not isinstance(data, dict):
         return
@@ -145,7 +149,7 @@ def check_prize_money(c):
 
 
 def check_agencies(c):
-    path = os.path.join(ROOT, "config", "agencies.json")
+    path = os.path.join(wa.DCONFIG, "agencies.json")
     data = load(c, path) if os.path.exists(path) else None
     if not isinstance(data, dict):
         return
@@ -165,9 +169,9 @@ def check_agencies(c):
 def numbered_files(c, folder):
     """JSON files of a data folder whose names must be '<number>.json'."""
     out = []
-    for path in sorted(glob.glob(os.path.join(ROOT, "data", folder, "*"))):
+    for path in sorted(glob.glob(os.path.join(DATA, folder, "*"))):
         name = os.path.basename(path)
-        c.where = "data/%s/%s" % (folder, name)
+        c.where = wa.rel(path)
         if not re.match(r"^\d{1,12}\.json$", name):
             c.fail("unexpected file name")
             continue
@@ -261,9 +265,9 @@ def check_team(c):
 
 
 def check_newsletters(c):
-    for path in sorted(glob.glob(os.path.join(ROOT, "newsletters", "*"))):
+    for path in sorted(glob.glob(os.path.join(wa.NEWSLETTERS, "*"))):
         name = os.path.basename(path)
-        c.where = "newsletters/" + name
+        c.where = wa.rel(path)
         if not re.match(r"^\d{4}-W\d{2}\.md$", name):
             c.fail("unexpected file name (expected e.g. 2026-W47.md)")
             continue
@@ -284,9 +288,9 @@ def check_newsletters(c):
 
 def check_news(c):
     """data/news/<ISO week>.json: the week's news items, each with a source."""
-    for path in sorted(glob.glob(os.path.join(ROOT, "data", "news", "*"))):
+    for path in sorted(glob.glob(os.path.join(DATA, "news", "*"))):
         name = os.path.basename(path)
-        c.where = "data/news/" + name
+        c.where = wa.rel(path)
         if not re.match(r"^\d{4}-W\d{2}\.json$", name):
             c.fail("unexpected file name (expected e.g. 2026-W47.json)")
             continue
@@ -320,7 +324,7 @@ def check_news(c):
 # ---------------------------------------------------------------- fetched data
 def json_files(c, *parts):
     out = []
-    for path in sorted(glob.glob(os.path.join(ROOT, "data", *parts))):
+    for path in sorted(glob.glob(os.path.join(DATA, *parts))):
         data = load(c, path)
         if isinstance(data, dict):
             out.append((path, data))
@@ -389,33 +393,33 @@ def check_fetched(c):
 def check_links(c):
     """Researched files must point at races and athletes that exist in the fetched data."""
     race_ids, athlete_ids = set(), set()
-    for path in glob.glob(os.path.join(ROOT, "data", "calendar", "*.json")):
+    for path in glob.glob(os.path.join(DATA, "calendar", "*.json")):
         try:
             with open(path, encoding="utf-8") as f:
                 race_ids.update(str(r.get("id")) for r in json.load(f).get("races", []) if isinstance(r, dict))
         except (ValueError, OSError):
             pass
-    for path in glob.glob(os.path.join(ROOT, "data", "athletes", "*.json")):
+    for path in glob.glob(os.path.join(DATA, "athletes", "*.json")):
         athlete_ids.add(os.path.basename(path)[:-5])
     for folder in ("reports", "entries"):
-        for path in glob.glob(os.path.join(ROOT, "data", folder, "*.json")):
+        for path in glob.glob(os.path.join(DATA, folder, "*.json")):
             if os.path.basename(path)[:-5] not in race_ids:
-                c.where = "data/%s/%s" % (folder, os.path.basename(path))
+                c.where = wa.rel(path)
                 c.fail("no race with this id in any calendar")
-    path = os.path.join(ROOT, "config", "prize_money.json")
+    path = os.path.join(wa.DCONFIG, "prize_money.json")
     if os.path.exists(path):
         try:
             with open(path, encoding="utf-8") as f:
                 prize = json.load(f)
         except (ValueError, OSError):
             prize = {}
-        c.where = "config/prize_money.json"
+        c.where = wa.rel(path)
         for rid in (prize.get("races") or {}) if isinstance(prize, dict) else {}:
             if str(rid) not in race_ids:
                 c.fail("race %s is not in any calendar" % rid)
-    for path in glob.glob(os.path.join(ROOT, "data", "team", "*.json")):
+    for path in glob.glob(os.path.join(DATA, "team", "*.json")):
         if os.path.basename(path)[:-5] not in athlete_ids:
-            c.where = "data/team/" + os.path.basename(path)
+            c.where = wa.rel(path)
             c.fail("no athlete profile with this id")
 
 
@@ -423,9 +427,9 @@ def check_focus(c):
     """data/focus/<season>.json: the yearly lists of athletes in focus. A closed list
     must never change again."""
     import subprocess
-    for path in sorted(glob.glob(os.path.join(ROOT, "data", "focus", "*"))):
+    for path in sorted(glob.glob(os.path.join(DATA, "focus", "*"))):
         name = os.path.basename(path)
-        c.where = "data/focus/" + name
+        c.where = wa.rel(path)
         if not re.match(r"^\d{4}\.json$", name):
             c.fail("unexpected file name (expected e.g. 2026.json)")
             continue
@@ -455,7 +459,7 @@ def check_focus(c):
             final = doc.get("final")
             if not isinstance(final, list) or not set(final) <= set(athletes):
                 c.fail("a closed list needs a final list drawn from its athletes")
-            rel = "data/focus/" + name
+            rel = wa.rel(path)
             try:
                 old = subprocess.run(["git", "show", "HEAD:" + rel], cwd=ROOT, stdout=subprocess.PIPE,
                                      stderr=subprocess.PIPE)

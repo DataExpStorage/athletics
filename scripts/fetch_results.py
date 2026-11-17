@@ -1,9 +1,13 @@
 """Results of priority races already run -> data/results/{id}.json
 
 A race is fetched until results are found; after that the stored file is kept.
+A race that was held without any of the events the discipline follows (e.g. a race
+walking meeting with 5000 m walks only) is stored with no events and the names of the
+events it did hold ("notFollowed"), so it is not asked for again.
 Run with --force to refetch everything.
 """
 import os
+import re
 import sys
 
 import wa
@@ -11,12 +15,36 @@ import wa
 RESULTS_PAGE = "/competition/calendar-results/results/%s"
 
 
-def parse_events(props, top_n):
+def event_code(cfg, name):
+    """The discipline's code for an event name ('events' in the settings), or None when
+    the event is not followed. Without 'events', every event is kept and its distance is
+    guessed from the name (road running)."""
+    events = cfg.get("events")
+    if not events:
+        return wa.distance_from_name(name or "")
+    for e in events:
+        if re.search(e["match"], name or "", re.I) and not (e.get("not") and re.search(e["not"], name or "", re.I)):
+            return e["code"]
+    return None
+
+
+def parse_events(props, top_n, cfg=None, skipped=None):
+    """skipped: a list that collects the names of events with results that are not followed."""
+    cfg = cfg or {}
+    skip_titles = cfg.get("exclude_titles")
     out = []
     data = props.get("calendarEventsResults") or {}
     for title in data.get("eventTitles") or []:
+        if skip_titles and re.search(skip_titles, title.get("eventTitle") or "", re.I):
+            continue  # e.g. U20 races and open events at a race walking meeting
         for ev in title.get("events") or []:
             if ev.get("isRelay"):
+                continue
+            code = event_code(cfg, ev.get("event"))
+            if code is None:
+                family = cfg.get("event_family")  # e.g. only race walks are worth naming
+                if skipped is not None and any(r.get("results") for r in ev.get("races") or [])                         and (not family or re.search(family, ev.get("event") or "", re.I)):
+                    skipped.append(ev.get("event"))
                 continue
             # the final is the last race listed; road races have one race only
             races = [r for r in (ev.get("races") or []) if r.get("results")]
@@ -41,13 +69,13 @@ def parse_events(props, top_n):
                 "event": ev.get("event"),
                 "eventId": ev.get("eventId"),
                 "gender": ev.get("gender"),
-                "distance": wa.distance_from_name(ev.get("event") or ""),
+                "distance": code,
                 "results": rows,
             })
     return out
 
 
-def fetch_race(race, top_n, max_age_hours=0):
+def fetch_race(race, top_n, max_age_hours=0, skipped=None):
     """max_age_hours > 0 re-reads the page from the local cache when it is that fresh."""
     merged = {}
     order = []
@@ -56,8 +84,9 @@ def fetch_race(race, top_n, max_age_hours=0):
     pages = [props]
     for d in days[1:]:  # multi-day championships
         pages.append(wa.page_props(wa.fetch((RESULTS_PAGE % race["id"]) + "?day=%s" % d.get("day"), max_age_hours=max_age_hours)))
+    cfg = wa.config()
     for i, p in enumerate(pages):
-        for ev in parse_events(p, top_n):
+        for ev in parse_events(p, top_n, cfg, skipped):
             key = (ev["eventId"], ev["gender"])
             if key not in merged:
                 merged[key] = dict(ev, _pages=set([i]), _groups=1)
@@ -108,13 +137,27 @@ def main():
         if os.path.exists(path) and not force:
             kept += 1
             continue
+        skipped = []
         try:
-            events = fetch_race(race, cfg["results_top_n"])
+            events = fetch_race(race, cfg["results_top_n"], skipped=skipped)
         except wa.Refused:
             raise
         except Exception as e:
             print("  ! %s: %s" % (race["name"].encode("ascii", "replace").decode(), e))
             events = []
+        if not events and skipped:
+            other = sorted(set(re.sub(r"^(Men's|Women's|Mixed) ", "", s or "") for s in skipped))
+            wa.save_json(path, {
+                "id": race["id"],
+                "fetched": today,
+                "source": wa.BASE + RESULTS_PAGE % race["id"],
+                "events": [],
+                "notFollowed": other,
+            })
+            print("  held without followed events: %s %s (%s)" % (
+                race["startDate"], race["name"].encode("ascii", "replace").decode(), ", ".join(other)))
+            got += 1
+            continue
         if not events:
             missing += 1
             print("  no results yet:", race["startDate"], race["name"].encode("ascii", "replace").decode())

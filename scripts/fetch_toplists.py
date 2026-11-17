@@ -5,7 +5,7 @@ import re
 
 import wa
 
-TOPLIST_PAGE = "/records/toplists/road-running/%s/outdoor/%s/senior/%s"
+TOPLIST_PAGE = "/records/toplists/%s/%s/outdoor/%s/senior/%s"  # type, event, gender, season
 
 
 def parse_table(text):
@@ -53,10 +53,10 @@ def fetch_season(cfg, season):
     early = wa.today() < "%d-03-01" % season
     for distance, slug in cfg["toplists"].items():
         for gender in ("women", "men"):
-            page = TOPLIST_PAGE % (slug, gender, season)
+            page = TOPLIST_PAGE % (cfg.get("toplist_type", "road-running"), slug, gender, season)
             rows = parse_table(wa.fetch(page))
-            if len(rows) < 10:
-                if early:
+            if len(rows) < cfg.get("toplist_min_rows", 10):
+                if early or cfg.get("toplist_optional"):
                     print("%s %-14s %-6s only %d rows so far - skipped" % (season, distance, gender, len(rows)))
                     continue
                 raise RuntimeError("Top list %s %s %s has only %d rows - page changed?" % (season, distance, gender, len(rows)))

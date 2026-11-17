@@ -11,7 +11,8 @@
 <body>
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="#/">Road Running <span id="season"></span></a>
+    <a class="brand" href="#/"><span id="brandName">Road Running</span> <span id="season"></span></a>
+    <span id="disc" class="disc"></span>
     <nav id="nav">
       <a href="#/" data-nav="">Overview</a>
       <a href="#/races" data-nav="races">Races</a>
@@ -28,7 +29,7 @@
 <main class="wrap" id="app"><p class="muted">Loading…</p></main>
 <footer class="wrap foot">
   <span id="updated"></span>
-  Data: <a href="https://worldathletics.org/competitions/world-athletics-label-road-races" target="_blank" rel="noopener">World Athletics ↗</a>. Personal, non-commercial project.
+  Data: <a id="source" href="https://worldathletics.org/competitions/world-athletics-label-road-races" target="_blank" rel="noopener">World Athletics ↗</a>. Personal, non-commercial project.
 </footer>
 <div id="tip" class="tip" hidden></div>
 <script src="app.js"></script>

@@ -1,0 +1,674 @@
+{
+ "id": "14457807",
+ "givenName": "Jemima",
+ "familyName": "MONTAG",
+ "country": "AUS",
+ "countryName": "Australia",
+ "birthDate": "1998-02-15",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "11:33.29",
+   "venue": "Melbourne (AUS)",
+   "date": "26 JAN 2017",
+   "resultScore": 651,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "13:13.32",
+   "venue": "Melbourne (AUS)",
+   "date": "27 OCT 2013",
+   "resultScore": 1015,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "20:17.35",
+   "venue": "Lakeside Stadium, Melbourne (AUS)",
+   "date": "26 FEB 2022",
+   "resultScore": 1199,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "22:52",
+   "venue": "Canberra (AUS)",
+   "date": "07 JUN 2015",
+   "resultScore": 1014,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:13.40",
+   "venue": "Scotstoun Stadium, Glasgow (GBR)",
+   "date": "01 AUG 2026",
+   "resultScore": 1185,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "43:25",
+   "venue": "Middle Park, Melbourne (AUS)",
+   "date": "23 MAY 2021",
+   "resultScore": 1142,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:26:25",
+   "venue": "Stade de France, Paris (FRA)",
+   "date": "01 AUG 2024",
+   "resultScore": 1201,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:34:41",
+   "venue": "Middle Park, Melbourne (AUS)",
+   "date": "24 MAY 2026",
+   "resultScore": 1153,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:13.40",
+   "venue": "Scotstoun Stadium, Glasgow (GBR)",
+   "date": "01 AUG 2026",
+   "resultScore": 1185,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "XXIII Commonwealth Games",
+   "listPosition": "2"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:34:41",
+   "venue": "Middle Park, Melbourne (AUS)",
+   "date": "24 MAY 2026",
+   "resultScore": 1153,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Athletics Victoria Championship",
+   "listPosition": "34"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "date": "2026-08-01",
+   "competition": "XXIII Commonwealth Games, Scotstoun Stadium, Glasgow",
+   "country": "GBR",
+   "category": "A",
+   "race": "F1",
+   "place": "1",
+   "mark": "42:13.40",
+   "score": 1185,
+   "competitionId": "7187518"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-05-24",
+   "competition": "Athletics Victoria Championship, Middle Park, Melbourne",
+   "country": "AUS",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "1:34:41",
+   "score": 1153,
+   "competitionId": "7240424"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2010",
+     "mark": "14:49.56",
+     "venue": "Melbourne (AUS)",
+     "date": "04 DEC 2010"
+    },
+    {
+     "season": "2012",
+     "mark": "13:38.63",
+     "venue": "Hobart (AUS)",
+     "date": "02 DEC 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "13:13.32",
+     "venue": "Melbourne (AUS)",
+     "date": "27 OCT 2013"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2011",
+     "mark": "26:19.81",
+     "venue": "Sydney (AUS)",
+     "date": "10 MAR 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "23:59.53",
+     "venue": "Sydney (AUS)",
+     "date": "18 FEB 2012"
+    },
+    {
+     "season": "2014",
+     "mark": "22:32.95",
+     "venue": "Melbourne (AUS)",
+     "date": "14 FEB 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "22:04.29",
+     "venue": "Brisbane (AUS)",
+     "date": "14 JUN 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "23:28.29",
+     "venue": "Melbourne (AUS)",
+     "date": "12 FEB 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "23:11.10",
+     "venue": "Melbourne (AUS)",
+     "date": "24 FEB 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "21:32.68",
+     "venue": "Melbourne (AUS)",
+     "date": "04 MAR 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "21:53.02",
+     "venue": "Melbourne (AUS)",
+     "date": "08 MAR 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "21:34.19",
+     "venue": "Duncan Mackinnon Reserve, Murrumbeena, Melbourne (AUS)",
+     "date": "07 MAR 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "20:51.03",
+     "venue": "Lakeside Stadium, Melbourne (AUS)",
+     "date": "27 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "20:17.35",
+     "venue": "Lakeside Stadium, Melbourne (AUS)",
+     "date": "26 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "20:54.90",
+     "venue": "Lakeside Stadium, Melbourne (AUS)",
+     "date": "05 MAR 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "20:46.72",
+     "venue": "Lakeside Stadium, Melbourne (AUS)",
+     "date": "23 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2011",
+     "mark": "24:51",
+     "venue": "Melbourne (AUS)",
+     "date": "11 DEC 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "24:24",
+     "venue": "Melbourne (AUS)",
+     "date": "09 DEC 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "22:55",
+     "venue": "Melbourne (AUS)",
+     "date": "10 NOV 2013"
+    },
+    {
+     "season": "2015",
+     "mark": "22:52",
+     "venue": "Canberra (AUS)",
+     "date": "07 JUN 2015"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "48:25.18",
+     "venue": "Sydney (AUS)",
+     "date": "14 MAR 2014"
+    },
+    {
+     "season": "2018",
+     "mark": "46:18.42",
+     "venue": "Canberra (AUS)",
+     "date": "14 JAN 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "43:50.84",
+     "venue": "Townsville (AUS)",
+     "date": "25 JUN 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "44:58.5h",
+     "venue": "University Athletics Track, Parkville, Melbourne (AUS)",
+     "date": "27 JAN 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "42:35.2h",
+     "venue": "George Knott Track, Collingwood, Melbourne (AUS)",
+     "date": "31 JAN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "42:34.30",
+     "venue": "Alexander Stadium, Birmingham (GBR)",
+     "date": "06 AUG 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "43:35.74",
+     "venue": "AIS Athletics Track, Canberra (AUS)",
+     "date": "06 JAN 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "43:14.78",
+     "venue": "AIS Athletics Track, Canberra (AUS)",
+     "date": "27 JAN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "43:24.67",
+     "venue": "AIS Athletics Track, Canberra (AUS)",
+     "date": "26 JAN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "42:13.40",
+     "venue": "Scotstoun Stadium, Glasgow (GBR)",
+     "date": "01 AUG 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2013",
+     "mark": "49:22",
+     "venue": "Melbourne (AUS)",
+     "date": "15 DEC 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "47:00",
+     "venue": "Hobart (AUS)",
+     "date": "02 FEB 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "48:01",
+     "venue": "Melbourne (AUS)",
+     "date": "29 NOV 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "49:24",
+     "venue": "Adelaide (AUS)",
+     "date": "21 FEB 2016"
+    },
+    {
+     "season": "2019",
+     "mark": "44:38",
+     "venue": "Melbourne (AUS)",
+     "date": "26 MAY 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "43:57",
+     "venue": "Middle Park, Melbourne (AUS)",
+     "date": "15 NOV 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "43:25",
+     "venue": "Middle Park, Melbourne (AUS)",
+     "date": "23 MAY 2021"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "1:34:18",
+     "venue": "Melbourne (AUS)",
+     "date": "17 DEC 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:31:26",
+     "venue": "Adelaide (AUS)",
+     "date": "11 FEB 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:30:51",
+     "venue": "Adelaide (AUS)",
+     "date": "10 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:33:15",
+     "venue": "Adelaide (AUS)",
+     "date": "09 FEB 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:28:50",
+     "venue": "Fawkner Park, Melbourne (AUS)",
+     "date": "27 MAR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:27:27",
+     "venue": "Adelaide (AUS)",
+     "date": "13 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:27:16",
+     "venue": "Hősök tere, Budapest (HUN)",
+     "date": "20 AUG 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:26:25",
+     "venue": "Stade de France, Paris (FRA)",
+     "date": "01 AUG 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:27:20",
+     "venue": "Taicang (CHN)",
+     "date": "01 MAR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:34:41",
+     "venue": "Middle Park, Melbourne (AUS)",
+     "date": "24 MAY 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Olympic Games",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "2:51:38",
+     "date": "07 AUG 2024"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "1:26:25",
+     "date": "01 AUG 2024"
+    },
+    {
+     "place": "6.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "The XXXII Olympic Games",
+     "mark": "1:30:39",
+     "date": "06 AUG 2021"
+    }
+   ]
+  },
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships, Budapest 2023",
+     "mark": "1:27:16",
+     "date": "20 AUG 2023"
+    },
+    {
+     "place": "4.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships, Oregon 2022",
+     "mark": "1:28:17",
+     "date": "15 JUL 2022"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "6.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "World Athletics Race Walking Team Championships",
+     "mark": "3:00:13",
+     "date": "21 APR 2024"
+    },
+    {
+     "place": "12.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Cup",
+     "mark": "47:34",
+     "date": "04 MAY 2014"
+    }
+   ]
+  },
+  {
+   "category": "Oceania Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Oceania Athletics Championships",
+     "mark": "44:18.86",
+     "date": "09 JUN 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Oceania Championships",
+     "mark": "43:50.84",
+     "date": "25 JUN 2019"
+    }
+   ]
+  },
+  {
+   "category": "Commonwealth Games",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "XXIII Commonwealth Games",
+     "mark": "42:13.40",
+     "date": "01 AUG 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "XXII Commonwealth Games",
+     "mark": "42:34.30",
+     "date": "06 AUG 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Gold Coast Commonwealth Games",
+     "mark": "1:32:50",
+     "date": "08 APR 2018"
+    }
+   ]
+  },
+  {
+   "category": "Oceania Race Walking Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Oceania Open 35km Race Walking Championships",
+     "mark": "1:32:32",
+     "date": "15 MAY 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Oceania Open 20km Race Walking Championships",
+     "mark": "1:27:27",
+     "date": "13 FEB 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Oceania Race Walking Championships",
+     "mark": "1:28:50",
+     "date": "27 MAR 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Oceania 20km Race Walk Championships",
+     "mark": "1:33:15",
+     "date": "09 FEB 2020"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Oceanian & Australian 20km Race Walking Championships",
+     "mark": "1:27:09",
+     "date": "11 FEB 2024"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Oceania 20km Race Walking Championships",
+     "mark": "1:30:51",
+     "date": "10 FEB 2019"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Adelaide Oceania 20km Race Walking Championships",
+     "mark": "1:31:26",
+     "date": "11 FEB 2018"
+    }
+   ]
+  },
+  {
+   "category": "World University Games",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Universiade",
+     "mark": "1:33:57",
+     "date": "12 JUL 2019"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Oceania Open 35km Race Walking Championships",
+     "mark": "1:32:32",
+     "date": "15 MAY 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Australian Championships",
+     "mark": "43:54.80",
+     "date": "11 APR 2024"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Australian Open 20km Race Walking Championships",
+     "mark": "1:28:00",
+     "date": "12 FEB 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Australian 20km Race Walking Championships",
+     "mark": "1:27:47",
+     "date": "16 FEB 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Australian Open 10,000m Race Walking Championships",
+     "mark": "43:02.97",
+     "date": "30 MAR 2022"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [],
+ "representative": null,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/athletes/australia/jemima-montag-14457807"
+}

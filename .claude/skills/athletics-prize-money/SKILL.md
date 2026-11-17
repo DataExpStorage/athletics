@@ -1,7 +1,7 @@
 ---
 name: athletics-prize-money
 description: Pipeline stage. Researches this year's prize money for races and records it in config/prize_money.json with sources and a confidence grade. Run by the athletics-weekly skill, or alone for named races.
-argument-hint: "[week such as 2026-W47, or race ids]"
+argument-hint: "[week such as 2026-W47, or race ids] [discipline, default road-running]"
 context: fork
 agent: athletics-researcher
 ---
@@ -10,16 +10,22 @@ agent: athletics-researcher
 
 Arguments: `$ARGUMENTS`
 
+**Discipline.** After the week, the arguments may name the discipline (`road-running`
+when none is named; `race-walking`). Each discipline keeps its files in its own folder,
+written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
+for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
+Read and write only inside `<root>`; never touch another discipline's files.
+
 ## What to do
 
 1. Find your work list. If the arguments name race ids, do those. Otherwise read
-   `pipeline/runs/<week>/worklist.json` and take `prize-money.this_week` first, then
+   `<root>pipeline/runs/<week>/worklist.json` and take `prize-money.this_week` first, then
    `prize-money.backlog`. If both are empty, change nothing and report "nothing to do".
 2. For each race look for **this year's** prize table, in this order: the race's official
    website, media guide or elite regulations; the organiser's press releases; major or
    specialist press around race day; aggregator "prize money breakdown" sites only as a
    last resort.
-3. Add one entry per race under `races` in `config/prize_money.json`, keyed by the race
+3. Add one entry per race under `races` in `<root>config/prize_money.json`, keyed by the race
    id, in the same shape as the existing entries. The file's `_about` field and section 2
    of `docs/DATA_GATHERING.md` explain every field. Do not change existing entries unless
    you are completing or correcting them from a better source, and say so in your report.
@@ -54,4 +60,4 @@ Arguments: `$ARGUMENTS`
 - Never copy an earlier year's table. A race with several events (a championship) does
   not fit this format: leave it out.
 
-You may change only `config/prize_money.json`, and in it only the `races` section.
+You may change only `<root>config/prize_money.json`, and in it only the `races` section.

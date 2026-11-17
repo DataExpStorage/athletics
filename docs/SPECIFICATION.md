@@ -25,8 +25,10 @@ Constraints:
 ## 2. Scope
 
 The owner divides athletics into four groups: Olympic track and field, race walking,
-cross country, and road running. **Phase 1 covers road running only.** The method is
-meant to be adapted to the other three groups later (section 11).
+cross country, and road running. **Road running** (phase 1) and **race walking** (phase 2,
+November 2026) are built. Race walking is described in
+[RaceWalking/docs/DATA_GATHERING.md](../RaceWalking/docs/DATA_GATHERING.md); this
+document describes road running, and the parts both share (section 3a).
 
 Priority races for a season ("the priority set"):
 
@@ -117,6 +119,32 @@ Two kinds of data, kept strictly apart:
 Technology: Python 3.7+ standard library only (no packages to install); a static site in
 plain HTML, CSS and JavaScript with no build step; git for storage and history.
 
+## 3a. Disciplines
+
+Each discipline has a settings file, `config/disciplines/<discipline>.json`, and a
+folder for its files (`root` in the settings): the repository root for road running,
+`RaceWalking/` for race walking. Inside that folder the layout is the same: `data/`,
+`newsletters/`, `config/prize_money.json`, `config/agencies.json`, `pipeline/runs/`.
+
+- Every script takes `--discipline <discipline>` (or the `ATHLETICS_DISCIPLINE`
+  environment variable); without it, it works on road running. `scripts/wa.py` resolves
+  the discipline and its paths; no other script builds a data path by itself.
+- The calendar source is chosen per discipline: the label road races page for road
+  running; the World Athletics calendar search (any date range, by series and ranking
+  category) for race walking.
+- Results keep only the events listed in `events` (race walking); road running keeps all
+  and guesses the distance from the event name.
+- The rule for athletes in focus is set per discipline in `profile_rule`, with limits
+  by tier, by championship class and per season list.
+- The dashboard is built per discipline into `site/data/<discipline>/`, with
+  `site/data/disciplines.json` listing what has been built; the header switch reloads
+  the page with `?d=<discipline>`. Labels, distances, tiers, colours, personal-best and
+  honours rules come from `display` in the settings.
+- The weekly pipeline runs one discipline at a time. `pipeline/stages.json` paths are
+  relative to the discipline's folder, and the checker rejects any change outside it.
+  Stages a discipline does not use are listed under `disciplines` (race walking skips
+  prize money).
+
 ## 4. Repository layout
 
 | Path | Contents |
@@ -148,7 +176,8 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 | `data/reports/<raceId>.json` | Researched summaries of race reports |
 | `newsletters/<ISO week>.md` | One newsletter per week |
 | `routine/newsletter_prompt.md` | Instructions for the weekly Claude run |
-| `site/` | The dashboard (`index.html`, `app.js`, `style.css`); `site/data/` is generated and not committed |
+| `site/` | The dashboard (`index.html`, `app.js`, `style.css`); `site/data/<discipline>/` is generated and not committed |
+| `RaceWalking/` | Race walking: the same layout as the road-running folders above (`data/`, `newsletters/`, `config/`, `pipeline/runs/`), plus its README and `docs/DATA_GATHERING.md` |
 | `.github/workflows/update.yml` | Weekly data update, site build and publication |
 | `.cache/` | Downloaded pages and report texts; never committed |
 
@@ -345,8 +374,10 @@ settings file and fetch support for its pages, not new stages.
 
 | Job | Where | When | Does |
 |---|---|---|---|
-| Data update | GitHub Actions `update.yml` | Mondays 06:00 UTC, on demand, and on pushes to site, scripts, config, newsletters, entries or reports | Fetches (scheduled and manual runs only), commits `data/`, builds `site/data/`, publishes to GitHub Pages |
-| Research and newsletter | Claude run that invokes the `athletics-weekly` skill (`routine/newsletter_prompt.md`) | Weekly | The pipeline above: fetch, research, newsletter, publish |
+| Data update | GitHub Actions `update.yml` | Mondays 06:00 UTC, on demand, and on pushes to site, scripts, config, newsletters, entries or reports (of either discipline) | Fetches both disciplines one after the other (scheduled and manual runs only), commits `data/` and `RaceWalking/data/`, builds both, publishes to GitHub Pages |
+| Athlete profiles | GitHub Actions `profiles.yml` | Road running 07:00 and 19:00 UTC, race walking 01:00 and 13:00 UTC | One batch of profiles for that discipline |
+| Research and newsletter, road running | Claude run that invokes the `athletics-weekly` skill (`routine/newsletter_prompt.md`) | Weekly | The pipeline above: fetch, research, newsletter, publish |
+| Research and newsletter, race walking | Claude run with `routine/race_walking_prompt.md` (`athletics-weekly race-walking`) | Weekly, after the road running run | The same pipeline for race walking |
 
 Fallback if the cloud jobs cannot reach World Athletics or cannot push: run
 `python scripts/update_all.py` and the research on the owner's PC (Windows Task
@@ -398,10 +429,11 @@ Known risks and open points:
    championship road races to `extra_races`; check the Majors list; review the first
    2027 calendar for races that gained or lost a label. Each later season: add its year
    to `seasons` in the autumn before.
-4. Adapt the method to the other three groups, one at a time: Olympic track and field,
-   race walking, cross country. Each needs its own definition of the priority set
-   (for example Diamond League and championships for track and field), its own top list
-   addresses, and views suited to its events.
+4. Adapt the method to the remaining two groups, one at a time: Olympic track and field
+   and cross country (race walking was added in November 2026; see section 3a for what a
+   new discipline needs: a settings file with its `root`, calendar source, events, top
+   lists, focus rule and `display` block). Each needs its own definition of the priority
+   set (for example Diamond League and championships for track and field).
 
 ## 12. How to run it
 

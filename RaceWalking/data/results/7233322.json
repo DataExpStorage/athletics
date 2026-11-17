@@ -1,0 +1,465 @@
+{
+ "id": 7233322,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7233322",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:20:34",
+     "name": "Toshikazu YAMANISHI",
+     "nat": "JPN",
+     "athleteId": "14573292",
+     "slug": "japan/toshikazu-yamanishi-14573292",
+     "birthDate": "15 FEB 1996",
+     "records": "WR",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:20:50",
+     "name": "Kento YOSHIKAWA",
+     "nat": "JPN",
+     "athleteId": "14840153",
+     "slug": "japan/kento-yoshikawa-14840153",
+     "birthDate": "09 AUG 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:20:57",
+     "name": "Tomohiro NODA",
+     "nat": "JPN",
+     "athleteId": "14573304",
+     "slug": "japan/tomohiro-noda-14573304",
+     "birthDate": "24 JAN 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:21:25",
+     "name": "Satoshi MARUO",
+     "nat": "JPN",
+     "athleteId": "14421697",
+     "slug": "japan/satoshi-maruo-14421697",
+     "birthDate": "28 NOV 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:21:44",
+     "name": "Caio BONFIM",
+     "nat": "BRA",
+     "athleteId": "14175843",
+     "slug": "brazil/caio-bonfim-14175843",
+     "birthDate": "19 MAR 1991",
+     "records": "AR",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:22:06",
+     "name": "Hayato KATSUKI",
+     "nat": "JPN",
+     "athleteId": "14460527",
+     "slug": "japan/hayato-katsuki-14460527",
+     "birthDate": "28 NOV 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:22:25",
+     "name": "Kazuki TAKAHASHI",
+     "nat": "JPN",
+     "athleteId": "14811060",
+     "slug": "japan/kazuki-takahashi-14811060",
+     "birthDate": "17 JUN 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:22:40",
+     "name": "Yuta KOGA",
+     "nat": "JPN",
+     "athleteId": "14785920",
+     "slug": "japan/yuta-koga-14785920",
+     "birthDate": "15 JUL 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:22:46",
+     "name": "Hiroto JUSHO",
+     "nat": "JPN",
+     "athleteId": "14743369",
+     "slug": "japan/hiroto-jusho-14743369",
+     "birthDate": "11 JAN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:22:50",
+     "name": "Kazuya IWAI",
+     "nat": "JPN",
+     "athleteId": "14881159",
+     "slug": "japan/kazuya-iwai-14881159",
+     "birthDate": "24 MAR 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:22:50",
+     "name": "Keisuke HARA",
+     "nat": "JPN",
+     "athleteId": "15128180",
+     "slug": "japan/keisuke-hara-15128180",
+     "birthDate": "04 MAR 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:23:23",
+     "name": "Atsuki TSUCHIYA",
+     "nat": "JPN",
+     "athleteId": "14932657",
+     "slug": "japan/atsuki-tsuchiya-14932657",
+     "birthDate": "06 AUG 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:23:29",
+     "name": "Motofumi SUWA",
+     "nat": "JPN",
+     "athleteId": "14823283",
+     "slug": "japan/motofumi-suwa-14823283",
+     "birthDate": "22 OCT 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:23:54",
+     "name": "Yushi NAKAJIMA",
+     "nat": "JPN",
+     "athleteId": "15052841",
+     "slug": "japan/yushi-nakajima-15052841",
+     "birthDate": "29 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:24:21",
+     "name": "Hayato YANAGIHARA",
+     "nat": "JPN",
+     "athleteId": "14781696",
+     "slug": "japan/hayato-yanagihara-014781696",
+     "birthDate": "28 MAR 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:25:00",
+     "name": "Rihito ISHIDA",
+     "nat": "JPN",
+     "athleteId": "14830673",
+     "slug": "japan/rihito-ishida-14830673",
+     "birthDate": "19 DEC 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:25:07",
+     "name": "Haruki MANJU",
+     "nat": "JPN",
+     "athleteId": "14830676",
+     "slug": "japan/haruki-manju-14830676",
+     "birthDate": "10 APR 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "1:25:49",
+     "name": "Byeongkwang CHOE",
+     "nat": "KOR",
+     "athleteId": "14334602",
+     "slug": "korea/byeongkwang-choe-14334602",
+     "birthDate": "07 APR 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "1:25:50",
+     "name": "Tomoki TAKADA",
+     "nat": "JPN",
+     "athleteId": "15072332",
+     "slug": "japan/tomoki-takada-15072332",
+     "birthDate": "02 JUN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "1:26:13",
+     "name": "Kosei AKAZAWA",
+     "nat": "JPN",
+     "athleteId": "15017194",
+     "slug": "japan/kosei-akazawa-15017194",
+     "birthDate": "27 MAY 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 71
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:35:01",
+     "name": "Yukiko UMENO",
+     "nat": "JPN",
+     "athleteId": "14922987",
+     "slug": "japan/yukiko-umeno-14922987",
+     "birthDate": "08 JAN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:35:57",
+     "name": "Ayane YANAI",
+     "nat": "JPN",
+     "athleteId": "14895645",
+     "slug": "japan/ayane-yanai-14895645",
+     "birthDate": "24 DEC 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:39:43",
+     "name": "Ayumi SUGIBAYASHI",
+     "nat": "JPN",
+     "athleteId": "14781810",
+     "slug": "japan/ayumi-sugibayashi-14781810",
+     "birthDate": "24 DEC 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:39:49",
+     "name": "Ai OYAMA",
+     "nat": "JPN",
+     "athleteId": "15017241",
+     "slug": "japan/ai-oyama-15017241",
+     "birthDate": "28 OCT 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:41:17",
+     "name": "Seha LEE",
+     "nat": "KOR",
+     "athleteId": "14949021",
+     "slug": "korea/seha-lee-14949021",
+     "birthDate": "08 NOV 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:41:21",
+     "name": "Mao TATSUMI",
+     "nat": "JPN",
+     "athleteId": "14781801",
+     "slug": "japan/mao-tatsumi-14781801",
+     "birthDate": "12 JAN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:42:16",
+     "name": "Ayaka NAKAMURA",
+     "nat": "JPN",
+     "athleteId": "15084538",
+     "slug": "japan/ayaka-nakamura-15084538",
+     "birthDate": "17 DEC 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:42:51",
+     "name": "Sumika TANI",
+     "nat": "JPN",
+     "athleteId": "15046746",
+     "slug": "japan/sumika-tani-15046746",
+     "birthDate": "19 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:42:57",
+     "name": "Satsuki ISHIDA",
+     "nat": "JPN",
+     "athleteId": "14968057",
+     "slug": "japan/satsuki-ishida-14968057",
+     "birthDate": "02 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:44:00",
+     "name": "Midori KATSUMA",
+     "nat": "JPN",
+     "athleteId": "15058563",
+     "slug": "japan/midori-katsuma-15058563",
+     "birthDate": "13 AUG 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:44:17",
+     "name": "Yuki YOSHIZUMI",
+     "nat": "JPN",
+     "athleteId": "14729712",
+     "slug": "japan/yuki-yoshizumi-14729712",
+     "birthDate": "07 JAN 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:45:29",
+     "name": "Naru TAKAHASHI",
+     "nat": "JPN",
+     "athleteId": "14932699",
+     "slug": "japan/naru-takahashi-14932699",
+     "birthDate": "03 SEP 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:45:30",
+     "name": "Kaori MURATE",
+     "nat": "JPN",
+     "athleteId": "15293001",
+     "slug": "japan/kaori-murate-15293001",
+     "birthDate": "03 JUL 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:45:35",
+     "name": "Yui ABE",
+     "nat": "JPN",
+     "athleteId": "15176624",
+     "slug": "japan/yui-abe-15176624",
+     "birthDate": "12 JUN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:45:53",
+     "name": "Yoshika YAMADA",
+     "nat": "JPN",
+     "athleteId": "15072350",
+     "slug": "japan/yoshika-yamada-15072350",
+     "birthDate": "26 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:46:00",
+     "name": "Nami HAYASHI",
+     "nat": "JPN",
+     "athleteId": "14781790",
+     "slug": "japan/nami-hayashi-14781790",
+     "birthDate": "11 AUG 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:46:11",
+     "name": "Kotono NISHIYAMA",
+     "nat": "JPN",
+     "athleteId": "15072354",
+     "slug": "japan/kotono-nishiyama-15072354",
+     "birthDate": "02 JUL 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "1:46:13",
+     "name": "Wakana USAMI",
+     "nat": "JPN",
+     "athleteId": "15020113",
+     "slug": "japan/wakana-usami-15020113",
+     "birthDate": "21 SEP 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "1:47:53",
+     "name": "Uwa OGA",
+     "nat": "JPN",
+     "athleteId": "15072357",
+     "slug": "japan/uwa-oga-15072357",
+     "birthDate": "03 JUN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "1:48:16",
+     "name": "Chika HAYASHI",
+     "nat": "JPN",
+     "athleteId": "14963477",
+     "slug": "japan/chika-hayashi-14963477",
+     "birthDate": "20 SEP 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 40
+  }
+ ]
+}

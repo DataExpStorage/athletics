@@ -1,0 +1,384 @@
+{
+ "id": 7176091,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7176091",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:23:32",
+     "name": "Shengji SHI",
+     "nat": "CHN",
+     "athleteId": "15096365",
+     "slug": "pr-of-china/shengji-shi-15096365",
+     "birthDate": "19 JAN 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:28:01",
+     "name": "Toshikazu YAMANISHI",
+     "nat": "JPN",
+     "athleteId": "14573292",
+     "slug": "japan/toshikazu-yamanishi-14573292",
+     "birthDate": "15 FEB 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:28:35",
+     "name": "Byeongkwang CHOE",
+     "nat": "KOR",
+     "athleteId": "14334602",
+     "slug": "korea/byeongkwang-choe-14334602",
+     "birthDate": "07 APR 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:29:28",
+     "name": "Kento YOSHIKAWA",
+     "nat": "JPN",
+     "athleteId": "14840153",
+     "slug": "japan/kento-yoshikawa-14840153",
+     "birthDate": "09 AUG 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:34:26",
+     "name": "Man Kit CHIN",
+     "nat": "HKG",
+     "athleteId": "14735134",
+     "slug": "hong-kong-china/man-kit-chin-14735134",
+     "birthDate": "20 JUL 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:35:20",
+     "name": "Sheng-Qin LO",
+     "nat": "TPE",
+     "athleteId": "15094324",
+     "slug": "chinese-taipei/sheng-qin-lo-15094324",
+     "birthDate": "11 OCT 2008",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:36:49",
+     "name": "Hendro HENDRO",
+     "nat": "INA",
+     "athleteId": "14379733",
+     "slug": "indonesia/hendro-hendro-14379733",
+     "birthDate": "25 JAN 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:41:48",
+     "name": "Yung-Kuei CHAN",
+     "nat": "TPE",
+     "athleteId": "14922630",
+     "slug": "chinese-taipei/yung-kuei-chan-14922630",
+     "birthDate": "14 DEC 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Chenjie LI",
+     "nat": "CHN",
+     "athleteId": "15075774",
+     "slug": "pr-of-china/chenjie-li-15075774",
+     "birthDate": "05 MAY 2005",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 8
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:33:40",
+     "name": "Liujing YANG",
+     "nat": "CHN",
+     "athleteId": "14575198",
+     "slug": "pr-of-china/liujing-yang-14575198",
+     "birthDate": "22 AUG 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:35:25",
+     "name": "Kristina MOROZOVA",
+     "nat": "KAZ",
+     "athleteId": "14791278",
+     "slug": "kazakhstan/kristina-morozova-14791278",
+     "birthDate": "18 JAN 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:35:26",
+     "name": "Yunyan JIANG",
+     "nat": "CHN",
+     "athleteId": "14886412",
+     "slug": "pr-of-china/yunyan-jiang-14886412",
+     "birthDate": "15 FEB 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:39:24",
+     "name": "Ayane YANAI",
+     "nat": "JPN",
+     "athleteId": "14895645",
+     "slug": "japan/ayane-yanai-14895645",
+     "birthDate": "24 DEC 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:42:28",
+     "name": "Seha LEE",
+     "nat": "KOR",
+     "athleteId": "14949021",
+     "slug": "korea/seha-lee-14949021",
+     "birthDate": "08 NOV 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:43:21",
+     "name": "Elmira KALIMULLINA",
+     "nat": "KAZ",
+     "athleteId": "15155287",
+     "slug": "kazakhstan/elmira-kalimullina-15155287",
+     "birthDate": "28 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:46:13",
+     "name": "Ayumi SUGIBAYASHI",
+     "nat": "JPN",
+     "athleteId": "14781810",
+     "slug": "japan/ayumi-sugibayashi-14781810",
+     "birthDate": "24 DEC 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:51:00",
+     "name": "Violine Intan PUSPITA",
+     "nat": "INA",
+     "athleteId": "14896352",
+     "slug": "indonesia/violine-intan-puspita-14896352",
+     "birthDate": "22 SEP 2000",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 8
+  },
+  {
+   "event": "Men's Marathon Race Walk",
+   "eventId": 10230474,
+   "gender": "M",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:03:36",
+     "name": "Hayato KATSUKI",
+     "nat": "JPN",
+     "athleteId": "14460527",
+     "slug": "japan/hayato-katsuki-14460527",
+     "birthDate": "28 NOV 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:06:40",
+     "name": "Yingcheng ZHOU",
+     "nat": "CHN",
+     "athleteId": "14910321",
+     "slug": "pr-of-china/yingcheng-zhou-14910321",
+     "birthDate": "06 OCT 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:08:57",
+     "name": "Motofumi SUWA",
+     "nat": "JPN",
+     "athleteId": "14823283",
+     "slug": "japan/motofumi-suwa-14823283",
+     "birthDate": "22 OCT 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "3:13:54",
+     "name": "Yushuai TANG",
+     "nat": "CHN",
+     "athleteId": "15075738",
+     "slug": "pr-of-china/yushuai-tang-15075738",
+     "birthDate": "18 NOV 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "3:14:31",
+     "name": "Hyunmyeong JOO",
+     "nat": "KOR",
+     "athleteId": "14646787",
+     "slug": "korea/hyunmyeong-joo-14646787",
+     "birthDate": "31 MAY 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "3:16:02",
+     "name": "Georgiy SHEIKO",
+     "nat": "KAZ",
+     "athleteId": "14940601",
+     "slug": "kazakhstan/georgiy-sheiko-14940601",
+     "birthDate": "24 AUG 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Nathaniel SEILER",
+     "nat": "PHI",
+     "athleteId": "14569067",
+     "slug": "philippines/nathaniel-seiler-14569067",
+     "birthDate": "06 APR 1996",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 6
+  },
+  {
+   "event": "Women's Marathon Race Walk",
+   "eventId": 10230475,
+   "gender": "W",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:26:09",
+     "name": "Quzong DANZENG",
+     "nat": "CHN",
+     "athleteId": "14837337",
+     "slug": "pr-of-china/quzong-danzeng-14837337",
+     "birthDate": "10 SEP 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:32:26",
+     "name": "Li MA",
+     "nat": "CHN",
+     "athleteId": "14744745",
+     "slug": "pr-of-china/li-ma-14744745",
+     "birthDate": "15 JAN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:34:59",
+     "name": "Yukiko UMENO",
+     "nat": "JPN",
+     "athleteId": "14922987",
+     "slug": "japan/yukiko-umeno-14922987",
+     "birthDate": "08 JAN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "3:36:40",
+     "name": "Maika YAGI",
+     "nat": "JPN",
+     "athleteId": "14686838",
+     "slug": "japan/maika-yagi-14686838",
+     "birthDate": "21 JAN 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "3:40:17",
+     "name": "Manju RANI",
+     "nat": "IND",
+     "athleteId": "14818419",
+     "slug": "india/manju-rani-14818419",
+     "birthDate": "22 MAR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Yasmina TOXANBAYEVA",
+     "nat": "KAZ",
+     "athleteId": "14970236",
+     "slug": "kazakhstan/yasmina-toxanbayeva-14970236",
+     "birthDate": "16 NOV 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": " PRIYANKA",
+     "nat": "IND",
+     "athleteId": "14477764",
+     "slug": "india/priyanka-14477764",
+     "birthDate": "10 MAR 1996",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 5
+  }
+ ]
+}

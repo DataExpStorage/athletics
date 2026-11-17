@@ -1,6 +1,8 @@
-"""Merge everything in data/ and newsletters/ into the files the site loads.
+"""Merge a discipline's data/ and newsletters/ into the files the site loads.
 
-Output: site/data/site.json, site/data/athletes/{id}.json
+Output: site/data/<discipline>/site.json, site/data/<discipline>/athletes/{id}.json,
+and site/data/disciplines.json (the disciplines built so far, for the site's switch).
+Add --discipline race-walking to build another discipline (default road running).
 """
 import glob
 import os
@@ -13,7 +15,7 @@ import update_focus
 import validate
 import wa
 
-SITE_DATA = os.path.join(wa.ROOT, "site", "data")
+SITE_DATA = wa.SITE_DATA
 
 
 def add_prize_money(race, entry, rates):
@@ -148,7 +150,7 @@ def build_team():
     the representative's website or from config/agencies.json. Coach and shoe sponsor
     are researched (data/team/<athleteId>.json), which can also override the other two.
     """
-    agencies = wa.load_json(os.path.join(wa.ROOT, "config", "agencies.json"), {})
+    agencies = wa.load_json(os.path.join(wa.DCONFIG, "agencies.json"), {})
     by_site = agencies.get("by_website", {})
     by_rep = dict((k.lower(), v) for k, v in agencies.get("by_representative", {}).items())
     out = {}
@@ -194,6 +196,22 @@ def build_focus():
     return out
 
 
+def write_discipline_list():
+    """site/data/disciplines.json: every discipline whose site data has been built."""
+    base = os.path.dirname(SITE_DATA)
+    # site data from before the disciplines had their own folders
+    if os.path.exists(os.path.join(base, "site.json")):
+        os.remove(os.path.join(base, "site.json"))
+    if os.path.isdir(os.path.join(base, "athletes")):
+        shutil.rmtree(os.path.join(base, "athletes"))
+    out = []
+    for name in wa.discipline_names():
+        if os.path.exists(os.path.join(base, name, "site.json")):
+            display = wa.settings_of(name).get("display") or {}
+            out.append({"id": name, "title": display.get("title") or name})
+    wa.save_json(os.path.join(base, "disciplines.json"), out)
+
+
 def main():
     # researched files are untrusted input: nothing is built from them unless they pass
     errors = validate.check()
@@ -201,13 +219,16 @@ def main():
         sys.stdout.buffer.write(("Not building: researched files failed validation (%d):\n  " % len(errors)
                                  + "\n  ".join(errors) + "\n").encode("utf-8", "replace"))
         sys.exit(1)
-    prize_cfg = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}, "usd_rates": {}})
+    cfg = wa.config()
+    prize_cfg = wa.load_json(os.path.join(wa.DCONFIG, "prize_money.json"), {"races": {}, "usd_rates": {}})
     races = []
     for race in wa.all_races():
         race = dict(race)
         res = wa.load_json(os.path.join(wa.DATA, "results", "%s.json" % race["id"]))
         if res:
             race["source"] = res["source"]
+            if res.get("notFollowed"):
+                race["notFollowed"] = res["notFollowed"]
             race["events"] = [{
                 "event": ev["event"],
                 "gender": ev["gender"],
@@ -247,7 +268,7 @@ def main():
         athlete_ids.append(os.path.splitext(os.path.basename(f))[0])
 
     newsletters = []
-    for f in sorted(glob.glob(os.path.join(wa.ROOT, "newsletters", "*.md")), reverse=True):
+    for f in sorted(glob.glob(os.path.join(wa.NEWSLETTERS, "*.md")), reverse=True):
         with open(f, encoding="utf-8") as fh:
             text = fh.read()
         m = re.search(r"^#\s+(.+)$", text, re.M)
@@ -258,6 +279,9 @@ def main():
         })
 
     wa.save_json(os.path.join(SITE_DATA, "site.json"), {
+        "discipline": wa.DISCIPLINE,
+        "display": cfg.get("display") or {},
+        "prizeMoney": cfg.get("prize_money", True),
         "seasons": [season for season, _ in wa.calendars()],
         "updated": wa.today(),
         "labelRaceCounts": dict((str(season), cal.get("labelRaceCounts")) for season, cal in wa.calendars()),
@@ -272,8 +296,9 @@ def main():
         "focus": build_focus(),
         "newsletters": newsletters,
     })
-    print("Site data: %d races (%d with results), %d top lists, %d athletes, %d newsletters" % (
-        len(races), len([r for r in races if r.get("events")]), sum(len(v) for v in toplists.values()), len(athlete_ids), len(newsletters)))
+    write_discipline_list()
+    print("Site data (%s): %d races (%d with results), %d top lists, %d athletes, %d newsletters" % (
+        wa.DISCIPLINE, len(races), len([r for r in races if r.get("events")]), sum(len(v) for v in toplists.values()), len(athlete_ids), len(newsletters)))
 
 
 if __name__ == "__main__":

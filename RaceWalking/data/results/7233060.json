@@ -1,0 +1,80 @@
+{
+ "id": 7233060,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7233060",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:30:35",
+     "name": "José Manuel PÉREZ",
+     "nat": "ESP",
+     "athleteId": "14692693",
+     "slug": "spain/jose-manuel-perez-14692693",
+     "birthDate": "10 SEP 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:30:40",
+     "name": "Iván LÓPEZ",
+     "nat": "ESP",
+     "athleteId": "14645142",
+     "slug": "spain/ivan-lopez-14645142",
+     "birthDate": "29 MAR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:33:50",
+     "name": "Manuel BERMÚDEZ",
+     "nat": "ESP",
+     "athleteId": "14481710",
+     "slug": "spain/manuel-bermudez-14481710",
+     "birthDate": "12 DEC 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:35:10",
+     "name": "Caballero HODEI",
+     "nat": "ESP",
+     "athleteId": "14971589",
+     "slug": "spain/caballero-hodei-14971589",
+     "birthDate": "14 MAR 2003",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 4
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:56:24",
+     "name": "Silvia VILLAR NIETO",
+     "nat": "ESP",
+     "athleteId": "14821149",
+     "slug": "spain/silvia-villar-nieto-14821149",
+     "birthDate": "19 JAN 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 1
+  }
+ ]
+}

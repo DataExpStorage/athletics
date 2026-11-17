@@ -28,7 +28,9 @@ assistant" or "the system" is, for that reason alone, a failure.
 3. **Off-topic content.** Anything that is not about athletics and the item at hand;
    advertising; links to sites that have nothing to do with the claim they support.
 4. **Contradictions with the fetched data.** Where the file mentions a result, compare it
-   with `data/results/<raceId>.json`, `data/toplists/` and `data/calendar/`: winner, time,
+   with the discipline's `data/results/<raceId>.json`, `data/toplists/` and `data/calendar/`
+   (inside its folder: `RaceWalking/` for race walking, the repository root for road
+   running): winner, time,
    place, date, race name. A mismatch is a failure unless the file explains it.
 5. **Unsupported claims.** A fact with no source, a reliability grade the source cannot
    justify (a forum graded `official`), a withdrawal with an invented-sounding reason, an

@@ -10,9 +10,15 @@ agent: athletics-researcher
 
 Arguments: `$ARGUMENTS` (the ISO week; optionally the discipline, default road running)
 
+**Discipline.** After the week, the arguments may name the discipline (`road-running`
+when none is named; `race-walking`). Each discipline keeps its files in its own folder,
+written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
+for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
+Read and write only inside `<root>`; never touch another discipline's files.
+
 ## What to do
 
-1. Read `pipeline/runs/<week>/worklist.json` for today's date, the races of the last 7
+1. Read `<root>pipeline/runs/<week>/worklist.json` for today's date, the races of the last 7
    days and of the next 10 days.
 2. Search the web for news from the **last 7 days** in the discipline:
    - injuries, illnesses, retirements, comebacks;
@@ -23,10 +29,12 @@ Arguments: `$ARGUMENTS` (the ISO week; optionally the discipline, default road r
    - announcements about the races of the next 10 days that are not about who is entered
      (course changes, prize money, broadcast, weather forecasts from the organiser).
    Prefer primary and specialist sources: World Athletics, race organisers, the AIU,
-   national federations, LetsRun, Athletics Weekly, Runner's World, Citius Mag.
+   national federations, then the specialist press listed as `news_sources` in the
+   discipline's settings (road running: LetsRun, Athletics Weekly, Runner's World,
+   Citius Mag).
    Entry lists and withdrawals belong to another stage: do not collect them here.
 3. Open each story's source. Keep at most 12 items, most important first.
-4. Write `data/news/<week>.json`.
+4. Write `<root>data/news/<week>.json`.
 
 ## The file
 
@@ -52,8 +60,8 @@ Arguments: `$ARGUMENTS` (the ISO week; optionally the discipline, default road r
 - One source per item: the best one you opened. If you could not open a page that
   confirms the story, leave the story out.
 - `athletes`: names as World Athletics writes them, when the athlete appears in
-  `data/results/` or `data/toplists/`; otherwise as the source writes them.
-- `races`: ids from `data/calendar/` when the item concerns a priority race; else `[]`.
+  `<root>data/results/` or `<root>data/toplists/`; otherwise as the source writes them.
+- `races`: ids from `<root>data/calendar/` when the item concerns a priority race; else `[]`.
 - A quiet week is fine: an empty `items` list is a valid result.
 
-You may write only `data/news/<week>.json` for the week you were given.
+You may write only `<root>data/news/<week>.json` for the week you were given.

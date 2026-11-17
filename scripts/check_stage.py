@@ -11,6 +11,9 @@ stage, and records the decision in a handoff file, pipeline/runs/<week>/<stage>.
   python scripts/check_stage.py can-start <stage>     have the stages it needs passed?
   python scripts/check_stage.py summary               the state of every stage in this run
   Add --week 2026-W47 to act on a run other than the current week's.
+  Add --discipline race-walking to work on another discipline (default road running).
+  Each discipline has its own folder (its "root"); the paths in pipeline/stages.json
+  are relative to it, and its run records are kept in <root>/pipeline/runs/.
 
 How a stage's work is judged:
   scope   - it changed only files it is allowed to change (pipeline/stages.json)
@@ -31,9 +34,10 @@ import subprocess
 import sys
 
 import validate
+import wa
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RUNS = "pipeline/runs"
+ROOT = wa.ROOT
+RUNS = wa.RUNS_REL
 DONE = ("passed", "skipped")
 
 
@@ -83,9 +87,16 @@ def write_record(week, stage, record):
         f.write("\n")
 
 
+def disabled(cfg):
+    """Stages this discipline does not use (pipeline/stages.json, 'disciplines')."""
+    return set(((cfg.get("disciplines") or {}).get(wa.DISCIPLINE) or {}).get("skip") or [])
+
+
 def matches(path, patterns):
-    """'data/reports/*.json' style patterns; '*' does not cross a folder boundary."""
+    """'data/reports/*.json' style patterns, relative to the discipline's folder;
+    '*' does not cross a folder boundary."""
     for pat in patterns:
+        pat = wa.droot_path(pat)
         rx = "^" + "[^/]*".join(re.escape(part) for part in pat.split("*")) + "$"
         if re.match(rx, path):
             return True
@@ -120,7 +131,7 @@ def shrunk_calendars(paths):
     not news: refuse it and keep the stored one."""
     problems = []
     for p in paths:
-        if not re.match(r"^data/calendar/\d{4}\.json$", p):
+        if not re.match("^" + re.escape(wa.droot_path("data/calendar/")) + r"\d{4}\.json$", p):
             continue
         try:
             before = len(json.loads(git("show", ":" + p)).get("races", []))
@@ -150,11 +161,20 @@ def cmd_start(cfg, week):
         out("Commit or discard them first, so the checker can tell which stage changed what.")
         return 2
     os.makedirs(os.path.join(ROOT, RUNS, week), exist_ok=True)
-    out("Run %s started. Stages: %s" % (week, ", ".join(cfg["order"])))
+    out("Run %s started for %s. Stages: %s" % (week, wa.DISCIPLINE, ", ".join(cfg["order"])))
+    out("Discipline folder (root): %s" % (wa.DROOT_REL + "/" if wa.DROOT_REL else "the repository root"))
+    for stage in cfg["order"]:
+        if stage in disabled(cfg):
+            write_record(week, stage, {"status": "skipped", "problems": [], "files": [],
+                                       "note": "not used for %s" % wa.DISCIPLINE})
+            out("  %s is not used for %s: recorded as skipped." % (stage, wa.DISCIPLINE))
     return 0
 
 
 def cmd_can_start(cfg, week, stage):
+    if stage in disabled(cfg):
+        out("%s is not used for %s (recorded as skipped); go on." % (stage, wa.DISCIPLINE))
+        return 1
     missing = unmet(cfg, week, stage)
     if missing:
         out("%s cannot start; it needs: %s" % (stage, ", ".join(missing)))
@@ -241,7 +261,7 @@ def cmd_skip(cfg, week, stage, reason):
 
 
 def cmd_summary(cfg, week):
-    out("Run %s" % week)
+    out("Run %s (%s)" % (week, wa.DISCIPLINE))
     worst = 0
     for stage in cfg["order"]:
         rec = read_record(week, stage)

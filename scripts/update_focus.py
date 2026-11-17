@@ -6,6 +6,10 @@ Who is in focus for a season Y (profile_rule in the discipline settings):
   - season lists: top N of a season list, but only with a mark better than the N-th
     mark of the same list in season Y-1.
 
+The limits come from profile_rule: per kind of race (major_top, platinum_top, gold_top,
+extra_top, or tier_top for any tier name) and per championship distance or class
+(championship_top); per season list (toplist_top, a number or one per list).
+
 How the lists are kept:
   - While Y is open, the list only grows: anyone who meets the criteria at any point
     stays on it for the rest of the year.
@@ -39,17 +43,30 @@ def load(season):
 def race_level(race):
     if race.get("major"):
         return "major"
-    return {"Platinum": "platinum", "Gold": "gold", "Championship": "championship", "Extra": "extra"}.get(race.get("tier"))
+    tier = race.get("tier") or ""
+    return {"Platinum": "platinum", "Gold": "gold", "Championship": "championship", "Extra": "extra"}.get(tier, tier.lower() or None)
 
 
 def race_top(rule, race, event):
     """How many finishers of this event qualify (profile_rule)."""
     level = race_level(race)
     if level == "championship":
-        return (rule.get("championship_top") or {}).get(event.get("distance"), 0)
-    if level == "extra" and event.get("distance") != race.get("distance"):
+        limits = rule.get("championship_top") or {}
+        # by championship class ('global' / 'area') where set, else by distance
+        if race.get("championship") in limits:
+            return limits[race["championship"]]
+        return limits.get(event.get("distance"), 0)
+    if level == "extra" and race.get("distance") != "multi" and event.get("distance") != race.get("distance"):
         return 0  # an extra race counts only at the distance it was chosen for (e.g. not Lille's 5 km)
+    if race.get("tier") in (rule.get("tier_top") or {}):
+        return rule["tier_top"][race["tier"]]
     return rule.get("%s_top" % level, 0) if level else 0
+
+
+def list_top(rule, distance):
+    """How many of a season list can qualify: toplist_top is one number or one per list."""
+    top = rule.get("toplist_top", 0)
+    return top.get(distance, 0) if isinstance(top, dict) else top
 
 
 def thresholds(cfg, season):
@@ -57,14 +74,16 @@ def thresholds(cfg, season):
     same list in the previous season. {list key: (seconds, mark)}; a list whose previous
     season is not stored is missing."""
     rule = cfg["profile_rule"]
-    top = rule.get("toplist_top", 0)
     out = {}
-    if rule.get("toplist_threshold") != "previous-season-20th" or not top:
+    # 'previous-season-20th' (road running, toplist_top 20) and 'previous-season-nth' are
+    # the same rule: the N-th mark of the same list in the previous season
+    if rule.get("toplist_threshold") not in ("previous-season-20th", "previous-season-nth"):
         return out
     for f in glob.glob(os.path.join(wa.DATA, "toplists", str(season - 1), "*.json")):
         t = wa.load_json(f)
         rows = t.get("rows") or []
-        if len(rows) >= top:
+        top = list_top(rule, t["distance"])
+        if top and len(rows) >= top:
             mark = rows[top - 1]["mark"]
             out["%s-%s" % (t["distance"], t["gender"])] = (wa.mark_seconds(mark), mark)
     return out
@@ -94,13 +113,12 @@ def qualifying(cfg, season, limits):
                     "kind": "race", "raceId": race["id"], "level": race_level(race),
                     "event": ev.get("event"), "place": int(r["place"]) if str(r["place"]).isdigit() else None,
                     "date": race["startDate"]})
-    top = rule.get("toplist_top", 0)
     for f in glob.glob(os.path.join(wa.DATA, "toplists", str(season), "*.json")):
         t = wa.load_json(f)
         key = "%s-%s" % (t["distance"], t["gender"])
         if key not in limits:
             continue
-        for r in t["rows"][:top]:
+        for r in t["rows"][:list_top(rule, t["distance"])]:
             seconds = r.get("seconds") or wa.mark_seconds(r.get("mark"))
             if seconds is not None and limits[key][0] is not None and seconds < limits[key][0]:
                 add(r["athleteId"], r["name"], {

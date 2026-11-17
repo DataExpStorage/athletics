@@ -1,0 +1,279 @@
+{
+ "id": "14881159",
+ "givenName": "Kazuya",
+ "familyName": "IWAI",
+ "country": "JPN",
+ "countryName": "Japan",
+ "birthDate": "2002-03-24",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "19:14.65",
+   "venue": "Prefectural Stadium, Kumagaya (JPN)",
+   "date": "24 MAY 2025",
+   "resultScore": 1115,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "39:29.18",
+   "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+   "date": "27 SEP 2025",
+   "resultScore": 1150,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "42:07",
+   "venue": "Kobe (JPN)",
+   "date": "17 FEB 2019",
+   "resultScore": 1039,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:22:31",
+   "venue": "Tokyo (JPN)",
+   "date": "01 JAN 2024",
+   "resultScore": 1137,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:22:50",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1239,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "2:55:55",
+   "venue": "Takahata Race Walk Course, Takahata (JPN)",
+   "date": "25 OCT 2026",
+   "resultScore": 1257,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:22:50",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1239,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Japanese Half Marathon Race Walking Championships",
+   "listPosition": "16"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "2:55:55",
+   "venue": "Takahata Race Walk Course, Takahata (JPN)",
+   "date": "25 OCT 2026",
+   "resultScore": 1257,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "63rd All Japan Race Walking Takahata",
+   "listPosition": "2"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon Race Walk",
+   "date": "2026-10-25",
+   "competition": "63rd All Japan Race Walking Takahata, Takahata Race Walk Course, Takahata",
+   "country": "JPN",
+   "category": "C",
+   "race": "F",
+   "place": "2",
+   "mark": "2:55:55",
+   "score": 1257,
+   "competitionId": "7244534"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-05-23",
+   "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+   "country": "ESP",
+   "category": "A",
+   "race": "F",
+   "place": "24",
+   "mark": "1:27:45",
+   "score": 1140,
+   "competitionId": "7231428"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "date": "2026-04-12",
+   "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 26, Brasilia",
+   "country": "BRA",
+   "category": "GW",
+   "race": "F1",
+   "place": "3",
+   "mark": "3:06:03",
+   "score": 1178,
+   "competitionId": "7226164"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-02-15",
+   "competition": "Japanese Half Marathon Race Walking Championships, Rokko Island Konan Univ. West side, Kobe - Japanese Race Walking Championships",
+   "country": "JPN",
+   "category": "B",
+   "race": "F",
+   "place": "10",
+   "mark": "1:22:50",
+   "score": 1239,
+   "competitionId": "7233322"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "20:39.47",
+     "venue": "Prefectural Kasamatsu Stadium, Hitachinaka (JPN)",
+     "date": "07 OCT 2019"
+    },
+    {
+     "season": "2025",
+     "mark": "19:14.65",
+     "venue": "Prefectural Stadium, Kumagaya (JPN)",
+     "date": "24 MAY 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "40:59.13",
+     "venue": "Gion Stadium, Sagamihara (JPN)",
+     "date": "13 MAY 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "39:29.18",
+     "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+     "date": "27 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "42:07",
+     "venue": "Kobe (JPN)",
+     "date": "17 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "42:40",
+     "venue": "Kobe (JPN)",
+     "date": "16 FEB 2020"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "1:26:19",
+     "venue": "Takahata (JPN)",
+     "date": "23 OCT 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:22:50",
+     "venue": "Tokyo (JPN)",
+     "date": "01 JAN 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:22:31",
+     "venue": "Tokyo (JPN)",
+     "date": "01 JAN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:23:03",
+     "venue": "Tokyo (JPN)",
+     "date": "01 JAN 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:22:50",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "15 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "3:01:22",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "26 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:55:55",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "25 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "Marathon Race Walk",
+     "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 26",
+     "mark": "3:06:03",
+     "date": "12 APR 2026"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 35km Race Walking",
+   "place": 5,
+   "rankingScore": 1266
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 327,
+   "rankingScore": 1266
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/athletes/japan/kazuya-iwai-14881159"
+}

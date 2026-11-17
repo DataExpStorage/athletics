@@ -1,7 +1,7 @@
 ---
 name: athletics-newsletter
 description: Pipeline stage. Writes the weekly newsletter (top results, news and stories, what's next) into newsletters/<week>.md, which the dashboard publishes in its Newsletter section. Uses only project data that has passed its checker. No web access. Run by the athletics-weekly skill.
-argument-hint: "[week such as 2026-W47]"
+argument-hint: "[week such as 2026-W47] [discipline, default road-running]"
 context: fork
 agent: athletics-writer
 ---
@@ -10,39 +10,45 @@ agent: athletics-writer
 
 Arguments: `$ARGUMENTS` (the ISO week)
 
-The reader is a knowledgeable athletics fan who is still learning the road running
-scene. It is published in the Newsletter section of the dashboard, where every earlier
+**Discipline.** After the week, the arguments may name the discipline (`road-running`
+when none is named; `race-walking`). Each discipline keeps its files in its own folder,
+written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
+for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
+Read and write only inside `<root>`; never touch another discipline's files.
+
+The reader is a knowledgeable athletics fan who is still learning the discipline's
+scene (road running, or race walking). It is published in the Newsletter section of the dashboard, where every earlier
 issue stays available. It should read in about three minutes.
 
 ## What you may use
 
-1. `pipeline/runs/<week>/worklist.json`: today's date, the races of the last 7 days and
+1. `<root>pipeline/runs/<week>/worklist.json`: today's date, the races of the last 7 days and
    the next 10 days.
-2. The handoff records `pipeline/runs/<week>/<stage>.json` for `reports`, `prize-money`,
+2. The handoff records `<root>pipeline/runs/<week>/<stage>.json` for `reports`, `prize-money`,
    `entries`, `team` and `news`. Read each one's `status`:
    - `passed` or `skipped`: you may use that kind of data;
    - `failed` or missing: that stage's new work was thrown away this week. Do not look for
      it; use only what was already in the repository, and say in your final report which
      section is thinner for it.
 3. Data files:
-   - results: `data/results/<raceId>.json` for each race of the last 7 days (top 20);
-   - context for those results: `data/reports/<raceId>.json` (how the race was won,
-     conditions, non-finishers) and `data/toplists/<season>/` (does a time enter the
+   - results: `<root>data/results/<raceId>.json` for each race of the last 7 days (top 20);
+   - context for those results: `<root>data/reports/<raceId>.json` (how the race was won,
+     conditions, non-finishers) and `<root>data/toplists/<season>/` (does a time enter the
      season's top 10?);
-   - prize money: `config/prize_money.json`, when the race has an entry;
-   - what's next: `data/calendar/` (every season file), and `data/entries/<raceId>.json`
+   - prize money: `<root>config/prize_money.json`, when the race has an entry;
+   - what's next: `<root>data/calendar/` (every season file), and `<root>data/entries/<raceId>.json`
      for races in the next 10 days, plus any entry file whose `history` has events dated
      in the last 7 days (new names, withdrawals with reasons);
-   - news: `data/news/<week>.json`.
+   - news: `<root>data/news/<week>.json`.
 
-If `newsletters/<week>.md` already exists, stop and report that this week's issue is done.
+If `<root>newsletters/<week>.md` already exists, stop and report that this week's issue is done.
 
 ## Format
 
-Write `newsletters/<week>.md` exactly in this shape:
+Write `<root>newsletters/<week>.md` exactly in this shape:
 
 ```
-# Road running weekly: <date range, e.g. 16–22 Nov 2026>
+# <newsletter title>: <date range, e.g. 16–22 Nov 2026>
 
 <One or two sentences: the single most important thing that happened or is about to happen.>
 
@@ -55,6 +61,11 @@ Write `newsletters/<week>.md` exactly in this shape:
 ## What's next
 - **<Race>**, <day and date> (<label>, <distance>): <who is entered and what to watch.> [Source](<address>)
 ```
+
+`<newsletter title>` is `newsletter_title` in `config/disciplines/<discipline>.json`
+("Road running weekly" when it has none; "Race walking weekly"). At a race with several
+events (race walking meetings, championships), give the winners of each followed event,
+half marathon and marathon first.
 
 ## Rules
 
@@ -70,8 +81,8 @@ Write `newsletters/<week>.md` exactly in this shape:
 - If there were no priority races, say so in one line and give the room to news and the
   preview.
 - In the first issue of January, add a short look back at the finished season from the
-  data (Majors winners, fastest times).
+  data (winners of the biggest races, fastest times).
 - Plain, factual tone. No hype, no emoji. Only `#`/`##` headings, `-` bullets, `**bold**`
   and `[text](url)` links; no tables, images, nested bullets or HTML.
 
-You may write only `newsletters/<week>.md` for the week you were given.
+You may write only `<root>newsletters/<week>.md` for the week you were given.

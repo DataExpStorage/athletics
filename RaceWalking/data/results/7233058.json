@@ -1,0 +1,472 @@
+{
+ "id": 7233058,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7233058",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:27:28",
+     "name": "Noel CHAMA",
+     "nat": "MEX",
+     "athleteId": "14539114",
+     "slug": "mexico/noel-chama-14539114",
+     "birthDate": "15 SEP 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:31:06",
+     "name": "Cristhian JUÁREZ LÓPEZ",
+     "nat": "MEX",
+     "athleteId": "14831734",
+     "slug": "mexico/cristhian-juarez-lopez-14831734",
+     "birthDate": "02 DEC 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:31:20",
+     "name": "Isaac PALMA",
+     "nat": "MEX",
+     "athleteId": "14213147",
+     "slug": "mexico/isaac-palma-14213147",
+     "birthDate": "26 OCT 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:31:57",
+     "name": "Tyler WILSON",
+     "nat": "CAN",
+     "athleteId": "14899643",
+     "slug": "canada/tyler-wilson-14899643",
+     "birthDate": "23 JAN 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:35:15",
+     "name": "Sebastian QUINONES",
+     "nat": "PUR",
+     "athleteId": "15136125",
+     "slug": "puerto-rico/sebastian-quinones-15136125",
+     "birthDate": "26 OCT 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:36:22",
+     "name": "Lowell SOLMES",
+     "nat": "CAN",
+     "athleteId": "15040230",
+     "slug": "canada/lowell-solmes-15040230",
+     "birthDate": "03 JUL 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:41:03",
+     "name": "Nathan LIMAS",
+     "nat": "USA",
+     "athleteId": "15120211",
+     "slug": "united-states/nathan-limas-15120211",
+     "birthDate": "31 JAN 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:49:06",
+     "name": "Gonzalo Antonio BUSTAN JAPON",
+     "nat": "ECU",
+     "athleteId": "14746396",
+     "slug": "ecuador/gonzalo-antonio-bustan-japon-14746396",
+     "birthDate": "15 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:15:36",
+     "name": "Dave TALCOTT",
+     "nat": "USA",
+     "athleteId": "14445633",
+     "slug": "united-states/dave-talcott-14445633",
+     "birthDate": "01 APR 1960",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:17:31",
+     "name": "Bartholomew MICHAEL",
+     "nat": "USA",
+     "athleteId": "15274671",
+     "slug": "united-states/bartholomew-michael-15274671",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:23:33",
+     "name": "Dan O’BRIEN",
+     "nat": "USA",
+     "athleteId": "14729657",
+     "slug": "united-states/dan-obrien-14729657",
+     "birthDate": "14 JAN 1965",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:53:16",
+     "name": "Adrian ZAMUDIO",
+     "nat": "USA",
+     "athleteId": "14735132",
+     "slug": "united-states/adrian-zamudio-014735132",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "3:03:09",
+     "name": "George PAPACALOS",
+     "nat": "USA",
+     "athleteId": "15274672",
+     "slug": "united-states/george-papacalos-15274672",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "3:07:52",
+     "name": "Richard CAMPBELL",
+     "nat": "USA",
+     "athleteId": "15194085",
+     "slug": "united-states/richard-campbell-15194085",
+     "birthDate": "16 FEB 1964",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 14
+  },
+  {
+   "event": "Men's Marathon Race Walk",
+   "eventId": 10230474,
+   "gender": "M",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:04:50",
+     "name": "Perseus KARLSTRÖM",
+     "nat": "SWE",
+     "athleteId": "14227638",
+     "slug": "sweden/perseus-karlstrom-14227638",
+     "birthDate": "02 MAY 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:11:12",
+     "name": "Nick CHRISTIE",
+     "nat": "USA",
+     "athleteId": "14503103",
+     "slug": "united-states/nick-christie-14503103",
+     "birthDate": "29 SEP 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:31:30",
+     "name": "Jordan CRAWFORD",
+     "nat": "USA",
+     "athleteId": "14715570",
+     "slug": "united-states/jordan-crawford-14715570",
+     "birthDate": "04 JAN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "3:31:57",
+     "name": "Luis Ángel LÓPEZ LÓPEZ",
+     "nat": "PUR",
+     "athleteId": "14461782",
+     "slug": "puerto-rico/luis-angel-lopez-lopez-14461782",
+     "birthDate": "03 MAR 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "3:42:25",
+     "name": "Jason Jya Hsin CHERNG",
+     "nat": "USA",
+     "athleteId": "14822397",
+     "slug": "united-states/jason-jya-hsin-cherng-14822397",
+     "birthDate": "04 JAN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "3:50:39",
+     "name": "Bricyn HEALEY",
+     "nat": "USA",
+     "athleteId": "14878081",
+     "slug": "united-states/bricyn-healey-14878081",
+     "birthDate": "04 JUL 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "3:53:20",
+     "name": "Michael Giuseppe MANNOZZI",
+     "nat": "USA",
+     "athleteId": "14409978",
+     "slug": "united-states/michael-giuseppe-mannozzi-14409978",
+     "birthDate": "15 APR 1986",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "4:26:43",
+     "name": "John LI",
+     "nat": "USA",
+     "athleteId": "15274673",
+     "slug": "united-states/john-li-15274673",
+     "birthDate": "1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "4:46:03",
+     "name": "Dave TALCOTT",
+     "nat": "USA",
+     "athleteId": "14445633",
+     "slug": "united-states/dave-talcott-14445633",
+     "birthDate": "01 APR 1960",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 9
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:37:29",
+     "name": "Ilse GUERRERO",
+     "nat": "MEX",
+     "athleteId": "14365568",
+     "slug": "mexico/ilse-guerrero-14365568",
+     "birthDate": "24 MAR 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:42:01",
+     "name": "Valeria ORTUÑO",
+     "nat": "MEX",
+     "athleteId": "14635886",
+     "slug": "mexico/valeria-ortuno-14635886",
+     "birthDate": "27 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:43:21",
+     "name": "Olivia LUNDMAN",
+     "nat": "CAN",
+     "athleteId": "14853169",
+     "slug": "canada/olivia-lundman-14853169",
+     "birthDate": "03 JAN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "2:02:32",
+     "name": "Angelica HARRIS",
+     "nat": "USA",
+     "athleteId": "14977391",
+     "slug": "united-states/angelica-harris-14977391",
+     "birthDate": "01 AUG 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:06:55",
+     "name": "Katie SMITH",
+     "nat": "USA",
+     "athleteId": "14729662",
+     "slug": "united-states/katie-smith-14729662",
+     "birthDate": "25 DEC 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:23:25",
+     "name": "Currey ANNA",
+     "nat": "USA",
+     "athleteId": "15274669",
+     "slug": "united-states/currey-anna-15274669",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "2:42:24",
+     "name": "Dorit ATTIAS",
+     "nat": "USA",
+     "athleteId": "14305068",
+     "slug": "united-states/dorit-attias-014305068",
+     "birthDate": "1962",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:50:14",
+     "name": "Yolanda HOLDER",
+     "nat": "USA",
+     "athleteId": "15012143",
+     "slug": "united-states/yolanda-holder-15012143",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "3:14:53",
+     "name": "Darlene BACKLUND",
+     "nat": "USA",
+     "athleteId": "15274670",
+     "slug": "united-states/darlene-backlund-15274670",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 9
+  },
+  {
+   "event": "Women's Marathon Race Walk",
+   "eventId": 10230475,
+   "gender": "W",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:50:38",
+     "name": "Maria MICHTA-COFFEY",
+     "nat": "USA",
+     "athleteId": "14316952",
+     "slug": "united-states/maria-michta-coffey-14316952",
+     "birthDate": "23 JUN 1986",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:59:07",
+     "name": "Katie BURNETT",
+     "nat": "USA",
+     "athleteId": "14409929",
+     "slug": "united-states/katie-burnett-14409929",
+     "birthDate": "07 OCT 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "4:07:15",
+     "name": "Lydia MCGRANAHAN",
+     "nat": "USA",
+     "athleteId": "14826500",
+     "slug": "united-states/lydia-mcgranahan-14826500",
+     "birthDate": "26 OCT 1976",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "4:10:07",
+     "name": "Stephanie CASEY",
+     "nat": "USA",
+     "athleteId": "14326449",
+     "slug": "united-states/stephanie-casey-14326449",
+     "birthDate": "01 AUG 1983",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "4:19:55",
+     "name": "Katherine MIALE",
+     "nat": "USA",
+     "athleteId": "14654434",
+     "slug": "united-states/katherine-miale-14654434",
+     "birthDate": "05 JAN 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "4:53:11",
+     "name": "Erin TAYLOR TALCOTT",
+     "nat": "USA",
+     "athleteId": "14322504",
+     "slug": "united-states/erin-taylor-talcott-014322504",
+     "birthDate": "21 MAY 1978",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "5:07:33",
+     "name": "Susan BROOKE",
+     "nat": "CAN",
+     "athleteId": "14268292",
+     "slug": "canada/susan-brooke-14268292",
+     "birthDate": "1965",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 7
+  }
+ ]
+}

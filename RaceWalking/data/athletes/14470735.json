@@ -1,0 +1,836 @@
+{
+ "id": "14470735",
+ "givenName": "María",
+ "familyName": "PÉREZ",
+ "country": "ESP",
+ "countryName": "Spain",
+ "birthDate": "1996-04-29",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "34:08",
+   "venue": "Madrid (ESP)",
+   "date": "31 DEC 2022",
+   "resultScore": 994,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "12:00.87",
+   "venue": "Huelva (ESP)",
+   "date": "08 JUN 2018",
+   "resultScore": 1160,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk Short Track",
+   "mark": "14:12.30",
+   "venue": "Antequera (ESP) (i)",
+   "date": "01 FEB 2014",
+   "resultScore": 904,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "20:28.17",
+   "venue": "Andújar (ESP)",
+   "date": "30 APR 2022",
+   "resultScore": 1186,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "21:38",
+   "venue": "Guadix (ESP)",
+   "date": "08 DEC 2018",
+   "resultScore": 1101,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:12.93",
+   "venue": "Estadio Ciudad de Málaga, Málaga (ESP)",
+   "date": "25 JUL 2026",
+   "resultScore": 1186,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "43:36",
+   "venue": "Antequera (ESP)",
+   "date": "31 JAN 2021",
+   "resultScore": 1135,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:25:30",
+   "venue": "Córdoba (ESP)",
+   "date": "26 MAR 2023",
+   "resultScore": 1217,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:30:06",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1230,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:37:15",
+   "venue": "Poděbrady (CZE)",
+   "date": "21 MAY 2023",
+   "resultScore": 1262,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:12.93",
+   "venue": "Estadio Ciudad de Málaga, Málaga (ESP)",
+   "date": "25 JUL 2026",
+   "resultScore": 1186,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Spanish Championships",
+   "listPosition": "1"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:30:06",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1230,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "European Athletics Championships",
+   "listPosition": "1"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-08-15",
+   "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
+   "country": "GBR",
+   "category": "GL",
+   "race": "F",
+   "place": "1",
+   "mark": "1:30:06",
+   "score": 1230,
+   "competitionId": "7192415"
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "date": "2026-07-25",
+   "competition": "Spanish Championships, Estadio Ciudad de Málaga, Málaga",
+   "country": "ESP",
+   "category": "D",
+   "race": "F",
+   "place": "1",
+   "mark": "42:12.93",
+   "score": 1186,
+   "competitionId": "7239429"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-05-23",
+   "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+   "country": "ESP",
+   "category": "A",
+   "race": "F",
+   "place": "3",
+   "mark": "1:32:51",
+   "score": 1184,
+   "competitionId": "7231428"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "14:12.30",
+     "venue": "Antequera (ESP) (i)",
+     "date": "01 FEB 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "13:43.60",
+     "venue": "Huelva (ESP)",
+     "date": "10 JUN 2015"
+    },
+    {
+     "season": "2018",
+     "mark": "12:00.87",
+     "venue": "Huelva (ESP)",
+     "date": "08 JUN 2018"
+    }
+   ]
+  },
+  {
+   "discipline": "3000 Metres Race Walk Short Track",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "14:12.30",
+     "venue": "Antequera (ESP) (i)",
+     "date": "01 FEB 2014"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2011",
+     "mark": "27:03.70",
+     "venue": "Alcobendas (ESP)",
+     "date": "30 APR 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "24:07.63",
+     "venue": "Aranjuez (ESP)",
+     "date": "08 JUL 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "23:37.76",
+     "venue": "Durango (ESP)",
+     "date": "23 JUN 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "22:26.07",
+     "venue": "Valencia (ESP)",
+     "date": "17 MAY 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "23:10.29",
+     "venue": "L'Hospitalet (ESP)",
+     "date": "13 JUN 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "21:40.71",
+     "venue": "Alcobendas (ESP)",
+     "date": "18 JUN 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "21:25.25",
+     "venue": "Cartagena (ESP)",
+     "date": "06 MAY 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "20:38.16",
+     "venue": "Granollers (ESP)",
+     "date": "14 JUL 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "20:52.76",
+     "venue": "Castellón (ESP)",
+     "date": "04 MAY 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "22:22.17",
+     "venue": "Estadio Vallehermoso, Madrid (ESP)",
+     "date": "05 SEP 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "21:26.37",
+     "venue": "Andújar (ESP)",
+     "date": "24 APR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "20:28.17",
+     "venue": "Andújar (ESP)",
+     "date": "30 APR 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "20:36.31",
+     "venue": "Estadio Vallehermoso, Madrid (ESP)",
+     "date": "11 JUN 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "21:15.96",
+     "venue": "Pistes d'atletisme Gaetà Huguet, Castellón (ESP)",
+     "date": "25 MAY 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "22:35.22",
+     "venue": "Estadio Los Pajaritos, Soria (ESP)",
+     "date": "15 JUN 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2012",
+     "mark": "25:38",
+     "venue": "Toledo (ESP)",
+     "date": "24 NOV 2012"
+    },
+    {
+     "season": "2016",
+     "mark": "22:30",
+     "venue": "Toledo (ESP)",
+     "date": "19 NOV 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "21:52",
+     "venue": "Guadix (ESP)",
+     "date": "10 DEC 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "21:38",
+     "venue": "Guadix (ESP)",
+     "date": "08 DEC 2018"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "44:57.30",
+     "venue": "Hayward Field, Eugene, OR (USA)",
+     "date": "23 JUL 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "44:19.05",
+     "venue": "Ekängens Friidrottsarena, Eskilstuna (SWE)",
+     "date": "16 JUL 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "44:13.83",
+     "venue": "Gijón (ESP)",
+     "date": "23 JUL 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "44:33.03",
+     "venue": "Getafe (ESP)",
+     "date": "21 JUL 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "43:52.08",
+     "venue": "Estadi Olímpic Camilo Cano, La Nucia (ESP)",
+     "date": "01 SEP 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "43:42.04",
+     "venue": "Polideportivo Juan de la Cierva, Getafe (ESP)",
+     "date": "26 JUN 2021"
+    },
+    {
+     "season": "2023",
+     "mark": "45:02.15",
+     "venue": "Pista Parc Central, Torrent (ESP)",
+     "date": "29 JUL 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "42:24.68",
+     "venue": "Estadi Natalia Rodríguez, Tarragona (ESP)",
+     "date": "02 AUG 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "42:12.93",
+     "venue": "Estadio Ciudad de Málaga, Málaga (ESP)",
+     "date": "25 JUL 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2012",
+     "mark": "51:15",
+     "venue": "Saransk (RUS)",
+     "date": "12 MAY 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "49:30",
+     "venue": "Murcia (ESP)",
+     "date": "03 MAR 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "46:41",
+     "venue": "Taicang (CHN)",
+     "date": "04 MAY 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "47:08",
+     "venue": "Murcia (ESP)",
+     "date": "17 MAY 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "46:50",
+     "venue": "Jumilla (ESP)",
+     "date": "23 JAN 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "46:06",
+     "venue": "San Fernando (ESP)",
+     "date": "04 FEB 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "46:27",
+     "venue": "Algeciras (ESP)",
+     "date": "03 FEB 2018"
+    },
+    {
+     "season": "2020",
+     "mark": "43:40",
+     "venue": "Sevilla (ESP)",
+     "date": "25 JAN 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "43:36",
+     "venue": "Antequera (ESP)",
+     "date": "31 JAN 2021"
+    },
+    {
+     "season": "2025",
+     "mark": "44:33",
+     "venue": "Guadix (ESP)",
+     "date": "02 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "1:35:14",
+     "venue": "Renteria (ESP)",
+     "date": "22 MAR 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:37:41",
+     "venue": "Motril (ESP)",
+     "date": "28 FEB 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "1:29:37",
+     "venue": "Olympic Stadium, London (GBR)",
+     "date": "13 AUG 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:26:36",
+     "venue": "Olympiastadion, Berlin (GER)",
+     "date": "11 AUG 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:30:55",
+     "venue": "Oropesa del Mar (ESP)",
+     "date": "17 MAR 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "1:28:03",
+     "venue": "Poděbrady (CZE)",
+     "date": "16 MAY 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:27:40",
+     "venue": "Pamplona (ESP)",
+     "date": "13 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:25:30",
+     "venue": "Córdoba (ESP)",
+     "date": "26 MAR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:26:19",
+     "venue": "Stade de France, Paris (FRA)",
+     "date": "01 AUG 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:25:54",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "20 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:30:06",
+     "venue": "Alexander Stadium, Birmingham (GBR)",
+     "date": "15 AUG 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "2:44:17",
+     "venue": "Sevilla (ESP)",
+     "date": "14 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:39:16",
+     "venue": "Lepe (ESP)",
+     "date": "30 JAN 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:37:15",
+     "venue": "Poděbrady (CZE)",
+     "date": "21 MAY 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "2:38:59",
+     "venue": "Lázeňský Park, Poděbrady (CZE)",
+     "date": "18 MAY 2025"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Olympic Games",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "2:50:31",
+     "date": "07 AUG 2024"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "1:26:19",
+     "date": "01 AUG 2024"
+    },
+    {
+     "place": "4.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "The XXXII Olympic Games",
+     "mark": "1:30:05",
+     "date": "06 AUG 2021"
+    }
+   ]
+  },
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships, Tokyo 2025",
+     "mark": "1:25:54",
+     "date": "20 SEP 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships, Tokyo 2025",
+     "mark": "2:39:01",
+     "date": "13 SEP 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships, Budapest 2023",
+     "mark": "2:38:40",
+     "date": "24 AUG 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships, Budapest 2023",
+     "mark": "1:26:51",
+     "date": "20 AUG 2023"
+    },
+    {
+     "place": "8.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Championships in Athletics",
+     "mark": "1:35:43",
+     "date": "29 SEP 2019"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "7.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Team Championships",
+     "mark": "1:28:50",
+     "date": "05 MAY 2018"
+    },
+    {
+     "place": "9.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Cup",
+     "mark": "46:41",
+     "date": "04 MAY 2014"
+    },
+    {
+     "place": "10.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "World Athletics Race Walking Team Championships",
+     "mark": "3:02:43",
+     "date": "21 APR 2024"
+    }
+   ]
+  },
+  {
+   "category": "World U20 Championships",
+   "results": [
+    {
+     "place": "5.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "IAAF World Junior Championships",
+     "mark": "44:57.30",
+     "date": "23 JUL 2014"
+    }
+   ]
+  },
+  {
+   "category": "European Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:30:06",
+     "date": "15 AUG 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:26:36",
+     "date": "11 AUG 2018"
+    }
+   ]
+  },
+  {
+   "category": "European Cup Race Walking",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "European Race Walking Team Championships",
+     "mark": "2:38:59",
+     "date": "18 MAY 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "European Race Walking Team Championships",
+     "mark": "2:37:15",
+     "date": "21 MAY 2023"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Race Walking Team Championships",
+     "mark": "1:28:03",
+     "date": "16 MAY 2021"
+    }
+   ]
+  },
+  {
+   "category": "Ibero-American Championships ",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Rio de Janeiro Ibero-American Championships",
+     "mark": "45:31.83",
+     "date": "15 MAY 2016"
+    }
+   ]
+  },
+  {
+   "category": "European U23 Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Bydgoszcz European U23 Championships",
+     "mark": "1:31:29",
+     "date": "16 JUL 2017"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "42:12.93",
+     "date": "25 JUL 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "42:24.68",
+     "date": "02 AUG 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "45:02.15",
+     "date": "29 JUL 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Spanish Race Walking Championships",
+     "mark": "1:25:30",
+     "date": "26 MAR 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "Spanish 35km Race Walking Championships",
+     "mark": "2:41:38",
+     "date": "26 FEB 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Spanish Open 20km Race Walking Championships",
+     "mark": "1:27:40",
+     "date": "13 FEB 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "Spanish Open 35km Race Walking Championships",
+     "mark": "2:39:16",
+     "date": "30 JAN 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "43:42.04",
+     "date": "26 JUN 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Spanish Race Walking Championships",
+     "mark": "1:28:26",
+     "date": "14 MAR 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "Spanish Race Walking Championships",
+     "mark": "2:44:17",
+     "date": "14 FEB 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "43:52.08",
+     "date": "01 SEP 2019"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Spanish 20km Race Walking Championships",
+     "mark": "1:30:55",
+     "date": "17 MAR 2019"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 20km Race Walking",
+   "place": 1,
+   "rankingScore": 1333
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 90,
+   "rankingScore": 1333
+  }
+ ],
+ "representative": {
+  "name": "Miguel Angel MOSTAZA MARTINEZ",
+  "country": "Spain",
+  "website": null
+ },
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/athletes/spain/maria-perez-14470735"
+}

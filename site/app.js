@@ -10,6 +10,19 @@
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var DIST = { 'marathon': 'Marathon', 'half-marathon': 'Half marathon', '10km': '10 km', '5km': '5 km', '25km': '25 km', 'mile': 'Mile', 'multi': 'Several distances', 'other': 'Other' };
   var TODAY = new Date().toISOString().slice(0, 10);
+  // The discipline shown: ?d=race-walking in the address; road running by default.
+  // Each discipline has its own data folder, so their data never mix.
+  var DISC = (function () { var m = /[?&]d=([a-z0-9-]{1,40})(&|$)/.exec(location.search); return m ? m[1] : 'road-running'; })();
+  var DATA_DIR = 'data/' + DISC + '/';
+  var X = {};              // the discipline's display settings (site.json 'display')
+  function prizeOn() { return D.prizeMoney !== false; }
+  function words(k, dflt) { return (X.words || {})[k] || dflt; }
+  function mainDistances() { return X.mainDistances || ['marathon', 'half-marathon', '10km']; }
+  function distOrder(d) { var i = mainDistances().indexOf(d); return i < 0 ? 99 : i; }
+  function hasDistance(r, d) {
+    if (r.distance === d) return true;
+    return !!X.multiEvent && (r.events || []).some(function (ev) { return ev.distance === d; });
+  }
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -44,6 +57,25 @@
     if (!w) return '<span class="muted">–</span>';
     return athleteLink(w.row.id, w.row.name) + ' <span class="muted">' + esc(w.row.nat) + '</span> ' + esc(w.row.mark);
   }
+  // multi-event races: the winner of each event, main distances first
+  function eventWinners(r, gender) {
+    return (r.events || []).filter(function (e) { return e.gender === gender && e.results[0]; })
+      .sort(function (a, b) { return distOrder(a.distance) - distOrder(b.distance); });
+  }
+  function multiWinnerText(r, gender) {
+    var evs = eventWinners(r, gender);
+    if (!evs.length) return '<span class="muted">–</span>';
+    return evs.map(function (ev) {
+      var w = ev.results[0];
+      return '<span class="muted">' + distName(ev.distance) + ':</span> ' + athleteLink(w.id, w.name) + ' <span class="muted">' + esc(w.nat) + '</span> ' + esc(w.mark);
+    }).join('<br>');
+  }
+  function racesDistances(r) {     // the distances a multi-event race was held at
+    var seen = [];
+    (r.events || []).forEach(function (ev) { if (seen.indexOf(ev.distance) < 0) seen.push(ev.distance); });
+    return seen.sort(function (a, b) { return distOrder(a) - distOrder(b); }).map(distName).join(', ');
+  }
+  function distanceText(r) { return X.multiEvent && isRun(r) && r.distance === 'multi' ? racesDistances(r) : distName(r.distance); }
   /* ---------- latest runs ---------- */
   function secs(mark) {
     var m = /^(\d+(?::\d+){0,2})(\.\d+)?/.exec(mark || '');
@@ -88,7 +120,7 @@
       ' at that distance (– = outside the top 100).';
   }
   function viewRuns() {
-    return '<h1>Latest runs</h1><p class="sub">' + runsNote() + '</p><div class="grid2"><div class="card"><h2>Women</h2>' + runsTable('W', 25) +
+    return '<h1>' + words('runs', 'Latest runs') + '</h1><p class="sub">' + runsNote() + '</p><div class="grid2"><div class="card"><h2>Women</h2>' + runsTable('W', 25) +
       '</div><div class="card"><h2>Men</h2>' + runsTable('M', 25) + '</div></div>';
   }
 
@@ -161,11 +193,11 @@
   function upcoming() { return ALL.races.filter(function (r) { return !isRun(r) && r.endDate >= TODAY; }); }
   function viewNext() {
     var next = upcoming();
-    return '<h1>Running next</h1><p class="sub">Athletes announced for the upcoming priority races, with how reliable each announcement is, and everyone who has withdrawn.</p>' +
+    return '<h1>' + words('next', 'Running next') + '</h1><p class="sub">Athletes announced for the upcoming priority races, with how reliable each announcement is, and everyone who has withdrawn.</p>' +
       (next.length ? next.map(function (r) {
         var d = raceEntries(r);
         return '<div class="card"><h2>' + raceLink(r) + '</h2><div class="racelist"><div class="meta" style="margin-bottom:10px"><span>' + fmtDate(r.startDate, true) + '</span><span>' + esc(r.venue) + '</span>' +
-          tierBadge(r) + '<span>' + distName(r.distance) + '</span>' + (d ? '<span>checked ' + fmtDate(d.checked, true) + '</span>' : '') + '</div></div>' + entriesBody(r, false) + '</div>';
+          tierBadge(r) + '<span>' + distanceText(r) + '</span>' + (d ? '<span>checked ' + fmtDate(d.checked, true) + '</span>' : '') + '</div></div>' + entriesBody(r, false) + '</div>';
       }).join('') : '<div class="card">No more priority races this season.</div>');
   }
   function athleteEntriesCard(id) {
@@ -341,12 +373,13 @@
   }
   function appsCard(id) {
     var apps = appearances(id), t = prizeTotals[id];
-    var html = '<div class="card"><h2>Priority races ' + D.season + '</h2>' + (apps.length ? simpleTable([['Date'], ['Race'], ['Place', 1], ['Time'], ['Prize', 1]], apps.map(function (p) {
+    var pz = prizeOn();
+    var html = '<div class="card"><h2>Priority races ' + D.season + '</h2>' + (apps.length ? simpleTable([['Date'], ['Race'], ['Place', 1], ['Time']].concat(pz ? [['Prize', 1]] : []), apps.map(function (p) {
       return '<tr><td class="nowrap">' + fmtDate(p.r.startDate) + '</td><td>' + raceLink(p.r) + (p.r.distance === 'multi' ? '<div class="muted">' + esc(p.ev.event) + '</div>' : '') +
-        '</td><td class="num">' + esc(p.x.place) + '</td><td class="mark">' + esc(p.x.mark) + '</td><td class="num">' +
-        (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="Prize money not researched yet">?</span>') + '</td></tr>';
+        '</td><td class="num">' + esc(p.x.place) + '</td><td class="mark">' + esc(p.x.mark) + '</td>' + (pz ? '<td class="num">' +
+        (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="Prize money not researched yet">?</span>') + '</td>' : '') + '</tr>';
     })) : '<p class="muted">No top-20 finish in a priority race this season.</p>');
-    if (apps.length) {
+    if (apps.length && pz) {
       html += '<h3>Known prize money ' + D.season + '</h3><p style="margin:0"><b style="font-size:20px">' + (t ? money(t.usd, 'USD') : '$0') + '</b> ' +
         '<span class="muted">from ' + (t ? t.races : 0) + ' race' + (t && t.races === 1 ? '' : 's') + '. Prize money is known for ' + prizeCoverage() +
         ' (“?” = not known). Excludes appearance fees and sponsor bonuses.</span></p>';
@@ -362,11 +395,18 @@
     var year = D.season, W = 1000, left = 96, right = 14, top = 24;
     var t0 = Date.UTC(year, 0, 1), t1 = Date.UTC(year + 1, 0, 1);
     function x(iso) { return left + (Date.parse(iso + 'T00:00:00Z') - t0) / (t1 - t0) * (W - left - right); }
-    var rows = [
-      { label: 'Marathon', test: function (r) { return r.distance === 'marathon'; } },
-      { label: 'Half marathon', test: function (r) { return r.distance === 'half-marathon'; } },
-      { label: '10 km & other', test: function (r) { return r.distance !== 'marathon' && r.distance !== 'half-marathon'; } }
-    ];
+    var spec = X.timelineRows || [{ label: 'Marathon', distances: ['marathon'] }, { label: 'Half marathon', distances: ['half-marathon'] }, { label: '10 km & other', rest: true }];
+    var rows = spec.map(function (s, i) {
+      return {
+        label: esc(s.label), test: function (r) {
+          if (s.distances) return s.distances.indexOf(r.distance) >= 0;
+          if (s.tiers) return s.tiers.indexOf(r.tier) >= 0;
+          // 'rest': whatever the rows above do not take
+          return !spec.slice(0, i).some(function (o) { return (o.distances || []).indexOf(r.distance) >= 0 || (o.tiers || []).indexOf(r.tier) >= 0; });
+        }
+      };
+    });
+    var COLOR = X.tierColors || { Platinum: 'platinum', Gold: 'gold', Extra: 'extra' };
     var y = top, body = '', lane = 13;
     rows.forEach(function (row) {
       var lanes = [], marks = [];
@@ -380,8 +420,8 @@
       body += '<line x1="' + left + '" x2="' + (W - right) + '" y1="' + (y + h) + '" y2="' + (y + h) + '" stroke="var(--grid)"/>';
       body += '<text class="row" x="0" y="' + (y + h - 8) + '">' + row.label + '</text>';
       marks.forEach(function (m) {
-        var cy = y + h - 10 - m.lane * lane, col = 'var(--' + ({ Platinum: 'platinum', Gold: 'gold', Extra: 'extra' }[m.r.tier] || 'champ') + ')';
-        var run = isRun(m.r);
+        var cy = y + h - 10 - m.lane * lane, col = 'var(--' + (COLOR[m.r.tier] || 'champ') + ')';
+        var run = isRun(m.r) || !!m.r.notFollowed;
         body += '<a href="#/race/' + esc(m.r.id) + '" data-race="' + esc(m.r.id) + '" aria-label="' + esc(m.r.name) + ', ' + fmtDate(m.r.startDate) + '">' +
           '<circle cx="' + m.cx.toFixed(1) + '" cy="' + cy + '" r="14" fill="transparent"/>' +
           '<circle cx="' + m.cx.toFixed(1) + '" cy="' + cy + '" r="' + m.rad + '" fill="' + (run ? col : 'var(--surface)') + '" stroke="' + col + '" stroke-width="' + (run ? 0 : 2) + '"/></a>';
@@ -404,18 +444,26 @@
     function sw(col, filled, rad) {
       return '<svg width="16" height="16"><circle cx="8" cy="8" r="' + rad + '" fill="' + (filled ? 'var(--' + col + ')' : 'var(--surface)') + '" stroke="var(--' + col + ')" stroke-width="' + (filled ? 0 : 2) + '"/></svg>';
     }
-    return '<div class="scroll"><svg class="timeline" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Season timeline of priority road races">' +
+    var legend = X.legend || [['platinum', 'Platinum'], ['gold', 'Gold'], ['champ', 'Championship'], ['extra', 'Extra (fast race)']];
+    var first = legend[0][0];
+    return '<div class="scroll"><svg class="timeline" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Season timeline of priority ' + esc(X.racesNoun || 'road races') + '">' +
       axis + body + today + '</svg></div>' +
-      '<div class="legend"><span>' + sw('platinum', true, 4.5) + 'Platinum</span><span>' + sw('gold', true, 4.5) + 'Gold</span><span>' +
-      sw('champ', true, 4.5) + 'Championship</span><span>' + sw('extra', true, 4.5) + 'Extra (fast race)</span><span>' + sw('platinum', true, 6.5) + 'Larger = Marathon Major</span><span>' +
-      sw('platinum', false, 4.5) + 'Outline = not yet run</span><span><a href="#/races">See all as a table</a></span></div>';
+      '<div class="legend">' + legend.map(function (l) { return '<span>' + sw(l[0], true, 4.5) + esc(l[1]) + '</span>'; }).join('') +
+      (X.majors === false ? '' : '<span>' + sw(first, true, 6.5) + 'Larger = Marathon Major</span>') + '<span>' +
+      sw(first, false, 4.5) + 'Outline = not yet run</span><span><a href="#/races">See all as a table</a></span></div>';
   }
   function tipFor(el, ev) {
     var r = raceById[el.getAttribute('data-race')];
     if (!r) return;
     var html = '<b>' + esc(r.name) + '</b><span class="muted">' + fmtDate(r.startDate, true) + ' · ' + esc(r.venue) + '<br>' +
-      esc(r.tier) + (r.major ? ' · Marathon Major' : '') + ' · ' + distName(r.distance) + '</span>';
+      esc(r.tier) + (r.major ? ' · Marathon Major' : '') + ' · ' + distanceText(r) + '</span>';
     ['W', 'M'].forEach(function (g) {
+      if (X.multiEvent && r.distance === 'multi') {
+        eventWinners(r, g).forEach(function (ev) {
+          html += '<br>' + (g === 'W' ? 'Women' : 'Men') + ' ' + distName(ev.distance) + ': ' + esc(ev.results[0].name) + ' ' + esc(ev.results[0].mark);
+        });
+        return;
+      }
       var w = winner(r, g);
       if (w) html += '<br>' + (g === 'W' ? 'Women' : 'Men') + ': ' + esc(w.row.name) + ' ' + esc(w.row.mark);
     });
@@ -452,9 +500,11 @@
   }
   function raceItem(r) {
     var html = '<li><div>' + raceLink(r) + '</div><div class="meta"><span>' + fmtDate(r.startDate) + '</span><span>' + esc(r.venue) + '</span>' +
-      tierBadge(r) + '<span>' + distName(r.distance) + '</span></div>';
+      tierBadge(r) + '<span>' + distanceText(r) + '</span></div>';
     if (isRun(r) && r.distance !== 'multi') {
       html += '<div class="winners"><div><span class="g">W</span>' + winnerText(r, 'W') + '</div><div><span class="g">M</span>' + winnerText(r, 'M') + '</div></div>';
+    } else if (isRun(r) && X.multiEvent) {
+      html += '<div class="winners"><div><span class="g">W</span>' + multiWinnerText(r, 'W') + '</div><div><span class="g">M</span>' + multiWinnerText(r, 'M') + '</div></div>';
     } else if (!isRun(r)) {
       html += fieldLine(r);
     }
@@ -465,14 +515,16 @@
     var left = D.races.filter(function (r) { return !isRun(r) && r.endDate >= TODAY; }).length;
     var majors = D.races.filter(function (r) { return r.major; });
     var nxt = next[0];
-    var html = '<h1>Road running ' + D.season + '</h1><p class="sub">The ' + D.races.length +
-      ' races followed this season: Platinum and Gold label races, championships, and selected consistently fast races (Extra).</p>';
+    var tt = X.tierTile, lt = X.labelTile || { label: 'Label races worldwide', tiers: ['Platinum', 'Gold'] };
+    if (tt) majors = D.races.filter(function (r) { return r.tier === tt.tier; });
+    var html = '<h1>' + esc(X.title || 'Road running') + ' ' + D.season + '</h1><p class="sub">The ' + D.races.length +
+      ' races followed this season: ' + esc(X.intro || 'Platinum and Gold label races, championships, and selected consistently fast races (Extra).') + '</p>';
     html += '<div class="tiles">' +
       '<div class="tile"><div class="k">Races run</div><div class="v">' + run.length + ' of ' + D.races.length + '</div><div class="n">' + left + ' still to come</div></div>' +
-      '<div class="tile"><div class="k">Marathon Majors run</div><div class="v">' + majors.filter(isRun).length + ' of ' + majors.length + '</div><div class="n">All Platinum label</div></div>' +
+      '<div class="tile"><div class="k">' + esc(tt ? tt.label : 'Marathon Majors run') + '</div><div class="v">' + majors.filter(isRun).length + ' of ' + majors.length + '</div><div class="n">' + esc(tt ? tt.note : 'All Platinum label') + '</div></div>' +
       '<div class="tile"><div class="k">Next race</div><div class="v">' + (nxt ? fmtDate(nxt.startDate) : '–') + '</div><div class="n">' + (nxt ? raceLink(nxt) : 'Season complete') + '</div></div>' +
-      '<div class="tile"><div class="k">Label races worldwide</div><div class="v">' + Object.keys(D.labelRaceCounts || {}).reduce(function (s, k) { return s + D.labelRaceCounts[k]; }, 0) +
-      '</div><div class="n">' + ((D.labelRaceCounts || {}).Platinum || 0) + ' Platinum, ' + ((D.labelRaceCounts || {}).Gold || 0) + ' Gold</div></div></div>';
+      '<div class="tile"><div class="k">' + esc(lt.label) + '</div><div class="v">' + Object.keys(D.labelRaceCounts || {}).reduce(function (s, k) { return s + D.labelRaceCounts[k]; }, 0) +
+      '</div><div class="n">' + lt.tiers.map(function (t) { return ((D.labelRaceCounts || {})[t] || 0) + ' ' + esc(t); }).join(', ') + '</div></div></div>';
     var latest = (D.newsletters || [])[0];
     if (latest) {
       html += '<p class="latest-news"><b>Newsletter:</b> <a href="#/news/' + esc(latest.id) + '">' + esc(issueTitle(latest)) + '</a> <span class="muted">· ' +
@@ -483,10 +535,10 @@
       run.slice(-6).reverse().map(raceItem).join('') + '</ul></div>' +
       '<div class="card"><h2>Coming up</h2><ul class="racelist">' +
       (next.length ? next.slice(0, 6).map(raceItem).join('') : '<li class="muted">No more priority races this season.</li>') + '</ul></div></div>';
-    html += '<div class="card"><h2><a href="#/runs">Latest runs</a></h2><div class="grid2" style="margin-bottom:0"><div><h3 style="margin-top:0">Women</h3>' + runsTable('W', 5) +
+    html += '<div class="card"><h2><a href="#/runs">' + words('runs', 'Latest runs') + '</a></h2><div class="grid2" style="margin-bottom:0"><div><h3 style="margin-top:0">Women</h3>' + runsTable('W', 5) +
       '</div><div><h3 style="margin-top:0">Men</h3>' + runsTable('M', 5) + '</div></div><p class="muted" style="margin:10px 0 0">' + runsNote() + ' <a href="#/runs">See all</a></p></div>';
     var nextWith = next.filter(function (r) { return raceEntries(r); })[0];
-    html += '<div class="card"><h2><a href="#/next">Running next</a>' + (nextWith ? ': ' + esc(nextWith.name) + ', ' + fmtDate(nextWith.startDate) : '') + '</h2>' +
+    html += '<div class="card"><h2><a href="#/next">' + words('next', 'Running next') + '</a>' + (nextWith ? ': ' + esc(nextWith.name) + ', ' + fmtDate(nextWith.startDate) : '') + '</h2>' +
       (nextWith ? entriesBody(nextWith, true) : '<p class="muted" style="margin:0">No announced entries recorded yet for the upcoming races.</p>') +
       '<p class="muted" style="margin:10px 0 0"><a href="#/next">All upcoming races and announced athletes</a></p></div>';
     var earners = Object.keys(prizeTotals).map(function (id) { return { id: id, t: prizeTotals[id] }; }).sort(function (a, b) { return b.t.usd - a.t.usd; });
@@ -500,7 +552,7 @@
         ', converted to US dollars at approximate rates. Appearance fees and sponsor bonuses are not public.</p></div>';
     }
     html += '<h2>Fastest of ' + D.season + '</h2><div class="grid3">';
-    ['marathon', 'half-marathon', '10km'].forEach(function (d) {
+    mainDistances().forEach(function (d) {
       html += '<div class="card"><h2><a href="#/distance/' + d + '">' + distName(d) + '</a></h2>';
       ['women', 'men'].forEach(function (g) {
         var t = D.toplists[d + '-' + g];
@@ -524,20 +576,23 @@
     var rows = D.races.filter(function (r) {
       // Majors have their own filter, so the Platinum filter shows the other Platinum races only
       var okT = raceFilter.tier === 'All' || (raceFilter.tier === 'Majors' ? r.major : r.tier === raceFilter.tier && !r.major);
-      var d = (r.distance === 'marathon' || r.distance === 'half-marathon' || r.distance === '10km') ? r.distance : 'other';
+      if (X.multiEvent) return okT && (raceFilter.dist === 'All' || hasDistance(r, raceFilter.dist));
+      var d = mainDistances().indexOf(r.distance) >= 0 ? r.distance : 'other';
       return okT && (raceFilter.dist === 'All' || d === raceFilter.dist);
     });
+    var pz = prizeOn();
     return '<h1>Races</h1><p class="sub">All priority races of ' + D.season + ' with winners.</p><div class="card">' +
-      '<div class="filters">' + seg('tier', ['All', 'Majors', 'Platinum', 'Gold', 'Extra', 'Championship'], raceFilter.tier) +
-      seg('dist', ['All', 'marathon', 'half-marathon', '10km', 'other'], raceFilter.dist) +
-      '<span class="muted">' + rows.length + ' races</span></div><div class="scroll"><table><thead><tr><th>Date</th><th>Race</th><th>Label</th><th>Distance</th><th>Women</th><th>Men</th><th class="num">1st prize</th></tr></thead><tbody>' +
+      '<div class="filters">' + seg('tier', X.tierFilter || ['All', 'Majors', 'Platinum', 'Gold', 'Extra', 'Championship'], raceFilter.tier) +
+      seg('dist', ['All'].concat(mainDistances(), X.multiEvent ? [] : ['other']), raceFilter.dist) +
+      '<span class="muted">' + rows.length + ' races</span></div><div class="scroll"><table><thead><tr><th>Date</th><th>Race</th><th>Label</th><th>Distance</th><th>Women</th><th>Men</th>' + (pz ? '<th class="num">1st prize</th>' : '') + '</tr></thead><tbody>' +
       rows.map(function (r) {
         var multi = r.distance === 'multi';
         var first = r.prize && r.prize.first ? money(r.prize.first, r.prize.currency) : '<span class="muted">' + (isRun(r) ? '?' : '') + '</span>';
+        var winners = multi && X.multiEvent ? (isRun(r) ? '<td>' + multiWinnerText(r, 'W') + '</td><td>' + multiWinnerText(r, 'M') + '</td>' : '<td colspan="2"><span class="muted">–</span></td>')
+          : multi ? '<td colspan="2">' + (isRun(r) ? '<a href="#/race/' + esc(r.id) + '">' + r.events.length + ' events</a>' : '<span class="muted">–</span>') + '</td>'
+            : '<td>' + winnerText(r, 'W') + '</td><td>' + winnerText(r, 'M') + '</td>';
         return '<tr><td class="nowrap">' + fmtDate(r.startDate) + '</td><td>' + raceLink(r) + '<div class="muted">' + esc(r.venue) + '</div></td><td class="nowrap">' +
-          tierBadge(r) + '</td><td class="nowrap">' + distName(r.distance) + '</td>' +
-          (multi ? '<td colspan="2">' + (isRun(r) ? '<a href="#/race/' + esc(r.id) + '">' + r.events.length + ' events</a>' : '<span class="muted">–</span>') + '</td>'
-            : '<td>' + winnerText(r, 'W') + '</td><td>' + winnerText(r, 'M') + '</td>') + '<td class="num">' + first + '</td></tr>';
+          tierBadge(r) + '</td><td' + (X.multiEvent ? '' : ' class="nowrap"') + '>' + distanceText(r) + '</td>' + winners + (pz ? '<td class="num">' + first + '</td>' : '') + '</tr>';
       }).join('') + '</tbody></table></div></div>';
   }
 
@@ -550,6 +605,7 @@
       }).join('') + '</tbody></table></div>';
   }
   function prizeCard(r) {
+    if (!prizeOn()) return '';
     if (!r.prize) {
       return '<div class="card"><h2>Prize money</h2><p class="muted" style="margin:0">Not researched yet for this race. World Athletics does not publish prize money, so it is added race by race from organisers and press.</p></div>';
     }
@@ -566,11 +622,18 @@
     var r = raceById[id];
     if (!r) return notFound();
     var html = '<a class="back" href="#/races">← All races</a><h1>' + esc(r.name) + '</h1><p class="sub">' + fmtDate(r.startDate, true) + ' · ' + esc(r.venue) +
-      ' · ' + distName(r.distance) + ' &nbsp; ' + tierBadge(r) + '</p>';
+      ' · ' + distanceText(r) + ' &nbsp; ' + tierBadge(r) + '</p>';
+    if (!isRun(r) && r.notFollowed) {
+      return html + '<div class="card">Held, but without the events followed here. It held: ' + r.notFollowed.map(esc).join(', ') + '.</div>' +
+        '<p><a href="' + esc(r.source) + '" target="_blank" rel="noopener">Results at World Athletics ↗</a></p>';
+    }
     if (!isRun(r)) {
       return html + '<div class="card">' + (r.startDate > TODAY ? 'This race has not been run yet.' : 'Results are not available from World Athletics yet.') + '</div>' + entriesCard(r);
     }
-    var evs = r.events.slice().sort(function (a, b) { return (a.distance < b.distance ? -1 : a.distance > b.distance ? 1 : 0) || (a.gender === 'W' ? -1 : 1); });
+    var evs = r.events.slice().sort(function (a, b) {
+      if (X.multiEvent) return (distOrder(a.distance) - distOrder(b.distance)) || (a.gender === 'W' ? -1 : 1);
+      return (a.distance < b.distance ? -1 : a.distance > b.distance ? 1 : 0) || (a.gender === 'W' ? -1 : 1);
+    });
     html += reportCard(r) + '<div class="grid2">' + evs.map(function (ev) {
       return '<div class="card"><h2>' + esc(ev.event) + '</h2>' + resultsTable(ev, r) + '<p class="muted" style="margin:10px 0 0">Top ' + ev.results.length +
         ' of ' + ev.finishers + ' listed finishers.</p></div>';
@@ -585,7 +648,7 @@
       return '<h1>' + distName(d) + '</h1><div class="card">No ' + D.season + ' season list yet: World Athletics has too few results at this distance so far.</div>';
     }
     var t = D.toplists[d + '-' + listGender];
-    var races = D.races.filter(function (r) { return r.distance === d; });
+    var races = D.races.filter(function (r) { return hasDistance(r, d); });
     var html = '<h1>' + distName(d) + '</h1><p class="sub">Fastest athletes of ' + D.season + ' (best time per athlete, all races worldwide) and the priority races at this distance.</p>';
     html += '<div class="card"><div class="filters"><h2 style="margin:0 8px 0 0">' + D.season + ' top 100</h2>' +
       '<div class="seg" role="group" aria-label="gender">' + ['women', 'men'].map(function (g) {
@@ -605,7 +668,10 @@
   }
   // Road events: marathon, half marathon and anything World Athletics names "... Road".
   // "Mile" and "Mile Short Track" are track events; only "Mile Road" is a road event.
-  function isRoad(name) { return /marathon|\broad\b/i.test(name || '') && !/race walk/i.test(name || ''); }
+  function isRoad(name) {
+    var inc = new RegExp(X.pbPattern || 'marathon|\\broad\\b', 'i'), exc = new RegExp(X.pbExclude || 'race walk', 'i');
+    return inc.test(name || '') && !exc.test(name || '');
+  }
   var OLYMPIC_TRACK = ['100 Metres', '200 Metres', '400 Metres', '800 Metres', '1500 Metres', '5000 Metres', '10,000 Metres',
     '100 Metres Hurdles', '110 Metres Hurdles', '400 Metres Hurdles', '3000 Metres Steeplechase',
     '4x100 Metres Relay', '4x400 Metres Relay', '4x400 Metres Relay Mixed', '20 Kilometres Race Walk', 'Marathon Race Walk Mixed Relay',
@@ -633,6 +699,9 @@
     ['World Championships', 'World Championships'], ['World Road Running Championships', 'World Road Running Championships'],
     ['World Cross Country Championships', 'World Cross Country Championships']];
   var FEATURED = ['Marathon', 'Half Marathon', '10 Kilometres Road'];
+  function names(list) {        // ['a', 'b', 'c'] -> 'a, b or c'
+    return list.length > 1 ? list.slice(0, -1).join(', ') + ' or ' + list[list.length - 1] : list.join('');
+  }
 
   // why an athlete is in focus: "In focus for 2026: 1st TCS London Marathon; #1 marathon list"
   function focusReason(r) {
@@ -656,7 +725,7 @@
     if (!known[id]) return Promise.resolve(notFound());
     var k = known[id];
     var load = hasProfile[id]
-      ? fetch('data/athletes/' + encodeURIComponent(id) + '.json').then(function (r) { return r.json(); }).catch(function () { return null; })
+      ? fetch(DATA_DIR + 'athletes/' + encodeURIComponent(id) + '.json').then(function (r) { return r.json(); }).catch(function () { return null; })
       : Promise.resolve(null);
     return load.then(function (a) {
       var full = !!a;
@@ -672,19 +741,19 @@
         });
         html += '<div class="grid2"><div class="card"><h2>Season bests ' + D.season + '</h2>' + (best.length ? simpleTable([['Distance'], ['Time'], ['World rank', 1], ['Where'], ['Date']], best.map(function (b) {
           return '<tr><td><a href="#/distance/' + b.d + '">' + distName(b.d) + '</a></td><td class="mark">' + esc(b.r.mark) + '</td><td class="num">' + esc(b.r.rank) + '</td><td>' + esc(b.r.venue) + '</td><td class="nowrap">' + fmtDate(b.r.date) + '</td></tr>';
-        })) : '<p class="muted">Not in the season top 100 at marathon, half marathon or 10 km.</p>') + '</div>' +
+        })) : '<p class="muted">Not in the season top 100 at ' + names(mainDistances().map(function (d) { return distName(d).toLowerCase(); })) + '.</p>') + '</div>' +
           appsCard(id) + '</div></div>' + athleteNotesCard(id) + athleteEntriesCard(id);
         return html + '<p class="muted">Career details (personal bests, full results, honours) are added gradually, a few athletes per update. ' +
           '<a href="https://worldathletics.org/athletes/athlete=' + esc(id) + '" target="_blank" rel="noopener">Profile at World Athletics ↗</a></p>';
       }
 
       var pbs = (a.personalBests || []).filter(function (p) { return isRoad(p.discipline); }).sort(byLength);
-      var left = '<div class="card"><h2>Road personal bests</h2>' + (pbs.length ? simpleTable([['Distance'], ['Time'], ['Where'], ['Date']], pbs.map(function (p) {
+      var left = '<div class="card"><h2>' + esc(X.pbTitle || 'Road personal bests') + '</h2>' + (pbs.length ? simpleTable([['Distance'], ['Time'], ['Where'], ['Date']], pbs.map(function (p) {
         return '<tr><td>' + esc(p.discipline) + '</td><td class="mark">' + esc(p.mark) + '</td><td>' + esc(p.venue) + '</td><td class="nowrap">' + esc(p.date) + '</td></tr>';
       })) : '<p class="muted">None listed.</p>');
       var other = (a.personalBests || []).filter(function (p) { return !isRoad(p.discipline) && isOlympicTrack(p); }).sort(byLength);
-      if (other.length) {
-        left += '<h3>Track (Olympic events)</h3>' + simpleTable([['Event'], ['Mark'], ['Date']], other.map(function (p) {
+      if (other.length && X.otherPbTitle !== null) {
+        left += '<h3>' + esc(X.otherPbTitle || 'Track (Olympic events)') + '</h3>' + simpleTable([['Event'], ['Mark'], ['Date']], other.map(function (p) {
           return '<tr><td>' + esc(p.discipline) + '</td><td class="mark">' + esc(p.mark) + '</td><td class="nowrap">' + esc(p.date) + '</td></tr>';
         }));
       }
@@ -713,7 +782,8 @@
             '</td><td class="num">' + esc(s.place) + '</td><td class="mark">' + esc(s.mark) + '</td></tr>';
         })) + '</div>';
       }
-      var prog = (a.roadProgression || []).filter(function (p) { return FEATURED.indexOf(p.discipline) >= 0 && p.results && p.results.length; }).sort(byLength);
+      var featured = X.featuredProgression || FEATURED;
+      var prog = (a.progression || a.roadProgression || []).filter(function (p) { return featured.indexOf(p.discipline) >= 0 && p.results && p.results.length; }).sort(byLength);
       if (prog.length) {
         html += '<div class="grid' + (prog.length > 2 ? 3 : 2) + '">' + prog.map(function (p) {
           return '<div class="card"><h2>' + esc(p.discipline) + ' by season</h2>' + simpleTable([['Season'], ['Best'], ['Where']], p.results.slice().sort(function (x, y) { return x.season - y.season; }).map(function (x) {
@@ -722,9 +792,9 @@
         }).join('') + '</div>';
       }
       var honRows = '';
-      HONOUR_GROUPS.forEach(function (g) {
+      (X.honours || HONOUR_GROUPS).forEach(function (g) {
         var res = [];
-        (a.honours || []).forEach(function (h) { if (h.category === g[0]) res = res.concat(h.results || []); });
+        (a.honours || []).forEach(function (h) { if ((h.category || '').trim() === g[0]) res = res.concat(h.results || []); });
         if (!res.length) return;
         res.sort(function (x, y) { var dx = isoDate(x.date), dy = isoDate(y.date); return dx < dy ? -1 : dx > dy ? 1 : 0; });
         honRows += '<tr class="grp"><th colspan="5">' + g[1] + '</th></tr>' + res.map(function (x) {
@@ -761,7 +831,10 @@
     var m = /^(\d{4})-W(\d{2})$/.exec(id || '');
     return m ? 'Week ' + parseInt(m[2], 10) : id;
   }
-  function issueTitle(n) { return String(n.title || '').replace(/^Road running weekly:\s*/i, '') || n.id; }
+  function issueTitle(n) {
+    var prefix = (X.newsletterPrefix || 'Road running weekly').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return String(n.title || '').replace(new RegExp('^' + prefix + ':\\s*', 'i'), '') || n.id;
+  }
   function viewNews(id) {
     var list = D.newsletters || [];      // newest first
     if (!list.length) return '<h1>Newsletter</h1><div class="card">No newsletters yet. The first one appears after the next weekly update.</div>';
@@ -845,10 +918,41 @@
         });
       });
     });
-    try { localStorage.setItem('season', String(s)); } catch (e) { /* storage unavailable */ }
+    try { localStorage.setItem(SEASON_KEY, String(s)); } catch (e) { /* storage unavailable */ }
   }
-  fetch('data/site.json').then(function (r) { return r.json(); }).then(function (data) {
+  var SEASON_KEY = DISC === 'road-running' ? 'season' : 'season:' + DISC;
+  // header, navigation and footer for the discipline shown
+  function setupPage() {
+    var title = X.short || X.title || 'Road Running';
+    document.title = X.pageTitle || (title + ' Tracker');
+    document.getElementById('brandName').textContent = title;
+    var nav = document.getElementById('nav');
+    Array.prototype.forEach.call(nav.querySelectorAll('a[data-nav^="distance/"]'), function (a) { a.parentNode.removeChild(a); });
+    var people = nav.querySelector('a[data-nav="people"]');
+    mainDistances().forEach(function (d) {
+      var a = document.createElement('a');
+      a.href = '#/distance/' + d;
+      a.setAttribute('data-nav', 'distance/' + d);
+      a.textContent = (X.distances || DIST)[d] || d;
+      nav.insertBefore(a, people);
+    });
+    nav.querySelector('a[data-nav="runs"]').textContent = words('runs', 'Latest runs');
+    nav.querySelector('a[data-nav="next"]').textContent = words('next', 'Running next');
+    var src = document.getElementById('source');
+    if (X.sourceUrl && safeUrl(X.sourceUrl)) src.href = X.sourceUrl;
+    fetch('data/disciplines.json').then(function (r) { return r.json(); }).then(function (list) {
+      if (!list || list.length < 2) return;
+      document.getElementById('disc').innerHTML = list.map(function (d) {
+        var href = d.id === 'road-running' ? location.pathname : location.pathname + '?d=' + encodeURIComponent(d.id);
+        return '<a href="' + esc(href) + '#/"' + (d.id === DISC ? ' class="on" aria-current="page"' : '') + '>' + esc(d.title) + '</a>';
+      }).join('');
+    }).catch(function () { /* no switch: one discipline only */ });
+  }
+  fetch(DATA_DIR + 'site.json').then(function (r) { return r.json(); }).then(function (data) {
     D = data;
+    X = data.display || {};
+    if (X.distances) DIST = X.distances;
+    setupPage();
     ALL = { races: data.races, toplists: data.toplists, labelRaceCounts: data.labelRaceCounts || {} };
     ALL.races.forEach(function (r) { raceById[r.id] = r; });
     D.athleteIds.forEach(function (i) { hasProfile[i] = true; });
@@ -866,7 +970,7 @@
     });
     buildPeople();
     var seasons = data.seasons.slice().sort(), saved = null;
-    try { saved = parseInt(localStorage.getItem('season'), 10); } catch (e) { /* storage unavailable */ }
+    try { saved = parseInt(localStorage.getItem(SEASON_KEY), 10); } catch (e) { /* storage unavailable */ }
     var thisYear = parseInt(TODAY.slice(0, 4), 10);
     var pick = seasons.indexOf(saved) >= 0 ? saved : seasons.indexOf(thisYear) >= 0 ? thisYear : seasons[seasons.length - 1];
     setSeason(pick);

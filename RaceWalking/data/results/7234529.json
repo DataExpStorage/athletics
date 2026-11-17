@@ -1,0 +1,234 @@
+{
+ "id": 7234529,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7234529",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:25:44",
+     "name": "Bence VENYERCSÁN",
+     "nat": "HUN",
+     "athleteId": "14390519",
+     "slug": "hungary/bence-venyercsan-14390519",
+     "birthDate": "08 JAN 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:28:37",
+     "name": "Norbert TÓTH",
+     "nat": "HUN",
+     "athleteId": "14712862",
+     "slug": "hungary/norbert-toth-14712862",
+     "birthDate": "07 OCT 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:34:24",
+     "name": "Carlos Alberto OLIVARES",
+     "nat": "MEX",
+     "athleteId": "15135107",
+     "slug": "mexico/carlos-alberto-olivares-15135107",
+     "birthDate": "28 OCT 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:37:09",
+     "name": "Michal DUDA",
+     "nat": "SVK",
+     "athleteId": "14887208",
+     "slug": "slovak-republic/michal-duda-14887208",
+     "birthDate": "04 MAR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:42:42",
+     "name": "Imre CSONTOS",
+     "nat": "HUN",
+     "athleteId": "14460841",
+     "slug": "hungary/imre-csontos-014460841",
+     "birthDate": "25 NOV 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:42:52",
+     "name": "Péter SCHWARCZ",
+     "nat": "HUN",
+     "athleteId": "15035671",
+     "slug": "hungary/peter-schwarcz-15035671",
+     "birthDate": "09 NOV 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:47:36",
+     "name": "Chun Hung TSE",
+     "nat": "HKG",
+     "athleteId": "14326061",
+     "slug": "hong-kong-china/chun-hung-tse-14326061",
+     "birthDate": "23 DEC 1981",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:50:17",
+     "name": "Dávid TOKODI",
+     "nat": "HUN",
+     "athleteId": "14366757",
+     "slug": "hungary/david-tokodi-14366757",
+     "birthDate": "03 MAY 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:55:41",
+     "name": "Benjámin BOR",
+     "nat": "HUN",
+     "athleteId": "14953501",
+     "slug": "hungary/benjamin-bor-14953501",
+     "birthDate": "28 JUL 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:02:33",
+     "name": "Ferenc PAPP",
+     "nat": "HUN",
+     "athleteId": "14784019",
+     "slug": "hungary/ferenc-papp-014784019",
+     "birthDate": "29 JUN 1981",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:10:00",
+     "name": "Bernát KOCSIS",
+     "nat": "HUN",
+     "athleteId": "14698349",
+     "slug": "hungary/bernat-kocsis-014698349",
+     "birthDate": "26 AUG 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:10:26",
+     "name": "Zsolt MARINKA",
+     "nat": "HUN",
+     "athleteId": "14196887",
+     "slug": "hungary/zsolt-marinka-14196887",
+     "birthDate": "08 JUL 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:11:45",
+     "name": "Máté MAJOROS",
+     "nat": "HUN",
+     "athleteId": "14953500",
+     "slug": "hungary/mate-majoros-014953500",
+     "birthDate": "24 OCT 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 13
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:40:50",
+     "name": "Tiziana SPILLER",
+     "nat": "HUN",
+     "athleteId": "14724997",
+     "slug": "hungary/tiziana-spiller-14724997",
+     "birthDate": "23 DEC 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:48:34",
+     "name": "Alexandra KOVÁCS",
+     "nat": "HUN",
+     "athleteId": "14917336",
+     "slug": "hungary/alexandra-kovacs-14917336",
+     "birthDate": "27 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:51:10",
+     "name": "Ainhoa PINEDO",
+     "nat": "ESP",
+     "athleteId": "14260734",
+     "slug": "spain/ainhoa-pinedo-14260734",
+     "birthDate": "17 FEB 1983",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "2:05:38",
+     "name": "Anett TORMA",
+     "nat": "HUN",
+     "athleteId": "14282530",
+     "slug": "hungary/anett-torma-14282530",
+     "birthDate": "02 APR 1984",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:06:52",
+     "name": "Csilla SZENDI",
+     "nat": "HUN",
+     "athleteId": "15032811",
+     "slug": "hungary/csilla-szendi-15032811",
+     "birthDate": "2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:08:59",
+     "name": "Dagmara HOLECOVÁ",
+     "nat": "SVK",
+     "athleteId": "15223528",
+     "slug": "slovak-republic/dagmara-holecova-15223528",
+     "birthDate": "1983",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 6
+  }
+ ]
+}
