@@ -1,0 +1,164 @@
+{
+ "id": "14943206",
+ "givenName": "Asrar",
+ "familyName": "HIYRDEN",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "1999-11-25",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "10,000 Metres",
+   "mark": "29:00.4h",
+   "venue": "Addis Ababa (ETH)",
+   "date": "17 APR 2018",
+   "resultScore": 1041,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:04:19",
+   "venue": "Khon Kaen (THA)",
+   "date": "27 JAN 2019",
+   "resultScore": 1019,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:03:59",
+   "venue": "Sevilla (ESP)",
+   "date": "15 FEB 2026",
+   "resultScore": 1242,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:03:59",
+   "venue": "Sevilla (ESP)",
+   "date": "15 FEB 2026",
+   "resultScore": 1242,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Zurich Maratón Sevilla",
+   "listPosition": "17"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-10-11",
+   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
+   "country": "USA",
+   "category": "GW",
+   "race": "F",
+   "place": "20",
+   "mark": "2:10:09",
+   "score": 1127,
+   "competitionId": "7235563"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-02-15",
+   "competition": "Zurich Maratón Sevilla, Sevilla",
+   "country": "ESP",
+   "category": "B",
+   "race": "F",
+   "place": "2",
+   "mark": "2:03:59",
+   "score": 1242,
+   "competitionId": "7236004"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "1:04:19",
+     "venue": "Khon Kaen (THA)",
+     "date": "27 JAN 2019"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "2:17:40",
+     "venue": "Bangkok (THA)",
+     "date": "03 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "2:20:18",
+     "venue": "Khon Kaen (THA)",
+     "date": "26 JAN 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "2:07:33",
+     "venue": "Amsterdam (NED)",
+     "date": "17 OCT 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:04:43",
+     "venue": "Sevilla (ESP)",
+     "date": "20 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:09:25",
+     "venue": "Amsterdam (NED)",
+     "date": "15 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:12:04",
+     "venue": "Sevilla (ESP)",
+     "date": "18 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:08:09",
+     "venue": "Abu Dhabi (UAE)",
+     "date": "13 DEC 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:03:59",
+     "venue": "Sevilla (ESP)",
+     "date": "15 FEB 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 71,
+   "rankingScore": 1228
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 581,
+   "rankingScore": 1228
+  }
+ ],
+ "representative": {
+  "name": "Daan VAN DEN BERG",
+  "country": "Netherlands",
+  "website": "https://www.globalsportscommunication.nl"
+ },
+ "fetched": "2026-11-29",
+ "source": "https://worldathletics.org/athletes/ethiopia/asrar-hiyrden-14943206"
+}

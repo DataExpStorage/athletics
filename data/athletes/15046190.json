@@ -1,0 +1,342 @@
+{
+ "id": "15046190",
+ "givenName": "Senayet",
+ "familyName": "GETACHEW",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2005-10-01",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:24.02",
+   "venue": "Stade Louis II, Monaco (MON)",
+   "date": "10 JUL 2026",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "8:32.49",
+   "venue": "The Track at New Balance, Boston, MA (USA) (i)",
+   "date": "04 FEB 2024",
+   "resultScore": 1224,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:22.37",
+   "venue": "Stadio Olimpico, Roma (ITA)",
+   "date": "04 JUN 2026",
+   "resultScore": 1237,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Short Track",
+   "mark": "14:42.94",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "27 JAN 2024",
+   "resultScore": 1222,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:36.67",
+   "venue": "Jack Kemp Stadium - Occidental College, Los Angeles, CA (USA)",
+   "date": "12 JUL 2025",
+   "resultScore": 1214,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:31",
+   "venue": "Herzogenaurach (GER)",
+   "date": "26 APR 2025",
+   "resultScore": 1219,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:04:57",
+   "venue": "Valencia (ESP)",
+   "date": "25 OCT 2026",
+   "resultScore": 1236,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:24.02",
+   "venue": "Stade Louis II, Monaco (MON)",
+   "date": "10 JUL 2026",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Meeting International d’Athlétisme Herculis EBS",
+   "listPosition": "3"
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:22.37",
+   "venue": "Stadio Olimpico, Roma (ITA)",
+   "date": "04 JUN 2026",
+   "resultScore": 1237,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Golden Gala Pietro Mennea",
+   "listPosition": "4"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:04:57",
+   "venue": "Valencia (ESP)",
+   "date": "25 OCT 2026",
+   "resultScore": 1236,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich",
+   "listPosition": "11"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-10-25",
+   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "B",
+   "race": "F",
+   "place": "5",
+   "mark": "1:04:57",
+   "score": 1236,
+   "competitionId": "7236005"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-09-13",
+   "competition": "World Athletics Ultimate Championship, Nemzeti Atlétikai Központ, Budapest",
+   "country": "HUN",
+   "category": "OW",
+   "race": "F",
+   "place": "7",
+   "mark": "14:38.65",
+   "score": 1205,
+   "competitionId": "7212925"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-09-04",
+   "competition": "Allianz Memorial van Damme, Boudewijnstadion, Bruxelles - Diamond Discipline",
+   "country": "BEL",
+   "category": "DF",
+   "race": "F",
+   "place": "3",
+   "mark": "14:37.09",
+   "score": 1208,
+   "competitionId": "7214029"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-08-23",
+   "competition": "Silesia Kamila Skolimowska Memorial, Stadion Śląski, Chorzów - Diamond Discipline",
+   "country": "POL",
+   "category": "GW",
+   "race": "F",
+   "place": "6",
+   "mark": "14:55.51",
+   "score": 1172,
+   "competitionId": "7214026"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-07-10",
+   "competition": "Meeting International d’Athlétisme Herculis EBS, Stade Louis II, Monaco - Diamond Discipline",
+   "country": "MON",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "8:24.02",
+   "score": 1229,
+   "competitionId": "7214023"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-06-21",
+   "competition": "C.D.S. Assoluto su Pista - Finale \"A\" Oro, Stadio Guidobaldi, Rieti",
+   "country": "ITA",
+   "category": "E",
+   "race": "F",
+   "place": "2",
+   "mark": "15:58.72",
+   "score": 1052,
+   "competitionId": "7239858"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-06-10",
+   "competition": "Oslo Bislett Games, Bislett Stadion, Oslo - Diamond Discipline",
+   "country": "NOR",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "8:25.85",
+   "score": 1223,
+   "competitionId": "7214020"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-06-04",
+   "competition": "Golden Gala Pietro Mennea, Stadio Olimpico, Roma - Diamond Discipline",
+   "country": "ITA",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "14:22.37",
+   "score": 1237,
+   "competitionId": "7214019"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-05-16",
+   "competition": "Wanda Diamond League, China Textile City Sports Centre, Shaoxing/Keqiao - Promotional Events",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "3",
+   "mark": "14:24.71",
+   "score": 1232,
+   "competitionId": "7214016"
+  },
+  {
+   "discipline": "Cross Country Senior Race",
+   "date": "2026-01-10",
+   "competition": "46th World Athletics Cross Country Championships, Tallahassee, FL",
+   "country": "USA",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "32:13",
+   "score": 0,
+   "competitionId": "7206650"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "30:34",
+     "venue": "Adi-Dassler-Straße 1, Herzogenaurach (GER)",
+     "date": "29 APR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "30:38",
+     "venue": "Brasov (ROU)",
+     "date": "22 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "30:31",
+     "venue": "Herzogenaurach (GER)",
+     "date": "26 APR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "1:08:37",
+     "venue": "Porto (POR)",
+     "date": "18 SEP 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:09:37",
+     "venue": "Lisboa (POR)",
+     "date": "08 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:10:27",
+     "venue": "Boston, MA (USA)",
+     "date": "10 NOV 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:06:05",
+     "venue": "Houston, TX (USA)",
+     "date": "19 JAN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:04:57",
+     "venue": "Valencia (ESP)",
+     "date": "25 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Cross Country Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Cross Country U20 Race",
+     "competition": "44th World Athletics Cross Country Championships",
+     "mark": "20:53",
+     "date": "18 FEB 2023"
+    },
+    {
+     "place": "3.",
+     "discipline": "Cross Country Senior Race",
+     "competition": "46th World Athletics Cross Country Championships",
+     "mark": "32:13",
+     "date": "10 JAN 2026"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 5000m",
+   "place": 8,
+   "rankingScore": 1317
+  },
+  {
+   "eventGroup": "Women's 10,000m",
+   "place": 29,
+   "rankingScore": 1204
+  },
+  {
+   "eventGroup": "Women's Road Running",
+   "place": 37,
+   "rankingScore": 1208
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 84,
+   "rankingScore": 1340
+  }
+ ],
+ "representative": {
+  "name": "Eabisa NEGESE",
+  "country": "Ethiopia",
+  "website": null
+ },
+ "fetched": "2026-11-29",
+ "source": "https://worldathletics.org/athletes/ethiopia/senayet-getachew-15046190"
+}
