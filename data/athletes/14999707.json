@@ -1,0 +1,131 @@
+{
+ "id": "14999707",
+ "givenName": "Rebbeca Sirwanei",
+ "familyName": "TANUI",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "1992-06-16",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:11:18",
+   "venue": "Trento (ITA)",
+   "date": "03 OCT 2021",
+   "resultScore": 1103,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:18:25",
+   "venue": "Hamburg (GER)",
+   "date": "26 APR 2026",
+   "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:18:25",
+   "venue": "Hamburg (GER)",
+   "date": "26 APR 2026",
+   "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "40. Haspa Marathon Hamburg",
+   "listPosition": "17"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-04-26",
+   "competition": "40. Haspa Marathon Hamburg, Hamburg",
+   "country": "GER",
+   "category": "F",
+   "race": "F",
+   "place": "2",
+   "mark": "2:18:25",
+   "score": 1228,
+   "competitionId": "7241782"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "1:11:18",
+     "venue": "Trento (ITA)",
+     "date": "03 OCT 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:12:23",
+     "venue": "Bucureşti (ROU)",
+     "date": "17 APR 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "2:23:09",
+     "venue": "San Sebastián (ESP)",
+     "date": "27 NOV 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:25:35",
+     "venue": "Venezia (ITA)",
+     "date": "22 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:21:08",
+     "venue": "Košice (SVK)",
+     "date": "06 OCT 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:25:18",
+     "venue": "Wien (AUT)",
+     "date": "06 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:18:25",
+     "venue": "Hamburg (GER)",
+     "date": "26 APR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's Marathon",
+   "place": 85,
+   "rankingScore": 1210
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 607,
+   "rankingScore": 1210
+  }
+ ],
+ "representative": {
+  "name": "Eric Lilot",
+  "country": "United States",
+  "website": null
+ },
+ "fetched": "2026-11-29",
+ "source": "https://worldathletics.org/athletes/kenya/rebbeca-sirwanei-tanui-14999707"
+}

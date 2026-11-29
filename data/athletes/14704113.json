@@ -1,0 +1,537 @@
+{
+ "id": "14704113",
+ "givenName": "Jana",
+ "familyName": "VAN LENT",
+ "country": "BEL",
+ "countryName": "Belgium",
+ "birthDate": "2001-04-22",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "800 Metres",
+   "mark": "2:18.28",
+   "venue": "Sint-Niklaas (BEL)",
+   "date": "04 JUL 2015",
+   "resultScore": 858,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres Short Track",
+   "mark": "2:23.51",
+   "venue": "Gent (BEL) (i)",
+   "date": "09 JAN 2016",
+   "resultScore": 830,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:37.40",
+   "venue": "Stade Naimette-Xhovémont, Liège (BEL)",
+   "date": "29 JUN 2022",
+   "resultScore": 924,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "4:42.95",
+   "venue": "Gent (BEL) (i)",
+   "date": "02 MAR 2019",
+   "resultScore": 901,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:36.14",
+   "venue": "Stade Louis II, Monaco (MON)",
+   "date": "10 JUL 2026",
+   "resultScore": 1187,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "9:01.34",
+   "venue": "Atletska dvorana, Beograd (SRB) (i)",
+   "date": "29 JAN 2025",
+   "resultScore": 1123,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:37.47",
+   "venue": "Boudewijnstadion, Bruxelles (BEL)",
+   "date": "22 AUG 2025",
+   "resultScore": 1207,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:51.18",
+   "venue": "Complexe Sportif de Blocry, Louvain-La-Neuve (BEL)",
+   "date": "06 JUN 2026",
+   "resultScore": 1201,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:36",
+   "venue": "Utrecht (NED)",
+   "date": "13 JUN 2026",
+   "resultScore": 1210,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:10",
+   "venue": "Nice (FRA)",
+   "date": "04 JAN 2026",
+   "resultScore": 1238,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:07:39",
+   "venue": "Valencia (ESP)",
+   "date": "25 OCT 2026",
+   "resultScore": 1178,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:36.14",
+   "venue": "Stade Louis II, Monaco (MON)",
+   "date": "10 JUL 2026",
+   "resultScore": 1187,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Meeting International d’Athlétisme Herculis EBS",
+   "listPosition": "39"
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:05.04",
+   "venue": "Atletiekarena Gaston Roelants, Kessel-Lo (BEL)",
+   "date": "26 JUL 2026",
+   "resultScore": 1153,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Belgian Championships",
+   "listPosition": "83"
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:51.18",
+   "venue": "Complexe Sportif de Blocry, Louvain-La-Neuve (BEL)",
+   "date": "06 JUN 2026",
+   "resultScore": 1201,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Belgian 10,000m Championships",
+   "listPosition": "10"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:36",
+   "venue": "Utrecht (NED)",
+   "date": "13 JUN 2026",
+   "resultScore": 1210,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "BIG5",
+   "listPosition": "6"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:10",
+   "venue": "Nice (FRA)",
+   "date": "04 JAN 2026",
+   "resultScore": 1238,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Prom'Classic",
+   "listPosition": "20"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:07:39",
+   "venue": "Valencia (ESP)",
+   "date": "25 OCT 2026",
+   "resultScore": 1178,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich",
+   "listPosition": "82"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Cross Country",
+   "date": "2026-11-29",
+   "competition": "Belgian Cross Country Championships, Sportpark Joris Verhaegen, Hulshout - XC 7.82km",
+   "country": "BEL",
+   "category": "B",
+   "race": "F",
+   "place": "1",
+   "mark": "24:33",
+   "score": 0,
+   "competitionId": "7247680"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-10-25",
+   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "B",
+   "race": "F",
+   "place": "18",
+   "mark": "1:07:39",
+   "score": 1178,
+   "competitionId": "7236005"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-09-04",
+   "competition": "Allianz Memorial van Damme, Boudewijnstadion, Bruxelles - Diamond Discipline",
+   "country": "BEL",
+   "category": "GW",
+   "race": "F",
+   "place": "",
+   "mark": "DNF",
+   "score": 0,
+   "competitionId": "7214029"
+  },
+  {
+   "discipline": "10,000 Metres",
+   "date": "2026-08-14",
+   "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
+   "country": "GBR",
+   "category": "GL",
+   "race": "F",
+   "place": "3",
+   "mark": "31:47.81",
+   "score": 1150,
+   "competitionId": "7192415"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-07-26",
+   "competition": "Belgian Championships, Atletiekarena Gaston Roelants, Kessel-Lo",
+   "country": "BEL",
+   "category": "B",
+   "race": "F",
+   "place": "1",
+   "mark": "15:05.04",
+   "score": 1153,
+   "competitionId": "7242376"
+  },
+  {
+   "discipline": "4x100 Metres Relay",
+   "date": "2026-07-18",
+   "competition": "Night of Athletics, Stadion De Veen, Heusden-Zolder",
+   "country": "BEL",
+   "category": "F",
+   "race": "F",
+   "place": "",
+   "mark": "DNF",
+   "score": 0,
+   "competitionId": "7235037"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-07-10",
+   "competition": "Meeting International d’Athlétisme Herculis EBS, Stade Louis II, Monaco - Diamond Discipline",
+   "country": "MON",
+   "category": "GW",
+   "race": "F",
+   "place": "11",
+   "mark": "8:36.14",
+   "score": 1187,
+   "competitionId": "7214023"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-06-13",
+   "competition": "BIG5, Utrecht",
+   "country": "NED",
+   "category": "F",
+   "race": "F4",
+   "place": "2",
+   "mark": "14:36",
+   "score": 1210,
+   "competitionId": "7240529"
+  },
+  {
+   "discipline": "10,000 Metres",
+   "date": "2026-06-06",
+   "competition": "Belgian 10,000m Championships, Complexe Sportif de Blocry, Louvain-La-Neuve",
+   "country": "BEL",
+   "category": "B",
+   "race": "F",
+   "place": "1",
+   "mark": "30:51.18",
+   "score": 1201,
+   "competitionId": "7243788"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-05-20",
+   "competition": "más. 5k by BFL, Berlin",
+   "country": "GER",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "14:50",
+   "score": 1182,
+   "competitionId": "7242156"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-05-17",
+   "competition": "Super League Interclub M+V, Atletiekarena Gaston Roelants, Kessel-Lo",
+   "country": "BEL",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "8:45.49",
+   "score": 1155,
+   "competitionId": "7239294"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-05-17",
+   "competition": "Super League Interclub M+V, Atletiekarena Gaston Roelants, Kessel-Lo",
+   "country": "BEL",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "15:52.67",
+   "score": 1063,
+   "competitionId": "7239294"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-04-18",
+   "competition": "Seven Hills Record Run, Nijmegen - Elite Event",
+   "country": "NED",
+   "category": "F",
+   "race": "F1",
+   "place": "4",
+   "mark": "15:15",
+   "score": 1134,
+   "competitionId": "7235962"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-02-22",
+   "competition": "10K Facsa Castellón, Castellón",
+   "country": "ESP",
+   "category": "E",
+   "race": "F",
+   "place": "8",
+   "mark": "30:50",
+   "score": 1202,
+   "competitionId": "7237361"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-02-15",
+   "competition": "MONACO RUN, Quai Albert 1er, Monaco",
+   "country": "MON",
+   "category": "F",
+   "race": "F",
+   "place": "2",
+   "mark": "14:48",
+   "score": 1186,
+   "competitionId": "7233654"
+  },
+  {
+   "discipline": "Cross Country",
+   "date": "2026-01-25",
+   "competition": "Cross Cup de Hannut, Stade Lucien Gustin, Hannut - XC 8.0km",
+   "country": "BEL",
+   "category": "GL",
+   "race": "F",
+   "place": "1",
+   "mark": "27:30",
+   "score": 0,
+   "competitionId": "7228657"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-01-04",
+   "competition": "Prom'Classic, Nice",
+   "country": "FRA",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "30:10",
+   "score": 1238,
+   "competitionId": "7234377"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "5 Kilometres Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "15:24",
+     "venue": "Barcelona (ESP)",
+     "date": "31 DEC 2024"
+    },
+    {
+     "season": "2026",
+     "mark": "14:36",
+     "venue": "Utrecht (NED)",
+     "date": "13 JUN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "31:53",
+     "venue": "Nice (FRA)",
+     "date": "07 JAN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "31:17",
+     "venue": "Cannes (FRA)",
+     "date": "23 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "30:10",
+     "venue": "Nice (FRA)",
+     "date": "04 JAN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "1:17:33",
+     "venue": "Gent (BEL)",
+     "date": "12 MAR 2023"
+    },
+    {
+     "season": "2026",
+     "mark": "1:07:39",
+     "venue": "Valencia (ESP)",
+     "date": "25 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "European Championships",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "10,000 Metres",
+     "competition": "European Athletics Championships",
+     "mark": "31:47.81",
+     "date": "14 AUG 2026"
+    }
+   ]
+  },
+  {
+   "category": "European Cup 10,000m",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres",
+     "competition": "European 10,000m Cup",
+     "mark": "31:32.28",
+     "date": "24 MAY 2025"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "5000 Metres",
+     "competition": "Belgian Championships",
+     "mark": "15:05.04",
+     "date": "26 JUL 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres",
+     "competition": "Belgian 10,000m Championships",
+     "mark": "30:51.18",
+     "date": "06 JUN 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres",
+     "competition": "Belgian 10,000m Championships",
+     "mark": "31:14.22",
+     "date": "09 JUN 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres",
+     "competition": "Belgian 10.000m Championships",
+     "mark": "34:14.95",
+     "date": "29 APR 2023"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 10,000m",
+   "place": 9,
+   "rankingScore": 1240
+  },
+  {
+   "eventGroup": "Women's Cross Country",
+   "place": 20,
+   "rankingScore": 1133
+  },
+  {
+   "eventGroup": "Women's Road Running",
+   "place": 26,
+   "rankingScore": 1218
+  },
+  {
+   "eventGroup": "Women's 5000m",
+   "place": 54,
+   "rankingScore": 1184
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 350,
+   "rankingScore": 1242
+  }
+ ],
+ "representative": {
+  "name": "Florian CLIVAZ",
+  "country": "Switzerland",
+  "website": "https://ep-management.ch"
+ },
+ "fetched": "2026-11-29",
+ "source": "https://worldathletics.org/athletes/belgium/jana-van-lent-14704113"
+}
