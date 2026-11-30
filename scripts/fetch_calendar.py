@@ -1,15 +1,36 @@
 """Season calendars of priority road races -> data/calendar/<season>.json
 
-The World Athletics page serves a single season (its latest). Each run stores that
-season if it is active (see wa.active_seasons); calendars already stored for other
-seasons are kept as they are.
+The World Athletics label page serves a single season. Each run stores that season if it
+is active (see wa.active_seasons). Every other active season is read from the World
+Athletics calendar search, filtered to the label road races (SEARCH_LABELS), which lists
+any season with the same label levels; a season the search does not list yet keeps its
+stored calendar.
 """
-import os
+import re
 import unicodedata
 
 import wa
 
 LABEL_PAGE = "/competitions/world-athletics-label-road-races"
+SEARCH_PAGE = "/competition/calendar-results?startDate=%d-01-01&endDate=%d-12-31&competitionGroupId=%d&offset=%d"
+SEARCH_LABELS = 3775  # calendar search group "World Athletics Label Road Races"
+
+
+def search_labels(season):
+    """The season's label road races from the calendar search (same fields as the label
+    page, except the country code, which save_season takes from the venue)."""
+    events, offset = [], 0
+    while True:
+        found = wa.page_props(wa.fetch(SEARCH_PAGE % (season, season, SEARCH_LABELS, offset)))["initialEvents"]
+        events += found.get("results") or []
+        offset += 100
+        if offset >= (found.get("hits") or 0) or not found.get("results") or offset > 1000:
+            return events
+
+
+def venue_country(venue):
+    m = re.search(r"\(([A-Z]{3})\)\s*$", venue or "")
+    return m.group(1) if m else None
 
 
 def is_major(cfg, name, tier, distance):
@@ -32,7 +53,7 @@ def match_extra(cfg, event):
     return None
 
 
-def save_season(cfg, season, cal):
+def save_season(cfg, season, cal, source=LABEL_PAGE):
     events = [e for e in cal["results"] if str(e.get("startDate", "")).startswith(str(season))]
     overrides = cfg.get("distance_overrides", {})
 
@@ -56,7 +77,7 @@ def save_season(cfg, season, cal):
             "id": e["id"],
             "name": e["name"],
             "venue": e.get("venue"),
-            "country": e.get("countryCode") or e.get("country"),
+            "country": e.get("countryCode") or e.get("country") or venue_country(e.get("venue")),
             "startDate": e["startDate"],
             "endDate": e.get("endDate") or e["startDate"],
             "tier": tier,
@@ -76,7 +97,7 @@ def save_season(cfg, season, cal):
     wa.save_json(wa.calendar_path(season), {
         "season": season,
         "updated": wa.today(),
-        "source": wa.BASE + LABEL_PAGE,
+        "source": wa.BASE + source,
         "labelRaceCounts": all_tiers,
         "races": races,
     })
@@ -121,22 +142,23 @@ def main():
     # so each run stores the season the site is currently showing.
     cal = wa.page_props(wa.fetch(LABEL_PAGE))["calendarEvents"]
     served = int((cal.get("parameters") or {}).get("season") or 0)
-    published = [int(s["id"]) for s in ((cal.get("options") or {}).get("seasons") or [])]
     if served in seasons:
         save_season(cfg, served, cal)
     else:
         print("The site is showing season %s, which is not an active season in config/disciplines/road-running.json." % served)
+    # Any other active season (the next one before the page switches, the last one after
+    # it): the calendar search lists the label road races of every season.
     for season in seasons:
         if season == served:
             continue
-        add_extras(cfg, season)
-        if season not in published:
-            print("Season %s: label calendar not published by World Athletics yet." % season)
-        elif os.path.exists(wa.calendar_path(season)):
-            print("Season %s: site now shows %s; keeping the stored calendar." % (season, served))
+        events = search_labels(season)
+        if events:
+            print("Season %s: the label page shows %s; read from the calendar search." % (season, served))
+            save_season(cfg, season, {"results": events},
+                        source="/competition/calendar-results?competitionGroupId=%d" % SEARCH_LABELS)
         else:
-            print("Season %s: published, but the site is showing %s. Add its races by hand "
-                  "(extra_races in config/disciplines/road-running.json) until the site switches." % (season, served))
+            add_extras(cfg, season)
+            print("Season %s: no label races in the calendar search yet; keeping the stored calendar." % season)
 
 
 if __name__ == "__main__":

@@ -81,12 +81,15 @@ stay in the repository and on the dashboard.
 Limits found when building this:
 
 - The World Athletics label page serves one season only, its latest; the site's own
-  season switch works only in a browser. Each update therefore stores the season the
-  site is showing. Once the site switches to 2027, the stored 2026 calendar is kept as
-  it is and its remaining results are still fetched race by race.
-- As of 16 November 2026 the 2027 label calendar is not published. Until it is, 2027
-  races are unknown to the scripts. A race can be added by hand in `extra_races` once
-  its World Athletics event id exists.
+  season switch works only in a browser. Each update stores the season the page shows
+  from the page, and every other active season from the World Athletics calendar search
+  filtered to the label road races (group 3775), which lists any season with the same
+  label levels. Since 30 November 2026 this gives the 2027 calendar while the page still
+  shows 2026; a check that day rebuilt the 2026 calendar from the search identically
+  (77 races), except the country code, which the search leaves out and the script takes
+  from the venue.
+- Fast races without a label (tier Extra, `extra_races`) still have to be added by hand
+  for each season, once their World Athletics event id exists.
 
 ## 3. Architecture
 
