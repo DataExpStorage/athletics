@@ -29,7 +29,9 @@ not stage anything itself except the run's handoff records.
 5. `git add <root>pipeline/runs/<week>`
 6. `git commit -m "Weekly update <week>"` for road running, or
    `git commit -m "Weekly update <week> (<discipline>)"` for another discipline.
-   Use exactly this message, with the week (and discipline) filled in.
+   When the arguments say `previews` (the midweek preview run), write `Previews update`
+   instead of `Weekly update`. Use exactly this message, with the week (and discipline)
+   filled in.
 7. `git remote`. If it prints nothing, the project has no online repository yet: report
    "committed locally, not pushed" and stop.
 8. `git pull --rebase`. GitHub Actions commits athlete profiles and fetched data to the

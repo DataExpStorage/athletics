@@ -40,3 +40,8 @@ Every script takes `--discipline race-walking`; without it, it works on road run
 `/athletics-weekly race-walking` in Claude Code runs the same eight stages as road running,
 with the prize-money stage skipped (little prize money is published for race walking). The
 weekly cloud routine uses `routine/race_walking_prompt.md`.
+
+Announced fields are researched for Championship and Gold races only. World Athletics
+previews of Gold meetings come out about three days before the race, after the Monday run,
+so `/athletics-previews race-walking` (cloud routine: `routine/race_walking_previews_prompt.md`,
+Thursday afternoon) picks them up in weeks with such a race and does nothing otherwise.

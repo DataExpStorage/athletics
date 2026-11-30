@@ -166,13 +166,21 @@ running uses 07:00 and 19:00.
   - Smaller meetings often have none. Write no file then.
   - Times at a meeting with several events: give each event in `story` (women and men),
     half marathon and marathon first.
-- **Entries.** Elite fields for walks are rarely announced the way road races announce
-  them. Look at:
-  - federation team selections (RFEA, FIDAL, JAAF, Athletics Australia, PZLA);
-  - organisers' start lists, published shortly before;
-  - World Athletics previews for championships.
+- **Entries.** Researched for **Championship and Gold races only** (`entries_tiers`).
+  A review of the 2026 races (30 November 2026) found:
+  - championships: official entry lists (World Athletics, organisers) and federation team
+    selections, published two or more weeks before, so the Monday run finds them;
+  - Gold: a World Athletics preview naming the leading walkers, published 3 days before
+    the race (2026: Dudince, Poděbrady, Rio Maior, A Coruña, Madrid; none found for Taicang);
+  - National, Extra, Silver and Bronze: no entry list; at most a press piece (Warsaw,
+    Takahata) or an expected number of starters (Alytus). These are listed as upcoming
+    without a search.
 
-  An empty field after a search is a valid result (`searched` set, `note` says so).
+  Gold previews come out on Tuesday to Thursday, after the Monday run. A **midweek
+  preview run** (`athletics-previews` skill; settings `preview_run`) researches only the
+  Championship and Gold races starting in the next 1-4 days. With no such race it stops
+  at once. Planned for Thursday afternoon (UTC): it catches previews for Friday to Sunday
+  races. An empty field after a search is a valid result (`searched` set, `note` says so).
 - **Teams.** Coach and shoe sponsor as for road running. Walkers' coaches are often
   national coaches; record what a source states. Shoe deals are rarer: `null` with a note
   is common.

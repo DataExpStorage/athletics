@@ -4,6 +4,8 @@ Usage: python scripts/status.py            every race
        python scripts/status.py --missing  only races with something missing
        python scripts/status.py --json [--out FILE]
                                            the work list for the pipeline stages
+       python scripts/status.py --previews the races a midweek preview run should
+                                           research now (preview_run in the settings)
 Add --discipline race-walking for another discipline (default road running).
 """
 import datetime
@@ -66,6 +68,33 @@ def priority(r):
     return len(groups) + 1
 
 
+def entries_tiers():
+    """Tiers whose announced fields the entries stage researches (entries_tiers in the
+    settings; every tier when it is not set)."""
+    return wa.config().get("entries_tiers")
+
+
+def researched(r):
+    tiers = entries_tiers()
+    return tiers is None or r["tier"] in tiers
+
+
+def previews():
+    """Races in a researched tier that start in the next 1 to preview_run.days_ahead days:
+    their World Athletics previews come out about three days before, after the Monday run."""
+    spec = wa.config().get("preview_run")
+    today = datetime.date.fromisoformat(wa.today())
+    out = {"discipline": wa.DISCIPLINE, "today": today.isoformat(),
+           "week": "%04d-W%02d" % today.isocalendar()[:2], "races": []}
+    if not spec:
+        out["note"] = "no preview run is set up for this discipline (preview_run)"
+        return out
+    last = (today + datetime.timedelta(days=spec["days_ahead"])).isoformat()
+    out["races"] = [brief(r) for r in race_rows()
+                    if r["upcoming"] and researched(r) and today.isoformat() < r["startDate"] <= last]
+    return out
+
+
 def work_list():
     """What each research stage should look at in this run: this week's items first,
     then a few from the backlog (most important and most recent first)."""
@@ -74,8 +103,8 @@ def work_list():
     rows = race_rows()
     recent = [r for r in rows if r["followed"] and r["startDate"] >= day(-RECENT_DAYS)]
 
-    def backlog(flag):
-        older = [r for r in rows if r["followed"] and not r[flag] and r["startDate"] < day(-RECENT_DAYS)]
+    def backlog(flag, only=lambda r: True):
+        older = [r for r in rows if r["followed"] and not r[flag] and r["startDate"] < day(-RECENT_DAYS) and only(r)]
         older.sort(key=lambda r: (priority(r), -int(r["startDate"].replace("-", ""))))
         return [brief(r) for r in older[:BACKLOG_PER_RUN]]
 
@@ -106,10 +135,13 @@ def work_list():
                         "backlog": backlog("has_prize") if prize_on else []},
         "entries": {
             "upcoming": [dict(brief(r), has_file=r["has_entries"]) for r in rows
-                         if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS)],
+                         if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS) and researched(r)],
             "just_run": [brief(r) for r in recent if r["has_entries"]],
             # races already run whose announced field was never researched
-            "backlog": backlog("has_field"),
+            "backlog": backlog("has_field", researched),
+            # upcoming races in tiers whose fields are not researched (entries_tiers): listed only
+            "not_researched": [brief(r) for r in rows
+                               if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS) and not researched(r)],
         },
         "team": {"new_profiles": no_team[:TEAM_NEW_PER_RUN], "to_verify": unverified[:TEAM_VERIFY_PER_RUN],
                  "waiting": max(0, len(no_team) - TEAM_NEW_PER_RUN)},
@@ -117,6 +149,9 @@ def work_list():
 
 
 def main():
+    if "--previews" in sys.argv:
+        sys.stdout.buffer.write((json.dumps(previews(), ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
+        return
     if "--json" in sys.argv:
         text = json.dumps(work_list(), ensure_ascii=False, indent=1) + "\n"
         if "--out" in sys.argv:
@@ -147,7 +182,7 @@ def main():
             missing.append("prize money")
         if r["run"] and not r["has_report"]:
             missing.append("race report")
-        if (r["upcoming"] and not r["has_entries"]) or (r["run"] and not r["has_field"]):
+        if researched(r) and ((r["upcoming"] and not r["has_entries"]) or (r["run"] and r["followed"] and not r["has_field"])):
             missing.append("entries")
         if not r["run"] and not r["upcoming"]:
             missing.append("results")

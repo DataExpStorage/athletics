@@ -158,6 +158,15 @@
    "Bronze"
   ]
  ],
+ "entries_tiers": [
+  "Championship",
+  "Gold"
+ ],
+ "entries_tiers_about": "The entries stage researches announced fields only for these tiers; other races are listed as upcoming without a search (status.py work list: entries.not_researched). Reviewed on the 2026 races (30 Nov 2026): championships publish official entry lists and federation team selections (Monday runs catch them); Gold meetings get a World Athletics preview about 3 days before; National, Extra, Silver and Bronze races had no entry list and at most a press piece.",
+ "preview_run": {
+  "days_ahead": 4,
+  "_about": "A midweek run (athletics-previews skill, routine/race_walking_previews_prompt.md) researches only races in entries_tiers that start in the next 1-4 days, because their World Athletics previews come out after the Monday run (2026: Tuesday to Thursday, 3 days before a Friday to Sunday race). With no such race it stops at once and changes nothing."
+ },
  "profile_rule": {
   "_about": "Who is in focus for a season (scripts/update_focus.py): the top 8 per event at global championships (Olympic Games, World Championships, World Race Walking Team Championships), the top 3 at area championships, the top 5 at Gold tour meetings, the top 3 at the Chinese, Japanese (half marathon, Kobe) and Russian national championships (tier National); everyone else only through the season lists: the top 10 of each list with a mark better than the 10th mark of the same list in the previous season. Silver, Bronze and Extra placings do not count. Profiles are kept up to date for the previous season's final list and everyone on the current season's list.",
   "championship_top": {

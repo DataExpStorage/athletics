@@ -18,12 +18,18 @@ Read and write only inside `<root>`; never touch another discipline's files.
 
 ## What to do
 
-1. Find your work list. If the arguments name race ids, do those. Otherwise read
+1. Find your work list. If the arguments name race ids, do those. If they also say
+   `preview` (the midweek preview run), the races start in the next few days: look first
+   for the World Athletics preview of each (on worldathletics.org, published about three
+   days before the race) and the organisers' or World Athletics' entry list, record who
+   they name, and do nothing else. Otherwise read
    `<root>pipeline/runs/<week>/worklist.json`: `entries.upcoming` (races in the next six weeks,
    nearest first), `entries.just_run` (races run this week that have an entry list) and
    `entries.backlog` (races of the season already run whose announced field was never
    researched; most important first, as ordered in the work list). Upcoming races come first;
-   work on the backlog with the time left.
+   work on the backlog with the time left. The work list holds only the tiers whose fields
+   are researched (`entries_tiers` in the settings; race walking: Championship and Gold);
+   do not research the races in `entries.not_researched`.
 2. For each upcoming race, find who is announced and who has withdrawn. Look at the race's
    official website and press releases first, then World Athletics previews (recent ones
    are saved under `.cache/reports/` (`.cache/<discipline>/reports/` for disciplines other than road running)), the athlete's own verified social media for

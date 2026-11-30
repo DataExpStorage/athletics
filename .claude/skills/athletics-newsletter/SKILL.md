@@ -38,7 +38,9 @@ issue stays available. It should read in about three minutes.
    - prize money: `<root>config/prize_money.json`, when the race has an entry;
    - what's next: `<root>data/calendar/` (every season file), and `<root>data/entries/<raceId>.json`
      for races in the next 10 days, plus any entry file whose `history` has events dated
-     in the last 7 days (new names, withdrawals with reasons);
+     in the last 7 days (new names, withdrawals with reasons). A race listed in the work
+     list's `entries.not_researched` gets its date, label and events only: its field is not
+     researched, so say nothing about who is or is not entered;
    - news: `<root>data/news/<week>.json`.
 
 If `<root>newsletters/<week>.md` already exists, stop and report that this week's issue is done.
