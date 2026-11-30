@@ -2,7 +2,7 @@
  "distance": "marathon",
  "gender": "women",
  "season": 2026,
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "source": "https://worldathletics.org/records/toplists/road-running/marathon/outdoor/women/senior/2026",
  "rows": [
   {
@@ -800,6 +800,19 @@
   },
   {
    "rank": "62",
+   "mark": "2:21:23",
+   "seconds": 8483.0,
+   "name": "Yalganesh ESKEMECHE",
+   "athleteId": "15043003",
+   "birthDate": "14 FEB 2005",
+   "nat": "ETH",
+   "pos": "2",
+   "venue": "Incheon (KOR)",
+   "date": "2026-11-22",
+   "score": ""
+  },
+  {
+   "rank": "63",
    "mark": "2:21:25",
    "seconds": 8485.0,
    "name": "Aminet AHMED",
@@ -812,7 +825,7 @@
    "score": ""
   },
   {
-   "rank": "62",
+   "rank": "63",
    "mark": "2:21:25",
    "seconds": 8485.0,
    "name": "Ludwina CHEPNGETICH",
@@ -825,7 +838,7 @@
    "score": ""
   },
   {
-   "rank": "64",
+   "rank": "65",
    "mark": "2:21:26",
    "seconds": 8486.0,
    "name": "Domenika MAYER",
@@ -838,7 +851,7 @@
    "score": ""
   },
   {
-   "rank": "65",
+   "rank": "66",
    "mark": "2:21:33",
    "seconds": 8493.0,
    "name": "Nigsti HAFTU",
@@ -851,7 +864,7 @@
    "score": ""
   },
   {
-   "rank": "66",
+   "rank": "67",
    "mark": "2:21:34",
    "seconds": 8494.0,
    "name": "Jackline CHEPNGENO",
@@ -864,7 +877,7 @@
    "score": ""
   },
   {
-   "rank": "67",
+   "rank": "68",
    "mark": "2:21:39",
    "seconds": 8499.0,
    "name": "Pascalia CHEPKOGEI",
@@ -877,7 +890,7 @@
    "score": ""
   },
   {
-   "rank": "68",
+   "rank": "69",
    "mark": "2:21:44",
    "seconds": 8504.0,
    "name": "Mare DIBABA",
@@ -890,7 +903,7 @@
    "score": ""
   },
   {
-   "rank": "69",
+   "rank": "70",
    "mark": "2:21:52",
    "seconds": 8512.0,
    "name": "Maritu KETEMA",
@@ -903,7 +916,7 @@
    "score": ""
   },
   {
-   "rank": "70",
+   "rank": "71",
    "mark": "2:21:54",
    "seconds": 8514.0,
    "name": "Sheila CHEPKIRUI",
@@ -916,7 +929,7 @@
    "score": ""
   },
   {
-   "rank": "71",
+   "rank": "72",
    "mark": "2:21:55",
    "seconds": 8515.0,
    "name": "Aberash FAYESA",
@@ -929,7 +942,7 @@
    "score": ""
   },
   {
-   "rank": "72",
+   "rank": "73",
    "mark": "2:21:56",
    "seconds": 8516.0,
    "name": "Beatrice Jepchirchir CHESEREK",
@@ -942,7 +955,7 @@
    "score": ""
   },
   {
-   "rank": "72",
+   "rank": "73",
    "mark": "2:21:56",
    "seconds": 8516.0,
    "name": "Sayaka SATO",
@@ -955,7 +968,7 @@
    "score": ""
   },
   {
-   "rank": "74",
+   "rank": "75",
    "mark": "2:22:03",
    "seconds": 8523.0,
    "name": "Mulat TEKLE",
@@ -968,7 +981,7 @@
    "score": ""
   },
   {
-   "rank": "75",
+   "rank": "76",
    "mark": "2:22:08",
    "seconds": 8528.0,
    "name": "Mercy CHEPWOGEN",
@@ -981,7 +994,7 @@
    "score": ""
   },
   {
-   "rank": "76",
+   "rank": "77",
    "mark": "2:22:28",
    "seconds": 8548.0,
    "name": "Girmawit GEBRZIHAIR",
@@ -994,7 +1007,7 @@
    "score": ""
   },
   {
-   "rank": "77",
+   "rank": "78",
    "mark": "2:22:31",
    "seconds": 8551.0,
    "name": "Afera GODFAY",
@@ -1007,7 +1020,7 @@
    "score": ""
   },
   {
-   "rank": "77",
+   "rank": "78",
    "mark": "2:22:31",
    "seconds": 8551.0,
    "name": "Ivyne JERUTO",
@@ -1020,7 +1033,7 @@
    "score": ""
   },
   {
-   "rank": "79",
+   "rank": "80",
    "mark": "2:22:33",
    "seconds": 8553.0,
    "name": "Tigist GIRMA",
@@ -1033,7 +1046,7 @@
    "score": ""
   },
   {
-   "rank": "80",
+   "rank": "81",
    "mark": "2:22:40",
    "seconds": 8560.0,
    "name": "Catherine CHEROTICH",
@@ -1046,7 +1059,7 @@
    "score": ""
   },
   {
-   "rank": "81",
+   "rank": "82",
    "mark": "2:22:45",
    "seconds": 8565.0,
    "name": "Ruti AGA",
@@ -1059,7 +1072,7 @@
    "score": ""
   },
   {
-   "rank": "82",
+   "rank": "83",
    "mark": "2:22:46",
    "seconds": 8566.0,
    "name": "Beriha GEBRESLASIE",
@@ -1072,7 +1085,7 @@
    "score": ""
   },
   {
-   "rank": "83",
+   "rank": "84",
    "mark": "2:22:48",
    "seconds": 8568.0,
    "name": "Rebecca CHEPKWEMOI",
@@ -1085,7 +1098,7 @@
    "score": ""
   },
   {
-   "rank": "84",
+   "rank": "85",
    "mark": "2:22:49",
    "seconds": 8569.0,
    "name": "Desi Jisa MOKONIN",
@@ -1098,7 +1111,7 @@
    "score": ""
   },
   {
-   "rank": "85",
+   "rank": "86",
    "mark": "2:22:52",
    "seconds": 8572.0,
    "name": "Rose CHELIMO",
@@ -1111,7 +1124,7 @@
    "score": ""
   },
   {
-   "rank": "86",
+   "rank": "87",
    "mark": "2:22:53",
    "seconds": 8573.0,
    "name": "Rika KASEDA",
@@ -1124,7 +1137,7 @@
    "score": ""
   },
   {
-   "rank": "87",
+   "rank": "88",
    "mark": "2:22:56",
    "seconds": 8576.0,
    "name": "Askale ALEMAHEYU",
@@ -1137,7 +1150,7 @@
    "score": ""
   },
   {
-   "rank": "88",
+   "rank": "89",
    "mark": "2:22:58",
    "seconds": 8578.0,
    "name": "Selamawit TEFERI",
@@ -1150,7 +1163,7 @@
    "score": ""
   },
   {
-   "rank": "89",
+   "rank": "90",
    "mark": "2:23:04",
    "seconds": 8584.0,
    "name": "Aberash SHILIMA",
@@ -1163,7 +1176,7 @@
    "score": ""
   },
   {
-   "rank": "90",
+   "rank": "91",
    "mark": "2:23:07",
    "seconds": 8587.0,
    "name": "Mao UESUGI",
@@ -1176,7 +1189,7 @@
    "score": ""
   },
   {
-   "rank": "90",
+   "rank": "91",
    "mark": "2:23:07",
    "seconds": 8587.0,
    "name": "Tigist GASHAW",
@@ -1189,7 +1202,7 @@
    "score": ""
   },
   {
-   "rank": "92",
+   "rank": "93",
    "mark": "2:23:12",
    "seconds": 8592.0,
    "name": "Abeba AREGAWI",
@@ -1202,7 +1215,7 @@
    "score": ""
   },
   {
-   "rank": "93",
+   "rank": "94",
    "mark": "2:23:18",
    "seconds": 8598.0,
    "name": "Yuka AKASAKI",
@@ -1215,7 +1228,7 @@
    "score": ""
   },
   {
-   "rank": "94",
+   "rank": "95",
    "mark": "2:23:21",
    "seconds": 8601.0,
    "name": "Muluhabt TSEGA",
@@ -1228,7 +1241,7 @@
    "score": ""
   },
   {
-   "rank": "95",
+   "rank": "96",
    "mark": "2:23:22",
    "seconds": 8602.0,
    "name": "Shitaye ESHETE",
@@ -1241,7 +1254,7 @@
    "score": ""
   },
   {
-   "rank": "96",
+   "rank": "97",
    "mark": "2:23:29",
    "seconds": 8609.0,
    "name": "Fantu SHUGI",
@@ -1254,7 +1267,7 @@
    "score": ""
   },
   {
-   "rank": "97",
+   "rank": "98",
    "mark": "2:23:30",
    "seconds": 8610.0,
    "name": "Elifinesh DEMISE",
@@ -1267,7 +1280,7 @@
    "score": ""
   },
   {
-   "rank": "97",
+   "rank": "98",
    "mark": "2:23:30",
    "seconds": 8610.0,
    "name": "Chimdesa KUMSA",
@@ -1280,7 +1293,7 @@
    "score": ""
   },
   {
-   "rank": "99",
+   "rank": "100",
    "mark": "2:23:36",
    "seconds": 8616.0,
    "name": "Sisilia Ginoka PANGA",
@@ -1288,19 +1301,6 @@
    "birthDate": "28 DEC 1997",
    "nat": "TAN",
    "pos": "11",
-   "venue": "Berlin (GER)",
-   "date": "2026-09-27",
-   "score": ""
-  },
-  {
-   "rank": "100",
-   "mark": "2:23:37",
-   "seconds": 8617.0,
-   "name": "Deshun ZHANG",
-   "athleteId": "14693572",
-   "birthDate": "21 FEB 1996",
-   "nat": "CHN",
-   "pos": "12",
    "venue": "Berlin (GER)",
    "date": "2026-09-27",
    "score": ""
