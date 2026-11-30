@@ -1,14 +1,11 @@
 {
- "status": "failed",
- "problems": [
-  "reviewer: reviewer found title and source link mismatch with race results"
- ],
- "files": [],
- "discarded": [
+ "status": "passed",
+ "problems": [],
+ "files": [
   "data/reports/7246125.json"
  ],
- "review": "reviewer found title and source link mismatch with race results",
+ "review": "re-run 2026-11-30 for Frankfurt after earlier rejection",
  "stage": "reports",
  "week": "2026-W49",
- "time": "2026-11-30 09:06"
+ "time": "2026-11-30 10:21"
 }

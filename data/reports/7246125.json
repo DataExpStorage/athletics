@@ -1,0 +1,45 @@
+{
+ "raceId": 7246125,
+ "title": "Yimer and Dinki win in Frankfurt (short item in the Valencia Half Marathon report)",
+ "source": "https://worldathletics.org/news/report/valencia-half-marathon-chepkirui-kwizera",
+ "published": "2026-10-25",
+ "written": "2026-11-30",
+ "weather": "Wet and windy for large parts of the race.",
+ "story": {
+  "W": "Zeineba Yimer of Ethiopia won in 2:19:45, 61 seconds ahead of debutante Blanka Dörfel of Germany, with Beriha Gebreslasie third in 2:22:46. The short item gives no detail of how the race unfolded.",
+  "M": "Jirata Dinki of Ethiopia won in 2:05:26, 20 seconds clear of Germany's Amanal Petros, with 2024 winner Benard Biwott third in 2:06:23. The short item gives no detail of how the race unfolded."
+ },
+ "performances": [
+  {
+   "name": "Zeineba YIMER",
+   "gender": "W",
+   "note": "Won in 2:19:45."
+  },
+  {
+   "name": "Blanka DÖRFEL",
+   "gender": "W",
+   "note": "Second in 2:20:46 on her marathon debut, moving to eighth on the European all-time list despite the wet and windy weather."
+  },
+  {
+   "name": "Beriha GEBRESLASIE",
+   "gender": "W",
+   "note": "Third in 2:22:46 at the age of 20."
+  },
+  {
+   "name": "Jirata DINKI",
+   "gender": "M",
+   "note": "Won in 2:05:26."
+  },
+  {
+   "name": "Amanal PETROS",
+   "gender": "M",
+   "note": "The European champion was second in 2:05:46."
+  },
+  {
+   "name": "Benard BIWOTT",
+   "gender": "M",
+   "note": "The 2024 Frankfurt winner finished third in 2:06:23."
+  }
+ ],
+ "dnf": []
+}
