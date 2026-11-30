@@ -5,7 +5,8 @@ and dashboard as road running (see the main [README](../README.md)), but all of 
 lives in this folder and never mixes with road running's.
 
 Key events: **Half Marathon Race Walk** and **Marathon Race Walk** (the championship
-distances from 2026). Also monitored: **20 km Race Walk** and **10,000 m Race Walk**.
+distances from 2026). Also monitored: **10,000 m Race Walk**. The 20 km Race Walk is not followed: it is being
+phased out.
 
 ## Use it on this PC
 
@@ -25,7 +26,7 @@ Every script takes `--discipline race-walking`; without it, it works on road run
 | `config/disciplines/race-walking.json` (repository root) | Settings: seasons, calendar queries, tiers, extra races, followed events, top lists, inclusion rule, dashboard labels |
 | `RaceWalking/data/calendar/<season>.json` | Followed races of a season |
 | `RaceWalking/data/results/<raceId>.json` | Top 20 per followed event |
-| `RaceWalking/data/toplists/<season>/` | Season top 100: half marathon, marathon, 20 km, 10,000 m |
+| `RaceWalking/data/toplists/<season>/` | Season top 100: half marathon, marathon, 10,000 m |
 | `RaceWalking/data/focus/<season>.json` | Yearly lists of athletes in focus |
 | `RaceWalking/data/athletes/` | Profiles of the athletes in focus |
 | `RaceWalking/data/reports/`, `entries/`, `team/`, `news/` | Researched data (weekly pipeline) |

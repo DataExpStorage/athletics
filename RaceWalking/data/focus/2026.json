@@ -1421,20 +1421,6 @@
     }
    ]
   },
-  "14786345": {
-   "name": "Souad AZZI",
-   "since": "2026-05-12",
-   "reasons": [
-    {
-     "kind": "race",
-     "raceId": 7238651,
-     "level": "championship",
-     "event": "Women's 20 Kilometres Race Walk",
-     "place": 3,
-     "date": "2026-05-12"
-    }
-   ]
-  },
   "14791278": {
    "name": "Kristina MOROZOVA",
    "since": "2026-09-23",
@@ -1586,20 +1572,6 @@
      "rank": 8,
      "mark": "2:58:21",
      "date": "2026-03-15"
-    }
-   ]
-  },
-  "14830906": {
-   "name": "Silvia Jerono KEMBOI",
-   "since": "2026-05-12",
-   "reasons": [
-    {
-     "kind": "race",
-     "raceId": 7238651,
-     "level": "championship",
-     "event": "Women's 20 Kilometres Race Walk",
-     "place": 2,
-     "date": "2026-05-12"
     }
    ]
   },
@@ -2151,20 +2123,6 @@
     }
    ]
   },
-  "14993170": {
-   "name": "Wubalem SHUGUTE",
-   "since": "2026-05-12",
-   "reasons": [
-    {
-     "kind": "race",
-     "raceId": 7238651,
-     "level": "championship",
-     "event": "Women's 20 Kilometres Race Walk",
-     "place": 1,
-     "date": "2026-05-12"
-    }
-   ]
-  },
   "15010452": {
    "name": "Ivan Dario OÑA COLCHA",
    "since": "2026-06-26",
@@ -2181,7 +2139,7 @@
   },
   "15020084": {
    "name": "Stephen Ndangiri KIHU",
-   "since": "2026-05-12",
+   "since": "2026-07-27",
    "reasons": [
     {
      "kind": "race",
@@ -2190,14 +2148,6 @@
      "event": "Men's 10,000 Metres Race Walk",
      "place": 2,
      "date": "2026-07-27"
-    },
-    {
-     "kind": "race",
-     "raceId": 7238651,
-     "level": "championship",
-     "event": "Men's 20 Kilometres Race Walk",
-     "place": 2,
-     "date": "2026-05-12"
     }
    ]
   },
@@ -2238,14 +2188,6 @@
      "event": "Men's Half Marathon Race Walk",
      "place": 2,
      "date": "2026-04-12"
-    },
-    {
-     "kind": "race",
-     "raceId": 7238651,
-     "level": "championship",
-     "event": "Men's 20 Kilometres Race Walk",
-     "place": 1,
-     "date": "2026-05-12"
     },
     {
      "kind": "toplist",
@@ -2432,20 +2374,6 @@
      "date": "2026-03-15"
     }
    ]
-  },
-  "15305442": {
-   "name": "Yasin ABDUSELAM ABDULWAHAB",
-   "since": "2026-05-12",
-   "reasons": [
-    {
-     "kind": "race",
-     "raceId": 7238651,
-     "level": "championship",
-     "event": "Men's 20 Kilometres Race Walk",
-     "place": 3,
-     "date": "2026-05-12"
-    }
-   ]
   }
  },
  "thresholds": {
@@ -2455,14 +2383,6 @@
   },
   "10000m-rw-women": {
    "mark": "43:18.05",
-   "from": 2025
-  },
-  "20km-rw-men": {
-   "mark": "1:17:53",
-   "from": 2025
-  },
-  "20km-rw-women": {
-   "mark": "1:27:28",
    "from": 2025
   },
   "half-marathon-rw-men": {

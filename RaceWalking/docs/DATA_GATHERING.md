@@ -1,6 +1,6 @@
 # Race walking: what is followed, who is in focus, where to look
 
-Version of 17 November 2026. This file records the race-walking choices. The file
+Version of 30 November 2026 (20 km RW dropped; the rest as of 17 November). This file records the race-walking choices. The file
 formats and research rules are the same as road running's and stay in
 [docs/DATA_GATHERING.md](../../docs/DATA_GATHERING.md) (sections 3 to 7); only the
 differences are written here.
@@ -34,7 +34,8 @@ What it showed:
   - the African Championships;
   - one January race in Tokyo.
 
-  It is monitored through the season list only.
+  Since 30 November 2026 it is **not followed at all**, because it is being phased out:
+  its results, season lists and focus reasons were removed (section 3).
 - **10,000 m RW is a track event.** Its marks come from national championships and track
   meetings. Its only championship is the Commonwealth Games (Birmingham 2022, Glasgow
   2026).
@@ -87,12 +88,12 @@ European RW Team Championships in Serres (May).
 **Events kept.** Only these are kept from a results page:
 - half marathon RW;
 - marathon RW;
-- 20 km RW;
 - 10,000 m RW.
 
 Senior races only: events under U20, U18, U23, Youth, Masters, Open Event or Para titles
 are dropped, and so are mixed relays. A meeting held without any of these (in 2026: Penn
-Relays and the Oceania Championships, with 5,000 m walks; Madrid, with 10 km) is stored
+Relays and the Oceania Championships, with 5,000 m walks; Madrid, with 10 km; the African
+Championships, with 20 km only) is stored
 as "held without followed events", so it is not asked for again.
 
 ## 3. Athletes in focus
@@ -105,18 +106,21 @@ An athlete is in focus for season Y if, in Y, they:
 2. finish in the **top 3** of an event at an **area championship**;
 3. finish in the **top 5** of an event at a **Gold** meeting; or
 4. are in the **top 10** of a season list with a mark **better than the 10th mark of the
-   same list in Y-1**. This applies to all four lists: half marathon, marathon, 20 km and
+   same list in Y-1**. This applies to all three lists: half marathon, marathon and
    10,000 m.
 
 Silver, Bronze and Extra placings do not count, because the season lists catch the fast
 walkers there.
 
-On the 2026 data the list holds **129 athletes**:
-- 117 from races (global 32, area 54, Gold 61; some athletes qualify more than once).
+On the 2026 data the list holds **125 athletes**:
+- 113 from races (global 32, area 49, Gold 61; some athletes qualify more than once).
 - 48 from the season lists, 12 of them not already in through races:
   - the half-marathon and marathon lists add 10 per gender each;
-  - the 10,000 m list adds 9 women and 8 men;
-  - the 20 km list adds nobody, because no 2026 mark beats 2025's 10th.
+  - the 10,000 m list adds 9 women and 8 men.
+- Until 30 November 2026 the list held 129: dropping 20 km RW removed the top 3 of the
+  African Championships 20 km walks (Accra, May). Four athletes left the list (Souad Azzi,
+  Silvia Jerono Kemboi, Wubalem Shugute, Yasin Abduselam Abdulwahab); Stephen Ndangiri
+  Kihu and Misgana Wakuma stay through other placings. The 20 km list had added nobody.
 - For 2026 the thin 2025 half-marathon and marathon lists make the threshold loose, which
   is acceptable in the first year of the new distances.
 

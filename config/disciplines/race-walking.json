@@ -89,11 +89,6 @@
    "not": "relay|half"
   },
   {
-   "code": "20km-rw",
-   "match": "20 ?(kilometres|km) race walk",
-   "not": "relay"
-  },
-  {
    "code": "10000m-rw",
    "match": "10,?000 ?(metres|m) race walk",
    "not": "relay"
@@ -105,7 +100,6 @@
  "toplists": {
   "half-marathon-rw": "half-marathon-race-walk",
   "marathon-rw": "marathon-race-walk",
-  "20km-rw": "20-kilometres-race-walk",
   "10000m-rw": "10000-metres-race-walk"
  },
  "toplist_optional": true,
@@ -151,7 +145,6 @@
   "toplist_top": {
    "half-marathon-rw": 10,
    "marathon-rw": 10,
-   "20km-rw": 10,
    "10000m-rw": 10
   },
   "toplist_threshold": "previous-season-nth"
@@ -175,7 +168,6 @@
   "distances": {
    "half-marathon-rw": "Half marathon",
    "marathon-rw": "Marathon",
-   "20km-rw": "20 km",
    "10000m-rw": "10,000 m",
    "multi": "Several distances",
    "other": "Other"
@@ -183,7 +175,6 @@
   "mainDistances": [
    "half-marathon-rw",
    "marathon-rw",
-   "20km-rw",
    "10000m-rw"
   ],
   "majors": false,
