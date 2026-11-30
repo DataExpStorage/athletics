@@ -1,5 +1,5 @@
 {
- "_about": "Race walking. All its data lives under RaceWalking/ ('root'). Followed: World Athletics and area championships that hold race walks, and the World Athletics Race Walking Tour (Gold, Silver, Bronze), plus three consistently deep Japanese races (Extra) and the Chinese and Russian national championships held over followed events (National). Chosen from the 2022-2026 calendars, results and season lists; see RaceWalking/docs/DATA_GATHERING.md.",
+ "_about": "Race walking. All its data lives under RaceWalking/ ('root'). Followed: World Athletics and area championships that hold race walks, and the World Athletics Race Walking Tour (Gold, Silver, Bronze), plus the Chinese, Japanese (half marathon) and Russian national championships held over followed events (National) and two consistently deep Japanese races (Extra). Chosen from the 2022-2026 calendars, results and season lists; see RaceWalking/docs/DATA_GATHERING.md.",
  "root": "RaceWalking",
  "seasons": [
   2026,
@@ -50,10 +50,11 @@
  ],
  "championship_name": "\\b(European|Asian|African|Oceania|Oceanian|Pan American|South American|NACAC)\\b.*\\b(Championships|Cup|Games)\\b",
  "championship_name_about": "A tour meeting whose name matches this is an area championship (e.g. the Asian Race Walking Championships in Nomi).",
- "extra_label_races_about": "Bronze or Silver tour meetings that are consistently deep (2022-2026 season lists): they get the tier 'Extra'. They are followed and researched, but their placings do not count for the athletes in focus. Matched by city in the venue (lower case, without accents); 'include'/'exclude' are words in the race name.",
+ "extra_label_races_about": "Bronze or Silver tour meetings that are consistently deep (2022-2026 season lists). They are followed and researched and get the entry's 'tier': 'Extra' by default (placings do not count for the athletes in focus), or 'National' for the Japanese Half Marathon Race Walking Championships in Kobe (top 3 count). The tour label is kept as 'label'. Matched by city in the venue (lower case, without accents); 'include'/'exclude' are words in the race name.",
  "extra_label_races": [
   {
-   "name": "Japanese Championships, Kobe (February)",
+   "name": "Japanese Half Marathon Race Walking Championships, Kobe (February)",
+   "tier": "National",
    "city": "kobe",
    "distance": "multi",
    "include": [],
@@ -158,7 +159,7 @@
   ]
  ],
  "profile_rule": {
-  "_about": "Who is in focus for a season (scripts/update_focus.py): the top 8 per event at global championships (Olympic Games, World Championships, World Race Walking Team Championships), the top 3 at area championships, the top 5 at Gold tour meetings, the top 3 at the Chinese and Russian national championships (tier National); everyone else only through the season lists: the top 10 of each list with a mark better than the 10th mark of the same list in the previous season. Silver, Bronze and Extra placings do not count. Profiles are kept up to date for the previous season's final list and everyone on the current season's list.",
+  "_about": "Who is in focus for a season (scripts/update_focus.py): the top 8 per event at global championships (Olympic Games, World Championships, World Race Walking Team Championships), the top 3 at area championships, the top 5 at Gold tour meetings, the top 3 at the Chinese, Japanese (half marathon, Kobe) and Russian national championships (tier National); everyone else only through the season lists: the top 10 of each list with a mark better than the 10th mark of the same list in the previous season. Silver, Bronze and Extra placings do not count. Profiles are kept up to date for the previous season's final list and everyone on the current season's list.",
   "championship_top": {
    "global": 8,
    "area": 3
@@ -187,7 +188,7 @@
   "title": "Race walking",
   "short": "Race Walking",
   "pageTitle": "Race Walking Tracker",
-  "intro": "World and area championships, Race Walking Tour Gold, Silver and Bronze meetings, the Chinese and Russian national championships (National), and three consistently deep Japanese races (Extra).",
+  "intro": "World and area championships, Race Walking Tour Gold, Silver and Bronze meetings, the Chinese, Japanese and Russian national championships (National), and the deep Japanese races at Nomi and Takahata (Extra).",
   "racesNoun": "race walks",
   "sourceUrl": "https://worldathletics.org/competitions/world-athletics-race-walking-tour",
   "distances": {
@@ -240,7 +241,7 @@
    ],
    [
     "national",
-    "National championship (China, Russia)"
+    "National championship (China, Japan, Russia)"
    ],
    [
     "extra",

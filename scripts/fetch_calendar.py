@@ -32,7 +32,8 @@ def plain(text):
 
 
 def match_extra(cfg, event):
-    """The extra_label_races entry this label race matches, if any."""
+    """The extra_label_races entry this label race matches, if any. The entry's 'tier'
+    (default 'Extra') replaces the label tier; the label is kept as 'label'."""
     name, venue = plain(event.get("name")), plain(event.get("venue"))
     for x in cfg.get("extra_label_races", []):
         if x["city"] in venue and all(k in name for k in x["include"]) and not any(k in name for k in x.get("exclude", [])):
@@ -58,7 +59,7 @@ def save_season(cfg, season, cal):
             extra = match_extra(cfg, e)
             if not extra:
                 continue
-            tier = "Extra"
+            tier = extra.get("tier", "Extra")
         distance = (extra or {}).get("distance") or overrides.get(str(e["id"])) or wa.distance_from_name(e["name"])
         races.append({
             "id": e["id"],
@@ -171,7 +172,7 @@ def save_search_season(cfg, season):
             continue
         extra = match_extra(cfg, e) if tier not in ("Championship", "Gold") else None
         if extra:
-            tier = "Extra"
+            tier = extra.get("tier", "Extra")
         race = {
             "id": e["id"],
             "name": e["name"],
@@ -185,7 +186,7 @@ def save_search_season(cfg, season):
         }
         if champ:
             race["championship"] = champ
-        if tier == "Extra" and sub:
+        if extra and sub:
             race["label"] = sub
         races.append(race)
     for extra in cfg.get("extra_races", []):

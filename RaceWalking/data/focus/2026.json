@@ -873,6 +873,14 @@
      "rank": 1,
      "mark": "1:20:34",
      "date": "2026-02-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-02-15"
     }
    ]
   },
@@ -901,6 +909,14 @@
      "list": "half-marathon-rw-men",
      "rank": 3,
      "mark": "1:20:57",
+     "date": "2026-02-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
      "date": "2026-02-15"
     }
    ]
@@ -1458,6 +1474,20 @@
     }
    ]
   },
+  "14781810": {
+   "name": "Ayumi SUGIBAYASHI",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-02-15"
+    }
+   ]
+  },
   "14783781": {
    "name": "Haifeng QIAN",
    "since": "2026-05-23",
@@ -1751,6 +1781,14 @@
      "rank": 2,
      "mark": "1:20:50",
      "date": "2026-02-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-02-15"
     }
    ]
   },
@@ -1914,6 +1952,20 @@
     }
    ]
   },
+  "14895645": {
+   "name": "Ayane YANAI",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-02-15"
+    }
+   ]
+  },
   "14902860": {
    "name": "Sofia FIORINI",
    "since": "2026-04-12",
@@ -2047,6 +2099,14 @@
      "event": "Women's Marathon Race Walk",
      "place": 1,
      "date": "2026-03-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-02-15"
     }
    ]
   },
