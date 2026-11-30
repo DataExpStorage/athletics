@@ -1,6 +1,6 @@
 # Race walking: what is followed, who is in focus, where to look
 
-Version of 30 November 2026 (20 km RW dropped; the rest as of 17 November). This file records the race-walking choices. The file
+Version of 30 November 2026 (20 km RW dropped; Chinese and Russian national championships added as tier National; the rest as of 17 November). This file records the race-walking choices. The file
 formats and research rules are the same as road running's and stay in
 [docs/DATA_GATHERING.md](../../docs/DATA_GATHERING.md) (sections 3 to 7); only the
 differences are written here.
@@ -52,12 +52,23 @@ What it showed:
     marathon top 20;
   - **Nomi**, the Asian and Japanese championships in March;
   - **Takahata** in October: 6 of the 2026 men's marathon top 20.
-- **Deep but not followed as races:**
-  - The Chinese national championships move to a new city every year (Huangshan, Taian,
-    Hefei, Langfang), so they cannot be matched by name. They are left to the season
-    lists; an edition can be added by hand under `extra_races`.
-  - Russian domestic meetings (Sochi, Saransk, Cheboksary, Votkinsk). Russian athletes
-    enter only through the season lists.
+- **National championships (tier National, since 30 November 2026).** Reviewed on the 2026
+  calendar for championships held over followed events:
+  - **Chinese Race Walking Championships** (Langfang, 5-6 Sep 2026): half marathon and
+    marathon RW, full top 20s, 3-7 marks in each 2026 top 100 list. Followed.
+  - **Russian Championships** (track, Yekaterinburg, 23-26 Jul 2026): 10,000 m RW.
+    Followed.
+  - Not followed, because they are held over 20 km and 35 km: the Russian Race Walking
+    Championships (Saransk, May; World Athletics' results page fails, and none of its marks
+    is in a followed top 100), the National Race Walking Cup (Sochi, Feb) and the National
+    Race Walking Team Championships (Cheboksary, Sep).
+  - The Chinese championships move to a new city every year (Huangshan, Taian, Hefei,
+    Langfang) and the Russian ones too, so neither can be matched by name: each edition is
+    added by hand under `extra_races`, with tier `National`, once World Athletics lists it.
+- **Deep but not followed as races:** the Chinese Grand Prix legs other than Taicang
+  (Huangshan, Hanzhong, Hefei) and Russian domestic meetings (the Russian Cup in
+  Cheboksary, Sochi, Saransk, Votkinsk). Their athletes enter only through the season
+  lists.
 - **List artefacts, not consistent:** Zittau and Dublin top the 2025 half-marathon and
   marathon lists only because those distances started in autumn 2025.
 
@@ -72,6 +83,7 @@ every run.
 | Championship, global | Olympic Games, World Championships, World Athletics Race Walking Team Championships | ranking category OW or GW |
 | Championship, area | European Championships, European RW Team Championships, Asian Games / Championships / RW Championships, Pan American, African, Oceania, South American championships and games, Commonwealth Games | ranking category GL or A and not a tour meeting, or a tour meeting whose name is an area championship (`championship_name`) |
 | Gold | Race Walking Tour Gold | the tour's own level |
+| National | Chinese Race Walking Championships, Russian Championships (10,000 m RW) | added by hand with tier `National` (`extra_races`) |
 | Extra | Kobe, Nomi, Takahata (Bronze label, deep every year) | city in the venue (`extra_label_races`) |
 | Silver, Bronze | the rest of the Race Walking Tour | the tour's own level |
 
@@ -81,6 +93,9 @@ Number of races:
 |---|---|---|---|---|---|---|
 | 2026 | 35 | 9 | 6 | 10 | 8 | 2 |
 | 2027 (calendar of 17 Nov 2026) | 23 | 4 | 8 | 5 | 3 | 3 |
+
+The 2026 counts exclude the 2 National races added on 30 November 2026. No 2027 national
+championship was listed on that date.
 
 The 2027 championships include the World Championships in Beijing (September) and the
 European RW Team Championships in Serres (May).
@@ -104,16 +119,19 @@ An athlete is in focus for season Y if, in Y, they:
 
 1. finish in the **top 8** of an event at a **global championship**;
 2. finish in the **top 3** of an event at an **area championship**;
-3. finish in the **top 5** of an event at a **Gold** meeting; or
-4. are in the **top 10** of a season list with a mark **better than the 10th mark of the
+3. finish in the **top 5** of an event at a **Gold** meeting;
+4. finish in the **top 3** of an event at a **National** championship (China, Russia); or
+5. are in the **top 10** of a season list with a mark **better than the 10th mark of the
    same list in Y-1**. This applies to all three lists: half marathon, marathon and
    10,000 m.
 
 Silver, Bronze and Extra placings do not count, because the season lists catch the fast
 walkers there.
 
-On the 2026 data the list holds **125 athletes**:
-- 113 from races (global 32, area 49, Gold 61; some athletes qualify more than once).
+On the 2026 data the list holds **135 athletes**:
+- 123 from races (global 32, area 49, Gold 61, National 18; some athletes qualify more
+  than once). The National championships added 10 new athletes (7 Chinese, 3 Russian);
+  the other 8 of their medallists were already in.
 - 48 from the season lists, 12 of them not already in through races:
   - the half-marathon and marathon lists add 10 per gender each;
   - the 10,000 m list adds 9 women and 8 men.

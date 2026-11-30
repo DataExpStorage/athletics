@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-11-17",
+ "updated": "2026-11-30",
  "source": "https://worldathletics.org/competition/calendar-results",
  "labelRaceCounts": {
   "Silver": 10,
@@ -312,6 +312,17 @@
    "championship": "area"
   },
   {
+   "id": 7243535,
+   "name": "Russian Championships",
+   "venue": "Kalininets Stadium, Yekaterinburg (RUS)",
+   "country": "RUS",
+   "startDate": "2026-07-23",
+   "endDate": "2026-07-26",
+   "tier": "National",
+   "distance": "multi",
+   "major": false
+  },
+  {
    "id": 7187518,
    "name": "XXIII Commonwealth Games",
    "venue": "Scotstoun Stadium, Glasgow (GBR)",
@@ -334,6 +345,17 @@
    "major": false,
    "distance": "multi",
    "championship": "area"
+  },
+  {
+   "id": 7244992,
+   "name": "Chinese Race Walking Championships",
+   "venue": "Jinyuan Road, Langfang (CHN)",
+   "country": "CHN",
+   "startDate": "2026-09-05",
+   "endDate": "2026-09-06",
+   "tier": "National",
+   "distance": "multi",
+   "major": false
   },
   {
    "id": 7246486,

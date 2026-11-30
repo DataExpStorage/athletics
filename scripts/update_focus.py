@@ -29,7 +29,7 @@ import os
 import wa
 
 FOCUS = os.path.join(wa.DATA, "focus")
-LEVEL_ORDER = {"major": 0, "platinum": 3, "championship": 3, "gold": 6, "extra": 7}
+LEVEL_ORDER = {"major": 0, "platinum": 3, "championship": 3, "gold": 6, "national": 6, "extra": 7}
 
 
 def focus_path(season):
