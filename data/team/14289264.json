@@ -1,0 +1,16 @@
+{
+ "athleteId": "14289264",
+ "name": "Linet Chepkwemoi MASAI",
+ "checked": "2026-11-30",
+ "coach": {
+  "value": null,
+  "note": "Her agency profile (Pace Sports Management, undated) lists the coach field as Ricky Simms/Moses Masai, which looks like agency contact rather than a training coach, so it is not recorded. Other reports disagree."
+ },
+ "shoe": {
+  "value": "Nike",
+  "reliability": "official",
+  "source": "https://pacesportsmanagement.com/former-champion/linet-masai/",
+  "note": "Her agency profile lists Team: Nike. The page is undated, so the deal may not be current.",
+  "verified": true
+ }
+}

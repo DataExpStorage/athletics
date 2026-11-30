@@ -1,0 +1,19 @@
+{
+ "athleteId": "14321386",
+ "name": "Emily SISSON",
+ "checked": "2026-11-30",
+ "coach": {
+  "value": "Ray Treacy",
+  "reliability": "reported",
+  "source": "https://www.usatf.org/athlete-bios/emily-sisson",
+  "note": "USATF athlete bio (undated) lists Ray Treacy as coach.",
+  "verified": true
+ },
+ "shoe": {
+  "value": "New Balance",
+  "reliability": "reported",
+  "source": "https://www.usatf.org/athlete-bios/emily-sisson",
+  "note": "USATF athlete bio (undated) lists New Balance as sponsor.",
+  "verified": true
+ }
+}

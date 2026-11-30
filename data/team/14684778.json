@@ -1,18 +1,19 @@
 {
  "athleteId": "14684778",
  "name": "Sharon LOKEDI",
- "checked": "2026-11-16",
+ "checked": "2026-11-30",
  "coach": {
   "value": "Stephen Haas",
-  "reliability": "unconfirmed",
-  "source": "https://www.athletespeakers.com/speaker/sharon-lokedi",
-  "note": "Trains in Flagstaff with Under Armour Mission Run Dark Sky Distance under Stephen Haas and Pat Casey, according to one site. Haas is also her listed representative.",
-  "verified": false
+  "reliability": "official",
+  "source": "https://about.underarmour.com/en/stories/2022/11/under-armour-s-sharon-lokedi-wins-nyc-marathon-in-distance-debut.html",
+  "note": "Under Armour release of November 2022 (older than two years) says she trains with UA Mission Run Dark Sky Distance under coaches Stephen Haas and Pat Casey. Wikipedia's Dark Sky Distance page lists her as a current athlete. Haas is also her listed representative.",
+  "verified": true
  },
  "shoe": {
   "value": "Under Armour",
   "reliability": "official",
-  "source": "https://www.underarmour.com/en-us/c/athlete-picks-sharon-lokedi/",
-  "verified": false
+  "source": "https://about.underarmour.com/en/stories/2022/11/under-armour-s-sharon-lokedi-wins-nyc-marathon-in-distance-debut.html",
+  "note": "Under Armour release of November 2022 (older than two years) says she signed with UA in 2019. The earlier Under Armour athlete page would not load.",
+  "verified": true
  }
 }

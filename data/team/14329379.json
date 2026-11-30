@@ -1,0 +1,19 @@
+{
+ "athleteId": "14329379",
+ "name": "Marta GALIMANY",
+ "checked": "2026-11-30",
+ "coach": {
+  "value": "Jordi Toda",
+  "reliability": "reported",
+  "source": "https://www.diaridetarragona.com/deportes/polideportivo/258531/marta-galimany-bate-record-espana-maraton-carrera-mujeres-londres.html",
+  "note": "Diari de Tarragona report of 26 April 2026 says she is coached by Jordi Toda, her husband. In a June 2026 interview she calls him her partner and coach.",
+  "verified": true
+ },
+ "shoe": {
+  "value": "adidas",
+  "reliability": "official",
+  "source": "https://en.ara.cat/sports/was-running-and-training-until-the-last-day-of-my-pregnancy_128_5777941.html",
+  "note": "In an interview dated 23 June 2026 she says she signed a contract with Adidas in 2020. Diari de Tarragona (April 2026) calls her the Adidas runner.",
+  "verified": true
+ }
+}

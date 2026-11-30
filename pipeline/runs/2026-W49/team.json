@@ -1,0 +1,30 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/team/14193865.json",
+  "data/team/14269741.json",
+  "data/team/14288983.json",
+  "data/team/14289264.json",
+  "data/team/14305595.json",
+  "data/team/14321386.json",
+  "data/team/14329379.json",
+  "data/team/14375137.json",
+  "data/team/14383846.json",
+  "data/team/14413304.json",
+  "data/team/14425858.json",
+  "data/team/14428737.json",
+  "data/team/14436833.json",
+  "data/team/14438913.json",
+  "data/team/14441541.json",
+  "data/team/14598253.json",
+  "data/team/14602693.json",
+  "data/team/14629097.json",
+  "data/team/14679812.json",
+  "data/team/14684778.json"
+ ],
+ "review": "passed",
+ "stage": "team",
+ "week": "2026-W49",
+ "time": "2026-11-30 09:09"
+}

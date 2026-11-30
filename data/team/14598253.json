@@ -1,12 +1,13 @@
 {
  "athleteId": "14598253",
  "name": "Sanjivani JADHAV",
- "checked": "2026-11-16",
+ "checked": "2026-11-30",
  "coach": {
   "value": "Vijender Singh",
-  "reliability": "reported",
-  "source": "https://www.freepressjournal.in/sports/sanjivani-jadhav-shines-on-marathon-debut-as-kartik-karkera-tops-indian-men-at-mumbai-race",
-  "verified": false
+  "reliability": "unconfirmed",
+  "source": "https://en.wikipedia.org/wiki/Sanjivani_Jadhav",
+  "note": "Wikipedia states she is coached by Vijender Singh. The earlier Free Press Journal source did not name a coach. A February 2026 blog (shyamgopan.com) spells the name Vijendra Singh.",
+  "verified": true
  },
  "shoe": {
   "value": null,

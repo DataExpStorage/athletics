@@ -1,19 +1,19 @@
 {
  "athleteId": "14602693",
  "name": "Sichala KUMESHI",
- "checked": "2026-11-16",
+ "checked": "2026-11-30",
  "coach": {
   "value": "Nigatu Worku",
   "reliability": "official",
   "source": "https://moyo-sports.com/athletes/kumeshi-sichala",
   "note": "From her agency's profile.",
-  "verified": false
+  "verified": true
  },
  "shoe": {
   "value": "ASICS",
   "reliability": "official",
   "source": "https://moyo-sports.com/athletes/kumeshi-sichala",
-  "note": "From her agency's profile.",
-  "verified": false
+  "note": "From her agency's profile, which lists ASICS as her sponsor.",
+  "verified": true
  }
 }

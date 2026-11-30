@@ -1,0 +1,11 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/news/2026-W49.json"
+ ],
+ "review": "passed",
+ "stage": "news",
+ "week": "2026-W49",
+ "time": "2026-11-30 09:10"
+}

@@ -1,12 +1,12 @@
 {
  "athleteId": "14679812",
  "name": "Fotyen TESFAY",
- "checked": "2026-11-16",
+ "checked": "2026-11-30",
  "coach": {
   "value": "Gemedu Dedefo",
   "reliability": "reported",
   "source": "https://marathonhandbook.com/fotyen-tesfay-is-targeting-a-fall-marathon-and-a-world-record-attempt-is-on-the-table/",
-  "verified": false
+  "verified": true
  },
  "shoe": {
   "value": null,

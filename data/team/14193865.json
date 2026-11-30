@@ -1,0 +1,13 @@
+{
+ "athleteId": "14193865",
+ "name": "Richard RINGER",
+ "checked": "2026-11-30",
+ "coach": {
+  "value": null,
+  "note": "No source that I opened names his coach."
+ },
+ "shoe": {
+  "value": null,
+  "note": "No source found. His Exakt Health Elite profile names no shoe brand."
+ }
+}

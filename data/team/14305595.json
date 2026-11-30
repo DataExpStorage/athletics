@@ -1,0 +1,16 @@
+{
+ "athleteId": "14305595",
+ "name": "Sara HALL",
+ "checked": "2026-11-30",
+ "coach": {
+  "value": "Ryan Hall",
+  "reliability": "reported",
+  "source": "https://www.usatf.org/athlete-bios/sara-hall",
+  "note": "USATF athlete bio (undated) lists Ryan Hall as coach.",
+  "verified": true
+ },
+ "shoe": {
+  "value": null,
+  "note": "No source I could open states her current sponsor."
+ }
+}

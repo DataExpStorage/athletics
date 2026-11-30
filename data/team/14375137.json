@@ -1,0 +1,16 @@
+{
+ "athleteId": "14375137",
+ "name": "Bashir ABDI",
+ "checked": "2026-11-30",
+ "coach": {
+  "value": null,
+  "note": "No source found."
+ },
+ "shoe": {
+  "value": "ASICS",
+  "reliability": "official",
+  "source": "https://corp.asics.com/en/press/article/bashir-abdi-joins-the-asics-team",
+  "note": "ASICS press release of 9 March 2023 announces his signing. The source is older than two years and no newer confirmation was found.",
+  "verified": true
+ }
+}
