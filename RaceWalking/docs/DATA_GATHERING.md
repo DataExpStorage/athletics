@@ -1,6 +1,6 @@
 # Race walking: what is followed, who is in focus, where to look
 
-Version of 30 November 2026 (20 km RW dropped; Chinese, Japanese half-marathon and Russian national championships as tier National; the rest as of 17 November). This file records the race-walking choices. The file
+Version of 30 November 2026 (20 km RW dropped; Chinese, Japanese (half marathon and marathon) and Russian national championships as tier National; the rest as of 17 November). This file records the race-walking choices. The file
 formats and research rules are the same as road running's and stay in
 [docs/DATA_GATHERING.md](../../docs/DATA_GATHERING.md) (sections 3 to 7); only the
 differences are written here.
@@ -51,7 +51,8 @@ What it showed:
   - **Kobe**, the Japanese Half Marathon RW Championships in February (tier National since
     30 November 2026): 10 of the 2026 men's half
     marathon top 20;
-  - **Nomi**, the Asian and Japanese championships in March;
+  - **Nomi**, the Asian and Japanese championships in March (the Japanese Marathon RW
+    Championships are tier National since 30 November 2026);
   - **Takahata** in October: 6 of the 2026 men's marathon top 20.
 - **National championships (tier National, since 30 November 2026).** Reviewed on the 2026
   calendar for championships held over followed events:
@@ -84,9 +85,9 @@ every run.
 | Championship, global | Olympic Games, World Championships, World Athletics Race Walking Team Championships | ranking category OW or GW |
 | Championship, area | European Championships, European RW Team Championships, Asian Games / Championships / RW Championships, Pan American, African, Oceania, South American championships and games, Commonwealth Games | ranking category GL or A and not a tour meeting, or a tour meeting whose name is an area championship (`championship_name`) |
 | Gold | Race Walking Tour Gold | the tour's own level |
-| National | Japanese Half Marathon RW Championships (Kobe, Bronze label) | city in the venue, entry with `"tier": "National"` (`extra_label_races`); the label is kept |
+| National | Japanese Half Marathon RW Championships (Kobe) and Marathon RW Championships (Nomi), Bronze label | city in the venue, entry with `"tier": "National"` (`extra_label_races`); the label is kept. An area championship at Nomi (2026: Asian RW Championships) stays Championship |
 | National | Chinese Race Walking Championships, Russian Championships (10,000 m RW) | added by hand with tier `National` (`extra_races`) |
-| Extra | Nomi, Takahata (Bronze label, deep every year); in 2026 Nomi held the Asian RW Championships, so only Takahata was Extra | city in the venue (`extra_label_races`) |
+| Extra | Takahata (Bronze label, deep every year) | city in the venue (`extra_label_races`) |
 | Silver, Bronze | the rest of the Race Walking Tour | the tour's own level |
 
 Number of races:
@@ -96,8 +97,8 @@ Number of races:
 | 2026 | 35 | 9 | 6 | 10 | 8 | 2 |
 | 2027 (calendar of 17 Nov 2026) | 23 | 4 | 8 | 5 | 3 | 3 |
 
-These counts are from before 30 November 2026: since then Kobe counts as National, not
-Extra (2026 and 2027), and 2026 has 2 more National races added by hand. Other national
+These counts are from before 30 November 2026: since then Kobe (2026, 2027) and Nomi's Japanese Marathon RW Championships (2027)
+count as National, not Extra, and 2026 has 2 more National races added by hand. Other national
 championships on the tour (Australian, Brazilian and others) keep their tour labels. No 2027 national
 championship was listed on that date.
 
@@ -124,8 +125,8 @@ An athlete is in focus for season Y if, in Y, they:
 1. finish in the **top 8** of an event at a **global championship**;
 2. finish in the **top 3** of an event at an **area championship**;
 3. finish in the **top 5** of an event at a **Gold** meeting;
-4. finish in the **top 3** of an event at a **National** championship (China, Japan's half
-   marathon championships in Kobe, Russia); or
+4. finish in the **top 3** of an event at a **National** championship (China; Japan's half
+   marathon championships in Kobe and marathon championships in Nomi; Russia); or
 5. are in the **top 10** of a season list with a mark **better than the 10th mark of the
    same list in Y-1**. This applies to all three lists: half marathon, marathon and
    10,000 m.
