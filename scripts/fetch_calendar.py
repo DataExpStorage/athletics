@@ -189,8 +189,32 @@ def save_search_season(cfg, season):
         if extra and sub:
             race["label"] = sub
         races.append(race)
+    # national championships, found by calendar group and country (national_championships)
+    have = set(r["id"] for r in races)
+    for rule in cfg.get("national_championships", []):
+        for e in search(season, "competitionGroupId=%d" % rule["group"]):
+            try:
+                e["id"] = int(e["id"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if e["id"] in have or not str(e.get("startDate", "")).startswith(str(season)):
+                continue
+            if "Race Walking" not in (e.get("disciplines") or "") or not (e.get("venue") or "").rstrip().endswith("(%s)" % rule["country"]):
+                continue
+            have.add(e["id"])
+            races.append({
+                "id": e["id"],
+                "name": e["name"],
+                "venue": e.get("venue"),
+                "country": e.get("countryCode") or e.get("country") or rule["country"],
+                "startDate": e["startDate"],
+                "endDate": e.get("endDate") or e["startDate"],
+                "tier": rule.get("tier", "National"),
+                "major": False,
+                "distance": "multi",
+            })
     for extra in cfg.get("extra_races", []):
-        if str(extra.get("startDate", "")).startswith(str(season)) and extra["id"] not in found:
+        if str(extra.get("startDate", "")).startswith(str(season)) and extra["id"] not in have:
             race = dict(extra)
             race.setdefault("major", False)
             races.append(race)

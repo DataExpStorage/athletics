@@ -64,9 +64,11 @@ What it showed:
     Championships (Saransk, May; World Athletics' results page fails, and none of its marks
     is in a followed top 100), the National Race Walking Cup (Sochi, Feb) and the National
     Race Walking Team Championships (Cheboksary, Sep).
-  - The Chinese championships move to a new city every year (Huangshan, Taian, Hefei,
-    Langfang) and the Russian ones too, so neither can be matched by name: each edition is
-    added by hand under `extra_races`, with tier `National`, once World Athletics lists it.
+  - Both move to a new city every year (Huangshan, Taian, Hefei, Langfang; Kazan,
+    Yekaterinburg), so they are found by World Athletics calendar group and country
+    (`national_championships`) on every calendar refresh: the Chinese in "National Senior
+    Outdoor Race Walking Championships", the Russian in "National Senior Outdoor
+    Championships". A new edition appears as soon as World Athletics lists it.
 - **Deep but not followed as races:** the Chinese Grand Prix legs other than Taicang
   (Huangshan, Hanzhong, Hefei) and Russian domestic meetings (the Russian Cup in
   Cheboksary, Sochi, Saransk, Votkinsk). Their athletes enter only through the season
@@ -86,7 +88,7 @@ every run.
 | Championship, area | European Championships, European RW Team Championships, Asian Games / Championships / RW Championships, Pan American, African, Oceania, South American championships and games, Commonwealth Games | ranking category GL or A and not a tour meeting, or a tour meeting whose name is an area championship (`championship_name`) |
 | Gold | Race Walking Tour Gold | the tour's own level |
 | National | Japanese Half Marathon RW Championships (Kobe) and Marathon RW Championships (Nomi), Bronze label | city in the venue, entry with `"tier": "National"` (`extra_label_races`); the label is kept. An area championship at Nomi (2026: Asian RW Championships) stays Championship |
-| National | Chinese Race Walking Championships, Russian Championships (10,000 m RW) | added by hand with tier `National` (`extra_races`) |
+| National | Chinese Race Walking Championships, Russian Championships (10,000 m RW) | calendar group and country code in the venue (`national_championships`) |
 | Extra | Takahata (Bronze label, deep every year) | city in the venue (`extra_label_races`) |
 | Silver, Bronze | the rest of the Race Walking Tour | the tour's own level |
 
@@ -98,7 +100,7 @@ Number of races:
 | 2027 (calendar of 17 Nov 2026) | 23 | 4 | 8 | 5 | 3 | 3 |
 
 These counts are from before 30 November 2026: since then Kobe (2026, 2027) and Nomi's Japanese Marathon RW Championships (2027)
-count as National, not Extra, and 2026 has 2 more National races added by hand. Other national
+count as National, not Extra, and 2026 has 2 more National races (China, Russia). Other national
 championships on the tour (Australian, Brazilian and others) keep their tour labels. No 2027 national
 championship was listed on that date.
 

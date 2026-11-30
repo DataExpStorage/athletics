@@ -76,29 +76,21 @@
    "exclude": []
   }
  ],
- "extra_races": [
+ "national_championships": [
   {
-   "id": 7243535,
-   "name": "Russian Championships",
-   "venue": "Kalininets Stadium, Yekaterinburg (RUS)",
-   "country": "RUS",
-   "startDate": "2026-07-23",
-   "endDate": "2026-07-26",
-   "tier": "National",
-   "distance": "multi"
+   "country": "CHN",
+   "group": 3735,
+   "name": "Chinese Race Walking Championships"
   },
   {
-   "id": 7244992,
-   "name": "Chinese Race Walking Championships",
-   "venue": "Jinyuan Road, Langfang (CHN)",
-   "country": "CHN",
-   "startDate": "2026-09-05",
-   "endDate": "2026-09-06",
-   "tier": "National",
-   "distance": "multi"
+   "country": "RUS",
+   "group": 3731,
+   "name": "Russian Championships (track; its 10,000 m RW)"
   }
  ],
- "extra_races_about": "Races outside the tour and the championships, added by hand with their World Athletics event id. Tier 'National': the Chinese Race Walking Championships (half marathon and marathon RW; the venue changes every year) and the Russian Championships (track, 10,000 m RW). Not the Russian Race Walking Championships or the Russian team championships and cup, which are held over 20 km and 35 km. Add each new edition here once World Athletics lists it.",
+ "national_championships_about": "National championships followed as tier National, found on every calendar refresh by World Athletics calendar group and the country code in the venue, so a new edition is added as soon as World Athletics lists it, wherever it is held. Group 3735 is 'National Senior Outdoor Race Walking Championships' (China: half marathon and marathon RW); group 3731 is 'National Senior Outdoor Championships' (Russia: the track championships with the 10,000 m RW). Only events listing Race Walking are taken. Not the Russian Race Walking Championships (group 3735), held over 20 km and 35 km. Japan's Kobe and Nomi championships are matched by city (extra_label_races) because they carry a tour label.",
+ "extra_races": [],
+ "extra_races_about": "Races outside the tour, the championships and national_championships, added by hand with their World Athletics event id.",
  "events_about": "The events kept from a results page, by name (regular expressions, case ignored); everything else is dropped.",
  "events": [
   {
