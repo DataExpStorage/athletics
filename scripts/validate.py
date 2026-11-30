@@ -354,6 +354,13 @@ def check_fetched(c):
             c.text(r.get("tier"), "race %s tier" % r["id"], required=True)
             if not isinstance(r.get("distance"), str) or not re.match(r"^[a-z0-9-]{1,20}$", r["distance"]):
                 c.fail("race %s distance is not a plain code: %r" % (r["id"], r.get("distance")))
+        for w in cal.get("watch") or []:
+            if not isinstance(w, dict) or not isinstance(w.get("id"), int) or isinstance(w.get("id"), bool):
+                c.fail("a watched event has no numeric id")
+                continue
+            c.text(w.get("name"), "watched event %s name" % w["id"], required=True)
+            c.date(w.get("startDate"), "watched event %s startDate" % w["id"])
+            c.text(w.get("check"), "watched event %s check" % w["id"], required=True)
     for path, res in json_files(c, "results", "*.json"):
         if not re.match(r"^\d{1,12}\.json$", os.path.basename(path)) or str(res.get("id")) != os.path.basename(path)[:-5]:
             c.fail("id does not match the file name")

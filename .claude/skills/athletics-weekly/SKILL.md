@@ -94,7 +94,9 @@ newsletter; a run works on one discipline only.
    - the output of `python scripts/check_stage.py summary`;
    - for each failed stage, one line on why (from the checker's output);
    - whether a newsletter was written and whether the work was pushed;
-   - anything a stage reported as suspicious.
+   - anything a stage reported as suspicious;
+   - every item in the work list's `checks_for_owner`, one line each with its date, name,
+     `check` text and `link`, as a request for the person. Do not act on it yourself.
 
 ## Running one stage by itself
 

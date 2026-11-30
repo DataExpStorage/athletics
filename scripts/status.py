@@ -95,6 +95,16 @@ def previews():
     return out
 
 
+def checks_for_owner():
+    """Events the calendar refresh found for a national_watch rule: a person decides."""
+    out = []
+    for season, cal in wa.calendars():
+        for w in cal.get("watch") or []:
+            out.append({"id": w["id"], "name": w["name"], "date": w["startDate"], "venue": w.get("venue"),
+                        "check": w["check"], "link": wa.BASE + "/competition/calendar-results/results/%s" % w["id"]})
+    return out
+
+
 def work_list():
     """What each research stage should look at in this run: this week's items first,
     then a few from the backlog (most important and most recent first)."""
@@ -143,6 +153,8 @@ def work_list():
             "not_researched": [brief(r) for r in rows
                                if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS) and not researched(r)],
         },
+        # requests for a person (national_watch): listed events to check by hand
+        "checks_for_owner": checks_for_owner(),
         "team": {"new_profiles": no_team[:TEAM_NEW_PER_RUN], "to_verify": unverified[:TEAM_VERIFY_PER_RUN],
                  "waiting": max(0, len(no_team) - TEAM_NEW_PER_RUN)},
     }
@@ -192,6 +204,8 @@ def main():
         lines.append("%s  %-8s %-16s %-14s %-44s %s" % (
             r["startDate"], r["rid"], tier, r["distance"], r["name"][:44],
             "missing: " + ", ".join(missing) if missing else "complete"))
+    for w in checks_for_owner():
+        lines.append("CHECK  %s  %s  %s: %s" % (w["date"], w["id"], w["name"][:44], w["check"]))
     text = "\n".join(lines) + "\n\nRaces run: %d (prize money %d, race report %d, entries %d). Upcoming: %d (entries %d).\n" % (
         totals["run"], totals["prize"], totals["report"], totals["past_entries"], totals["upcoming"], totals["entries"])
     sys.stdout.buffer.write(text.encode("utf-8", "replace"))

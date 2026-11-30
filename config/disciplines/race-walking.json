@@ -89,6 +89,16 @@
   }
  ],
  "national_championships_about": "National championships followed as tier National, found on every calendar refresh by World Athletics calendar group and the country code in the venue, so a new edition is added as soon as World Athletics lists it, wherever it is held. Group 3735 is 'National Senior Outdoor Race Walking Championships' (China: half marathon and marathon RW); group 3731 is 'National Senior Outdoor Championships' (Russia: the track championships with the 10,000 m RW). Only events listing Race Walking are taken. Not the Russian Race Walking Championships (group 3735), held over 20 km and 35 km. Japan's Kobe and Nomi championships are matched by city (extra_label_races) because they carry a tour label.",
+ "national_watch": [
+  {
+   "country": "RUS",
+   "group": 3735,
+   "from_season": 2027,
+   "match": "Russian Race Walking Championships",
+   "check": "Check its distances once World Athletics publishes them. In 2026 it was held over 20 km and 35 km and not followed. If it switches to half marathon and marathon race walk, add it to national_championships (country RUS, group 3735) so it is followed as National; then remove this watch rule."
+  }
+ ],
+ "national_watch_about": "National championships not followed yet that a person has to check: when the calendar refresh finds a matching edition, it is stored under 'watch' in the season's calendar (not as a race), status.py lists it in checks_for_owner, and the weekly run reports it.",
  "extra_races": [],
  "extra_races_about": "Races outside the tour, the championships and national_championships, added by hand with their World Athletics event id.",
  "events_about": "The events kept from a results page, by name (regular expressions, case ignored); everything else is dropped.",

@@ -213,6 +213,25 @@ def save_search_season(cfg, season):
                 "major": False,
                 "distance": "multi",
             })
+    # national championships not followed yet but to be checked by a person (national_watch)
+    watch = []
+    for rule in cfg.get("national_watch", []):
+        if season < rule.get("from_season", 0):
+            continue
+        for e in search(season, "competitionGroupId=%d" % rule["group"]):
+            try:
+                e["id"] = int(e["id"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if e["id"] in have or not str(e.get("startDate", "")).startswith(str(season)):
+                continue
+            if not (e.get("venue") or "").rstrip().endswith("(%s)" % rule["country"]):
+                continue
+            if rule.get("match") and not re.search(rule["match"], e.get("name") or "", re.I):
+                continue
+            watch.append({"id": e["id"], "name": e["name"], "venue": e.get("venue"),
+                          "startDate": e["startDate"], "check": rule["check"]})
+            print("CHECK for the owner: %s %s (%s): %s" % (e["startDate"], e["name"], e["id"], rule["check"]))
     for extra in cfg.get("extra_races", []):
         if str(extra.get("startDate", "")).startswith(str(season)) and extra["id"] not in have:
             race = dict(extra)
@@ -225,6 +244,7 @@ def save_search_season(cfg, season):
         "source": wa.BASE + "/competition/calendar-results",
         "labelRaceCounts": tour_counts,
         "races": races,
+        "watch": watch,
     })
     summary = {}
     for r in races:

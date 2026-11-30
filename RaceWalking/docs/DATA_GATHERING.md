@@ -64,6 +64,11 @@ What it showed:
     Championships (Saransk, May; World Athletics' results page fails, and none of its marks
     is in a followed top 100), the National Race Walking Cup (Sochi, Feb) and the National
     Race Walking Team Championships (Cheboksary, Sep).
+  - **Watched from 2027:** the Russian Race Walking Championships (`national_watch`). When
+    World Athletics lists the 2027 edition, the calendar refresh records it under `watch`
+    in the season's calendar (not as a race), and the weekly run reports a request to
+    check its distances. If it moves to the half marathon and marathon RW, add it to
+    `national_championships` (country RUS, group 3735) and remove the watch rule.
   - Both move to a new city every year (Huangshan, Taian, Hefei, Langfang; Kazan,
     Yekaterinburg), so they are found by World Athletics calendar group and country
     (`national_championships`) on every calendar refresh: the Chinese in "National Senior
