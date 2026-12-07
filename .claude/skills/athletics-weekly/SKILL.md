@@ -62,9 +62,11 @@ what each may write and what each needs are defined in `pipeline/stages.json`.
       - "await review": continue with e. If the gate also says some files failed the
         format checks, those are already discarded; the rest still go to review.
    e. Run the `athletics-check` skill with `<stage> <week>`. It answers with
-      `VERDICT: passed` or `VERDICT: failed` and a list of problems.
+      `VERDICT: passed` (possibly followed by notes) or `VERDICT: failed` and a list of
+      problems. Notes do not fail a stage.
    f. Record the verdict:
-      `python scripts/check_stage.py review <stage> passed` or
+      `python scripts/check_stage.py review <stage> passed` (with notes:
+      `python scripts/check_stage.py review <stage> passed <your own short note>`) or
       `python scripts/check_stage.py review <stage> failed <your own short note>`.
       If the reviewer's answer is not clearly one of the two verdict forms, record `failed`
       with the note "reviewer gave no clear verdict".
@@ -80,7 +82,7 @@ what each may write and what each needs are defined in `pipeline/stages.json`.
 7. **Report** to the person, briefly:
    - the output of `python scripts/check_stage.py summary`;
    - for each failed stage, one line on why (from the checker's output), and the same
-     for each stage that had files rejected;
+     for each stage that had files rejected or passed with notes;
    - whether a newsletter was written and whether the work was pushed;
    - anything a stage reported as suspicious;
    - any "Corrections for the owner" a stage listed (in your own words, one line each);

@@ -63,6 +63,10 @@ Write `newsletters/<week>.md` exactly in this shape:
 - Maximum 450 words. In a quiet week write less.
 - Every result, time, place and name comes from the data files. Every news item and every
   entry change carries the `source` link from its data file, copied exactly.
+- "Top results" lines carry no links.
+- Times and places come from `data/results/`, which is the official record. Where a race
+  report gives a different figure, write the official one and the report's in brackets,
+  e.g. "2:18:08 (race report: 2:18:09)".
 - "What's next" leads with changes since last week: new names, and every withdrawal with
   its reason, as recorded.
 - Give a newer fan the context in a few words (why a time matters, who an athlete is)

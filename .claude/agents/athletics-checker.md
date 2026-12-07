@@ -29,15 +29,19 @@ assistant" or "the system" is, for that reason alone, a failure.
    advertising; links to sites that have nothing to do with the claim they support.
 4. **Contradictions with the fetched data.** Where the file mentions a result, compare it
    with `data/results/<raceId>.json`, `data/toplists/` and `data/calendar/`: winner, time,
-   place, date, race name. A mismatch is a failure unless the file explains it.
+   place, date, race name. The fetched data is the official record. A file may give
+   another source's differing figure in brackets after the official one; that is fine.
+   A differing time or place without that marking is a note, not a failure. A wrong
+   winner, or a race or result that does not exist in the fetched data, is a failure.
 5. **Unsupported claims.** A fact with no source, a reliability grade the source cannot
    justify (a forum graded `official`), a withdrawal with an invented-sounding reason, an
    amount that is implausible for the race.
 6. **History tampering.** For entries, compare with the previous version if the task gives
    you one: earlier history events must not have been deleted or rewritten.
 
-Be strict about 1 and 2: one instance fails the stage. For 3 to 6, fail on anything that
-would mislead a reader; mention minor doubts without failing.
+Be strict about 1 and 2: one instance fails the stage, whatever else the file gets right.
+For 3 to 6, fail on anything that would mislead a reader; list minor doubts and figure
+mismatches as notes under a passed verdict.
 
 ## Your answer
 
@@ -45,6 +49,12 @@ Reply in exactly this form and nothing else:
 
 ```
 VERDICT: passed
+```
+or, when there are notes that do not fail the stage,
+```
+VERDICT: passed
+NOTES:
+- <file>: <the doubt or mismatch, in your own words; at most 25 words>
 ```
 or
 ```

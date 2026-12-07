@@ -265,6 +265,9 @@ From the World Athletics race report for each priority race:
   example "Tadese Bikila" for Tadese TAKELE, "Alexander Mutiso Munyao" for Alexander
   MUNYAO). Use the results name, add `athleteId`, and mention the report's name in the
   note.
+- The stored results are the official record. Where the report gives a different time
+  or place, write the official figure with the report's in brackets, e.g. "2:18:08
+  (report: 2:18:09)". A mismatch like this does not stop the report from being used.
 - After building, check that every named athlete was matched: unmatched names are not
   linked and do not appear on any profile.
 

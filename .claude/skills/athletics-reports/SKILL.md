@@ -26,7 +26,10 @@ Arguments: `$ARGUMENTS`
      same weekend. That is enough for a short summary: say so in `title`.
    If World Athletics published nothing, write no file for that race.
 3. Read the race's stored results in `data/results/<raceId>.json` so that names, places
-   and times in your summary agree with them.
+   and times in your summary agree with them. The results are the official record: where
+   the report gives a different time or place, write the official figure and the
+   report's in brackets, e.g. "2:18:08 (report: 2:18:09)". Do not drop the race because
+   of a mismatch.
 4. Write `data/reports/<raceId>.json`. The model to copy is `data/reports/7235563.json`;
    the full rules are in section 4 of `docs/DATA_GATHERING.md`.
 
