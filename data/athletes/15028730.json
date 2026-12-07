@@ -1,0 +1,149 @@
+{
+ "id": "15028730",
+ "givenName": "Dechasa",
+ "familyName": "ALEMU",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "1998-10-28",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:05:14",
+   "venue": "Djibouti (DJI)",
+   "date": "27 JAN 2023",
+   "resultScore": 985,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:08:07",
+   "venue": "Hamburg (GER)",
+   "date": "24 APR 2022",
+   "resultScore": 1164,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:08:21",
+   "venue": "Dubai (UAE)",
+   "date": "01 FEB 2026",
+   "resultScore": 1160,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Dubai Marathon",
+   "listPosition": "267"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "BYD Singapore International Marathon presented by Adidas, Singapore",
+   "country": "SGP",
+   "category": "A",
+   "race": "F",
+   "place": "1",
+   "mark": "2:17:09",
+   "score": 1004,
+   "competitionId": "7235595"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-04-26",
+   "competition": "Zurich Rock 'n' Roll Running Series Madrid Maraton, Madrid",
+   "country": "ESP",
+   "category": "E",
+   "race": "F",
+   "place": "3",
+   "mark": "2:09:10",
+   "score": 1145,
+   "competitionId": "7237367"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-02-01",
+   "competition": "Dubai Marathon, Dubai",
+   "country": "UAE",
+   "category": "E",
+   "race": "F",
+   "place": "9",
+   "mark": "2:08:21",
+   "score": 1160,
+   "competitionId": "7237510"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "1:05:14",
+     "venue": "Djibouti (DJI)",
+     "date": "27 JAN 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "2:08:07",
+     "venue": "Hamburg (GER)",
+     "date": "24 APR 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:08:48",
+     "venue": "Dubai (UAE)",
+     "date": "12 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:15:45",
+     "venue": "Kunming (CHN)",
+     "date": "29 DEC 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:21:20",
+     "venue": "Enschede (NED)",
+     "date": "13 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:08:21",
+     "venue": "Dubai (UAE)",
+     "date": "01 FEB 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 281,
+   "rankingScore": 1154
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 1943,
+   "rankingScore": 1154
+  }
+ ],
+ "representative": {
+  "name": "Obrad TODOROVIC",
+  "country": "Serbia",
+  "website": "http://www.todorovic.co.rs"
+ },
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/ethiopia/dechasa-alemu-15028730"
+}

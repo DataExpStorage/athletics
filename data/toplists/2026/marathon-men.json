@@ -2,7 +2,7 @@
  "distance": "marathon",
  "gender": "men",
  "season": 2026,
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "source": "https://worldathletics.org/records/toplists/road-running/marathon/outdoor/men/senior/2026",
  "rows": [
   {
@@ -98,6 +98,19 @@
   },
   {
    "rank": "8",
+   "mark": "2:03:11",
+   "seconds": 7391.0,
+   "name": "Tesfaye DERIBA",
+   "athleteId": "14774179",
+   "birthDate": "11 SEP 1998",
+   "nat": "ETH",
+   "pos": "1",
+   "venue": "Valencia (ESP)",
+   "date": "2026-12-06",
+   "score": ""
+  },
+  {
+   "rank": "9",
    "mark": "2:03:19",
    "seconds": 7399.0,
    "name": "Gemechu DIDA",
@@ -110,7 +123,7 @@
    "score": ""
   },
   {
-   "rank": "9",
+   "rank": "10",
    "mark": "2:03:23",
    "seconds": 7403.0,
    "name": "Deresa GELETA",
@@ -123,7 +136,20 @@
    "score": ""
   },
   {
-   "rank": "10",
+   "rank": "11",
+   "mark": "2:03:30",
+   "seconds": 7410.0,
+   "name": "Yaseen ABDALLA",
+   "athleteId": "14969014",
+   "birthDate": "13 AUG 2001",
+   "nat": "SUD",
+   "pos": "2",
+   "venue": "Valencia (ESP)",
+   "date": "2026-12-06",
+   "score": ""
+  },
+  {
+   "rank": "12",
    "mark": "2:03:33",
    "seconds": 7413.0,
    "name": "Lemi BERHANU",
@@ -136,7 +162,7 @@
    "score": ""
   },
   {
-   "rank": "11",
+   "rank": "13",
    "mark": "2:03:37",
    "seconds": 7417.0,
    "name": "Geofry Toroitich KIPCHUMBA",
@@ -149,7 +175,7 @@
    "score": ""
   },
   {
-   "rank": "12",
+   "rank": "14",
    "mark": "2:03:38",
    "seconds": 7418.0,
    "name": "Alexander MUNYAO",
@@ -162,7 +188,7 @@
    "score": ""
   },
   {
-   "rank": "13",
+   "rank": "15",
    "mark": "2:03:39",
    "seconds": 7419.0,
    "name": "Nicholas KIPKORIR",
@@ -175,7 +201,20 @@
    "score": ""
   },
   {
-   "rank": "14",
+   "rank": "16",
+   "mark": "2:03:40",
+   "seconds": 7420.0,
+   "name": "Nibret MELAK",
+   "athleteId": "14840778",
+   "birthDate": "09 OCT 1999",
+   "nat": "ETH",
+   "pos": "3",
+   "venue": "Valencia (ESP)",
+   "date": "2026-12-06",
+   "score": ""
+  },
+  {
+   "rank": "17",
    "mark": "2:03:44",
    "seconds": 7424.0,
    "name": "Daniel MATEIKO",
@@ -188,7 +227,7 @@
    "score": ""
   },
   {
-   "rank": "15",
+   "rank": "18",
    "mark": "2:03:46",
    "seconds": 7426.0,
    "name": "Milkesa MENGESHA",
@@ -201,7 +240,7 @@
    "score": ""
   },
   {
-   "rank": "16",
+   "rank": "19",
    "mark": "2:03:58",
    "seconds": 7438.0,
    "name": "Patrick MOSIN",
@@ -214,7 +253,7 @@
    "score": ""
   },
   {
-   "rank": "17",
+   "rank": "20",
    "mark": "2:03:59",
    "seconds": 7439.0,
    "name": "Shura KITATA",
@@ -227,7 +266,7 @@
    "score": ""
   },
   {
-   "rank": "17",
+   "rank": "20",
    "mark": "2:03:59",
    "seconds": 7439.0,
    "name": "Asrar HIYRDEN",
@@ -240,7 +279,7 @@
    "score": ""
   },
   {
-   "rank": "17",
+   "rank": "20",
    "mark": "2:03:59",
    "seconds": 7439.0,
    "name": "Gabriel Gerald GEAY",
@@ -253,20 +292,7 @@
    "score": ""
   },
   {
-   "rank": "20",
-   "mark": "2:04:00",
-   "seconds": 7440.0,
-   "name": "Nibret MELAK",
-   "athleteId": "14840778",
-   "birthDate": "09 OCT 1999",
-   "nat": "ETH",
-   "pos": "1",
-   "venue": "Dubai (UAE)",
-   "date": "2026-02-01",
-   "score": ""
-  },
-  {
-   "rank": "21",
+   "rank": "23",
    "mark": "2:04:07",
    "seconds": 7447.0,
    "name": "Muktar EDRIS",
@@ -279,7 +305,7 @@
    "score": ""
   },
   {
-   "rank": "22",
+   "rank": "24",
    "mark": "2:04:09",
    "seconds": 7449.0,
    "name": "Kalipus LOMWAI",
@@ -292,7 +318,7 @@
    "score": ""
   },
   {
-   "rank": "23",
+   "rank": "25",
    "mark": "2:04:13",
    "seconds": 7453.0,
    "name": "Sila KIPTOO",
@@ -305,7 +331,7 @@
    "score": ""
   },
   {
-   "rank": "24",
+   "rank": "26",
    "mark": "2:04:15",
    "seconds": 7455.0,
    "name": "Dejene HAILU",
@@ -318,20 +344,7 @@
    "score": ""
   },
   {
-   "rank": "24",
-   "mark": "2:04:15",
-   "seconds": 7455.0,
-   "name": "Tesfaye DERIBA",
-   "athleteId": "14774179",
-   "birthDate": "11 SEP 1998",
-   "nat": "ETH",
-   "pos": "2",
-   "venue": "Rotterdam (NED)",
-   "date": "2026-04-12",
-   "score": ""
-  },
-  {
-   "rank": "26",
+   "rank": "27",
    "mark": "2:04:19",
    "seconds": 7459.0,
    "name": "Bashir ABDI",
@@ -344,7 +357,7 @@
    "score": ""
   },
   {
-   "rank": "27",
+   "rank": "28",
    "mark": "2:04:21",
    "seconds": 7461.0,
    "name": "Kenneth Kiprop KIPKEMOI",
@@ -357,7 +370,7 @@
    "score": ""
   },
   {
-   "rank": "28",
+   "rank": "29",
    "mark": "2:04:22",
    "seconds": 7462.0,
    "name": "Haftu TEKLU",
@@ -370,7 +383,7 @@
    "score": ""
   },
   {
-   "rank": "29",
+   "rank": "30",
    "mark": "2:04:23",
    "seconds": 7463.0,
    "name": "Getaneh MOLLA",
@@ -383,7 +396,7 @@
    "score": ""
   },
   {
-   "rank": "30",
+   "rank": "31",
    "mark": "2:04:24",
    "seconds": 7464.0,
    "name": "Othmane EL GOUMRI",
@@ -396,7 +409,7 @@
    "score": ""
   },
   {
-   "rank": "30",
+   "rank": "31",
    "mark": "2:04:24",
    "seconds": 7464.0,
    "name": "Justus KANGOGO",
@@ -409,7 +422,7 @@
    "score": ""
   },
   {
-   "rank": "32",
+   "rank": "33",
    "mark": "2:04:26",
    "seconds": 7466.0,
    "name": "Iliass AOUANI",
@@ -422,7 +435,7 @@
    "score": ""
   },
   {
-   "rank": "33",
+   "rank": "34",
    "mark": "2:04:31",
    "seconds": 7471.0,
    "name": "Gilbert KIBET",
@@ -435,7 +448,7 @@
    "score": ""
   },
   {
-   "rank": "34",
+   "rank": "35",
    "mark": "2:04:32",
    "seconds": 7472.0,
    "name": "Tsegaye GETACHEW",
@@ -448,7 +461,7 @@
    "score": ""
   },
   {
-   "rank": "35",
+   "rank": "36",
    "mark": "2:04:35",
    "seconds": 7475.0,
    "name": "Sufaro WOLIYI",
@@ -461,7 +474,20 @@
    "score": ""
   },
   {
-   "rank": "36",
+   "rank": "37",
+   "mark": "2:04:39",
+   "seconds": 7479.0,
+   "name": "Feyisa MULU",
+   "athleteId": "15193715",
+   "birthDate": "27 JUL 2006",
+   "nat": "ETH",
+   "pos": "4",
+   "venue": "Valencia (ESP)",
+   "date": "2026-12-06",
+   "score": ""
+  },
+  {
+   "rank": "38",
    "mark": "2:04:45",
    "seconds": 7485.0,
    "name": "Samuel FITWI SIBHATU",
@@ -474,7 +500,7 @@
    "score": ""
   },
   {
-   "rank": "37",
+   "rank": "39",
    "mark": "2:04:46",
    "seconds": 7486.0,
    "name": "Enock KINYAMAL",
@@ -487,7 +513,7 @@
    "score": ""
   },
   {
-   "rank": "38",
+   "rank": "40",
    "mark": "2:04:53",
    "seconds": 7493.0,
    "name": "Jonathan Samanayo KORIR",
@@ -500,7 +526,7 @@
    "score": ""
   },
   {
-   "rank": "39",
+   "rank": "41",
    "mark": "2:04:55",
    "seconds": 7495.0,
    "name": "Justus Kipkorir LIMO",
@@ -513,7 +539,7 @@
    "score": ""
   },
   {
-   "rank": "39",
+   "rank": "41",
    "mark": "2:04:55",
    "seconds": 7495.0,
    "name": "Mohamed ESA",
@@ -526,7 +552,7 @@
    "score": ""
   },
   {
-   "rank": "39",
+   "rank": "41",
    "mark": "2:04:55",
    "seconds": 7495.0,
    "name": "Enock ONCHARI",
@@ -539,7 +565,7 @@
    "score": ""
   },
   {
-   "rank": "42",
+   "rank": "44",
    "mark": "2:04:56",
    "seconds": 7496.0,
    "name": "Abel CHELANGAT",
@@ -552,7 +578,7 @@
    "score": ""
   },
   {
-   "rank": "42",
+   "rank": "44",
    "mark": "2:04:56",
    "seconds": 7496.0,
    "name": "Kennedy KIMUTAI",
@@ -565,7 +591,7 @@
    "score": ""
   },
   {
-   "rank": "44",
+   "rank": "46",
    "mark": "2:04:57",
    "seconds": 7497.0,
    "name": "Isaia Kipkoech LASOI",
@@ -578,7 +604,7 @@
    "score": ""
   },
   {
-   "rank": "45",
+   "rank": "47",
    "mark": "2:04:58",
    "seconds": 7498.0,
    "name": "Selemon BAREGA",
@@ -591,7 +617,7 @@
    "score": ""
   },
   {
-   "rank": "46",
+   "rank": "48",
    "mark": "2:04:59",
    "seconds": 7499.0,
    "name": "Yihunilign ADANE",
@@ -604,7 +630,7 @@
    "score": ""
   },
   {
-   "rank": "47",
+   "rank": "49",
    "mark": "2:05:01",
    "seconds": 7501.0,
    "name": "Hunde LECHISA",
@@ -617,7 +643,7 @@
    "score": ""
   },
   {
-   "rank": "47",
+   "rank": "49",
    "mark": "2:05:01",
    "seconds": 7501.0,
    "name": "Boki DIRIBA",
@@ -630,7 +656,7 @@
    "score": ""
   },
   {
-   "rank": "49",
+   "rank": "51",
    "mark": "2:05:02",
    "seconds": 7502.0,
    "name": "Seifu TURA",
@@ -643,7 +669,7 @@
    "score": ""
   },
   {
-   "rank": "50",
+   "rank": "52",
    "mark": "2:05:08",
    "seconds": 7508.0,
    "name": "Hillary KIPKOECH",
@@ -656,7 +682,7 @@
    "score": ""
   },
   {
-   "rank": "51",
+   "rank": "53",
    "mark": "2:05:10",
    "seconds": 7510.0,
    "name": "Adane KEBEDE",
@@ -669,7 +695,7 @@
    "score": ""
   },
   {
-   "rank": "52",
+   "rank": "54",
    "mark": "2:05:16",
    "seconds": 7516.0,
    "name": "Yohei IKEDA",
@@ -682,7 +708,7 @@
    "score": ""
   },
   {
-   "rank": "53",
+   "rank": "55",
    "mark": "2:05:17",
    "seconds": 7517.0,
    "name": "Taresa TOLOSA",
@@ -695,7 +721,7 @@
    "score": ""
   },
   {
-   "rank": "54",
+   "rank": "56",
    "mark": "2:05:18",
    "seconds": 7518.0,
    "name": "Yemaneberhan CRIPPA",
@@ -708,7 +734,7 @@
    "score": ""
   },
   {
-   "rank": "54",
+   "rank": "56",
    "mark": "2:05:18",
    "seconds": 7518.0,
    "name": "Mohamed Reda EL AARABY",
@@ -721,7 +747,7 @@
    "score": ""
   },
   {
-   "rank": "56",
+   "rank": "58",
    "mark": "2:05:19",
    "seconds": 7519.0,
    "name": "Haymanot ALEW",
@@ -734,7 +760,7 @@
    "score": ""
   },
   {
-   "rank": "57",
+   "rank": "59",
    "mark": "2:05:20",
    "seconds": 7520.0,
    "name": "Ibrahim HASSAN",
@@ -747,7 +773,7 @@
    "score": ""
   },
   {
-   "rank": "58",
+   "rank": "60",
    "mark": "2:05:21",
    "seconds": 7521.0,
    "name": "Vincent Kipkemoi NGETICH",
@@ -760,7 +786,7 @@
    "score": ""
   },
   {
-   "rank": "58",
+   "rank": "60",
    "mark": "2:05:21",
    "seconds": 7521.0,
    "name": "Ablelom MARYO",
@@ -773,7 +799,7 @@
    "score": ""
   },
   {
-   "rank": "60",
+   "rank": "62",
    "mark": "2:05:22",
    "seconds": 7522.0,
    "name": "Belay Tilahun BEZABEH",
@@ -786,7 +812,7 @@
    "score": ""
   },
   {
-   "rank": "61",
+   "rank": "63",
    "mark": "2:05:23",
    "seconds": 7523.0,
    "name": "Bayelign TESHAGER",
@@ -799,7 +825,7 @@
    "score": ""
   },
   {
-   "rank": "61",
+   "rank": "63",
    "mark": "2:05:23",
    "seconds": 7523.0,
    "name": "Addisu GOBENA",
@@ -812,7 +838,7 @@
    "score": ""
   },
   {
-   "rank": "61",
+   "rank": "63",
    "mark": "2:05:23",
    "seconds": 7523.0,
    "name": "Clayton YOUNG",
@@ -825,7 +851,7 @@
    "score": ""
   },
   {
-   "rank": "64",
+   "rank": "66",
    "mark": "2:05:26",
    "seconds": 7526.0,
    "name": "Leonard LANGAT",
@@ -838,7 +864,7 @@
    "score": ""
   },
   {
-   "rank": "64",
+   "rank": "66",
    "mark": "2:05:26",
    "seconds": 7526.0,
    "name": "Jirata DINKI",
@@ -851,7 +877,7 @@
    "score": ""
   },
   {
-   "rank": "66",
+   "rank": "68",
    "mark": "2:05:32",
    "seconds": 7532.0,
    "name": "Asefa BOKI",
@@ -864,7 +890,7 @@
    "score": ""
   },
   {
-   "rank": "67",
+   "rank": "69",
    "mark": "2:05:34",
    "seconds": 7534.0,
    "name": "Erick Kiplagat SANG",
@@ -877,7 +903,7 @@
    "score": ""
   },
   {
-   "rank": "68",
+   "rank": "70",
    "mark": "2:05:35",
    "seconds": 7535.0,
    "name": "Charles HICKS",
@@ -890,7 +916,7 @@
    "score": ""
   },
   {
-   "rank": "69",
+   "rank": "71",
    "mark": "2:05:36",
    "seconds": 7536.0,
    "name": "Capital DEGEFA",
@@ -903,7 +929,7 @@
    "score": ""
   },
   {
-   "rank": "70",
+   "rank": "72",
    "mark": "2:05:38",
    "seconds": 7538.0,
    "name": "Mohamed ISMAIL",
@@ -916,7 +942,7 @@
    "score": ""
   },
   {
-   "rank": "70",
+   "rank": "72",
    "mark": "2:05:38",
    "seconds": 7538.0,
    "name": "Geoffrey KAMWOROR",
@@ -929,7 +955,7 @@
    "score": ""
   },
   {
-   "rank": "72",
+   "rank": "74",
    "mark": "2:05:40",
    "seconds": 7540.0,
    "name": "Victor KIPCHIRCHIR",
@@ -942,7 +968,7 @@
    "score": ""
   },
   {
-   "rank": "73",
+   "rank": "75",
    "mark": "2:05:45",
    "seconds": 7545.0,
    "name": "Zouhair TALBI",
@@ -955,7 +981,7 @@
    "score": ""
   },
   {
-   "rank": "74",
+   "rank": "76",
    "mark": "2:05:46",
    "seconds": 7546.0,
    "name": "Awet Nftalem KIBRAB",
@@ -968,7 +994,7 @@
    "score": ""
   },
   {
-   "rank": "74",
+   "rank": "76",
    "mark": "2:05:46",
    "seconds": 7546.0,
    "name": "Oqbe Kibrom RUESOM",
@@ -981,7 +1007,7 @@
    "score": ""
   },
   {
-   "rank": "74",
+   "rank": "76",
    "mark": "2:05:46",
    "seconds": 7546.0,
    "name": "Amanal PETROS",
@@ -994,7 +1020,7 @@
    "score": ""
   },
   {
-   "rank": "77",
+   "rank": "79",
    "mark": "2:05:47",
    "seconds": 7547.0,
    "name": "Tsedat Abeje AYANA",
@@ -1007,7 +1033,7 @@
    "score": ""
   },
   {
-   "rank": "77",
+   "rank": "79",
    "mark": "2:05:47",
    "seconds": 7547.0,
    "name": "Akira AKASAKI",
@@ -1020,7 +1046,7 @@
    "score": ""
   },
   {
-   "rank": "79",
+   "rank": "81",
    "mark": "2:05:48",
    "seconds": 7548.0,
    "name": "Jemal MEKONEN",
@@ -1033,7 +1059,7 @@
    "score": ""
   },
   {
-   "rank": "80",
+   "rank": "82",
    "mark": "2:05:51",
    "seconds": 7551.0,
    "name": "Moses KEMEI",
@@ -1046,7 +1072,7 @@
    "score": ""
   },
   {
-   "rank": "80",
+   "rank": "82",
    "mark": "2:05:51",
    "seconds": 7551.0,
    "name": "Berehanu TSEGU",
@@ -1059,7 +1085,7 @@
    "score": ""
   },
   {
-   "rank": "82",
+   "rank": "84",
    "mark": "2:05:52",
    "seconds": 7552.0,
    "name": "Yasin HAJI",
@@ -1072,7 +1098,7 @@
    "score": ""
   },
   {
-   "rank": "83",
+   "rank": "85",
    "mark": "2:05:55",
    "seconds": 7555.0,
    "name": "Ezra Kipketer TANUI",
@@ -1085,7 +1111,7 @@
    "score": ""
   },
   {
-   "rank": "83",
+   "rank": "85",
    "mark": "2:05:55",
    "seconds": 7555.0,
    "name": "Little Nick KITUNDU",
@@ -1098,7 +1124,7 @@
    "score": ""
   },
   {
-   "rank": "83",
+   "rank": "85",
    "mark": "2:05:55",
    "seconds": 7555.0,
    "name": "Andamlak BELIHU",
@@ -1111,7 +1137,7 @@
    "score": ""
   },
   {
-   "rank": "86",
+   "rank": "88",
    "mark": "2:05:56",
    "seconds": 7556.0,
    "name": "Shifera TAMRU",
@@ -1124,7 +1150,7 @@
    "score": ""
   },
   {
-   "rank": "87",
+   "rank": "89",
    "mark": "2:05:57",
    "seconds": 7557.0,
    "name": "Balew YIHUNLE",
@@ -1137,7 +1163,7 @@
    "score": ""
   },
   {
-   "rank": "88",
+   "rank": "90",
    "mark": "2:05:58",
    "seconds": 7558.0,
    "name": "Peiyou FENG",
@@ -1150,7 +1176,7 @@
    "score": ""
   },
   {
-   "rank": "88",
+   "rank": "90",
    "mark": "2:05:58",
    "seconds": 7558.0,
    "name": "Haftamu GEBRESILASE",
@@ -1163,7 +1189,7 @@
    "score": ""
   },
   {
-   "rank": "88",
+   "rank": "90",
    "mark": "2:05:58",
    "seconds": 7558.0,
    "name": "Emmanuel ROUDOLFF LEVISSE",
@@ -1176,7 +1202,7 @@
    "score": ""
   },
   {
-   "rank": "91",
+   "rank": "93",
    "mark": "2:05:59",
    "seconds": 7559.0,
    "name": "Suguru OSAKO",
@@ -1189,7 +1215,7 @@
    "score": ""
   },
   {
-   "rank": "91",
+   "rank": "93",
    "mark": "2:05:59",
    "seconds": 7559.0,
    "name": "Kaan Kigen ÖZBILEN",
@@ -1203,6 +1229,32 @@
   },
   {
    "rank": "93",
+   "mark": "2:05:59",
+   "seconds": 7559.0,
+   "name": "Suldan HASSAN",
+   "athleteId": "14653713",
+   "birthDate": "01 APR 1998",
+   "nat": "SWE",
+   "pos": "6",
+   "venue": "Valencia (ESP)",
+   "date": "2026-12-06",
+   "score": ""
+  },
+  {
+   "rank": "96",
+   "mark": "2:06:00",
+   "seconds": 7560.0,
+   "name": "Ethan SHULEY",
+   "athleteId": "14706279",
+   "birthDate": "27 APR 1998",
+   "nat": "USA",
+   "pos": "7",
+   "venue": "Valencia (ESP)",
+   "date": "2026-12-06",
+   "score": ""
+  },
+  {
+   "rank": "97",
    "mark": "2:06:01",
    "seconds": 7561.0,
    "name": "Andreas ALMGREN",
@@ -1215,7 +1267,7 @@
    "score": ""
   },
   {
-   "rank": "94",
+   "rank": "98",
    "mark": "2:06:04",
    "seconds": 7564.0,
    "name": "John HAKIZIMANA",
@@ -1228,7 +1280,20 @@
    "score": ""
   },
   {
-   "rank": "95",
+   "rank": "99",
+   "mark": "2:06:06",
+   "seconds": 7566.0,
+   "name": "Hillary BOR",
+   "athleteId": "14232976",
+   "birthDate": "22 NOV 1989",
+   "nat": "USA",
+   "pos": "8",
+   "venue": "Valencia (ESP)",
+   "date": "2026-12-06",
+   "score": ""
+  },
+  {
+   "rank": "100",
    "mark": "2:06:07",
    "seconds": 7567.0,
    "name": "Timothy Kibet MISOI",
@@ -1238,71 +1303,6 @@
    "pos": "11",
    "venue": "Hamburg (GER)",
    "date": "2026-04-26",
-   "score": ""
-  },
-  {
-   "rank": "96",
-   "mark": "2:06:08",
-   "seconds": 7568.0,
-   "name": "Bethwel KIBET",
-   "athleteId": "14918111",
-   "birthDate": "04 AUG 1991",
-   "nat": "KEN",
-   "pos": "7",
-   "venue": "Paris (FRA)",
-   "date": "2026-04-12",
-   "score": ""
-  },
-  {
-   "rank": "96",
-   "mark": "2:06:08",
-   "seconds": 7568.0,
-   "name": "Peter LYNCH",
-   "athleteId": "14701622",
-   "birthDate": "26 NOV 1997",
-   "nat": "IRL",
-   "pos": "9",
-   "venue": "London (GBR)",
-   "date": "2026-04-26",
-   "score": ""
-  },
-  {
-   "rank": "98",
-   "mark": "2:06:09",
-   "seconds": 7569.0,
-   "name": "Kengo SUZUKI",
-   "athleteId": "14598158",
-   "birthDate": "11 JUN 1995",
-   "nat": "JPN",
-   "pos": "13",
-   "venue": "Tokyo (JPN)",
-   "date": "2026-03-01",
-   "score": ""
-  },
-  {
-   "rank": "98",
-   "mark": "2:06:09",
-   "seconds": 7569.0,
-   "name": "Yuhei URANO",
-   "athleteId": "14754378",
-   "birthDate": "01 NOV 1997",
-   "nat": "JPN",
-   "pos": "9",
-   "venue": "Berlin (GER)",
-   "date": "2026-09-27",
-   "score": ""
-  },
-  {
-   "rank": "100",
-   "mark": "2:06:10",
-   "seconds": 7570.0,
-   "name": "Benson TUNYO",
-   "athleteId": "15049426",
-   "birthDate": "12 DEC 1995",
-   "nat": "KEN",
-   "pos": "4",
-   "venue": "Osaka (JPN)",
-   "date": "2026-02-22",
    "score": ""
   }
  ]

@@ -1,0 +1,102 @@
+{
+ "id": "15193715",
+ "givenName": "Feyisa",
+ "familyName": "MULU",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2006-07-27",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "28:14",
+   "venue": "Valencia (ESP)",
+   "date": "12 JAN 2025",
+   "resultScore": 1110,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:04:39",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:04:39",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich",
+   "listPosition": "37"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "2:04:39",
+   "score": 1229,
+   "competitionId": "7235578"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-02-15",
+   "competition": "Zurich Maratón Sevilla, Sevilla",
+   "country": "ESP",
+   "category": "B",
+   "race": "F",
+   "place": "7",
+   "mark": "2:06:34",
+   "score": 1193,
+   "competitionId": "7236004"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "28:14",
+     "venue": "Valencia (ESP)",
+     "date": "12 JAN 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:04:39",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [],
+ "representative": {
+  "name": "Eabisa NEGESE",
+  "country": "Ethiopia",
+  "website": null
+ },
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/ethiopia/feyisa-mulu-15193715"
+}

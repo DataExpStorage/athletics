@@ -1,0 +1,465 @@
+{
+ "id": 7235578,
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7235578",
+ "events": [
+  {
+   "event": "Men's Marathon",
+   "eventId": 10229634,
+   "gender": "M",
+   "distance": "marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "2:03:11",
+     "name": "Tesfaye DERIBA",
+     "nat": "ETH",
+     "athleteId": "14774179",
+     "slug": "ethiopia/tesfaye-deriba-14774179",
+     "birthDate": "11 SEP 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "2:03:30",
+     "name": "Yaseen ABDALLA",
+     "nat": "SUD",
+     "athleteId": "14969014",
+     "slug": "sudan/yaseen-abdalla-14969014",
+     "birthDate": "13 AUG 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "2:03:40",
+     "name": "Nibret MELAK",
+     "nat": "ETH",
+     "athleteId": "14840778",
+     "slug": "ethiopia/nibret-melak-14840778",
+     "birthDate": "09 OCT 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "2:04:39",
+     "name": "Feyisa MULU",
+     "nat": "ETH",
+     "athleteId": "15193715",
+     "slug": "ethiopia/feyisa-mulu-15193715",
+     "birthDate": "27 JUL 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:05:54",
+     "name": "Geofry Toroitich KIPCHUMBA",
+     "nat": "KEN",
+     "athleteId": "14855730",
+     "slug": "kenya/geofry-toroitich-kipchumba-14855730",
+     "birthDate": "01 FEB 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:05:59",
+     "name": "Suldan HASSAN",
+     "nat": "SWE",
+     "athleteId": "14653713",
+     "slug": "sweden/suldan-hassan-14653713",
+     "birthDate": "01 APR 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "2:06:00",
+     "name": "Ethan SHULEY",
+     "nat": "USA",
+     "athleteId": "14706279",
+     "slug": "united-states/ethan-shuley-14706279",
+     "birthDate": "27 APR 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:06:06",
+     "name": "Hillary BOR",
+     "nat": "USA",
+     "athleteId": "14232976",
+     "slug": "united-states/hillary-bor-14232976",
+     "birthDate": "22 NOV 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:06:08",
+     "name": "Mohamed ISMAIL",
+     "nat": "DJI",
+     "athleteId": "14661612",
+     "slug": "djibouti/mohamed-ismail-14661612",
+     "birthDate": "01 JAN 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:06:08",
+     "name": "Emmanuel ROUDOLFF LEVISSE",
+     "nat": "FRA",
+     "athleteId": "14473176",
+     "slug": "france/emmanuel-roudolff-levisse-14473176",
+     "birthDate": "30 JUL 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:06:21",
+     "name": "Hillary KIPKOECH",
+     "nat": "KEN",
+     "athleteId": "14823019",
+     "slug": "kenya/hillary-kipkoech-14823019",
+     "birthDate": "20 DEC 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:07:23",
+     "name": "Futsum ZIENASELLASSIE",
+     "nat": "USA",
+     "athleteId": "14477019",
+     "slug": "united-states/futsum-zienasellassie-014477019",
+     "birthDate": "16 DEC 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:07:24",
+     "name": "Matthias KYBURZ",
+     "nat": "SUI",
+     "athleteId": "14542001",
+     "slug": "switzerland/matthias-kyburz-14542001",
+     "birthDate": "05 MAR 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "2:07:24",
+     "name": "Cameron LEVINS",
+     "nat": "CAN",
+     "athleteId": "14326707",
+     "slug": "canada/cameron-levins-14326707",
+     "birthDate": "28 MAR 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "2:07:25",
+     "name": "Ahmed OUHDA",
+     "nat": "ITA",
+     "athleteId": "14593897",
+     "slug": "italy/ahmed-ouhda-14593897",
+     "birthDate": "10 MAR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "2:07:34",
+     "name": "Clement LEDUC",
+     "nat": "FRA",
+     "athleteId": "14644928",
+     "slug": "france/clement-leduc-14644928",
+     "birthDate": "21 APR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "2:07:38",
+     "name": "Samwel Nyamai MAILU",
+     "nat": "KEN",
+     "athleteId": "15018129",
+     "slug": "kenya/samwel-nyamai-mailu-15018129",
+     "birthDate": "07 FEB 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "2:07:42",
+     "name": "Yago ROJO",
+     "nat": "ESP",
+     "athleteId": "14577127",
+     "slug": "spain/yago-rojo-14577127",
+     "birthDate": "23 MAR 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "2:07:48",
+     "name": "Etienne DAGUINOS",
+     "nat": "FRA",
+     "athleteId": "14756540",
+     "slug": "france/etienne-daguinos-14756540",
+     "birthDate": "15 FEB 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "2:07:58",
+     "name": "Andreu BLANES",
+     "nat": "ESP",
+     "athleteId": "14838761",
+     "slug": "spain/andreu-blanes-14838761",
+     "birthDate": "14 OCT 1991",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 180
+  },
+  {
+   "event": "Women's Marathon",
+   "eventId": 10229534,
+   "gender": "W",
+   "distance": "marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "2:15:31",
+     "name": "Agnes Jebet NGETICH",
+     "nat": "KEN",
+     "athleteId": "14758189",
+     "slug": "kenya/agnes-jebet-ngetich-14758189",
+     "birthDate": "23 JAN 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "2:16:17",
+     "name": "Magdalena SHAURI",
+     "nat": "TAN",
+     "athleteId": "14731840",
+     "slug": "tanzania/magdalena-shauri-14731840",
+     "birthDate": "25 FEB 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "2:16:27",
+     "name": "Sutume Asefa KEBEDE",
+     "nat": "ETH",
+     "athleteId": "14585818",
+     "slug": "ethiopia/sutume-asefa-kebede-14585818",
+     "birthDate": "11 DEC 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "2:17:06",
+     "name": "Gladys KWAMBOKA",
+     "nat": "KEN",
+     "athleteId": "15071402",
+     "slug": "kenya/gladys-kwamboka-15071402",
+     "birthDate": "14 MAR 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:18:08",
+     "name": "Fotyen TESFAY",
+     "nat": "ETH",
+     "athleteId": "14679812",
+     "slug": "ethiopia/fotyen-tesfay-14679812",
+     "birthDate": "17 FEB 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:18:39",
+     "name": "Lilian Kasait RENGERUK",
+     "nat": "KEN",
+     "athleteId": "14590678",
+     "slug": "kenya/lilian-kasait-rengeruk-14590678",
+     "birthDate": "03 MAY 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "2:19:50",
+     "name": "Winnie Jepkosgei KIMUTAI",
+     "nat": "KEN",
+     "athleteId": "14798241",
+     "slug": "kenya/winnie-jepkosgei-kimutai-14798241",
+     "birthDate": "06 MAY 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:21:34",
+     "name": "Aberu AYANA",
+     "nat": "ETH",
+     "athleteId": "14861880",
+     "slug": "ethiopia/aberu-ayana-14861880",
+     "birthDate": "17 SEP 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:22:10",
+     "name": "Laura LUENGO",
+     "nat": "ESP",
+     "athleteId": "14705909",
+     "slug": "spain/laura-luengo-14705909",
+     "birthDate": "18 AUG 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:22:17",
+     "name": "Fabienne SCHLUMPF",
+     "nat": "SUI",
+     "athleteId": "14940420",
+     "slug": "switzerland/fabienne-schlumpf-14940420",
+     "birthDate": "17 NOV 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:22:39",
+     "name": "Irene SÁNCHEZ-ESCRIBANO",
+     "nat": "ESP",
+     "athleteId": "14438470",
+     "slug": "spain/irene-sanchez-escribano-14438470",
+     "birthDate": "25 AUG 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:23:02",
+     "name": "Joyciline JEPKOSGEI",
+     "nat": "KEN",
+     "athleteId": "14704913",
+     "slug": "kenya/joyciline-jepkosgei-14704913",
+     "birthDate": "28 DEC 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:23:12",
+     "name": "Susana SANTOS",
+     "nat": "POR",
+     "athleteId": "14363675",
+     "slug": "portugal/susana-santos-14363675",
+     "birthDate": "05 JUL 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "2:23:32",
+     "name": "Kaoutar FARKOUSSI",
+     "nat": "MAR",
+     "athleteId": "14590420",
+     "slug": "morocco/kaoutar-farkoussi-14590420",
+     "birthDate": "19 MAR 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "2:24:24",
+     "name": "Carolina WIKSTRÖM",
+     "nat": "SWE",
+     "athleteId": "14857083",
+     "slug": "sweden/carolina-wikstrom-14857083",
+     "birthDate": "04 SEP 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "2:24:32",
+     "name": "Fatima Azzahraa OUHADDOU NAFIE",
+     "nat": "ESP",
+     "athleteId": "14790858",
+     "slug": "spain/fatima-azzahraa-ouhaddou-nafie-14790858",
+     "birthDate": "30 AUG 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "2:24:32",
+     "name": "Julia MAYER",
+     "nat": "AUT",
+     "athleteId": "14797371",
+     "slug": "austria/julia-mayer-14797371",
+     "birthDate": "20 JAN 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "2:24:33",
+     "name": "Clara EVANS-GRAHAM",
+     "nat": "GBR",
+     "athleteId": "14455103",
+     "slug": "great-britain-ni/clara-evans-graham-14455103",
+     "birthDate": "27 NOV 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "2:24:54",
+     "name": "Silvia Patricia ORTIZ MOROCHO",
+     "nat": "ECU",
+     "athleteId": "14501901",
+     "slug": "ecuador/silvia-patricia-ortiz-morocho-14501901",
+     "birthDate": "30 JUN 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "2:25:22",
+     "name": "Méline ROLLIN",
+     "nat": "FRA",
+     "athleteId": "14646117",
+     "slug": "france/meline-rollin-14646117",
+     "birthDate": "17 JUN 1998",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 180
+  }
+ ]
+}

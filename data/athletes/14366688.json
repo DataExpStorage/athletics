@@ -1,0 +1,304 @@
+{
+ "id": "14366688",
+ "givenName": "Jackline",
+ "familyName": "CHEPNGENO",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "1993-01-16",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "800 Metres",
+   "mark": "2:21.34",
+   "venue": "Nairobi (KEN)",
+   "date": "16 JUN 2010",
+   "resultScore": 812,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:23.59",
+   "venue": "Nijmegen (NED)",
+   "date": "25 MAY 2011",
+   "resultScore": 1023,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "9:05.93",
+   "venue": "Bressanone, Trentino-Alto Adige (ITA)",
+   "date": "08 JUL 2009",
+   "resultScore": 1086,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:39.8h",
+   "venue": "Eldoret (KEN)",
+   "date": "16 APR 2016",
+   "resultScore": 1087,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "31:27.73",
+   "venue": "Durban (RSA)",
+   "date": "25 JUN 2016",
+   "resultScore": 1168,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "32:33",
+   "venue": "Bengaluru (IND)",
+   "date": "17 MAY 2015",
+   "resultScore": 1110,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "12 Kilometres Road",
+   "mark": "39:12",
+   "venue": "Cape Town (RSA)",
+   "date": "20 MAY 2018",
+   "resultScore": 0,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Miles Road",
+   "mark": "51:34",
+   "venue": "Amsterdam (NED)",
+   "date": "20 SEP 2015",
+   "resultScore": 1148,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:09:07",
+   "venue": "Paris (FRA)",
+   "date": "05 SEP 2021",
+   "resultScore": 1148,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:21:34",
+   "venue": "Köln (GER)",
+   "date": "04 OCT 2026",
+   "resultScore": 1197,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:21:34",
+   "venue": "Köln (GER)",
+   "date": "04 OCT 2026",
+   "resultScore": 1197,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Generali Köln Marathon",
+   "listPosition": "71"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "BYD Singapore International Marathon presented by Adidas, Singapore",
+   "country": "SGP",
+   "category": "A",
+   "race": "F",
+   "place": "2",
+   "mark": "2:39:09",
+   "score": 1034,
+   "competitionId": "7235595"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-10-04",
+   "competition": "Generali Köln Marathon, Köln",
+   "country": "GER",
+   "category": "E",
+   "race": "F",
+   "place": "1",
+   "mark": "2:21:34",
+   "score": 1197,
+   "competitionId": "7236087"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-04-12",
+   "competition": "Linz Donau Marathon, Linz",
+   "country": "AUT",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "2:26:01",
+   "score": 1155,
+   "competitionId": "7230528"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2013",
+     "mark": "32:49",
+     "venue": "Praha (CZE)",
+     "date": "07 SEP 2013"
+    },
+    {
+     "season": "2015",
+     "mark": "32:33",
+     "venue": "Bengaluru (IND)",
+     "date": "17 MAY 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "32:57",
+     "venue": "Bengaluru (IND)",
+     "date": "15 MAY 2016"
+    }
+   ]
+  },
+  {
+   "discipline": "12 Kilometres Road",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "39:12",
+     "venue": "Cape Town (RSA)",
+     "date": "20 MAY 2018"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "1:11:50",
+     "venue": "Laikipia (KEN)",
+     "date": "04 OCT 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:20:34",
+     "venue": "Egmond aan Zee (NED)",
+     "date": "10 JAN 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "1:14:24",
+     "venue": "Kabarak (KEN)",
+     "date": "14 JUL 2018"
+    },
+    {
+     "season": "2021",
+     "mark": "1:09:07",
+     "venue": "Paris (FRA)",
+     "date": "05 SEP 2021"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "2:24:38",
+     "venue": "Amsterdam (NED)",
+     "date": "21 OCT 2018"
+    },
+    {
+     "season": "2021",
+     "mark": "2:24:21",
+     "venue": "Istanbul (TUR)",
+     "date": "07 NOV 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:24:59",
+     "venue": "Paris (FRA)",
+     "date": "03 APR 2022"
+    },
+    {
+     "season": "2026",
+     "mark": "2:21:34",
+     "venue": "Köln (GER)",
+     "date": "04 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Cross Country Championships",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "Cross Country U20 Race",
+     "competition": "37th IAAF World Cross Country Championships",
+     "mark": "20:27",
+     "date": "28 MAR 2009"
+    }
+   ]
+  },
+  {
+   "category": "World U18 Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "3000 Metres",
+     "competition": "Bressanone IAAF World Youth Championships",
+     "mark": "9:05.93",
+     "date": "08 JUL 2009"
+    }
+   ]
+  },
+  {
+   "category": "African Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "10,000 Metres",
+     "competition": "Durban African Championships",
+     "mark": "31:27.73",
+     "date": "25 JUN 2016"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's Marathon",
+   "place": 146,
+   "rankingScore": 1181
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 974,
+   "rankingScore": 1181
+  }
+ ],
+ "representative": {
+  "name": "Philipp Kopp",
+  "country": "Germany",
+  "website": "https:// www.issberlin.de"
+ },
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/kenya/jackline-chepngeno-14366688"
+}

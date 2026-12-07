@@ -1,0 +1,207 @@
+{
+ "id": "14692705",
+ "givenName": "Felix",
+ "familyName": "KIRWA",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "1995-10-08",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:01:49",
+   "venue": "Shanghai (CHN)",
+   "date": "21 APR 2024",
+   "resultScore": 1114,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:05:44",
+   "venue": "Seoul (KOR)",
+   "date": "16 MAR 2025",
+   "resultScore": 1209,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:03:39",
+   "venue": "Yangzhou (CHN)",
+   "date": "29 MAR 2026",
+   "resultScore": 1044,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Yangzhou Half Marathon"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:08:40",
+   "venue": "Shanghai (CHN)",
+   "date": "06 DEC 2026",
+   "resultScore": 1154,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Shanghai Marathon",
+   "listPosition": "292"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "2:08:40",
+   "score": 1154,
+   "competitionId": "7235577"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-09-20",
+   "competition": "Maratón Ciudad de Buenos Aires, Buenos Aires",
+   "country": "ARG",
+   "category": "E",
+   "race": "F",
+   "place": "3",
+   "mark": "2:10:24",
+   "score": 1123,
+   "competitionId": "7244564"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-03-29",
+   "competition": "Yangzhou Half Marathon, Yangzhou",
+   "country": "CHN",
+   "category": "GL",
+   "race": "F",
+   "place": "8",
+   "mark": "1:03:39",
+   "score": 1044,
+   "competitionId": "7235575"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-03-15",
+   "competition": "Shanghai Half Marathon, Shanghai",
+   "country": "CHN",
+   "category": "B",
+   "race": "F",
+   "place": "8",
+   "mark": "1:03:46",
+   "score": 1040,
+   "competitionId": "7236073"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "1:01:55",
+     "venue": "Shanghai (CHN)",
+     "date": "16 APR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:01:49",
+     "venue": "Shanghai (CHN)",
+     "date": "21 APR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:04:36",
+     "venue": "Shanghai (CHN)",
+     "date": "20 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:03:39",
+     "venue": "Yangzhou (CHN)",
+     "date": "29 MAR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "2:14:42",
+     "venue": "Chongqing (CHN)",
+     "date": "22 MAR 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "2:15:57",
+     "venue": "Antwerpen (BEL)",
+     "date": "17 APR 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "2:06:13",
+     "venue": "Eindhoven (NED)",
+     "date": "08 OCT 2017"
+    },
+    {
+     "season": "2022",
+     "mark": "2:08:44",
+     "venue": "Eindhoven (NED)",
+     "date": "09 OCT 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:09:52",
+     "venue": "Chengdu (CHN)",
+     "date": "29 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:06:52",
+     "venue": "Xiamen (CHN)",
+     "date": "07 JAN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:05:44",
+     "venue": "Seoul (KOR)",
+     "date": "16 MAR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:08:40",
+     "venue": "Shanghai (CHN)",
+     "date": "06 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 251,
+   "rankingScore": 1159
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 1791,
+   "rankingScore": 1159
+  }
+ ],
+ "representative": {
+  "name": "Karen LIN",
+  "country": "PR of China",
+  "website": null
+ },
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/kenya/felix-kirwa-014692705"
+}

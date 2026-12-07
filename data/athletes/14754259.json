@@ -1,0 +1,131 @@
+{
+ "id": "14754259",
+ "givenName": "Almenesh",
+ "familyName": "HERPA",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:28:50",
+   "venue": "Dubai (UAE)",
+   "date": "12 JAN 2025",
+   "resultScore": 1128,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:36:54",
+   "venue": "Jakarta (INA)",
+   "date": "14 JUN 2026",
+   "resultScore": 1054,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "BTN Jakarta International Marathon",
+   "listPosition": "745"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "BYD Singapore International Marathon presented by Adidas, Singapore",
+   "country": "SGP",
+   "category": "A",
+   "race": "F",
+   "place": "3",
+   "mark": "2:39:38",
+   "score": 1029,
+   "competitionId": "7235595"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-06-14",
+   "competition": "BTN Jakarta International Marathon, Jakarta",
+   "country": "INA",
+   "category": "B",
+   "race": "F",
+   "place": "1",
+   "mark": "2:36:54",
+   "score": 1054,
+   "competitionId": "7236425"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "2:37:19",
+     "venue": "Beirut (LBN)",
+     "date": "13 NOV 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "2:33:20",
+     "venue": "Beirut (LBN)",
+     "date": "11 NOV 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "2:37:05",
+     "venue": "Singapore (SGP)",
+     "date": "30 NOV 2019"
+    },
+    {
+     "season": "2022",
+     "mark": "2:35:34",
+     "venue": "Lagos (NGR)",
+     "date": "12 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:40:42",
+     "venue": "Lagos (NGR)",
+     "date": "04 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:31:49",
+     "venue": "Cape Town (RSA)",
+     "date": "20 OCT 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:28:50",
+     "venue": "Dubai (UAE)",
+     "date": "12 JAN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:36:54",
+     "venue": "Jakarta (INA)",
+     "date": "14 JUN 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's Marathon",
+   "place": 442,
+   "rankingScore": 1103
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 3142,
+   "rankingScore": 1103
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/ethiopia/almenesh-herpa-14754259"
+}

@@ -1,0 +1,232 @@
+{
+ "id": "14795227",
+ "givenName": "Jie",
+ "familyName": "HE",
+ "country": "CHN",
+ "countryName": "PR of China",
+ "birthDate": "1998-12-27",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:57.46",
+   "venue": "Wuzhong (CHN)",
+   "date": "11 SEP 2019",
+   "resultScore": 745,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:24.34",
+   "venue": "Rizhao (CHN)",
+   "date": "26 APR 2023",
+   "resultScore": 920,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "29:45.50",
+   "venue": "Rizhao (CHN)",
+   "date": "28 APR 2023",
+   "resultScore": 975,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:06:57",
+   "venue": "Wuxi (CHN)",
+   "date": "24 MAR 2024",
+   "resultScore": 1186,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:51.44",
+   "venue": "Hubei Olympic Sports Center, Wuhan (CHN)",
+   "date": "12 APR 2026",
+   "resultScore": 883,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Regional Athletics Invitational Meeting 3"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:08:15",
+   "venue": "Seoul (KOR)",
+   "date": "15 MAR 2026",
+   "resultScore": 1162,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Seoul Marathon",
+   "listPosition": "255"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "5",
+   "mark": "2:08:51",
+   "score": 1151,
+   "competitionId": "7235577"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-09-27",
+   "competition": "BMW Berlin Marathon, Berlin",
+   "country": "GER",
+   "category": "GW",
+   "race": "F",
+   "place": "54",
+   "mark": "2:16:16",
+   "score": 1020,
+   "competitionId": "7235580"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-05-24",
+   "competition": "Lanzhou Marathon, Lanzhou",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "12",
+   "mark": "2:24:53",
+   "score": 877,
+   "competitionId": "7235588"
+  },
+  {
+   "discipline": "10,000 Metres",
+   "date": "2026-04-12",
+   "competition": "Regional Athletics Invitational Meeting 3, Hubei Olympic Sports Center, Wuhan",
+   "country": "CHN",
+   "category": "F",
+   "race": "F2",
+   "place": "10",
+   "mark": "30:51.44",
+   "score": 883,
+   "competitionId": "7237986"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-03-22",
+   "competition": "Bank of China Wuhan Marathon, Wuhan",
+   "country": "CHN",
+   "category": "B",
+   "race": "F",
+   "place": "4",
+   "mark": "2:10:56",
+   "score": 1113,
+   "competitionId": "7238456"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-03-15",
+   "competition": "Seoul Marathon, Seoul",
+   "country": "KOR",
+   "category": "GW",
+   "race": "F",
+   "place": "10",
+   "mark": "2:08:15",
+   "score": 1162,
+   "competitionId": "7235569"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2020",
+     "mark": "2:15:33",
+     "venue": "Nanjing (CHN)",
+     "date": "29 NOV 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "2:12:00",
+     "venue": "Xuzhou (CHN)",
+     "date": "11 APR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:11:18",
+     "venue": "Berlin (GER)",
+     "date": "25 SEP 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:07:30",
+     "venue": "Wuxi (CHN)",
+     "date": "19 MAR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:06:57",
+     "venue": "Wuxi (CHN)",
+     "date": "24 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:07:20",
+     "venue": "Tokyo (JPN)",
+     "date": "02 MAR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:08:15",
+     "venue": "Seoul (KOR)",
+     "date": "15 MAR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Asian Games",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Marathon",
+     "competition": "19th Asian Games",
+     "mark": "2:13:02",
+     "date": "05 OCT 2023"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 254,
+   "rankingScore": 1158
+  },
+  {
+   "eventGroup": "Men's 10,000m",
+   "place": 1485,
+   "rankingScore": 903
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 1820,
+   "rankingScore": 1158
+  }
+ ],
+ "representative": {
+  "name": "Jos HERMENS",
+  "country": "Netherlands",
+  "website": "http://www.globalsportscommunication.nl"
+ },
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/pr-of-china/jie-he-14795227"
+}

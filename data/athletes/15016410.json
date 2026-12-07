@@ -1,0 +1,103 @@
+{
+ "id": "15016410",
+ "givenName": "Damtew",
+ "familyName": "DECHASA",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:03:35",
+   "venue": "Hawassa (ETH)",
+   "date": "13 FEB 2022",
+   "resultScore": 1046,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:11:55",
+   "venue": "Abu Dhabi (UAE)",
+   "date": "16 DEC 2023",
+   "resultScore": 1096,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:18:23",
+   "venue": "Singapore (SGP)",
+   "date": "06 DEC 2026",
+   "resultScore": 984,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "BYD Singapore International Marathon presented by Adidas"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "BYD Singapore International Marathon presented by Adidas, Singapore",
+   "country": "SGP",
+   "category": "A",
+   "race": "F",
+   "place": "3",
+   "mark": "2:18:23",
+   "score": 984,
+   "competitionId": "7235595"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "1:03:35",
+     "venue": "Hawassa (ETH)",
+     "date": "13 FEB 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "2:11:55",
+     "venue": "Abu Dhabi (UAE)",
+     "date": "16 DEC 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:20:08",
+     "venue": "Chon Buri (THA)",
+     "date": "03 NOV 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:18:48",
+     "venue": "Lagos (NGR)",
+     "date": "15 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:18:23",
+     "venue": "Singapore (SGP)",
+     "date": "06 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [],
+ "representative": null,
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/ethiopia/damtew-dechasa-15016410"
+}

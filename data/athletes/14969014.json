@@ -1,0 +1,381 @@
+{
+ "id": "14969014",
+ "givenName": "Yaseen",
+ "familyName": "ABDALLA",
+ "country": "SUD",
+ "countryName": "Sudan",
+ "birthDate": "2001-08-13",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:43.59",
+   "venue": "Cushing Stadium, College Station, TX (USA)",
+   "date": "02 APR 2022",
+   "resultScore": 1059,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "3:44.77",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "24 JAN 2026",
+   "resultScore": 1091,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "3:55.31",
+   "venue": "Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)",
+   "date": "01 FEB 2025",
+   "resultScore": 1191,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Short Track",
+   "mark": "3:55.31",
+   "venue": "Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)",
+   "date": "01 FEB 2025",
+   "resultScore": 1191,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:34.17",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "07 DEC 2024",
+   "resultScore": 1238,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:34.17",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "07 DEC 2024",
+   "resultScore": 1238,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:09.99",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "14 FEB 2025",
+   "resultScore": 1225,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Short Track",
+   "mark": "13:09.99",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "14 FEB 2025",
+   "resultScore": 1225,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "28:33.38",
+   "venue": "Hilmer Lodge Stadium, Walnut, CA (USA)",
+   "date": "14 APR 2022",
+   "resultScore": 1081,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:12",
+   "venue": "Valencia (ESP)",
+   "date": "25 OCT 2026",
+   "resultScore": 1219,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:03:30",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1251,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Distance Medley",
+   "mark": "9:28.17",
+   "venue": "Loftus Sports Center, Notre Dame, IN (USA) (i)",
+   "date": "17 FEB 2024",
+   "resultScore": 0,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Distance Medley Short Track",
+   "mark": "9:25.20",
+   "venue": "CrossPlex Athletic Facility, Birmingham, AL (USA) (i)",
+   "date": "11 MAR 2022",
+   "resultScore": 0,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:44.77",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "24 JAN 2026",
+   "resultScore": 1091,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Boston University Bruce Lehane Scarlet and White Invitational"
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "3:44.77",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "24 JAN 2026",
+   "resultScore": 1091,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Boston University Bruce Lehane Scarlet and White Invitational",
+   "listPosition": "262"
+  },
+  {
+   "discipline": "Mile",
+   "mark": "4:00.81",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "24 JAN 2026",
+   "resultScore": 1119,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Boston University Bruce Lehane Scarlet and White Invitational",
+   "listPosition": "352"
+  },
+  {
+   "discipline": "Mile Short Track",
+   "mark": "4:00.81",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "24 JAN 2026",
+   "resultScore": 1119,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Boston University Bruce Lehane Scarlet and White Invitational",
+   "listPosition": "217"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:12",
+   "venue": "Valencia (ESP)",
+   "date": "25 OCT 2026",
+   "resultScore": 1219,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich",
+   "listPosition": "29"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:03:30",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1251,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich",
+   "listPosition": "11"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "2",
+   "mark": "2:03:30",
+   "score": 1251,
+   "competitionId": "7235578"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-10-25",
+   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "B",
+   "race": "F",
+   "place": "8",
+   "mark": "59:12",
+   "score": 1219,
+   "competitionId": "7236005"
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "date": "2026-01-31",
+   "competition": "Boston University John Thomas Terrier Classic, Boston Univ. Track & Tennis Center, Boston, MA (i) - Invitational Events",
+   "country": "USA",
+   "category": "F",
+   "race": "F1",
+   "place": "",
+   "mark": "NM",
+   "score": 0,
+   "competitionId": "7231468"
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "date": "2026-01-24",
+   "competition": "Boston University Bruce Lehane Scarlet and White Invitational, Boston Univ. Track & Tennis Center, Boston, MA (i) - Split times",
+   "country": "USA",
+   "category": "F",
+   "race": "F1",
+   "place": "",
+   "mark": "3:44.77",
+   "score": 1091,
+   "competitionId": "7231450"
+  },
+  {
+   "discipline": "Mile Short Track",
+   "date": "2026-01-24",
+   "competition": "Boston University Bruce Lehane Scarlet and White Invitational, Boston Univ. Track & Tennis Center, Boston, MA (i) - Collegiate",
+   "country": "USA",
+   "category": "F",
+   "race": "F1",
+   "place": "3",
+   "mark": "4:00.81",
+   "score": 1119,
+   "competitionId": "7231450"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Mile",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "4:05.64",
+     "venue": "Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)",
+     "date": "13 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "3:57.53",
+     "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+     "date": "12 FEB 2022"
+    },
+    {
+     "season": "2025",
+     "mark": "3:55.31",
+     "venue": "Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)",
+     "date": "01 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "4:00.81",
+     "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+     "date": "24 JAN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Mile Short Track",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "4:05.64",
+     "venue": "Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)",
+     "date": "13 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "3:57.53",
+     "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+     "date": "12 FEB 2022"
+    },
+    {
+     "season": "2025",
+     "mark": "3:55.31",
+     "venue": "Randal Tyson Indoor Center, Fayetteville, AR (USA) (i)",
+     "date": "01 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "4:00.81",
+     "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+     "date": "24 JAN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "59:12",
+     "venue": "Valencia (ESP)",
+     "date": "25 OCT 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "2:11:41",
+     "venue": "Stade de France, Paris (FRA)",
+     "date": "10 AUG 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:13:32",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "15 SEP 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:03:30",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "NCAA Indoor Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Distance Medley Short Track",
+     "competition": "NCAA Div. I Indoor Championships",
+     "mark": "9:25.20",
+     "date": "11 MAR 2022"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 331,
+   "rankingScore": 1143
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 2285,
+   "rankingScore": 1143
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/sudan/yaseen-abdalla-14969014"
+}
