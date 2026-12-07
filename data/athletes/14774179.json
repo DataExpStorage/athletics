@@ -63,10 +63,10 @@
   },
   {
    "discipline": "Marathon",
-   "mark": "2:04:13",
-   "venue": "Barcelona (ESP)",
-   "date": "16 MAR 2025",
-   "resultScore": 1237,
+   "mark": "2:03:11",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1257,
    "indoor": false,
    "notLegal": false
   }
@@ -85,18 +85,30 @@
   },
   {
    "discipline": "Marathon",
-   "mark": "2:04:15",
-   "venue": "Rotterdam (NED)",
-   "date": "12 APR 2026",
-   "resultScore": 1237,
+   "mark": "2:03:11",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1257,
    "indoor": false,
    "notLegal": false,
-   "competition": "NN Marathon Rotterdam",
-   "listPosition": "24"
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich",
+   "listPosition": "8"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "1",
+   "mark": "2:03:11",
+   "score": 1257,
+   "competitionId": "7235578"
+  },
   {
    "discipline": "Half Marathon",
    "date": "2026-10-18",
@@ -174,9 +186,9 @@
     },
     {
      "season": "2026",
-     "mark": "2:04:15",
-     "venue": "Rotterdam (NED)",
-     "date": "12 APR 2026"
+     "mark": "2:03:11",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2026"
     }
    ]
   }
@@ -215,7 +227,7 @@
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 853,
+   "place": 851,
    "rankingScore": 1204
   }
  ],
@@ -224,6 +236,6 @@
   "country": "PR of China",
   "website": null
  },
- "fetched": "2026-11-24",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/ethiopia/tesfaye-deriba-14774179"
 }

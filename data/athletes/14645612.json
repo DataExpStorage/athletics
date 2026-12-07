@@ -145,7 +145,7 @@
    "resultScore": 1250,
    "indoor": false,
    "notLegal": false,
-   "competition": "World Athletics Road Running Championships",
+   "competition": "World Athletics Road Running Championships Copenhagen 2026",
    "listPosition": "11"
   },
   {
@@ -157,15 +157,27 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS London Marathon",
-   "listPosition": "120"
+   "listPosition": "124"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
   {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "1",
+   "mark": "2:07:00",
+   "score": 1185,
+   "competitionId": "7235577"
+  },
+  {
    "discipline": "Half Marathon",
    "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
+   "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
    "country": "DEN",
    "category": "GW",
    "race": "F",
@@ -480,14 +492,14 @@
     {
      "place": "1.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Budapest 2023",
+     "competition": "World Athletics Championships Budapest 2023",
      "mark": "27:51.42",
      "date": "20 AUG 2023"
     },
     {
      "place": "1.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Oregon 2022",
+     "competition": "World Athletics Championships Oregon 2022",
      "mark": "27:27.43",
      "date": "17 JUL 2022"
     },
@@ -525,7 +537,7 @@
     {
      "place": "4.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Half Marathon Championships",
+     "competition": "World Athletics Half Marathon Championships Gdynia 2020",
      "mark": "59:21",
      "date": "17 OCT 2020"
     }
@@ -537,7 +549,7 @@
     {
      "place": "3.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Copenhagen 2026",
      "mark": "58:26",
      "date": "20 SEP 2026"
     }
@@ -556,14 +568,14 @@
     {
      "place": "3.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "29:37",
      "date": "18 FEB 2023"
     },
     {
      "place": "6.",
      "discipline": "Cross Country Senior Race",
-     "competition": "45th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Belgrade 2024",
      "mark": "28:24",
      "date": "30 MAR 2024"
     },
@@ -699,7 +711,7 @@
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 277,
+   "place": 274,
    "rankingScore": 1278
   }
  ],
@@ -708,6 +720,6 @@
   "country": "Netherlands",
   "website": "http://www.globalsportscommunication.nl"
  },
- "fetched": "2026-11-19",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/uganda/joshua-cheptegei-14645612"
 }

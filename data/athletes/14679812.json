@@ -116,6 +116,18 @@
  "seasonYear": 2026,
  "seasonResults": [
   {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "5",
+   "mark": "2:18:08",
+   "score": 1230,
+   "competitionId": "7235578"
+  },
+  {
    "discipline": "Half Marathon",
    "date": "2026-08-23",
    "competition": "Media Maratón Ciudad de Buenos Aires, Buenos Aires",
@@ -277,7 +289,7 @@
     {
      "place": "8.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Tokyo 2025",
+     "competition": "World Athletics Championships Tokyo 2025",
      "mark": "31:21.67",
      "date": "13 SEP 2025"
     }
@@ -289,7 +301,7 @@
     {
      "place": "5.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "34:30",
      "date": "18 FEB 2023"
     },
@@ -334,11 +346,11 @@
    "rankingScore": 1296
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/athlete=14679812",
  "representative": {
   "name": "Monica PONT CHAFER",
   "country": "Spain",
   "website": null
- }
+ },
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/ethiopia/fotyen-tesfay-14679812"
 }

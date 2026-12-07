@@ -78,6 +78,15 @@
    "resultScore": 1277,
    "indoor": false,
    "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:15:31",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1256,
+   "indoor": false,
+   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -113,10 +122,33 @@
    "notLegal": false,
    "competition": "Tokyo Legacy Half Marathon 2026",
    "listPosition": "7"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:15:31",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1256,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich",
+   "listPosition": "6"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "1",
+   "mark": "2:15:31",
+   "score": 1256,
+   "competitionId": "7235578"
+  },
   {
    "discipline": "Half Marathon",
    "date": "2026-10-18",
@@ -132,7 +164,7 @@
   {
    "discipline": "Half Marathon",
    "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
+   "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
    "country": "DEN",
    "category": "GW",
    "race": "F",
@@ -204,7 +236,7 @@
   {
    "discipline": "Cross Country Senior Race",
    "date": "2026-01-10",
-   "competition": "46th World Athletics Cross Country Championships, Tallahassee, FL",
+   "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
    "country": "USA",
    "category": "GW",
    "race": "F",
@@ -318,6 +350,17 @@
      "date": "18 OCT 2026"
     }
    ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:15:31",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2026"
+    }
+   ]
   }
  ],
  "honours": [
@@ -327,14 +370,14 @@
     {
      "place": "4.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Tokyo 2025",
+     "competition": "World Athletics Championships Tokyo 2025",
      "mark": "30:42.66",
      "date": "13 SEP 2025"
     },
     {
      "place": "6.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Budapest 2023",
+     "competition": "World Athletics Championships Budapest 2023",
      "mark": "31:34.83",
      "date": "19 AUG 2023"
     }
@@ -346,7 +389,7 @@
     {
      "place": "1.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Copenhagen 2026",
      "mark": "1:05:15",
      "date": "20 SEP 2026"
     }
@@ -358,21 +401,21 @@
     {
      "place": "1.",
      "discipline": "Cross Country Senior Race",
-     "competition": "46th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Tallahasse 2026",
      "mark": "31:28",
      "date": "10 JAN 2026"
     },
     {
      "place": "3.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "34:00",
      "date": "18 FEB 2023"
     },
     {
      "place": "4.",
      "discipline": "Cross Country Senior Race",
-     "competition": "45th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Belgrade 2024",
      "mark": "31:27",
      "date": "30 MAR 2024"
     }
@@ -416,15 +459,15 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 33,
+   "place": 32,
    "rankingScore": 1389
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/agnes-jebet-ngetich-14758189",
  "representative": {
   "name": "Davor SAVIJA",
   "country": "Serbia",
   "website": "www.ikaikasports.com"
- }
+ },
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/kenya/agnes-jebet-ngetich-14758189"
 }

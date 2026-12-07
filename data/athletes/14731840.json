@@ -63,10 +63,10 @@
   },
   {
    "discipline": "Marathon",
-   "mark": "2:18:03",
-   "venue": "Chicago, IL (USA)",
-   "date": "12 OCT 2025",
-   "resultScore": 1231,
+   "mark": "2:16:17",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1249,
    "indoor": false,
    "notLegal": false
   }
@@ -82,10 +82,33 @@
    "notLegal": false,
    "competition": "Ras Al Khaimah Half Marathon",
    "listPosition": "75"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:16:17",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1249,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich",
+   "listPosition": "10"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "2",
+   "mark": "2:16:17",
+   "score": 1249,
+   "competitionId": "7235578"
+  },
   {
    "discipline": "Half Marathon",
    "date": "2026-10-25",
@@ -236,6 +259,12 @@
      "mark": "2:18:03",
      "venue": "Chicago, IL (USA)",
      "date": "12 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:16:17",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2026"
     }
    ]
   }
@@ -269,7 +298,7 @@
   },
   {
    "eventGroup": "Women's Road Running",
-   "place": 122,
+   "place": 120,
    "rankingScore": 1151
   },
   {
@@ -283,6 +312,6 @@
   "country": "South Africa",
   "website": "http://newtonagency.co.za"
  },
- "fetched": "2026-11-26",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/tanzania/magdalena-shauri-14731840"
 }

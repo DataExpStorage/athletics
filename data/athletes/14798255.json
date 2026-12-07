@@ -83,11 +83,23 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS London Marathon",
-   "listPosition": "61"
+   "listPosition": "65"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "2",
+   "mark": "2:23:36",
+   "score": 1178,
+   "competitionId": "7235577"
+  },
   {
    "discipline": "Half Marathon",
    "date": "2026-08-23",
@@ -221,7 +233,7 @@
     {
      "place": "3.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Riga 2023",
      "mark": "1:07:34",
      "date": "01 OCT 2023"
     }
@@ -260,12 +272,12 @@
   },
   {
    "eventGroup": "Women's Marathon",
-   "place": 45,
+   "place": 44,
    "rankingScore": 1245
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 331,
+   "place": 330,
    "rankingScore": 1245
   }
  ],
@@ -274,6 +286,6 @@
   "country": "Italy",
   "website": "http://www.rosassociati.it"
  },
- "fetched": "2026-11-18",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/kenya/catherine-reline-amanangole-14798255"
 }

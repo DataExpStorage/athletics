@@ -74,18 +74,30 @@
  "seasonBests": [
   {
    "discipline": "Marathon",
-   "mark": "2:17:39",
-   "venue": "Tokyo (JPN)",
-   "date": "01 MAR 2026",
-   "resultScore": 1235,
+   "mark": "2:16:27",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1247,
    "indoor": false,
    "notLegal": false,
-   "competition": "Tokyo Marathon",
-   "listPosition": "15"
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich",
+   "listPosition": "11"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "2:16:27",
+   "score": 1247,
+   "competitionId": "7235578"
+  },
   {
    "discipline": "Marathon",
    "date": "2026-10-11",
@@ -298,9 +310,9 @@
     },
     {
      "season": "2026",
-     "mark": "2:17:39",
-     "venue": "Tokyo (JPN)",
-     "date": "01 MAR 2026"
+     "mark": "2:16:27",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2026"
     }
    ]
   }
@@ -381,7 +393,7 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 288,
+   "place": 289,
    "rankingScore": 1252
   }
  ],
@@ -390,6 +402,6 @@
   "country": "Belgium",
   "website": "https://www.sport.be/personae/"
  },
- "fetched": "2026-11-17",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/ethiopia/sutume-asefa-kebede-14585818"
 }

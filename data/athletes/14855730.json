@@ -65,11 +65,23 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Tokyo Marathon",
-   "listPosition": "11"
+   "listPosition": "13"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "5",
+   "mark": "2:05:54",
+   "score": 1206,
+   "competitionId": "7235578"
+  },
   {
    "discipline": "Half Marathon",
    "date": "2026-04-26",
@@ -251,6 +263,6 @@
   "country": "Great Britain & N.I.",
   "website": "http://www.mezzomanagement.com/"
  },
- "fetched": "2026-11-17",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/kenya/geofry-toroitich-kipchumba-14855730"
 }

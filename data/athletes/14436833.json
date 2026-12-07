@@ -92,7 +92,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Istanbul Half Marathon",
-   "listPosition": "372"
+   "listPosition": "374"
   },
   {
    "discipline": "Marathon",
@@ -103,11 +103,23 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Osaka Marathon",
-   "listPosition": "86"
+   "listPosition": "93"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "2:25:22",
+   "score": 1161,
+   "competitionId": "7235577"
+  },
   {
    "discipline": "15 Kilometres Road",
    "date": "2026-11-15",
@@ -472,7 +484,7 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 462,
+   "place": 461,
    "rankingScore": 1225
   }
  ],
@@ -481,6 +493,6 @@
   "country": "Belgium",
   "website": "https://www.sport.be/personae/"
  },
- "fetched": "2026-11-26",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/bahrain/rose-chelimo-14436833"
 }

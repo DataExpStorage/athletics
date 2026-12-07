@@ -117,7 +117,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Kenya Defence Forces Track and Field Championships",
-   "listPosition": "308"
+   "listPosition": "315"
   },
   {
    "discipline": "Marathon",
@@ -128,11 +128,23 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Seoul Marathon",
-   "listPosition": "40"
+   "listPosition": "43"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "1",
+   "mark": "2:22:09",
+   "score": 1191,
+   "competitionId": "7235577"
+  },
   {
    "discipline": "10,000 Metres",
    "date": "2026-06-12",
@@ -306,20 +318,20 @@
   },
   {
    "eventGroup": "Women's 10,000m",
-   "place": 188,
+   "place": 179,
    "rankingScore": 1110
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 254,
+   "place": 255,
    "rankingScore": 1260
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/joyce-chepkemoi-tele-014335575",
  "representative": {
   "name": "Karen LIN",
   "country": "PR of China",
   "website": null
- }
+ },
+ "fetched": "2026-12-07",
+ "source": "https://worldathletics.org/athletes/kenya/joyce-chepkemoi-tele-014335575"
 }
