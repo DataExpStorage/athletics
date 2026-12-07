@@ -108,10 +108,10 @@
   },
   {
    "discipline": "Marathon",
-   "mark": "2:38:30",
-   "venue": "Hengshui (CHN)",
-   "date": "22 SEP 2024",
-   "resultScore": 1039,
+   "mark": "2:28:53",
+   "venue": "Shanghai (CHN)",
+   "date": "06 DEC 2026",
+   "resultScore": 1128,
    "indoor": false,
    "notLegal": false
   }
@@ -137,7 +137,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Portland Track Festival",
-   "listPosition": "36"
+   "listPosition": "38"
   },
   {
    "discipline": "10 Kilometres Road",
@@ -159,22 +159,34 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich",
-   "listPosition": "109"
+   "listPosition": "110"
   },
   {
    "discipline": "Marathon",
-   "mark": "2:39:30",
-   "venue": "Rotterdam (NED)",
-   "date": "12 APR 2026",
-   "resultScore": 1030,
+   "mark": "2:28:53",
+   "venue": "Shanghai (CHN)",
+   "date": "06 DEC 2026",
+   "resultScore": 1128,
    "indoor": false,
    "notLegal": false,
-   "competition": "NN Marathon Rotterdam",
-   "listPosition": "795"
+   "competition": "Shanghai Marathon",
+   "listPosition": "339"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "5",
+   "mark": "2:28:53",
+   "score": 1128,
+   "competitionId": "7235577"
+  },
   {
    "discipline": "Half Marathon",
    "date": "2026-10-25",
@@ -190,7 +202,7 @@
   {
    "discipline": "Half Marathon",
    "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
+   "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
    "country": "DEN",
    "category": "GW",
    "race": "F",
@@ -413,9 +425,9 @@
     },
     {
      "season": "2026",
-     "mark": "2:39:30",
-     "venue": "Rotterdam (NED)",
-     "date": "12 APR 2026"
+     "mark": "2:28:53",
+     "venue": "Shanghai (CHN)",
+     "date": "06 DEC 2026"
     }
    ]
   }
@@ -480,26 +492,26 @@
   },
   {
    "eventGroup": "Women's 5000m",
-   "place": 47,
+   "place": 45,
    "rankingScore": 1196
   },
   {
    "eventGroup": "Women's Road Running",
-   "place": 103,
+   "place": 101,
    "rankingScore": 1159
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 466,
+   "place": 467,
    "rankingScore": 1224
   },
   {
    "eventGroup": "Women's Marathon",
-   "place": 483,
+   "place": 482,
    "rankingScore": 1095
   }
  ],
  "representative": null,
- "fetched": "2026-11-19",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/pr-of-china/wuga-he-14862415"
 }

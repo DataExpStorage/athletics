@@ -46,11 +46,23 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Zurich Marató de Barcelona",
-   "listPosition": "42"
+   "listPosition": "44"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "2:08:15",
+   "score": 1162,
+   "competitionId": "7235577"
+  },
   {
    "discipline": "Half Marathon",
    "date": "2026-07-12",
@@ -119,7 +131,7 @@
     {
      "place": "5.",
      "discipline": "Marathon",
-     "competition": "World Athletics Championships, Tokyo 2025",
+     "competition": "World Athletics Championships Tokyo 2025",
      "mark": "2:10:11",
      "date": "15 SEP 2025"
     }
@@ -143,6 +155,6 @@
   "country": "Spain",
   "website": null
  },
- "fetched": "2026-11-25",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/uganda/abel-chelangat-15184154"
 }

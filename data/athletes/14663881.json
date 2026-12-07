@@ -63,7 +63,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Chinese Athletics Meet",
-   "listPosition": "239"
+   "listPosition": "240"
   },
   {
    "discipline": "10,000 Metres",
@@ -74,7 +74,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "National Middle and Long Distance Running Meeting 2",
-   "listPosition": "137"
+   "listPosition": "140"
   },
   {
    "discipline": "Half Marathon",
@@ -85,7 +85,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Yangzhou Half Marathon",
-   "listPosition": "216"
+   "listPosition": "218"
   },
   {
    "discipline": "Marathon",
@@ -96,11 +96,23 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Bank of China Beijing Marathon",
-   "listPosition": "107"
+   "listPosition": "116"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "2:26:14",
+   "score": 1153,
+   "competitionId": "7235577"
+  },
   {
    "discipline": "Marathon",
    "date": "2026-10-18",
@@ -352,21 +364,21 @@
   },
   {
    "eventGroup": "Women's 10,000m",
-   "place": 178,
+   "place": 173,
    "rankingScore": 1114
   },
   {
    "eventGroup": "Women's 5000m",
-   "place": 204,
-   "rankingScore": 1090
+   "place": 298,
+   "rankingScore": 1063
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 628,
+   "place": 627,
    "rankingScore": 1208
   }
  ],
  "representative": null,
- "fetched": "2026-11-23",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/pr-of-china/cuomu-ciren-14663881"
 }

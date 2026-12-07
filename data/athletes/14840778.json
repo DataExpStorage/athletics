@@ -90,10 +90,10 @@
   },
   {
    "discipline": "Marathon",
-   "mark": "2:04:00",
-   "venue": "Dubai (UAE)",
-   "date": "01 FEB 2026",
-   "resultScore": 1241,
+   "mark": "2:03:40",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1248,
    "indoor": false,
    "notLegal": false
   }
@@ -101,18 +101,30 @@
  "seasonBests": [
   {
    "discipline": "Marathon",
-   "mark": "2:04:00",
-   "venue": "Dubai (UAE)",
-   "date": "01 FEB 2026",
-   "resultScore": 1241,
+   "mark": "2:03:40",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1248,
    "indoor": false,
    "notLegal": false,
-   "competition": "Dubai Marathon",
-   "listPosition": "20"
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich",
+   "listPosition": "16"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "2:03:40",
+   "score": 1248,
+   "competitionId": "7235578"
+  },
   {
    "discipline": "Marathon",
    "date": "2026-02-01",
@@ -223,9 +235,9 @@
    "results": [
     {
      "season": "2026",
-     "mark": "2:04:00",
-     "venue": "Dubai (UAE)",
-     "date": "01 FEB 2026"
+     "mark": "2:03:40",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2026"
     }
    ]
   }
@@ -237,7 +249,7 @@
     {
      "place": "7.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Riga 2023",
      "mark": "1:00:11",
      "date": "01 OCT 2023"
     }
@@ -281,6 +293,6 @@
   "country": "Spain",
   "website": null
  },
- "fetched": "2026-11-24",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/ethiopia/nibret-melak-14840778"
 }

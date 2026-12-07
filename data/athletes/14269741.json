@@ -153,11 +153,23 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Yellow River Estuary Dongying Marathon",
-   "listPosition": "283"
+   "listPosition": "309"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "BYD Singapore International Marathon presented by Adidas, Singapore",
+   "country": "SGP",
+   "category": "A",
+   "race": "F",
+   "place": "1",
+   "mark": "2:33:03",
+   "score": 1089,
+   "competitionId": "7235595"
+  },
   {
    "discipline": "Marathon",
    "date": "2026-10-18",
@@ -523,16 +535,16 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 191,
+   "place": 192,
    "rankingScore": 1165
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 1290,
+   "place": 1285,
    "rankingScore": 1165
   }
  ],
  "representative": null,
- "fetched": "2026-11-23",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/belarus/volha-mazuronak-14269741"
 }

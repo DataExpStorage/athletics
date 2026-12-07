@@ -44,6 +44,15 @@
    "notLegal": false
   },
   {
+   "discipline": "Marathon",
+   "mark": "2:17:06",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1241,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "4x400 Metres Relay",
    "mark": "3:48.37",
    "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
@@ -63,7 +72,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Athletics Kenya National Police Service Track and Field Championships",
-   "listPosition": "529"
+   "listPosition": "542"
   },
   {
    "discipline": "10 Kilometres Road",
@@ -96,10 +105,33 @@
    "notLegal": false,
    "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich",
    "listPosition": "13"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:17:06",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1241,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich",
+   "listPosition": "16"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+   "country": "ESP",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "2:17:06",
+   "score": 1241,
+   "competitionId": "7235578"
+  },
   {
    "discipline": "Half Marathon",
    "date": "2026-10-25",
@@ -231,6 +263,17 @@
      "date": "25 OCT 2026"
     }
    ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:17:06",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2026"
+    }
+   ]
   }
  ],
  "honours": [
@@ -267,7 +310,7 @@
   },
   {
    "eventGroup": "Women's 10,000m",
-   "place": 182,
+   "place": 177,
    "rankingScore": 1111
   },
   {
@@ -281,6 +324,6 @@
   "country": "United States",
   "website": "http://www.possosports.com"
  },
- "fetched": "2026-11-29",
+ "fetched": "2026-12-07",
  "source": "https://worldathletics.org/athletes/kenya/gladys-kwamboka-15071402"
 }
