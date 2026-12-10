@@ -1,0 +1,11 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/news/2026-W50.json"
+ ],
+ "review": "reviewer noted extra detail in one item and an uncheckable Stockholm date",
+ "stage": "news",
+ "week": "2026-W50",
+ "time": "2026-12-10 22:28"
+}

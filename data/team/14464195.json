@@ -1,0 +1,13 @@
+{
+ "athleteId": "14464195",
+ "name": "Brillian Jepkorir KIPKOECH",
+ "checked": "2026-12-10",
+ "coach": {"value": null, "note": "No source found."},
+ "shoe": {
+  "value": "adidas",
+  "reliability": "unconfirmed",
+  "source": "https://marathonhandbook.com/athletes/brillian-jepkorir-kipkoech/",
+  "note": "Undated aggregator profile lists adidas as her sponsor; no brand or news source found.",
+  "verified": true
+ }
+}

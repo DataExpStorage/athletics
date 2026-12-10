@@ -1,0 +1,11 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "config/prize_money.json"
+ ],
+ "review": "reviewer noted a London bonus estimate and unchecked exchange rates",
+ "stage": "prize-money",
+ "week": "2026-W50",
+ "time": "2026-12-10 22:22"
+}

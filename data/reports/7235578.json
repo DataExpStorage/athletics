@@ -1,0 +1,27 @@
+{
+ "raceId": 7235578,
+ "title": "Ngetich wins marathon debut, Deriba takes title in Valencia",
+ "source": "https://worldathletics.org/competitions/world-athletics-label-road-races/news/valencia-marathon-2026-ngetich-deriba",
+ "published": "2026-12-06",
+ "written": "2026-12-10",
+ "weather": "Wet and cold. Ngetich called the course cold and slippery; Deriba said the rain affected his performance and both winners said it probably cost them time.",
+ "story": {
+  "W": "Ngetich, Tesfay and Jepkosgei went out on world record pace, reaching halfway in 1:04:55. Tesfay led at halfway, then Ngetich drew level a few minutes later and pulled clear, leading by seven seconds at 25 km. The pace fell after 30 km and Ngetich won in 2:15:31, with Shauri closing fast to take second 46 seconds back.",
+  "M": "Deriba sat in the lead pack behind the pacemakers (halfway in 1:01:38). When the pacemakers dropped out at 30 km he took over with fellow Ethiopian Melak, then kicked after 35 km and Melak could not follow. He won by 19 seconds from Abdalla, who passed Melak late."
+ },
+ "performances": [
+  {"name": "Agnes Jebet NGETICH", "gender": "W", "note": "Won on her marathon debut in 2:15:31, described as the second-fastest women's debut ever and 12th on the all-time list. Led from shortly after halfway to the finish in difficult conditions."},
+  {"name": "Magdalena SHAURI", "gender": "W", "note": "Closed fast to take second in 2:16:17, a Tanzanian record."},
+  {"name": "Sutume Asefa KEBEDE", "gender": "W", "note": "Moved up through the field late and was third in 2:16:27."},
+  {"name": "Fotyen TESFAY", "gender": "W", "note": "Ahead at halfway on world record pace, then slowed and was passed by Kwamboka for fifth in 2:18:08 (report text 2:18:08). Reported limping after the finish."},
+  {"name": "Joyciline JEPKOSGEI", "gender": "W", "note": "The defending champion was on world record pace early but dropped back and finished 12th in 2:23:02."},
+  {"name": "Tesfaye DERIBA", "gender": "M", "note": "Won in 2:03:11, a personal best, after taking the lead with Melak at 30 km and kicking after 35 km. Said the rain cost him time."},
+  {"name": "Yaseen ABDALLA", "gender": "M", "note": "Passed Melak to take second in 2:03:30, a Sudanese national record and a large improvement on his previous best of 2:11:41."},
+  {"name": "Nibret MELAK", "gender": "M", "note": "Led with Deriba from 30 km but could not respond to the kick; third in a personal best of 2:03:40."},
+  {"name": "Geofry Toroitich KIPCHUMBA", "gender": "M", "note": "Called Geofry Toirotich in the report. Fifth in 2:05:54.", "athleteId": "14855730"}
+ ],
+ "dnf": [
+  {"name": "Kenenisa BEKELE", "gender": "M", "note": "Ran the first 5 km but did not continue; no reason given."},
+  {"name": "Alexander MUTISO", "gender": "M", "note": "Dropped out after a fall."}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "week": "2026-W50",
+ "checked": "2026-12-10",
+ "items": [
+  {
+   "headline": "Almgren skips spring marathons, targets Stockholm 10,000m",
+   "summary": "New York City Marathon winner Andreas Almgren will not race another marathon before autumn 2027. He plans a 10,000m at the Stockholm Diamond League on 6 June, chasing a faster time and the World Championships standard.",
+   "date": "2026-12-10",
+   "reliability": "reported",
+   "source": "https://marathonhandbook.com/andreas-almgren-no-spring-marathon/",
+   "athletes": ["Andreas ALMGREN"],
+   "races": []
+  },
+  {
+   "headline": "Lululemon to stop selling running shoes in 2027",
+   "summary": "Lululemon confirmed with its quarterly results that it will exit footwear in the first half of 2027, cutting 53 jobs at its Portland office. The brand's running shoe line began in 2022.",
+   "date": "2026-12-09",
+   "reliability": "reported",
+   "source": "https://marathonhandbook.com/lululemon-stops-selling-footwear/",
+   "athletes": [],
+   "races": []
+  }
+ ]
+}

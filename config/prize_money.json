@@ -66,6 +66,33 @@
    "confidence": "high",
    "checked": "2026-11-16",
    "sources": ["https://therunningchannel.com/new-york-city-marathon-prize-money/"]
+  },
+  "7235595": {
+   "name": "BYD Singapore International Marathon presented by Adidas",
+   "currency": "USD",
+   "places": [50000, 20000, 10000, 5000, 4000, 3000, 2000, 1000],
+   "places_note": "International elite marathon, same for women and men; top eight paid. The organiser's page does not show the year, but a 2026 race report confirms the USD 50,000 winner prizes.",
+   "bonus_rules": "No bonuses are listed on the organiser's page.",
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "sources": [
+    "https://singaporeinternationalmarathon.com/events/professional-field/",
+    "https://littlebigreddot.com/byd-singapore-international-marathon-2026-closes-52000-runners/"
+   ]
+  },
+  "7235578": {
+   "name": "Maratón Valencia Trinidad Alfonso Zurich",
+   "currency": "EUR",
+   "places": [80000, 48000, 32000, 18000, 10000, 8000, 6000, 5000, 4000, 3000, 2500, 2000],
+   "places_note": "Amounts are the fastest time band (men under 2:04:00, women under 2:19:00), which both 2026 winners met. Slower bands pay less, for example 50,000 for first place in the middle band and 35,000 in the slowest. The organiser's own table is an image that could not be read.",
+   "bonus_rules": "Course record 30,000 EUR on top of the place prize; world record 1,000,000 EUR instead of other prizes (not cumulative). Spanish-record bonus and Spanish-national prizes are excluded.",
+   "confidence": "medium",
+   "checked": "2026-12-10",
+   "sources": [
+    "https://therunningchannel.com/valencia-marathon-prize-money/",
+    "https://kenyans.co.ke/news/130049-agnes-ngetich-pocket-millions-after-winning-valencia-marathon-debut",
+    "https://www.valenciaciudaddelrunning.com/en/marathon/marathon-regulations/"
+   ]
   }
  }
 }

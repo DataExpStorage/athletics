@@ -1,19 +1,19 @@
 {
  "athleteId": "14730790",
  "name": "Brigid KOSGEI",
- "checked": "2026-11-16",
+ "checked": "2026-12-10",
  "coach": {
-  "value": "Erick Kimaiyo",
+  "value": "Eric Kimaiyo",
   "reliability": "reported",
-  "source": "https://www.runblogrun.com/2019/10/how-brigid-kosgei-is-being-recognized-in-kenya-after-breaking-the-women-marathons-world-record-in-ch.html",
-  "note": "Trains in Kapsait. Sources are several years old.",
-  "verified": false
+  "source": "https://marathonhandbook.com/athletes/brigid-kosgei/",
+  "note": "Undated athlete profile says she is coached by Eric Kimaiyo; a 2019 Run Blog Run article (https://www.runblogrun.com/2019/10/how-brigid-kosgei-is-being-recognized-in-kenya-after-breaking-the-women-marathons-world-record-in-ch.html) also names him. Sources are old, so the current coach is not confirmed.",
+  "verified": true
  },
  "shoe": {
   "value": "Nike",
   "reliability": "reported",
   "source": "https://frontofficesports.com/nike-kenya-olympic-marathon",
-  "note": "Source is undated.",
-  "verified": false
+  "note": "Article of 3 May 2024 says Nike sponsors her; the undated Marathon Handbook profile also lists Nike. Source is older than a year.",
+  "verified": true
  }
 }

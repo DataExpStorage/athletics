@@ -1,0 +1,23 @@
+{
+ "raceId": 7235577,
+ "title": "Cheptegei and Tele win Shanghai Marathon",
+ "source": "https://worldathletics.org/news/report/shanghai-marathon-2026-cheptegei-tele",
+ "published": "2026-12-06",
+ "written": "2026-12-10",
+ "weather": "Hot and humid; the report gives no figures.",
+ "story": {
+  "W": "Tele won in 2:22:09 and was never challenged, finishing almost a minute and a half ahead of Amanang'ole.",
+  "M": "Cheptegei made his decisive move after 30 km, coped with the heat and humidity, and won by just over a minute from Amare, for his first marathon victory."
+ },
+ "performances": [
+  {"name": "Joshua CHEPTEGEI", "gender": "M", "note": "Won in 2:07:00 in his first marathon win, on his first race since World Road Running Championships half marathon bronze in September. His best is 2:04:52 from Amsterdam in 2025."},
+  {"name": "Samsom AMARE", "gender": "M", "note": "Second in 2:08:02, a little over a minute behind."},
+  {"name": "Abel CHELANGAT", "gender": "M", "note": "Third in 2:08:15."},
+  {"name": "Joyce Chepkemoi TELE", "gender": "W", "note": "Won in 2:22:09, never challenged. Her previous marathon was fourth in Seoul in March, where she ran a personal best of 2:19:50."},
+  {"name": "Catherine Reline AMANANG'OLE", "gender": "W", "note": "Second in 2:23:36, almost a minute and a half behind the winner."},
+  {"name": "Rose CHELIMO", "gender": "W", "note": "The 2017 world marathon champion was third in 2:25:22, a couple of minutes behind second."}
+ ],
+ "dnf": [
+  {"name": "Brigid KOSGEI", "gender": "W", "note": "The defending champion started but did not finish; no reason given."}
+ ]
+}

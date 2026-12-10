@@ -1,18 +1,19 @@
 {
  "athleteId": "14758189",
  "name": "Agnes Jebet NGETICH",
- "checked": "2026-11-16",
+ "checked": "2026-12-10",
  "coach": {
   "value": "Julien Di Maria",
-  "reliability": "reported",
-  "source": "https://www.capitalfm.co.ke/sports/2025/02/12/road-race-speedster-jebet-not-satisfied-with-10km-world-record",
-  "note": "Trains in Iten. Coached earlier by Ruth Bundotich.",
-  "verified": false
+  "reliability": "official",
+  "source": "https://worldathletics.org/women-in-athletics/news/agnes-ngetich-kenya-cross-country",
+  "note": "World Athletics feature of 19 Jan 2026 names Julien Di Maria as her coach. Earlier coach Ruth Bundotich was not confirmed on a page I could open.",
+  "verified": true
  },
  "shoe": {
   "value": "adidas",
-  "reliability": "reported",
-  "source": "https://www.capitalfm.co.ke/sports/2025/02/12/road-race-speedster-jebet-not-satisfied-with-10km-world-record",
-  "verified": false
+  "reliability": "unconfirmed",
+  "source": "https://www.standardmedia.co.ke/counties/article/2001518079/ngetich-shines-in-grand-slam-as-kenyan-stars-target-final-races",
+  "note": "Only a photo caption (April 2025) says she is of team Adidas; no page opened calls adidas her sponsor.",
+  "verified": true
  }
 }

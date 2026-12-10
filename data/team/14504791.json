@@ -1,0 +1,13 @@
+{
+ "athleteId": "14504791",
+ "name": "Alisa VAINIO",
+ "checked": "2026-12-10",
+ "coach": {"value": null, "note": "No source found."},
+ "shoe": {
+  "value": "ASICS",
+  "reliability": "unconfirmed",
+  "source": "https://www.sttinfo.fi/tiedote/72360706/alisa-vainion-matka-kohti-berliinia-luottaa-suorituksessaan-hiilikuituun-ja-kehon-kuunteluun?lang=fi",
+  "note": "Press release of 26 Sep 2026 says she wears ASICS shoes, has helped develop ASICS running shoes and spoke at an ASICS summit; it does not use the word sponsor.",
+  "verified": true
+ }
+}

@@ -1,13 +1,12 @@
 {
  "athleteId": "14694013",
  "name": "Amos KIPRUTO",
- "checked": "2026-11-16",
+ "checked": "2026-12-10",
  "coach": {
-  "value": "Claudio Berardelli",
-  "reliability": "reported",
+  "value": null,
+  "note": "Athletics Weekly (June 2026) places him in the Kapsabet 2 Running Club founded by Claudio Berardelli, but does not say Berardelli is his coach. Not recorded as a coach without a source that says so.",
   "source": "https://athleticsweekly.com/news/sub-two-we-have-discipline-commitment-and-trust-1040011412/",
-  "note": "Trains in Kapsabet with Berardelli's 2 Running Club.",
-  "verified": false
+  "verified": true
  },
  "shoe": {
   "value": null,

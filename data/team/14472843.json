@@ -1,0 +1,13 @@
+{
+ "athleteId": "14472843",
+ "name": "Magdalyne MASAI",
+ "checked": "2026-12-10",
+ "coach": {
+  "value": "Jake Robertson",
+  "reliability": "reported",
+  "source": "https://www.frankfurt-marathon.com/en/?p=676420",
+  "note": "Frankfurt Marathon news item of 23 Oct 2025 calls him her husband and coach.",
+  "verified": true
+ },
+ "shoe": {"value": null, "note": "No source found."}
+}

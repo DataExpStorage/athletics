@@ -1,0 +1,12 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/entries/7235578.json",
+  "data/entries/7235587.json"
+ ],
+ "review": "reviewer noted a follow-up reminder and unexplained absences, both harmless",
+ "stage": "entries",
+ "week": "2026-W50",
+ "time": "2026-12-10 22:24"
+}

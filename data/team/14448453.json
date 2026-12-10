@@ -1,0 +1,19 @@
+{
+ "athleteId": "14448453",
+ "name": "Ellie PASHLEY",
+ "checked": "2026-12-10",
+ "coach": {
+  "value": "Julian Spence",
+  "reliability": "reported",
+  "source": "https://tempojournal.com/article/ellie-pashley-run-your-way",
+  "note": "Tempo Journal profile of 17 April 2023 names Julian 'Moose' Spence as her coach; the Australian Olympic Committee profile also names Julian Spence. Source is older than two years.",
+  "verified": true
+ },
+ "shoe": {
+  "value": "New Balance",
+  "reliability": "reported",
+  "source": "https://tempojournal.com/article/ellie-pashley-run-your-way",
+  "note": "Tempo Journal profile of 17 April 2023 calls her a New Balance athlete. Source is older than two years, so the current deal is not confirmed.",
+  "verified": true
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "athleteId": "14519260",
+ "name": "Isobel BATT-DOYLE",
+ "checked": "2026-12-10",
+ "coach": {
+  "value": "Riley Cocks",
+  "reliability": "reported",
+  "source": "https://commonwealthgames.com.au/athletes/izzi-batt-doyle/",
+  "note": "Commonwealth Games Australia profile (undated, Glasgow 2026 page) calls Riley Cocks her partner and coach. The Australian Olympic Committee profile lists Nic Bideau but says Cocks took over her coaching in late 2020.",
+  "verified": true
+ },
+ "shoe": {"value": null, "note": "No source found that names her sponsor."}
+}
