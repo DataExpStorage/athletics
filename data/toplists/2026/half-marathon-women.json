@@ -2,7 +2,7 @@
  "distance": "half-marathon",
  "gender": "women",
  "season": 2026,
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "source": "https://worldathletics.org/records/toplists/road-running/half-marathon/outdoor/women/senior/2026",
  "rows": [
   {
@@ -1189,7 +1189,20 @@
    "score": ""
   },
   {
-   "rank": "92",
+   "rank": "91",
+   "mark": "1:08:03",
+   "seconds": 4083.0,
+   "name": "Wuga HE",
+   "athleteId": "14862415",
+   "birthDate": "28 JUL 1998",
+   "nat": "CHN",
+   "pos": "1",
+   "venue": "Ageo (JPN)",
+   "date": "2026-11-22",
+   "score": ""
+  },
+  {
+   "rank": "93",
    "mark": "1:08:04",
    "seconds": 4084.0,
    "name": "Ruti AGA",
@@ -1202,7 +1215,7 @@
    "score": ""
   },
   {
-   "rank": "92",
+   "rank": "93",
    "mark": "1:08:04",
    "seconds": 4084.0,
    "name": "Samiya HASSAN NOUR",
@@ -1215,7 +1228,7 @@
    "score": ""
   },
   {
-   "rank": "94",
+   "rank": "95",
    "mark": "1:08:06",
    "seconds": 4086.0,
    "name": "Blanka DÖRFEL",
@@ -1228,7 +1241,7 @@
    "score": ""
   },
   {
-   "rank": "95",
+   "rank": "96",
    "mark": "1:08:08",
    "seconds": 4088.0,
    "name": "Domenika MAYER",
@@ -1241,7 +1254,7 @@
    "score": ""
   },
   {
-   "rank": "96",
+   "rank": "97",
    "mark": "1:08:09",
    "seconds": 4089.0,
    "name": "Margaret Chelimo KIPKEMBOI",
@@ -1254,7 +1267,7 @@
    "score": ""
   },
   {
-   "rank": "97",
+   "rank": "98",
    "mark": "1:08:11",
    "seconds": 4091.0,
    "name": "Ednah KURGAT",
@@ -1267,7 +1280,7 @@
    "score": ""
   },
   {
-   "rank": "98",
+   "rank": "99",
    "mark": "1:08:12",
    "seconds": 4092.0,
    "name": "Christine Njoki NALIMO",
@@ -1280,7 +1293,7 @@
    "score": ""
   },
   {
-   "rank": "99",
+   "rank": "100",
    "mark": "1:08:13",
    "seconds": 4093.0,
    "name": "Sharon JEROTICH",
@@ -1290,19 +1303,6 @@
    "pos": "2",
    "venue": "Den Haag (NED)",
    "date": "2026-03-15",
-   "score": ""
-  },
-  {
-   "rank": "100",
-   "mark": "1:08:14",
-   "seconds": 4094.0,
-   "name": "Margret Gati CHACHA",
-   "athleteId": "14892088",
-   "birthDate": "20 JAN 2003",
-   "nat": "KEN",
-   "pos": "2",
-   "venue": "Lisboa (POR)",
-   "date": "2026-10-11",
    "score": ""
   }
  ]

@@ -1,14 +1,25 @@
 {
  "season": 2027,
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "source": "https://worldathletics.org/competition/calendar-results?competitionGroupId=3775",
  "labelRaceCounts": {
-  "Gold": 19,
-  "Label": 42,
-  "Elite": 14,
-  "Platinum": 15
+  "Gold": 20,
+  "Platinum": 15,
+  "Label": 49,
+  "Elite": 17
  },
  "races": [
+  {
+   "id": 7250685,
+   "name": "10K Valencia Ibercaja by Kiprun",
+   "venue": "Valencia (ESP)",
+   "country": "ESP",
+   "startDate": "2027-01-10",
+   "endDate": "2027-01-10",
+   "tier": "Extra",
+   "major": false,
+   "distance": "10km"
+  },
   {
    "id": 7249329,
    "name": "2027 C&D Xiamen Marathon",
@@ -41,6 +52,17 @@
    "tier": "Gold",
    "major": false,
    "distance": "half-marathon"
+  },
+  {
+   "id": 7250716,
+   "name": "Standard Chartered Hong Kong Marathon",
+   "venue": "Hong Kong (HKG)",
+   "country": "HKG",
+   "startDate": "2027-01-17",
+   "endDate": "2027-01-17",
+   "tier": "Gold",
+   "major": false,
+   "distance": "marathon"
   },
   {
    "id": 7249376,

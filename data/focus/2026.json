@@ -38,6 +38,20 @@
     }
    ]
   },
+  "14208598": {
+   "name": "Sammy KITWARA",
+   "since": "2026-12-06",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235585,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 1,
+     "date": "2026-12-06"
+    }
+   ]
+  },
   "14269741": {
    "name": "Volha MAZURONAK",
    "since": "2026-10-18",
@@ -285,6 +299,20 @@
      "event": "Women's Marathon",
      "place": 10,
      "date": "2026-04-26"
+    }
+   ]
+  },
+  "14334270": {
+   "name": "Changqin DING",
+   "since": "2026-12-06",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235585,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 3,
+     "date": "2026-12-06"
     }
    ]
   },
@@ -1009,6 +1037,14 @@
      "event": "Women's Marathon",
      "place": 1,
      "date": "2026-10-18"
+    },
+    {
+     "kind": "race",
+     "raceId": 7235585,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 2,
+     "date": "2026-12-06"
     }
    ]
   },
@@ -3760,6 +3796,20 @@
     }
    ]
   },
+  "14812121": {
+   "name": "Chalu DESO",
+   "since": "2026-12-06",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235585,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 3,
+     "date": "2026-12-06"
+    }
+   ]
+  },
   "14812838": {
    "name": "Samsom AMARE",
    "since": "2026-12-06",
@@ -5124,6 +5174,20 @@
     }
    ]
   },
+  "14923892": {
+   "name": "Anchialem HAYMANOT",
+   "since": "2026-12-06",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235585,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 1,
+     "date": "2026-12-06"
+    }
+   ]
+  },
   "14932836": {
    "name": "Adane KEBEDE",
    "since": "2026-01-11",
@@ -5651,6 +5715,20 @@
      "event": "Women's Half Marathon",
      "place": 4,
      "date": "2026-02-22"
+    }
+   ]
+  },
+  "15024067": {
+   "name": "Desalegn GIRMA",
+   "since": "2026-12-06",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235585,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 2,
+     "date": "2026-12-06"
     }
    ]
   },
@@ -6869,5 +6947,5 @@
    "from": 2025
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-10"
 }

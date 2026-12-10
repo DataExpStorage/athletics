@@ -1,0 +1,187 @@
+{
+ "id": "14923892",
+ "givenName": "Anchialem",
+ "familyName": "HAYMANOT",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2001-05-09",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "5000 Metres",
+   "mark": "16:52.1h",
+   "venue": "Addis Ababa (ETH)",
+   "date": "11 MAY 2019",
+   "resultScore": 956,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "31:50.08",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "06 JUN 2022",
+   "resultScore": 1148,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:07:54",
+   "venue": "Poznan (POL)",
+   "date": "16 APR 2023",
+   "resultScore": 1173,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "25 Kilometres Road",
+   "mark": "1:23:05",
+   "venue": "Kolkata (IND)",
+   "date": "18 DEC 2022",
+   "resultScore": 1150,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:22:23",
+   "venue": "Amsterdam (NED)",
+   "date": "15 OCT 2023",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:24:09",
+   "venue": "Seoul (KOR)",
+   "date": "15 MAR 2026",
+   "resultScore": 1172,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Seoul Marathon",
+   "listPosition": "125"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shenzhen Marathon, Shenzhen",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "1",
+   "mark": "2:32:20",
+   "score": 1096,
+   "competitionId": "7235585"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-06-14",
+   "competition": "Kigali International Peace Marathon, Kigali",
+   "country": "RWA",
+   "category": "B",
+   "race": "F",
+   "place": "",
+   "mark": "DNF",
+   "score": 0,
+   "competitionId": "7239888"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-03-15",
+   "competition": "Seoul Marathon, Seoul",
+   "country": "KOR",
+   "category": "GW",
+   "race": "F",
+   "place": "7",
+   "mark": "2:24:09",
+   "score": 1172,
+   "competitionId": "7235569"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "1:08:09",
+     "venue": "København (DEN)",
+     "date": "18 SEP 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:07:54",
+     "venue": "Poznan (POL)",
+     "date": "16 APR 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "25 Kilometres Road",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "1:23:05",
+     "venue": "Kolkata (IND)",
+     "date": "18 DEC 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "2:22:23",
+     "venue": "Amsterdam (NED)",
+     "date": "15 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:25:13",
+     "venue": "Guangzhou (CHN)",
+     "date": "08 DEC 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:23:40",
+     "venue": "Rotterdam (NED)",
+     "date": "13 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:24:09",
+     "venue": "Seoul (KOR)",
+     "date": "15 MAR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's Marathon",
+   "place": 90,
+   "rankingScore": 1210
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 612,
+   "rankingScore": 1210
+  }
+ ],
+ "representative": {
+  "name": "Haile Belachew BIZUNEH",
+  "country": "Ethiopia",
+  "website": null
+ },
+ "fetched": "2026-12-10",
+ "source": "https://worldathletics.org/athletes/ethiopia/anchialem-haymanot-14923892"
+}

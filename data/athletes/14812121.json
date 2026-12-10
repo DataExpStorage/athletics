@@ -1,0 +1,198 @@
+{
+ "id": "14812121",
+ "givenName": "Chalu",
+ "familyName": "DESO",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "1997-12-14",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:08:06",
+   "venue": "Remich (LUX)",
+   "date": "24 SEP 2017",
+   "resultScore": 883,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:04:53",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2020",
+   "resultScore": 1225,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:08:28",
+   "venue": "Rabat (MAR)",
+   "date": "10 MAY 2026",
+   "resultScore": 1158,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Marathon International de Rabat",
+   "listPosition": "277"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shenzhen Marathon, Shenzhen",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "3",
+   "mark": "2:16:26",
+   "score": 1017,
+   "competitionId": "7235585"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-08-30",
+   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+   "country": "AUS",
+   "category": "GW",
+   "race": "F",
+   "place": "",
+   "mark": "DQ",
+   "score": 0,
+   "competitionId": "7235579"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-05-10",
+   "competition": "Marathon International de Rabat, Rabat",
+   "country": "MAR",
+   "category": "B",
+   "race": "F",
+   "place": "3",
+   "mark": "2:08:28",
+   "score": 1158,
+   "competitionId": "7232567"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "1:08:06",
+     "venue": "Remich (LUX)",
+     "date": "24 SEP 2017"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "2:12:38",
+     "venue": "Dalian (CHN)",
+     "date": "13 MAY 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "2:09:08",
+     "venue": "Porto (POR)",
+     "date": "03 NOV 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "2:04:53",
+     "venue": "Valencia (ESP)",
+     "date": "06 DEC 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "2:05:16",
+     "venue": "Valencia (ESP)",
+     "date": "05 DEC 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:04:56",
+     "venue": "Valencia (ESP)",
+     "date": "04 DEC 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:05:14",
+     "venue": "Valencia (ESP)",
+     "date": "03 DEC 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:07:39",
+     "venue": "Paris (FRA)",
+     "date": "07 APR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:06:45",
+     "venue": "Xiamen (CHN)",
+     "date": "05 JAN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:08:28",
+     "venue": "Rabat (MAR)",
+     "date": "10 MAY 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Major Marathon",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Marathon",
+     "competition": "Tokyo Marathon",
+     "mark": "2:05:22",
+     "date": "05 MAR 2023"
+    }
+   ]
+  },
+  {
+   "category": "International Marathon",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Marathon",
+     "competition": "Tokyo Marathon",
+     "mark": "2:05:22",
+     "date": "05 MAR 2023"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 226,
+   "rankingScore": 1168
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 1575,
+   "rankingScore": 1168
+  }
+ ],
+ "representative": {
+  "name": "Leo LIN",
+  "country": "PR of China",
+  "website": null
+ },
+ "fetched": "2026-12-10",
+ "source": "https://worldathletics.org/athletes/ethiopia/chalu-deso-14812121"
+}

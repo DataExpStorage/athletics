@@ -1,0 +1,135 @@
+{
+ "id": "15024067",
+ "givenName": "Desalegn",
+ "familyName": "GIRMA",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2005-04-12",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:13.4h",
+   "venue": "Assela (ETH)",
+   "date": "07 MAR 2022",
+   "resultScore": 979,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:02.4h",
+   "venue": "Hawassa (ETH)",
+   "date": "02 APR 2022",
+   "resultScore": 992,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:06:52",
+   "venue": "Dubai (UAE)",
+   "date": "12 JAN 2025",
+   "resultScore": 1188,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:09:50",
+   "venue": "Wuxi (CHN)",
+   "date": "22 MAR 2026",
+   "resultScore": 1133,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Wuxi Marathon",
+   "listPosition": "421"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shenzhen Marathon, Shenzhen",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "2",
+   "mark": "2:15:59",
+   "score": 1024,
+   "competitionId": "7235585"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-03-22",
+   "competition": "Wuxi Marathon, Wuxi",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "10",
+   "mark": "2:09:50",
+   "score": 1133,
+   "competitionId": "7235574"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-01-16",
+   "competition": "Doha Marathon by Ooredoo, Doha - Elite Event",
+   "country": "QAT",
+   "category": "A",
+   "race": "F",
+   "place": "8",
+   "mark": "2:10:43",
+   "score": 1117,
+   "competitionId": "7235566"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "2:08:30",
+     "venue": "Taiyuan (CHN)",
+     "date": "22 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:06:52",
+     "venue": "Dubai (UAE)",
+     "date": "12 JAN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:09:50",
+     "venue": "Wuxi (CHN)",
+     "date": "22 MAR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 271,
+   "rankingScore": 1157
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 1862,
+   "rankingScore": 1157
+  }
+ ],
+ "representative": {
+  "name": "Leo LIN",
+  "country": "PR of China",
+  "website": null
+ },
+ "fetched": "2026-12-10",
+ "source": "https://worldathletics.org/athletes/ethiopia/desalegn-girma-15024067"
+}
