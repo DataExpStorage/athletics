@@ -54,11 +54,23 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Doha Marathon by Ooredoo",
-   "listPosition": "163"
+   "listPosition": "178"
   }
  ],
  "seasonYear": 2026,
  "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shenzhen Marathon, Shenzhen",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "2",
+   "mark": "2:32:23",
+   "score": 1095,
+   "competitionId": "7235585"
+  },
   {
    "discipline": "Marathon",
    "date": "2026-10-18",
@@ -150,12 +162,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 138,
+   "place": 143,
    "rankingScore": 1184
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 928,
+   "place": 932,
    "rankingScore": 1184
   }
  ],
@@ -164,6 +176,6 @@
   "country": "Austria",
   "website": null
  },
- "fetched": "2026-11-20",
+ "fetched": "2026-12-10",
  "source": "https://worldathletics.org/athletes/ethiopia/roman-gidey-14477377"
 }
