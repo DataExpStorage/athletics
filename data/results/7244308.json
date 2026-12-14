@@ -1,0 +1,223 @@
+{
+ "id": 7244308,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7244308",
+ "events": [
+  {
+   "event": "Men's 5 Kilometres Road",
+   "eventId": 204597,
+   "gender": "M",
+   "distance": "5km",
+   "results": [
+    {
+     "place": "1",
+     "mark": "13:12",
+     "name": "Nibret MELAK",
+     "nat": "ETH",
+     "athleteId": "14840778",
+     "slug": "nibret-melak-14840778",
+     "birthDate": "09 OCT 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "13:13",
+     "name": "Yismaw DILLU",
+     "nat": "ETH",
+     "athleteId": "15058747",
+     "slug": "yismaw-dillu-15058747",
+     "birthDate": "11 SEP 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "13:14",
+     "name": "Abdrselam WORKU",
+     "nat": "ETH",
+     "athleteId": "15308465",
+     "slug": "abdrselam-worku-15308465",
+     "birthDate": "13 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "13:16",
+     "name": "Kuma GIRMA",
+     "nat": "ETH",
+     "athleteId": "14975226",
+     "slug": "kuma-girma-14975226",
+     "birthDate": "24 NOV 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "13:26",
+     "name": "Fasika AYELE",
+     "nat": "ETH",
+     "athleteId": "15223905",
+     "slug": "fasika-ayele-15223905",
+     "birthDate": "05 MAR 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "13:37",
+     "name": "Melese NBERET",
+     "nat": "ETH",
+     "athleteId": "14805755",
+     "slug": "melese-nberet-14805755",
+     "birthDate": "29 JAN 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "14:08",
+     "name": "Abdisa FAYISA",
+     "nat": "ETH",
+     "athleteId": "15042281",
+     "slug": "abdisa-fayisa-15042281",
+     "birthDate": "24 APR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "14:35",
+     "name": "Ryan MPHAHLELE",
+     "nat": "RSA",
+     "athleteId": "14748308",
+     "slug": "ryan-mphahlele-14748308",
+     "birthDate": "20 JUN 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "14:51",
+     "name": "Xiaorui ZHANG",
+     "nat": "CHN",
+     "athleteId": "15071537",
+     "slug": "xiaorui-zhang-15071537",
+     "birthDate": "31 MAR 2002",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 9
+  },
+  {
+   "event": "Women's 5 Kilometres Road",
+   "eventId": 204598,
+   "gender": "W",
+   "distance": "5km",
+   "results": [
+    {
+     "place": "1",
+     "mark": "14:58",
+     "name": "Marta ALEMAYO",
+     "nat": "ETH",
+     "athleteId": "15131346",
+     "slug": "marta-alemayo-15131346",
+     "birthDate": "08 APR 2008",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "15:00",
+     "name": "Almaz YOHANNIS",
+     "nat": "ETH",
+     "athleteId": "15143214",
+     "slug": "almaz-yohannis-15143214",
+     "birthDate": "11 DEC 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "15:00",
+     "name": "Hawi ABERA",
+     "nat": "ETH",
+     "athleteId": "15058804",
+     "slug": "hawi-abera-15058804",
+     "birthDate": "17 DEC 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "15:03",
+     "name": "Bernesh DESSIE",
+     "nat": "ETH",
+     "athleteId": "15309271",
+     "slug": "bernesh-dessie-15309271",
+     "birthDate": "11 FEB 2008",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "15:06",
+     "name": "Yenenesh SHIMKET",
+     "nat": "ETH",
+     "athleteId": "15043002",
+     "slug": "yenenesh-shimket-15043002",
+     "birthDate": "09 FEB 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "15:08",
+     "name": "Birtukan MOLLA",
+     "nat": "ETH",
+     "athleteId": "15116034",
+     "slug": "birtukan-molla-15116034",
+     "birthDate": "24 MAY 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "15:09",
+     "name": "Asefu ABREHA",
+     "nat": "ETH",
+     "athleteId": "14848747",
+     "slug": "asefu-abreha-14848747",
+     "birthDate": "31 MAY 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "15:11",
+     "name": "Samiya HASSAN NOUR",
+     "nat": "DJI",
+     "athleteId": "14786622",
+     "slug": "samiya-hassan-nour-14786622",
+     "birthDate": "05 DEC 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "15:27",
+     "name": "Seniya Mohammed BEREKA",
+     "nat": "ETH",
+     "athleteId": "15331293",
+     "slug": "seniya-mohammed-bereka-15331293",
+     "birthDate": "22 APR 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 9
+  }
+ ]
+}

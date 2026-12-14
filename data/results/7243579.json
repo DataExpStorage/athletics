@@ -1,0 +1,179 @@
+{
+ "id": 7243579,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7243579",
+ "events": [
+  {
+   "event": "Men's Half Marathon",
+   "eventId": 10229633,
+   "gender": "M",
+   "distance": "half-marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:01:40",
+     "name": "Sime SHIBESHI",
+     "nat": "ETH",
+     "athleteId": "15362679",
+     "slug": "sime-shibeshi-15362679",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:01:48",
+     "name": "Fikadu LICHE",
+     "nat": "ETH",
+     "athleteId": "15229830",
+     "slug": "fikadu-liche-15229830",
+     "birthDate": "31 OCT 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:02:19",
+     "name": "Hagos GEBRHIWET",
+     "nat": "ETH",
+     "athleteId": "14477352",
+     "slug": "hagos-gebrhiwet-14477352",
+     "birthDate": "11 MAY 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:02:28",
+     "name": "Abdullahi JAMA MOHAMED",
+     "nat": "SOM",
+     "athleteId": "14887075",
+     "slug": "abdullahi-jama-mohamed-14887075",
+     "birthDate": "09 NOV 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:02:29",
+     "name": "Hersuato MAMIYO",
+     "nat": "ETH",
+     "athleteId": "14466363",
+     "slug": "hersuato-mamiyo-14466363",
+     "birthDate": "13 FEB 1982",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:02:50",
+     "name": "Efrem GIDEY",
+     "nat": "IRL",
+     "athleteId": "14842722",
+     "slug": "efrem-gidey-14842722",
+     "birthDate": "03 SEP 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:02:54",
+     "name": "Getnet WALE",
+     "nat": "ETH",
+     "athleteId": "14760253",
+     "slug": "getnet-wale-14760253",
+     "birthDate": "16 JUL 2000",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 7
+  },
+  {
+   "event": "Women's Half Marathon",
+   "eventId": 10229541,
+   "gender": "W",
+   "distance": "half-marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:05:54",
+     "name": "Ejgayehu TAYE",
+     "nat": "ETH",
+     "athleteId": "14848746",
+     "slug": "ejgayehu-taye-14848746",
+     "birthDate": "10 FEB 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:08:54",
+     "name": "Wudinesh KENENI",
+     "nat": "ETH",
+     "athleteId": "15362678",
+     "slug": "wudinesh-keneni-15362678",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:09:09",
+     "name": "Bikile AMESU",
+     "nat": "ETH",
+     "athleteId": "15116733",
+     "slug": "bikile-amesu-15116733",
+     "birthDate": "26 SEP 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:09:43",
+     "name": "Zeineba YIMER",
+     "nat": "ETH",
+     "athleteId": "14771299",
+     "slug": "zeineba-yimer-14771299",
+     "birthDate": "17 JUN 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:10:55",
+     "name": "Asmarech ANLEY",
+     "nat": "ETH",
+     "athleteId": "15024106",
+     "slug": "asmarech-anley-15024106",
+     "birthDate": "2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:11:25",
+     "name": "Beriha GEBRESLASIE",
+     "nat": "ETH",
+     "athleteId": "15199094",
+     "slug": "beriha-gebreslasie-15199094",
+     "birthDate": "03 JUN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:14:20",
+     "name": "Mekedes ALEMESHETE",
+     "nat": "ETH",
+     "athleteId": "15094415",
+     "slug": "mekedes-alemeshete-15094415",
+     "birthDate": "30 MAR 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 7
+  }
+ ]
+}

@@ -1,0 +1,355 @@
+{
+ "id": 7235587,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7235587",
+ "events": [
+  {
+   "event": "Men's Marathon",
+   "eventId": 10229634,
+   "gender": "M",
+   "distance": "marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "2:06:07",
+     "name": "Chala REGASA",
+     "nat": "ETH",
+     "athleteId": "14650107",
+     "slug": "chala-regasa-14650107",
+     "birthDate": "30 APR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "2:06:32",
+     "name": "Boaz KIPKEMEI",
+     "nat": "KEN",
+     "athleteId": "15115390",
+     "slug": "boaz-kipkemei-15115390",
+     "birthDate": "22 MAR 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "2:07:12",
+     "name": "Negasa DEKEBA",
+     "nat": "ETH",
+     "athleteId": "15092494",
+     "slug": "negasa-dekeba-15092494",
+     "birthDate": "05 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "2:07:48",
+     "name": "Vitalis KIBIWOTT",
+     "nat": "KEN",
+     "athleteId": "15115356",
+     "slug": "vitalis-kibiwott-15115356",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:08:06",
+     "name": "Kenneth Kiprop KIPKEMOI",
+     "nat": "KEN",
+     "athleteId": "14383248",
+     "slug": "kenneth-kiprop-kipkemoi-14383248",
+     "birthDate": "02 AUG 1984",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:08:57",
+     "name": "Joel Kemboi KIMURER",
+     "nat": "KEN",
+     "athleteId": "14208131",
+     "slug": "joel-kemboi-kimurer-14208131",
+     "birthDate": "21 JAN 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "2:09:31",
+     "name": "Abayneh AYELE",
+     "nat": "ETH",
+     "athleteId": "14441812",
+     "slug": "abayneh-ayele-14441812",
+     "birthDate": "04 NOV 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:10:29",
+     "name": "Eliasa KIBET",
+     "nat": "KEN",
+     "athleteId": "15112550",
+     "slug": "eliasa-kibet-15112550",
+     "birthDate": "19 NOV 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:10:44",
+     "name": "Tadesse KASSA",
+     "nat": "ETH",
+     "athleteId": "15090404",
+     "slug": "tadesse-kassa-15090404",
+     "birthDate": "2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:11:10",
+     "name": "Kipkemoi KIPRONO",
+     "nat": "KEN",
+     "athleteId": "14791387",
+     "slug": "kipkemoi-kiprono-14791387",
+     "birthDate": "12 SEP 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:11:12",
+     "name": "Tsegay KIDANU",
+     "nat": "ETH",
+     "athleteId": "14848755",
+     "slug": "tsegay-kidanu-14848755",
+     "birthDate": "28 DEC 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:11:25",
+     "name": "Melsew BAYE",
+     "nat": "ETH",
+     "athleteId": "15263530",
+     "slug": "melsew-baye-15263530",
+     "birthDate": "15 OCT 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:11:53",
+     "name": "Haftu DEMEKE",
+     "nat": "ETH",
+     "athleteId": "15146280",
+     "slug": "haftu-demeke-15146280",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "2:12:20",
+     "name": "Major TEDROS",
+     "nat": "ERI",
+     "athleteId": "14985196",
+     "slug": "major-tedros-14985196",
+     "birthDate": "01 OCT 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "2:12:34",
+     "name": "Agunafr BEKELE",
+     "nat": "ETH",
+     "athleteId": "14692675",
+     "slug": "agunafr-bekele-14692675",
+     "birthDate": "14 OCT 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "2:12:44",
+     "name": "Gadissa BEKELE",
+     "nat": "ETH",
+     "athleteId": "15016411",
+     "slug": "gadissa-bekele-15016411",
+     "birthDate": "12 SEP 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "2:13:36",
+     "name": "Gebrie ERIKHUN",
+     "nat": "ETH",
+     "athleteId": "14999368",
+     "slug": "gebrie-erikhun-14999368",
+     "birthDate": "11 SEP 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "2:14:45",
+     "name": "Dawit EMAYO",
+     "nat": "ETH",
+     "athleteId": "15316224",
+     "slug": "dawit-emayo-15316224",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "2:18:41",
+     "name": "Zerihun ASSEFA",
+     "nat": "ETH",
+     "athleteId": "14848767",
+     "slug": "zerihun-assefa-14848767",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "2:21:25",
+     "name": "Edwin KIPRONO",
+     "nat": "KEN",
+     "athleteId": "15362681",
+     "slug": "edwin-kiprono-15362681",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 22
+  },
+  {
+   "event": "Women's Marathon",
+   "eventId": 10229534,
+   "gender": "W",
+   "distance": "marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "2:21:15",
+     "name": "Yeshi Kalayu CHEKOLE",
+     "nat": "ETH",
+     "athleteId": "14613273",
+     "slug": "yeshi-kalayu-chekole-14613273",
+     "birthDate": "12 JUL 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "2:22:12",
+     "name": "Debash DESTA",
+     "nat": "ETH",
+     "athleteId": "15006149",
+     "slug": "debash-desta-15006149",
+     "birthDate": "11 MAY 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "2:26:32",
+     "name": "Fikrte WERETA",
+     "nat": "ETH",
+     "athleteId": "15028742",
+     "slug": "fikrte-wereta-15028742",
+     "birthDate": "21 SEP 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "2:27:47",
+     "name": "Vivian KIPLAGAT",
+     "nat": "KEN",
+     "athleteId": "14750469",
+     "slug": "vivian-kiplagat-14750469",
+     "birthDate": "09 NOV 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:28:57",
+     "name": "Aberu Mekuria ZENNEBE",
+     "nat": "ETH",
+     "athleteId": "14448201",
+     "slug": "aberu-mekuria-zennebe-14448201",
+     "birthDate": "24 DEC 1983",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:29:34",
+     "name": "Linet Chepkwemoi MASAI",
+     "nat": "KEN",
+     "athleteId": "14289264",
+     "slug": "linet-chepkwemoi-masai-14289264",
+     "birthDate": "05 DEC 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "2:35:46",
+     "name": "Helah Jelagat KIPROP",
+     "nat": "KEN",
+     "athleteId": "14289150",
+     "slug": "helah-jelagat-kiprop-14289150",
+     "birthDate": "07 APR 1985",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:41:53",
+     "name": "Mestu SIRABZU",
+     "nat": "ETH",
+     "athleteId": "14813915",
+     "slug": "mestu-sirabzu-14813915",
+     "birthDate": "1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:46:51",
+     "name": "Veronicah Nyaruai WANJIRU",
+     "nat": "KEN",
+     "athleteId": "14289384",
+     "slug": "veronicah-nyaruai-wanjiru-14289384",
+     "birthDate": "29 OCT 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Melat Yisak KEJETA",
+     "nat": "GER",
+     "athleteId": "14466358",
+     "slug": "melat-yisak-kejeta-14466358",
+     "birthDate": "27 SEP 1992",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 9
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "id": "14975226",
+ "givenName": "Kuma",
+ "familyName": "GIRMA",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2005-11-24",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "5000 Metres",
+   "mark": "12:46.41",
+   "venue": "Bislett Stadion, Oslo (NOR)",
+   "date": "12 JUN 2025",
+   "resultScore": 1260,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:31.78",
+   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
+   "date": "08 FEB 2025",
+   "resultScore": 1254,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:29.20",
+   "venue": "China Textile City Sports Centre, Shaoxing/Keqiao (CHN)",
+   "date": "16 MAY 2026",
+   "resultScore": 1244,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:58",
+   "venue": "Castellón (ESP)",
+   "date": "16 FEB 2025",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "12:58",
+   "venue": "Al Khobar (KSA)",
+   "date": "14 DEC 2024",
+   "resultScore": 1217,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "8:10.34",
+   "venue": "Stade Charléty, Paris (FRA)",
+   "date": "09 JUN 2023",
+   "resultScore": 1207,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:36.60",
+   "venue": "Le Grand Stade, Marrakech (MAR)",
+   "date": "19 MAY 2024",
+   "resultScore": 1153,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:12:11",
+   "venue": "Lille (FRA)",
+   "date": "25 OCT 2026",
+   "resultScore": 1091,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:29.20",
+   "venue": "China Textile City Sports Centre, Shaoxing/Keqiao (CHN)",
+   "date": "16 MAY 2026",
+   "resultScore": 1244,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Wanda Diamond League",
+   "listPosition": "17"
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:00.22",
+   "venue": "Stade Olympique de la Pontaise, Lausanne (SUI)",
+   "date": "21 AUG 2026",
+   "resultScore": 1209,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Athletissima Lausanne",
+   "listPosition": "30"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "13:16",
+   "venue": "Al Khobar (KSA)",
+   "date": "12 DEC 2026",
+   "resultScore": 1152,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Sharqiyah International Race - 5km",
+   "listPosition": "26"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:12:11",
+   "venue": "Lille (FRA)",
+   "date": "25 OCT 2026",
+   "resultScore": 1091,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "TREK Marathon de Lille",
+   "listPosition": "690"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-12-12",
+   "competition": "Sharqiyah International Race - 5km, Al Khobar",
+   "country": "KSA",
+   "category": "GL",
+   "race": "F",
+   "place": "4",
+   "mark": "13:16",
+   "score": 1152,
+   "competitionId": "7244308"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-10-25",
+   "competition": "TREK Marathon de Lille, Lille",
+   "country": "FRA",
+   "category": "F",
+   "race": "F",
+   "place": "9",
+   "mark": "2:12:11",
+   "score": 1091,
+   "competitionId": "7244788"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-08-21",
+   "competition": "Athletissima Lausanne, Stade Olympique de la Pontaise, Lausanne",
+   "country": "SUI",
+   "category": "GW",
+   "race": "F",
+   "place": "7",
+   "mark": "13:00.22",
+   "score": 1209,
+   "competitionId": "7214027"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-06-28",
+   "competition": "Meeting de Paris, Stade Charléty, Paris",
+   "country": "FRA",
+   "category": "GW",
+   "race": "F",
+   "place": "19",
+   "mark": "13:33.07",
+   "score": 1091,
+   "competitionId": "7214022"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-05-23",
+   "competition": "Wanda Diamond League Xiamen, Egret Stadium, Xiamen",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "",
+   "mark": "DNF",
+   "score": 0,
+   "competitionId": "7214017"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-05-16",
+   "competition": "Wanda Diamond League, China Textile City Sports Centre, Shaoxing/Keqiao",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "9",
+   "mark": "7:29.20",
+   "score": 1244,
+   "competitionId": "7214016"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "2 Miles",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "8:10.34",
+     "venue": "Stade Charléty, Paris (FRA)",
+     "date": "09 JUN 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "12:58",
+     "venue": "Al Khobar (KSA)",
+     "date": "14 DEC 2024"
+    },
+    {
+     "season": "2026",
+     "mark": "13:16",
+     "venue": "Al Khobar (KSA)",
+     "date": "12 DEC 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "26:58",
+     "venue": "Castellón (ESP)",
+     "date": "16 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:12:11",
+     "venue": "Lille (FRA)",
+     "date": "25 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "All-African Games",
+   "results": [
+    {
+     "place": "4.",
+     "discipline": "5000 Metres",
+     "competition": "African Games",
+     "mark": "13:43.58",
+     "date": "22 MAR 2024"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 5000m",
+   "place": 41,
+   "rankingScore": 1213
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 739,
+   "rankingScore": 1213
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/kuma-girma-14975226"
+}

@@ -1,12 +1,12 @@
 {
  "season": 2026,
- "updated": "2026-12-10",
- "source": "https://worldathletics.org/competitions/world-athletics-label-road-races",
+ "updated": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races",
  "labelRaceCounts": {
   "Label": 211,
+  "Elite": 68,
   "Gold": 41,
-  "Platinum": 20,
-  "Elite": 68
+  "Platinum": 20
  },
  "races": [
   {

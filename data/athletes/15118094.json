@@ -1,0 +1,317 @@
+{
+ "id": "15118094",
+ "givenName": "Biniam",
+ "familyName": "MEHARY",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2006-12-20",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:29.99",
+   "venue": "Arena Stade Couvert, Liévin (FRA) (i)",
+   "date": "13 FEB 2025",
+   "resultScore": 1265,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "12:45.93",
+   "venue": "Bislett Stadion, Oslo (NOR)",
+   "date": "12 JUN 2025",
+   "resultScore": 1262,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "26:37.93",
+   "venue": "Estadio Enrique Lopez Cuenca, Nerja (ESP)",
+   "date": "14 JUN 2024",
+   "resultScore": 1262,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:28.18",
+   "venue": "Letzigrund, Zürich (SUI)",
+   "date": "27 AUG 2026",
+   "resultScore": 1251,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:55",
+   "venue": "Laredo (ESP)",
+   "date": "18 APR 2026",
+   "resultScore": 1234,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:34.83",
+   "venue": "Arena Toruń, Toruń (POL) (i)",
+   "date": "06 FEB 2024",
+   "resultScore": 1230,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "3:34.83",
+   "venue": "Arena Toruń, Toruń (POL) (i)",
+   "date": "06 FEB 2024",
+   "resultScore": 1230,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "13:04",
+   "venue": "Al Khobar (KSA)",
+   "date": "09 DEC 2023",
+   "resultScore": 1195,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:28.18",
+   "venue": "Letzigrund, Zürich (SUI)",
+   "date": "27 AUG 2026",
+   "resultScore": 1251,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Weltklasse Zürich",
+   "listPosition": "12"
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "12:47.78",
+   "venue": "Boudewijnstadion, Bruxelles (BEL)",
+   "date": "05 SEP 2026",
+   "resultScore": 1255,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Allianz Memorial van Damme",
+   "listPosition": "5"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:55",
+   "venue": "Laredo (ESP)",
+   "date": "18 APR 2026",
+   "resultScore": 1234,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "10 km en Ruta Villa de Laredo",
+   "listPosition": "5"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-09-11",
+   "competition": "World Athletics Ultimate Championship, Nemzeti Atlétikai Központ, Budapest",
+   "country": "HUN",
+   "category": "OW",
+   "race": "F",
+   "place": "4",
+   "mark": "13:00.24",
+   "score": 1209,
+   "competitionId": "7212925"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-09-05",
+   "competition": "Allianz Memorial van Damme, Boudewijnstadion, Bruxelles",
+   "country": "BEL",
+   "category": "DF",
+   "race": "F",
+   "place": "4",
+   "mark": "12:47.78",
+   "score": 1255,
+   "competitionId": "7214029"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-08-27",
+   "competition": "Weltklasse Zürich, Letzigrund, Zürich",
+   "country": "SUI",
+   "category": "GW",
+   "race": "F",
+   "place": "5",
+   "mark": "7:28.18",
+   "score": 1251,
+   "competitionId": "7214028"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-07-10",
+   "competition": "Meeting International d’Athlétisme Herculis EBS, Stade Louis II, Monaco",
+   "country": "MON",
+   "category": "GW",
+   "race": "F",
+   "place": "6",
+   "mark": "12:58.37",
+   "score": 1216,
+   "competitionId": "7214023"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-06-10",
+   "competition": "Oslo Bislett Games, Bislett Stadion, Oslo",
+   "country": "NOR",
+   "category": "GW",
+   "race": "F",
+   "place": "9",
+   "mark": "12:54.35",
+   "score": 1230,
+   "competitionId": "7214020"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-05-23",
+   "competition": "Wanda Diamond League Xiamen, Egret Stadium, Xiamen",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "12:58.51",
+   "score": 1215,
+   "competitionId": "7214017"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-04-18",
+   "competition": "10 km en Ruta Villa de Laredo, Laredo",
+   "country": "ESP",
+   "category": "E",
+   "race": "F",
+   "place": "1",
+   "mark": "26:55",
+   "score": 1234,
+   "competitionId": "7236423"
+  },
+  {
+   "discipline": "Cross Country Senior Race",
+   "date": "2026-01-10",
+   "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
+   "country": "USA",
+   "category": "GW",
+   "race": "F",
+   "place": "6",
+   "mark": "29:03",
+   "score": 0,
+   "competitionId": "7206650"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "5 Kilometres Road",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "13:04",
+     "venue": "Al Khobar (KSA)",
+     "date": "09 DEC 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "28:26",
+     "venue": "Addis Ababa (ETH)",
+     "date": "17 NOV 2024"
+    },
+    {
+     "season": "2026",
+     "mark": "26:55",
+     "venue": "Laredo (ESP)",
+     "date": "18 APR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Olympic Games",
+   "results": [
+    {
+     "place": "6.",
+     "discipline": "5000 Metres",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "13:15.99",
+     "date": "10 AUG 2024"
+    }
+   ]
+  },
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "5.",
+     "discipline": "5000 Metres",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "12:59.95",
+     "date": "21 SEP 2025"
+    }
+   ]
+  },
+  {
+   "category": "World Cross Country Championships",
+   "results": [
+    {
+     "place": "6.",
+     "discipline": "Cross Country Senior Race",
+     "competition": "World Athletics Cross Country Championships Tallahasse 2026",
+     "mark": "29:03",
+     "date": "10 JAN 2026"
+    }
+   ]
+  },
+  {
+   "category": "Diamond League",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres",
+     "competition": "Prefontaine Classic",
+     "mark": "26:43.82",
+     "date": "05 JUL 2025"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 10,000m",
+   "place": 1,
+   "rankingScore": 1271
+  },
+  {
+   "eventGroup": "Men's 5000m",
+   "place": 4,
+   "rankingScore": 1352
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 61,
+   "rankingScore": 1365
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/15118094"
+}

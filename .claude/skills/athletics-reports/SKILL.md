@@ -20,8 +20,12 @@ Arguments: `$ARGUMENTS`
    - recent reports may be saved as text under `.cache/reports/` (one file per article;
      the first lines give the title, kind, date and address). In the weekly cloud run
      this folder does not exist;
-   - otherwise search `worldathletics.org` for the report and open it. Reports sit under
-     `/news/report/<slug>` or `/competitions/world-athletics-label-road-races/news/<slug>`;
+   - otherwise search `worldathletics.org` for the report and open it. Since the site's
+     redesign (14 Dec 2026) reports sit under
+     `https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/<slug>`
+     (older `/news/report/<slug>` addresses no longer open); if that page does not show
+     the text, the same article is at `https://dapi.worldathletics.org/v2/content/en-gb/stories/<slug>`
+     (its `parts`). Use the `/en/competitions/...` address as `source`;
    - a smaller race may only have a short item inside a bigger race's report from the
      same weekend. That is enough for a short summary: say so in `title`.
    If World Athletics published nothing, write no file for that race.

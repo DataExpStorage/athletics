@@ -1,0 +1,303 @@
+{
+ "id": "15131346",
+ "givenName": "Marta",
+ "familyName": "ALEMAYO",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2008-04-08",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:15",
+   "venue": "Lille (FRA)",
+   "date": "04 APR 2026",
+   "resultScore": 1252,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:32.84",
+   "venue": "China Textile City Sports Centre, Shaoxing/Keqiao (CHN)",
+   "date": "16 MAY 2026",
+   "resultScore": 1216,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:29.09",
+   "venue": "Olympic Stadium, London (GBR)",
+   "date": "18 JUL 2026",
+   "resultScore": 1212,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "8:39.80",
+   "venue": "Track & Field complex QAZAQSTAN, Astana (KAZ) (i)",
+   "date": "25 JAN 2025",
+   "resultScore": 1198,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "9:21.42",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "04 JUL 2026",
+   "resultScore": 1164,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:29.09",
+   "venue": "Olympic Stadium, London (GBR)",
+   "date": "18 JUL 2026",
+   "resultScore": 1212,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Novuna London Athletics Meet",
+   "listPosition": "22"
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "9:21.42",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "04 JUL 2026",
+   "resultScore": 1164,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Prefontaine Classic",
+   "listPosition": "3"
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:32.84",
+   "venue": "China Textile City Sports Centre, Shaoxing/Keqiao (CHN)",
+   "date": "16 MAY 2026",
+   "resultScore": 1216,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Wanda Diamond League",
+   "listPosition": "13"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:15",
+   "venue": "Lille (FRA)",
+   "date": "04 APR 2026",
+   "resultScore": 1252,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Urban Trail de Lille - 5 et 10km",
+   "listPosition": "1"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-12-12",
+   "competition": "Sharqiyah International Race - 5km, Al Khobar",
+   "country": "KSA",
+   "category": "GL",
+   "race": "F",
+   "place": "1",
+   "mark": "14:58",
+   "score": 1167,
+   "competitionId": "7244308"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-09-04",
+   "competition": "Allianz Memorial van Damme, Boudewijnstadion, Bruxelles",
+   "country": "BEL",
+   "category": "DF",
+   "race": "F",
+   "place": "9",
+   "mark": "14:40.27",
+   "score": 1202,
+   "competitionId": "7214029"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-08-23",
+   "competition": "Silesia Kamila Skolimowska Memorial, Stadion Śląski, Chorzów",
+   "country": "POL",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "14:55.46",
+   "score": 1172,
+   "competitionId": "7214026"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-07-18",
+   "competition": "Novuna London Athletics Meet, Olympic Stadium, London",
+   "country": "GBR",
+   "category": "GW",
+   "race": "F",
+   "place": "10",
+   "mark": "8:29.09",
+   "score": 1212,
+   "competitionId": "7214025"
+  },
+  {
+   "discipline": "2 Miles",
+   "date": "2026-07-04",
+   "competition": "Prefontaine Classic, Hayward Field, Eugene, OR",
+   "country": "USA",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "9:21.42",
+   "score": 1164,
+   "competitionId": "7214024"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-07-04",
+   "competition": "Prefontaine Classic, Hayward Field, Eugene, OR",
+   "country": "USA",
+   "category": "F",
+   "race": "F",
+   "place": "",
+   "mark": "8:48.88",
+   "score": 1143,
+   "competitionId": "7214024"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-06-19",
+   "competition": "Doha Meeting, Suhaim bin Hamad Stadium, Doha",
+   "country": "QAT",
+   "category": "GW",
+   "race": "F",
+   "place": "3",
+   "mark": "14:55.65",
+   "score": 1171,
+   "competitionId": "7214015"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-05-16",
+   "competition": "Wanda Diamond League, China Textile City Sports Centre, Shaoxing/Keqiao",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "7",
+   "mark": "14:32.84",
+   "score": 1216,
+   "competitionId": "7214016"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-04-04",
+   "competition": "Urban Trail de Lille - 5 et 10km, Lille",
+   "country": "FRA",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "14:15",
+   "score": 1252,
+   "competitionId": "7236174"
+  },
+  {
+   "discipline": "Cross Country U20 Race",
+   "date": "2026-01-10",
+   "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
+   "country": "USA",
+   "category": "B",
+   "race": "F",
+   "place": "1",
+   "mark": "18:52",
+   "score": 0,
+   "competitionId": "7206650"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "2 Miles",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "9:21.42",
+     "venue": "Hayward Field, Eugene, OR (USA)",
+     "date": "04 JUL 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "14:44",
+     "venue": "Al Khobar (KSA)",
+     "date": "14 DEC 2024"
+    },
+    {
+     "season": "2026",
+     "mark": "14:15",
+     "venue": "Lille (FRA)",
+     "date": "04 APR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Cross Country Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Cross Country U20 Race",
+     "competition": "World Athletics Cross Country Championships Tallahasse 2026",
+     "mark": "18:52",
+     "date": "10 JAN 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "Cross Country U20 Race",
+     "competition": "World Athletics Cross Country Championships Belgrade 2024",
+     "mark": "19:28",
+     "date": "30 MAR 2024"
+    }
+   ]
+  },
+  {
+   "category": "World U20 Championships",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "3000 Metres",
+     "competition": "World Athletics U20 Championships Lima 2024",
+     "mark": "8:53.64",
+     "date": "30 AUG 2024"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 5000m",
+   "place": 20,
+   "rankingScore": 1255
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 232,
+   "rankingScore": 1269
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/marta-alemayo-15131346"
+}

@@ -1001,6 +1001,14 @@
      "rank": 4,
      "mark": "58:05",
      "date": "2026-02-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7243579,
+     "level": "gold",
+     "event": "Men's Half Marathon",
+     "place": 3,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -1785,6 +1793,14 @@
      "event": "Women's Marathon",
      "place": 1,
      "date": "2026-01-18"
+    },
+    {
+     "kind": "race",
+     "raceId": 7235587,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 1,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -1950,6 +1966,20 @@
      "event": "Men's Marathon",
      "place": 1,
      "date": "2026-12-06"
+    }
+   ]
+  },
+  "14650107": {
+   "name": "Chala REGASA",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235587,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 1,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -4255,6 +4285,14 @@
      "event": "Men's Marathon",
      "place": 3,
      "date": "2026-12-06"
+    },
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Men's 5 Kilometres Road",
+     "place": 1,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -4388,6 +4426,14 @@
      "rank": 6,
      "mark": "1:04:22",
      "date": "2026-05-17"
+    },
+    {
+     "kind": "race",
+     "raceId": 7243579,
+     "level": "gold",
+     "event": "Women's Half Marathon",
+     "place": 1,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -5329,6 +5375,20 @@
     }
    ]
   },
+  "14975226": {
+   "name": "Kuma GIRMA",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Men's 5 Kilometres Road",
+     "place": 4,
+     "date": "2026-12-12"
+    }
+   ]
+  },
   "14975265": {
    "name": "Bertukan WELDE",
    "since": "2026-03-01",
@@ -5529,6 +5589,20 @@
      "event": "Women's Marathon",
      "place": 5,
      "date": "2026-03-15"
+    }
+   ]
+  },
+  "15006149": {
+   "name": "Debash DESTA",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235587,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 2,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -5795,6 +5869,14 @@
      "event": "Women's Marathon",
      "place": 8,
      "date": "2026-08-30"
+    },
+    {
+     "kind": "race",
+     "raceId": 7235587,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 3,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -5857,6 +5939,20 @@
      "rank": 11,
      "mark": "30:01",
      "date": "2026-03-07"
+    }
+   ]
+  },
+  "15043002": {
+   "name": "Yenenesh SHIMKET",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Women's 5 Kilometres Road",
+     "place": 5,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -5931,6 +6027,20 @@
     }
    ]
   },
+  "15058747": {
+   "name": "Yismaw DILLU",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Men's 5 Kilometres Road",
+     "place": 2,
+     "date": "2026-12-12"
+    }
+   ]
+  },
   "15058748": {
    "name": "Nibret KINDE",
    "since": "2026-10-04",
@@ -5941,6 +6051,20 @@
      "rank": 8,
      "mark": "27:02",
      "date": "2026-10-04"
+    }
+   ]
+  },
+  "15058804": {
+   "name": "Hawi ABERA",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Women's 5 Kilometres Road",
+     "place": 3,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -6108,6 +6232,20 @@
     }
    ]
   },
+  "15092494": {
+   "name": "Negasa DEKEBA",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235587,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 3,
+     "date": "2026-12-12"
+    }
+   ]
+  },
   "15098714": {
    "name": "Florence NIYONKURU",
    "since": "2026-04-26",
@@ -6221,6 +6359,28 @@
      "event": "Men's Half Marathon",
      "place": 3,
      "date": "2026-03-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7235587,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 2,
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  "15116733": {
+   "name": "Bikile AMESU",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7243579,
+     "level": "gold",
+     "event": "Women's Half Marathon",
+     "place": 3,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -6327,6 +6487,20 @@
     }
    ]
   },
+  "15131346": {
+   "name": "Marta ALEMAYO",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Women's 5 Kilometres Road",
+     "place": 1,
+     "date": "2026-12-12"
+    }
+   ]
+  },
   "15138312": {
    "name": "Harbert KIBET",
    "since": "2026-02-22",
@@ -6367,6 +6541,20 @@
      "event": "Women's Marathon",
      "place": 3,
      "date": "2026-01-18"
+    }
+   ]
+  },
+  "15143214": {
+   "name": "Almaz YOHANNIS",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Women's 5 Kilometres Road",
+     "place": 2,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -6704,6 +6892,20 @@
     }
    ]
   },
+  "15223905": {
+   "name": "Fasika AYELE",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Men's 5 Kilometres Road",
+     "place": 5,
+     "date": "2026-12-12"
+    }
+   ]
+  },
   "15226978": {
    "name": "Vincent KIPKORIR",
    "since": "2026-03-15",
@@ -6729,6 +6931,20 @@
      "event": "Women's Marathon",
      "place": 4,
      "date": "2026-10-18"
+    }
+   ]
+  },
+  "15229830": {
+   "name": "Fikadu LICHE",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7243579,
+     "level": "gold",
+     "event": "Men's Half Marathon",
+     "place": 2,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -6819,6 +7035,34 @@
      "event": "Men's Half Marathon",
      "place": 1,
      "date": "2026-03-29"
+    }
+   ]
+  },
+  "15308465": {
+   "name": "Abdrselam WORKU",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Men's 5 Kilometres Road",
+     "place": 3,
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  "15309271": {
+   "name": "Bernesh DESSIE",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244308,
+     "level": "platinum",
+     "event": "Women's 5 Kilometres Road",
+     "place": 4,
+     "date": "2026-12-12"
     }
    ]
   },
@@ -6919,6 +7163,34 @@
      "date": "2026-11-01"
     }
    ]
+  },
+  "15362678": {
+   "name": "Wudinesh KENENI",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7243579,
+     "level": "gold",
+     "event": "Women's Half Marathon",
+     "place": 2,
+     "date": "2026-12-12"
+    }
+   ]
+  },
+  "15362679": {
+   "name": "Sime SHIBESHI",
+   "since": "2026-12-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7243579,
+     "level": "gold",
+     "event": "Men's Half Marathon",
+     "place": 1,
+     "date": "2026-12-12"
+    }
+   ]
   }
  },
  "thresholds": {
@@ -6947,5 +7219,5 @@
    "from": 2025
   }
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-14"
 }

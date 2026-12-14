@@ -1,0 +1,373 @@
+{
+ "id": "15058747",
+ "givenName": "Yismaw",
+ "familyName": "DILLU",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2005-09-11",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "10,000 Metres",
+   "mark": "27:08.85",
+   "venue": "Estadio Enrique Lopez Cuenca, Nerja (ESP)",
+   "date": "23 JUN 2023",
+   "resultScore": 1212,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:23",
+   "venue": "Cardiff (GBR)",
+   "date": "05 OCT 2025",
+   "resultScore": 1211,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "13:00",
+   "venue": "Al Khobar (KSA)",
+   "date": "13 DEC 2025",
+   "resultScore": 1210,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:37",
+   "venue": "Castellón (ESP)",
+   "date": "16 FEB 2025",
+   "resultScore": 1168,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:28.57",
+   "venue": "Morton Stadium, Santry, Dublin (IRL)",
+   "date": "10 JUL 2026",
+   "resultScore": 1107,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "3:58.70",
+   "venue": "University of Stirling Track, Stirling (GBR)",
+   "date": "30 AUG 2025",
+   "resultScore": 1090,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:42.39",
+   "venue": "University of Stirling Track, Stirling (GBR)",
+   "date": "30 AUG 2025",
+   "resultScore": 1075,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:28.57",
+   "venue": "Morton Stadium, Santry, Dublin (IRL)",
+   "date": "10 JUL 2026",
+   "resultScore": 1107,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Morton Games",
+   "listPosition": "261"
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "29:01.79",
+   "venue": "Ethiopian Sport Academy, Addis Ababa (ETH)",
+   "date": "25 MAR 2026",
+   "resultScore": 1039,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Ethiopian Championships",
+   "listPosition": "585"
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "29:01.79",
+   "venue": "Addis Ababa Stadium, Addis Ababa (ETH)",
+   "date": "18 APR 2026",
+   "resultScore": 1039,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Addis Ababa Grand Prix"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "13:13",
+   "venue": "Al Khobar (KSA)",
+   "date": "12 DEC 2026",
+   "resultScore": 1162,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Sharqiyah International Race - 5km"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "28:32",
+   "venue": "Port Gentil (GAB)",
+   "date": "28 JUN 2026",
+   "resultScore": 1083,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "10KM Port Gentil",
+   "listPosition": "303"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:06",
+   "venue": "Ras Al Khaimah (UAE)",
+   "date": "14 FEB 2026",
+   "resultScore": 1182,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Ras Al Khaimah Half Marathon",
+   "listPosition": "79"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-12-12",
+   "competition": "Sharqiyah International Race - 5km, Al Khobar",
+   "country": "KSA",
+   "category": "GL",
+   "race": "F",
+   "place": "2",
+   "mark": "13:13",
+   "score": 1162,
+   "competitionId": "7244308"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-11-22",
+   "competition": "Great Ethiopian Run 10km Presented by Bank of America, Addis Ababa",
+   "country": "ETH",
+   "category": "E",
+   "race": "F",
+   "place": "1",
+   "mark": "28:34",
+   "score": 1080,
+   "competitionId": "7244363"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-10-04",
+   "competition": "Cardiff Half Marathon, Cardiff",
+   "country": "GBR",
+   "category": "C",
+   "race": "F",
+   "place": "2",
+   "mark": "1:00:18",
+   "score": 1174,
+   "competitionId": "7240793"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-08-23",
+   "competition": "Antrim Coast Half Marathon, Larne",
+   "country": "GBR",
+   "category": "C",
+   "race": "F",
+   "place": "5",
+   "mark": "1:01:06",
+   "score": 1142,
+   "competitionId": "7238724"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-07-10",
+   "competition": "Morton Games, Morton Stadium, Santry, Dublin",
+   "country": "IRL",
+   "category": "C",
+   "race": "F1",
+   "place": "8",
+   "mark": "13:28.57",
+   "score": 1107,
+   "competitionId": "7233919"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-06-28",
+   "competition": "10KM Port Gentil, Port Gentil",
+   "country": "GAB",
+   "category": "B",
+   "race": "F",
+   "place": "4",
+   "mark": "28:32",
+   "score": 1083,
+   "competitionId": "7239719"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-04-26",
+   "competition": "TCS World 10K Bengaluru, Bengaluru",
+   "country": "IND",
+   "category": "B",
+   "race": "F",
+   "place": "14",
+   "mark": "28:59",
+   "score": 1043,
+   "competitionId": "7236016"
+  },
+  {
+   "discipline": "10,000 Metres",
+   "date": "2026-04-18",
+   "competition": "Addis Ababa Grand Prix, Addis Ababa Stadium, Addis Ababa",
+   "country": "ETH",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "29:01.79",
+   "score": 1039,
+   "competitionId": "7239468"
+  },
+  {
+   "discipline": "10,000 Metres",
+   "date": "2026-03-25",
+   "competition": "Ethiopian Championships, Ethiopian Sport Academy, Addis Ababa",
+   "country": "ETH",
+   "category": "B",
+   "race": "F",
+   "place": "8",
+   "mark": "29:01.79",
+   "score": 1039,
+   "competitionId": "7234052"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-02-14",
+   "competition": "Ras Al Khaimah Half Marathon, Ras Al Khaimah",
+   "country": "UAE",
+   "category": "B",
+   "race": "F",
+   "place": "8",
+   "mark": "1:00:06",
+   "score": 1182,
+   "competitionId": "7237781"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Mile",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "3:58.70",
+     "venue": "University of Stirling Track, Stirling (GBR)",
+     "date": "30 AUG 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "13:09",
+     "venue": "Al Khobar (KSA)",
+     "date": "09 DEC 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "13:00",
+     "venue": "Al Khobar (KSA)",
+     "date": "13 DEC 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "13:13",
+     "venue": "Al Khobar (KSA)",
+     "date": "12 DEC 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "28:30",
+     "venue": "Addis Ababa (ETH)",
+     "date": "17 NOV 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "27:37",
+     "venue": "Castellón (ESP)",
+     "date": "16 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "28:32",
+     "venue": "Port Gentil (GAB)",
+     "date": "28 JUN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "59:23",
+     "venue": "Cardiff (GBR)",
+     "date": "05 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:00:06",
+     "venue": "Ras Al Khaimah (UAE)",
+     "date": "14 FEB 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Cross Country Championships",
+   "results": [
+    {
+     "place": "4.",
+     "discipline": "Cross Country U20 Race",
+     "competition": "World Athletics Cross Country Championships Belgrade 2024",
+     "mark": "22:48",
+     "date": "30 MAR 2024"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Road Running",
+   "place": 17,
+   "rankingScore": 1219
+  },
+  {
+   "eventGroup": "Men's 10,000m",
+   "place": 360,
+   "rankingScore": 1073
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 684,
+   "rankingScore": 1219
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/yismaw-dillu-15058747"
+}

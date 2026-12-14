@@ -4,44 +4,64 @@ A race is fetched until results are found; after that the stored file is kept.
 Run with --force to refetch everything.
 """
 import os
+import re
 import sys
 
 import wa
 
-RESULTS_PAGE = "/competition/calendar-results/results/%s"
+RESULTS_PAGE = "/en/competitions/calendar-results/results/%s"
+GENDER = {"m": "M", "w": "W", "x": "X"}
 
 
-def parse_events(props, top_n):
+def athlete_slug(url):
+    """'https://www.worldathletics.org/en/athletes/sammy-kitwara-14208598/' -> 'sammy-kitwara-14208598'"""
+    m = re.search(r"/athletes/([^/?#]+)/?$", url or "")
+    return m.group(1) if m else None
+
+
+def birth_date(iso, year):
+    """'1986-11-26' -> '26 NOV 1986' as before the redesign. When only the year is known
+    the site now gives 1 January of it ('2003-01-01'), where it used to show '2003'."""
+    if not iso:
+        return year or None
+    if iso.endswith("-01-01"):
+        return iso[:4]
+    return wa.wa_date(iso)
+
+
+def parse_events(view):
+    """The events of one results page (its 'initialView' data) in the stored format."""
+    genders = dict((str(o.get("value")), o.get("genderCode")) for o in view.get("disciplineOptions") or [])
     out = []
-    data = props.get("calendarEventsResults") or {}
-    for title in data.get("eventTitles") or []:
-        for ev in title.get("events") or []:
-            if ev.get("isRelay"):
-                continue
+    for group in view.get("groups") or []:
+        for disc in group.get("disciplines") or []:
             # the final is the last race listed; road races have one race only
-            races = [r for r in (ev.get("races") or []) if r.get("results")]
+            races = [r for r in disc.get("races") or [] if r.get("rows")
+                     and not (r.get("context") or {}).get("isRelay")]
             if not races:
                 continue
             race = races[-1]
             rows = []
-            for r in race["results"]:
-                comp = r.get("competitor") or {}
+            for r in race["rows"]:
+                ath = r.get("athlete") or {}
+                result = r.get("result") or ""
                 rows.append({
-                    "place": (r.get("place") or "").rstrip("."),
-                    "mark": r.get("mark"),
-                    "name": comp.get("name"),
-                    "nat": r.get("nationality"),
-                    "athleteId": wa.athlete_id(comp.get("urlSlug")),
-                    "slug": comp.get("urlSlug"),
-                    "birthDate": comp.get("birthDate"),
-                    "records": r.get("records") or "",
-                    "remark": r.get("remark") or "",
+                    "place": (r.get("rank") or "").rstrip("."),
+                    "mark": result,
+                    "name": " ".join(x for x in (ath.get("firstName"), ath.get("lastName")) if x),
+                    "nat": ath.get("nationalityCode"),
+                    "athleteId": wa.athlete_id(ath.get("url")) or (str(ath["id"]) if ath.get("id") else None),
+                    "slug": athlete_slug(ath.get("url")),
+                    "birthDate": birth_date(ath.get("ISOBirthDate"), r.get("birthDate")),
+                    "records": ", ".join(str(x.get("value") if isinstance(x, dict) else x) for x in r.get("records") or []),
+                    "remark": "",
                 })
+            name = race.get("disciplineName") or ""
             out.append({
-                "event": ev.get("event"),
-                "eventId": ev.get("eventId"),
-                "gender": ev.get("gender"),
-                "distance": wa.distance_from_name(ev.get("event") or ""),
+                "event": name,
+                "eventId": int(disc["id"]) if str(disc.get("id", "")).isdigit() else disc.get("id"),
+                "gender": GENDER.get(genders.get(str(disc.get("id"))) or "", None),
+                "distance": wa.distance_from_name(name),
                 "results": rows,
             })
     return out
@@ -51,23 +71,23 @@ def fetch_race(race, top_n, max_age_hours=0):
     """max_age_hours > 0 re-reads the page from the local cache when it is that fresh."""
     merged = {}
     order = []
-    props = wa.page_props(wa.fetch(RESULTS_PAGE % race["id"], max_age_hours=max_age_hours))
-    days = ((props.get("calendarEventsResults") or {}).get("options") or {}).get("days") or []
-    pages = [props]
-    for d in days[1:]:  # multi-day championships
-        pages.append(wa.page_props(wa.fetch((RESULTS_PAGE % race["id"]) + "?day=%s" % d.get("day"), max_age_hours=max_age_hours)))
-    for i, p in enumerate(pages):
-        for ev in parse_events(p, top_n):
-            key = (ev["eventId"], ev["gender"])
-            if key not in merged:
-                merged[key] = dict(ev, _pages=set([i]), _groups=1)
-                order.append(key)
-            elif i not in merged[key]["_pages"]:
-                continue  # same event repeated on another day's page
-            else:
-                # some races list the elite field and a second field separately
-                merged[key]["results"] = merged[key]["results"] + ev["results"]
-                merged[key]["_groups"] += 1
+    view = wa.rsc_find(wa.fetch(RESULTS_PAGE % race["id"], max_age_hours=max_age_hours), "initialView") or {}
+    days = view.get("dayOptions") or []
+    race["_days"] = len(days)
+    if len(days) > 1:
+        # Since the December 2026 redesign the page serves its first day only; the other
+        # days are loaded by the browser. Multi-day championships need a hand check.
+        print("  ! %s: %d days, only the first day's results are read" % (
+            race["name"].encode("ascii", "replace").decode(), len(days)))
+    for ev in parse_events(view):
+        key = (ev["eventId"], ev["gender"])
+        if key not in merged:
+            merged[key] = dict(ev, _groups=1)
+            order.append(key)
+        else:
+            # some races list the elite field and a second field separately
+            merged[key]["results"] = merged[key]["results"] + ev["results"]
+            merged[key]["_groups"] += 1
     events = []
     for key in order:
         ev = merged[key]
@@ -89,7 +109,6 @@ def fetch_race(race, top_n, max_age_hours=0):
             for n, r in enumerate(timed):
                 r["place"] = str(n + 1)
             rows = timed
-        ev.pop("_pages")
         ev["finishers"] = len([r for r in rows if wa.mark_seconds(r["mark"]) is not None])
         ev["results"] = rows[:top_n]
         events.append(ev)
@@ -115,6 +134,11 @@ def main():
         except Exception as e:
             print("  ! %s: %s" % (race["name"].encode("ascii", "replace").decode(), e))
             events = []
+        old = wa.load_json(path) if race.get("_days", 1) > 1 else None
+        if old:
+            # only the first day was read: keep the stored events of the other days
+            have = set((e["eventId"], e["gender"]) for e in events)
+            events = events + [e for e in old["events"] if (e["eventId"], e["gender"]) not in have]
         if not events:
             missing += 1
             print("  no results yet:", race["startDate"], race["name"].encode("ascii", "replace").decode())

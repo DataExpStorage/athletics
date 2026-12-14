@@ -731,7 +731,7 @@
         })) : '<p class="muted">Not in the season top 100 at marathon, half marathon or 10 km.</p>') + '</div>' +
           appsCard(id) + '</div></div>' + athleteNotesCard(id) + athleteEntriesCard(id);
         return html + '<p class="muted">Career details (personal bests, full results, honours) are added gradually, a few athletes per update. ' +
-          '<a href="https://worldathletics.org/athletes/athlete=' + esc(id) + '" target="_blank" rel="noopener">Profile at World Athletics ↗</a></p>';
+          '<a href="https://www.worldathletics.org/en/athletes/' + encodeURIComponent(id) + '" target="_blank" rel="noopener">Profile at World Athletics ↗</a></p>';
       }
 
       var pbs = (a.personalBests || []).filter(function (p) { return isRoad(p.discipline); }).sort(byLength);

@@ -6,6 +6,7 @@ their side needs fixing in one place only. Standard library only.
 import datetime
 import hashlib
 import html as htmllib
+import http.cookiejar
 import json
 import os
 import re
@@ -16,11 +17,14 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 CACHE = os.path.join(ROOT, ".cache")
-BASE = "https://worldathletics.org"
+BASE = "https://www.worldathletics.org"
+DAPI = "https://dapi.worldathletics.org/v2/content/en-gb"  # the site's content API (articles)
 USER_AGENT = "Mozilla/5.0 (compatible; personal-athletics-tracker)"
 MIN_INTERVAL = 1.0  # seconds between requests
 
 _last_request = [0.0]
+# The site sets cookies while redirecting; without them some requests loop between redirects.
+_opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
 
 
 class Refused(RuntimeError):
@@ -45,7 +49,7 @@ def fetch(path, max_age_hours=0):
         _last_request[0] = time.time()
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=60) as resp:
+            with _opener.open(req, timeout=60) as resp:
                 status = resp.getcode()
                 text = resp.read().decode("utf-8", errors="replace")
             if status != 200 or not text.strip():
@@ -69,16 +73,123 @@ def fetch(path, max_age_hours=0):
     raise RuntimeError("Could not fetch %s: %s" % (url, last_error))
 
 
-def page_props(text):
-    """Extract the pageProps object embedded in a WA page."""
-    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', text, re.S)
-    if not m:
+def fetch_json(path, max_age_hours=0):
+    """Fetch a JSON endpoint of the site (or the content API) and parse it."""
+    return json.loads(fetch(path, max_age_hours=max_age_hours))
+
+
+def rsc_items(text):
+    """The data a WA page carries for its components, as a list of parsed JSON values.
+
+    Since the December 2026 redesign the pages are Next.js App Router pages: the data
+    sits in the React Server Components stream, pushed in script chunks as
+    self.__next_f.push([1,"..."]); joined, the stream is lines of the form <hex id>:<JSON>."""
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,(".*?")\]\)</script>', text, re.S)
+    if not chunks:
         raise RuntimeError("Page has no embedded data (site layout changed?)")
-    return json.loads(m.group(1))["props"]["pageProps"]
+    stream = "".join(json.loads(c) for c in chunks)
+    items = []
+    for m in re.finditer(r"(?m)^[0-9a-f]+:([\[{].*)$", stream):
+        try:
+            items.append(json.loads(m.group(1)))
+        except ValueError:
+            pass
+    return items
+
+
+def _walk(obj):
+    stack = [obj]
+    while stack:
+        o = stack.pop()
+        if isinstance(o, dict):
+            yield o
+            stack.extend(reversed(list(o.values())))
+        elif isinstance(o, list):
+            stack.extend(reversed(o))
+
+
+def rsc_find(text, key, items=None):
+    """The value of the first object on the page that has `key` (None if there is none)."""
+    for item in items if items is not None else rsc_items(text):
+        for o in _walk(item):
+            if key in o:
+                return o[key]
+    return None
+
+
+def rsc_find_all(text, key, items=None):
+    """Every object on the page that has `key`."""
+    return [o for item in (items if items is not None else rsc_items(text)) for o in _walk(item) if key in o]
+
+
+def rsc_texts(text):
+    """The visible texts of a WA page in reading order (for data the page only renders,
+    such as the athlete header and world ranking cards)."""
+    chunks = re.findall(r'self\.__next_f\.push\(\[1,(".*?")\]\)</script>', text, re.S)
+    if not chunks:
+        raise RuntimeError("Page has no embedded data (site layout changed?)")
+    stream = "".join(json.loads(c) for c in chunks)
+    lines = {}
+    for m in re.finditer(r"(?m)^([0-9a-f]+):([\[{].*)$", stream):
+        try:
+            lines[m.group(1)] = json.loads(m.group(2))
+        except ValueError:
+            pass
+    out = []
+
+    def walk(o, depth, seen):
+        if depth > 400:
+            return
+        if isinstance(o, str):
+            ref = re.match(r"^\$L?([0-9a-f]+)$", o)
+            if ref:
+                if ref.group(1) in lines and ref.group(1) not in seen:
+                    walk(lines[ref.group(1)], depth + 1, seen | {ref.group(1)})
+            elif not o.startswith("$") and o.strip():
+                out.append(o.strip())
+        elif isinstance(o, bool) or o is None:
+            return
+        elif isinstance(o, (int, float)):
+            out.append(str(o))
+        elif isinstance(o, list):
+            if len(o) == 4 and o[0] == "$" and isinstance(o[3], dict):
+                walk(o[3].get("children"), depth + 1, seen)
+            else:
+                for x in o:
+                    walk(x, depth + 1, seen)
+        elif isinstance(o, dict):
+            if "children" in o:
+                walk(o["children"], depth + 1, seen)
+            else:  # a wrapper (the stream's root): follow its trees, not its plain props
+                for v in o.values():
+                    if isinstance(v, list) or (isinstance(v, str) and re.match(r"^\$L?[0-9a-f]+$", v)):
+                        walk(v, depth + 1, seen)
+
+    referenced = set()
+    for key, value in lines.items():
+        referenced |= set(re.findall(r'"\$L?([0-9a-f]+)"', json.dumps(value))) - {key}
+    for key, value in lines.items():  # start from the lines no other line points to
+        if key not in referenced:
+            walk(value, 0, {key})
+    return out
+
+
+def rsc_value(v):
+    """React Server Components write undefined as the string '$undefined'."""
+    return None if v == "$undefined" else v
+
+
+def wa_date(iso):
+    """'2014-10-12' -> '12 OCT 2014', the date format of the old WA pages kept in the data."""
+    try:
+        return datetime.datetime.strptime(iso[:10], "%Y-%m-%d").strftime("%d %b %Y").upper()
+    except (TypeError, ValueError):
+        return iso
 
 
 def athlete_id(href_or_slug):
-    """'/athletes/kenya/name-14989897' or '/athletes/athlete=14758189' -> '14989897'.
+    """'/athletes/kenya/name-14989897', '/en/athletes/name-14989897/' or
+    '/athletes/athlete=14758189' -> '14989897'.
 
     World Athletics writes the same number with a leading zero in some places
     ('...-014989897') and without it in others, so leading zeros are dropped: one

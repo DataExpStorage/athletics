@@ -1,12 +1,12 @@
 {
  "season": 2027,
- "updated": "2026-12-10",
- "source": "https://worldathletics.org/competition/calendar-results?competitionGroupId=3775",
+ "updated": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races",
  "labelRaceCounts": {
   "Gold": 20,
+  "Elite": 17,
   "Platinum": 15,
-  "Label": 49,
-  "Elite": 17
+  "Label": 49
  },
  "races": [
   {
