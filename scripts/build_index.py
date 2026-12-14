@@ -18,11 +18,14 @@ SITE_DATA = os.path.join(wa.ROOT, "site", "data")
 
 
 def add_prize_money(race, entry, rates):
-    """Attach place prizes and reported bonuses (in US dollars too) to a race's result rows."""
-    rate = rates.get(entry["currency"])
+    """Attach place prizes and reported bonuses (in US dollars too) to a race's result rows.
+    Other currencies are converted at the rate of the race date (data/exchange_rates.json,
+    filled by fetch_rates.py); without one, amounts are shown in their own currency only."""
+    rate = 1.0 if entry["currency"] == "USD" else (rates.get(race["startDate"]) or {}).get(entry["currency"])
     race["prize"] = {
         "currency": entry["currency"],
         "usdRate": rate,
+        "rateDate": race["startDate"] if rate and entry["currency"] != "USD" else None,
         "placesNote": entry.get("places_note"),
         "bonusRules": entry.get("bonus_rules"),
         "confidence": entry.get("confidence"),
@@ -226,7 +229,8 @@ def main():
         sys.stdout.buffer.write(("Not building: researched files failed validation (%d):\n  " % len(errors)
                                  + "\n  ".join(errors) + "\n").encode("utf-8", "replace"))
         sys.exit(1)
-    prize_cfg = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}, "usd_rates": {}})
+    prize_cfg = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})
+    rates = wa.load_json(os.path.join(wa.DATA, "exchange_rates.json"), {}).get("rates") or {}
     races = []
     for race in wa.all_races():
         race = dict(race)
@@ -246,7 +250,7 @@ def main():
             } for ev in res["events"]]
         entry = prize_cfg["races"].get(str(race["id"]))
         if entry:
-            add_prize_money(race, entry, prize_cfg.get("usd_rates", {}))
+            add_prize_money(race, entry, rates)
         races.append(race)
 
     toplists = {}

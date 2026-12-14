@@ -38,6 +38,10 @@ jobs:
           python fetch_toplists.py
           python update_focus.py
           python fetch_athletes.py
+      - name: Fetch exchange rates
+        # the race-date rate of each non-USD prize currency (stored once); on a push the
+        # rate is used for the build and committed by the next scheduled run
+        run: python scripts/fetch_rates.py || echo "Exchange rates could not be fetched; stored rates are used."
       - name: Check fetched data
         # never commit a download that fails the project's checks (the stored data stays)
         if: github.event_name != 'push'

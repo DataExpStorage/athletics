@@ -611,7 +611,7 @@
     }
     var p = r.prize, conf = { high: 'Organiser or several agreeing sources', medium: 'One source', low: 'Partial or conflicting sources' }[p.confidence] || '';
     return '<div class="card"><h2>Prize money</h2><dl class="kv">' +
-      '<dt>Winner</dt><dd>' + money(p.first, p.currency) + ' each for women and men' + (p.currency !== 'USD' && p.usdRate ? ' <span class="muted">(about ' + money(p.first * p.usdRate, 'USD') + ')</span>' : '') + '</dd>' +
+      '<dt>Winner</dt><dd>' + money(p.first, p.currency) + ' each for women and men' + (p.currency !== 'USD' && p.usdRate ? ' <span class="muted">(about ' + money(p.first * p.usdRate, 'USD') + ' at the race-day rate)</span>' : '') + '</dd>' +
       (p.bonusRules ? '<dt>Bonuses</dt><dd>' + esc(p.bonusRules) + '</dd>' : '') +
       (p.placesNote ? '<dt>Note</dt><dd>' + esc(p.placesNote) + '</dd>' : '') +
       '<dt>Reliability</dt><dd>' + conf + ' <span class="muted">· checked ' + fmtDate(p.checked, true) + '</span></dd>' +

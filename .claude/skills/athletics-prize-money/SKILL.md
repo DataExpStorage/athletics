@@ -45,8 +45,10 @@ Arguments: `$ARGUMENTS`
 }
 ```
 
-- `currency`: a three-letter code that already has a rate in `usd_rates`. If the race pays
-  in a currency that is not listed, leave the race out and say so in your report.
+- `currency`: the three-letter code of the currency the race pays in; record the amounts
+  as published, never converted. It must be one of the codes listed under `currencies` in
+  `data/exchange_rates.json` (the exchange-rate source; it lists about 340). The dashboard
+  converts to US dollars itself, at the rate of the race date.
 - `places`: open-division place prizes from first place down, as many as published. If
   women and men differ: `{"W": [...], "M": [...]}`.
 - `awarded_bonuses`: only bonuses a source reports as actually paid or earned.
@@ -74,7 +76,8 @@ Arguments: `$ARGUMENTS`
 ```
 
 - `outcome`: `not found` (no table for this year), `conflicting` (sources disagree and no
-  official source settles it) or `currency not listed` (no rate in `usd_rates`).
+  official source settles it) or `currency not listed` (the code is not under `currencies`
+  in `data/exchange_rates.json`).
 - `note`: what you found and why it is not enough; one or two sentences.
 - `sources_tried`: the pages you actually opened, at least one.
 - When a race gets an entry under `races`, remove it from `searched`.

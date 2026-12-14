@@ -110,10 +110,21 @@ def check_prize_money(c):
     data = load(c, path) if os.path.exists(path) else None
     if not isinstance(data, dict):
         return
-    rates = data.get("usd_rates") or {}
-    for cur, rate in rates.items():
-        if not re.match(r"^[A-Z]{3}$", str(cur)) or not isinstance(rate, (int, float)) or isinstance(rate, bool) or rate <= 0:
-            c.fail("usd_rates entry %r is not a currency code with a positive rate" % (cur,))
+    if "usd_rates" in data:
+        c.fail("usd_rates is no longer used: amounts are converted at the race-date rate (data/exchange_rates.json)")
+    # currencies the rate source knows, and the latest rate of each, for a rough size check
+    fx = {}
+    try:
+        with open(os.path.join(ROOT, "data", "exchange_rates.json"), encoding="utf-8") as f:
+            fx = json.load(f)
+    except (ValueError, OSError):
+        pass
+    known = set(fx.get("currencies") or []) if isinstance(fx, dict) else set()
+    latest = {"USD": 1.0}
+    for date in sorted((fx.get("rates") or {}) if isinstance(fx, dict) else {}):
+        for cur, rate in (fx["rates"][date] or {}).items():
+            if isinstance(rate, (int, float)) and not isinstance(rate, bool) and rate > 0:
+                latest[cur] = rate
     for rid, entry in (data.get("races") or {}).items():
         label = "race %s" % rid
         c.digits(rid, "race id")
@@ -123,14 +134,15 @@ def check_prize_money(c):
         cur = entry.get("currency")
         if not isinstance(cur, str) or not re.match(r"^[A-Z]{3}$", cur):
             c.fail("%s: currency must be a three-letter code: %r" % (label, cur))
-        elif cur not in rates:
-            c.fail("%s: currency %s has no rate in usd_rates" % (label, cur))
+        elif known and cur not in known and cur != "USD":
+            c.fail("%s: currency %s is not one the exchange-rate source lists" % (label, cur))
         places = entry.get("places")
         tables = list(places.values()) if isinstance(places, dict) else [places]
         if isinstance(places, dict) and not set(places) <= set(("W", "M")):
             c.fail("%s: places may only be split into W and M" % label)
-        # a place prize above two million US dollars is a typo or a wrong currency
-        rate = rates.get(cur) if isinstance(rates.get(cur), (int, float)) else 1.0
+        # a place prize above two million US dollars is a typo or a wrong currency (checked
+        # once a rate for the currency is stored)
+        rate = latest.get(cur, 0.0)
         for table in tables:
             if not isinstance(table, list) or not table or not all(
                     isinstance(x, (int, float)) and not isinstance(x, bool) and 0 <= x * rate <= MAX_PLACE_USD for x in table):
@@ -359,6 +371,17 @@ def json_files(c, *parts):
 def check_fetched(c):
     """What the fetch scripts store from World Athletics: also untrusted, so the same
     rules apply (no markup, numeric ids, expected shape)."""
+    path = os.path.join(ROOT, "data", "exchange_rates.json")
+    if os.path.exists(path):
+        c.where = "data/exchange_rates.json"
+        fx = load(c, path)
+        if isinstance(fx, dict):
+            for date, table in (fx.get("rates") or {}).items():
+                c.date(date, "rate date")
+                for cur, rate in (table or {}).items() if isinstance(table, dict) else []:
+                    if not re.match(r"^[A-Z]{3}$", str(cur)) or not isinstance(rate, (int, float)) \
+                            or isinstance(rate, bool) or not 0 < rate < 100000:
+                        c.fail("%s: %r is not a currency code with a positive rate" % (date, cur))
     for path, cal in json_files(c, "calendar", "*.json"):
         name = os.path.basename(path)
         if not re.match(r"^\d{4}\.json$", name) or str(cal.get("season")) != name[:-5]:

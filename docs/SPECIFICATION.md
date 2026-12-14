@@ -125,7 +125,8 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 | Path | Contents |
 |---|---|
 | `config/disciplines/road-running.json` | Seasons followed, tiers followed, Majors, extra races, distance overrides, top list distances, limits |
-| `config/prize_money.json` | Researched prize money per race, currency rates |
+| `config/prize_money.json` | Researched prize money per race, in the race's own currency |
+| `scripts/fetch_rates.py` | Exchange rate of each non-USD prize currency on its race date → `data/exchange_rates.json` (one source: currency-api daily rates) |
 | `scripts/wa.py` | The only module that knows how World Athletics pages are built: polite fetching, cache, parsing helpers |
 | `scripts/fetch_calendar.py` | Label calendar → `data/calendar/<season>.json` |
 | `scripts/fetch_results.py` | Results of races run → `data/results/<raceId>.json` |
@@ -415,7 +416,9 @@ Known risks and open points:
   belongs to World Athletics; the project stays personal, non-commercial, low-volume and
   linked to sources. A private alternative is to run everything locally.
 - **Phone layout** has not been properly verified.
-- **Currency rates** for prize totals are fixed approximations set by hand.
+- **Currency rates** come from one free community source (currency-api, daily rates); its
+  figures were checked against the ECB reference rates (within 0.2%), but it is not an
+  official source. Amounts are converted at the race-date rate.
 
 ## 11. Planned extensions
 

@@ -89,11 +89,15 @@ masters prizes, series prizes (for example the Marathon Majors series jackpot).
   athlete by gender and finishing place.
 - `confidence`: `high` = official source or several agreeing sources; `medium` = one
   source; `low` = partial or conflicting.
-- A currency not yet in `usd_rates` needs a rate, which only the owner adds (the
-  research stage may not change `usd_rates`): until then the stage records the race
-  under `searched` with outcome `currency not listed`, or keeps amounts in another
-  currency as text in `bonus_rules`. Rates are fixed approximations used only for
-  season totals.
+- Amounts are recorded in the currency the race pays in, never converted. The dashboard
+  converts every amount to US dollars at the exchange rate of the race date (its
+  `startDate`), all from one source: the daily rates of the free currency-api
+  (github.com/fawazahmed0/exchange-api). `scripts/fetch_rates.py` stores the rate of each
+  non-USD prize currency on its race date in `data/exchange_rates.json`, once (past rates
+  do not change); it runs in every update.yml run. Until a race's rate is stored, the
+  dashboard shows its amounts in their own currency and leaves them out of US-dollar
+  totals. A currency the source does not list is recorded under `searched` with outcome
+  `currency not listed`.
 
 ### Rules
 
@@ -109,13 +113,21 @@ masters prizes, series prizes (for example the Marathon Majors series jackpot).
 
 ### Current state
 
-Entered for 2026 (14 December 2026): Tokyo, London, New York (high); Berlin, Chicago
-(places 1–5), Singapore, Valencia, Guadalajara, Hong Kong–Zhuhai–Macao Bridge, Shanghai
-(medium); Boston (low, places 1–3 only); Nagoya Women's (low, winner only: ¥15,000,000
-from one press report, backed by the organiser's 2027 figure; owner's decision).
+Entered for 2026 (14 December 2026), 26 races:
+- high: Tokyo, London, New York, Mexico City, Burj2Burj Half, Delhi Half, Okpekpe 10 km;
+- medium: Berlin, Chicago (places 1–5), Singapore, Valencia, Guadalajara Half,
+  Hong Kong–Zhuhai–Macao Bridge Half, Shanghai, Hong Kong (places 1–3), Mumbai (places
+  1–3), Daegu (winner), Bengaluru 10K (winner), Port Gentil 10 km (winner), Beijing
+  (winner), Ljubljana (winner), Istanbul (places 1–3);
+- low: Boston (places 1–3), Nagoya Women's (winner, ¥15,000,000 from one press report,
+  backed by the organiser's 2027 figure; owner's decision), Paris (places 1–3, one Kenyan
+  outlet), Ras Al Khaimah Half (winner).
 
-Searched without an entry on 14 December 2026 (see `searched` in the file): Xiamen,
-Osaka Women's, Meishan, Seoul, Yangzhou, Sydney, Amsterdam, Sharqiyah 5 km (not found).
+Searched without an entry on 14 December 2026 (see `searched` in the file): all other
+2026 Platinum and Gold races that were run, 30 in all. Lagos is `conflicting` (pre-race
+release and race reports differ for places 2 and 3); the rest are `not found`, mostly
+because the organiser's pages already show 2027 or give the table only as an image. Not
+yet searched: the 15 Extra races. The Road Running Championships is out of scope.
 
 To improve: Boston needs places 4 and lower and a source that could be opened; Chicago
 needs places 6–10 if paid; Berlin needs a second source and its bonus rules; London's
@@ -508,7 +520,7 @@ Timetable around the turn of the year:
   extra races (`extra_unlabelled_races`: Hamburg Marathon, Lille 10 km, Herzogenaurach
   10 km) to `extra_races` with their event ids; check that every `extra_label_races` entry
   was matched (the calendar update lists the Extra races it found; a sponsor change in a
-  race name can break a match); and check the currency rates in `config/prize_money.json`.
+  race name can break a match).
 
 Prize money in a new season: organisers often change the table (Tokyo has announced a
 first prize of $170,000 for 2027, up from $80,000). Always confirm the year on the
