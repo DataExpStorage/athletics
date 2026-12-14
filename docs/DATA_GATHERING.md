@@ -114,9 +114,9 @@ masters prizes, series prizes (for example the Marathon Majors series jackpot).
 
 ### Current state
 
-Entered for 2026 (14 December 2026), 28 races:
+Entered for 2026 (14 December 2026), 29 races:
 - high: Tokyo, London, New York, Mexico City, Burj2Burj Half, Delhi Half, Okpekpe 10 km,
-  Dubai (winner);
+  Dubai (winner), Lisbon Half (places 1–5, from the organiser's regulations PDF);
 - medium: Berlin, Chicago (places 1–5), Singapore, Valencia, Guadalajara Half,
   Hong Kong–Zhuhai–Macao Bridge Half, Shanghai, Hong Kong (places 1–3), Mumbai (places
   1–3), Daegu (winner), Bengaluru 10K (winner), Port Gentil 10 km (winner), Beijing
@@ -126,11 +126,12 @@ Entered for 2026 (14 December 2026), 28 races:
   outlet), Ras Al Khaimah Half (winner), Brașov 10K (men's winner only).
 
 Searched without an entry on 14 December 2026 (see `searched` in the file): every other
-2026 race that was run, 44 in all, including the Road Running Championships (World
+2026 race that was run, 43 in all, including the Road Running Championships (World
 Athletics confirms prizes for scoring athletes but publishes no breakdown). Lagos is
 `conflicting`; the rest are `not found`, mostly because the organiser's pages already
-show 2027, give the table only as an image, or hold it in a PDF the research tools
-cannot read as text (Lisbon Half, Marugame Half, Seville, Hamburg, Frankfurt).
+show 2027 or give the table only as an image. PDFs the research tools cannot read were
+downloaded and read as text on 14 December (Lisbon: entered; Frankfurt, Hamburg,
+Rotterdam, Valencia 10K: no amounts; Marugame: Japanese text not extractable).
 
 To improve: Boston needs places 4 and lower and a source that could be opened; Chicago
 needs places 6–10 if paid; Berlin needs a second source and its bonus rules; London's

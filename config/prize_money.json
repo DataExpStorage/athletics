@@ -375,6 +375,24 @@
     "https://athleticsillustrated.com/bejiga-and-abreha-deliver-ethiopian-sweep-at-the-2026-trunsylvania-10k/",
     "https://www.runblogrun.com/?p=112686"
    ]
+  },
+  "7236103": {
+   "name": "EDP Lisbon Half Marathon",
+   "currency": "EUR",
+   "places": [
+    1000,
+    750,
+    500,
+    300,
+    200
+   ],
+   "places_note": "Elite places 1 to 5, the same for women and men (Article 16 of the organiser's 2026 regulations). Paid in full only if the winning mark is under 1:03:30 (men) or 1:11:30 (women), otherwise 50%; both 2026 winners were well inside (57:20 and 1:04:48). Veterans' prizes are excluded.",
+   "bonus_rules": "None in the regulations.",
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://maratonaclubedeportugal.com/wp-content/uploads/REGULAMENTO_EDP_MEIA_MARATONA_DE_LISBOA_2026_EN.pdf"
+   ]
   }
  },
  "searched": {
@@ -589,7 +607,7 @@
    "name": "NN Marathon Rotterdam",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 press kit (PDF) could not be read as text, and no press report of the 2026 race gives prize amounts.",
+   "note": "The organiser's 2026 press kit (PDF) could not be read as text, and no press report of the 2026 race gives prize amounts. The 2026 press kit PDF, read as text on 2026-12-14, gives the field, history and records but no prize amounts.",
    "sources_tried": [
     "https://nnmarathonrotterdam.nl/wp-content/uploads/sites/52/2026/04/Persmap-NN-Marathon-Rotterdam-2026-compressed.pdf"
    ]
@@ -715,7 +733,7 @@
    "name": "10K Valencia Ibercaja by Kiprun",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 elite page, registration information and race report give no amounts, and its 2026 data PDF could not be read as text. The current rules (2027 edition) mention cash prizes but list only trophies.",
+   "note": "The organiser's 2026 elite page, registration information and race report give no amounts, and its 2026 data PDF could not be read as text. The current rules (2027 edition) mention cash prizes but list only trophies. The 2026 data PDF (Datos-2026), read as text on 2026-12-14, gives course and record facts but no prize amounts.",
    "sources_tried": [
     "https://10kvalencia.com/en/elite-10k-valencia-2026/",
     "https://registration.10kvalencia.com/inscripcion/10k-valencia-ibercaja-by-kiprun-2026/informacion",
@@ -728,7 +746,7 @@
    "name": "78th Kagawa Marugame International Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's site already shows the 2027 edition, and the 2026 PDFs from the organiser and the prefecture could not be read as text; race reports of the 2026 race give no prize amounts.",
+   "note": "The organiser's site already shows the 2027 edition, and the 2026 PDFs from the organiser and the prefecture could not be read as text; race reports of the 2026 race give no prize amounts. The 2026 entry guide PDF (half-EG) was downloaded on 2026-12-14, but its Japanese text could not be extracted.",
    "sources_tried": [
     "https://www.km-half.com/",
     "https://www.km-half.com/wp-content/uploads/2026/01/half-EG.pdf",
@@ -752,17 +770,6 @@
    "note": "No 2026 regulations with prize amounts were found, and the race reports opened give results only.",
    "sources_tried": [
     "https://mozzartsport.co.ke/athletics/news/kenyan-athlete-moves-inside-world-all-time-top-10-list-after-winning-race-in-spain/62819"
-   ]
-  },
-  "7236103": {
-   "name": "EDP Lisbon Half Marathon",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "The organiser's 2026 regulations (Portuguese and English PDFs) and a 2026 race PDF could not be read as text, and no press report found gives 2026 prize amounts.",
-   "sources_tried": [
-    "https://maratonaclubedeportugal.com/wp-content/uploads/REGULAMENTO_EDP_MEIA_MARATONA_DE_LISBOA_2026_EN.pdf",
-    "https://maratonaclubedeportugal.com/wp-content/uploads/REGULAMENTO_EDP_MEIA_MARATONA_DE_LISBOA_2026_PT.pdf",
-    "https://publicidade.rtp.pt/wp-content/uploads/2026/02/EDP-MEIA-MARATONA-DE-LISBOA-2026.pdf"
    ]
   },
   "7236008": {
@@ -811,7 +818,7 @@
    "name": "40. Haspa Marathon Hamburg",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 programme PDF could not be read as text, and its elite-field announcement and race report give no amounts; press reports of the course record name no bonus.",
+   "note": "The organiser's 2026 programme PDF could not be read as text, and its elite-field announcement and race report give no amounts; press reports of the course record name no bonus. The 2026 programme PDF, read as text on 2026-12-14, is a race-day schedule with no prize amounts.",
    "sources_tried": [
     "https://haspa-marathon-hamburg.de/wp-content/uploads/2026/04/HHM26_Programm_EN.pdf",
     "https://haspa-marathon-hamburg.de/en/our-elite-athletes-for-the-40th-haspa-marathon-hamburg-2026/",
@@ -842,7 +849,7 @@
    "name": "Mainova Frankfurt Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "A 2026 organiser press release PDF could not be read as text, and a pre-race preview and race-day reports give no prize amounts.",
+   "note": "A 2026 organiser press release PDF could not be read as text, and a pre-race preview and race-day reports give no prize amounts. The 2026 press-release PDF (PM05), read as text on 2026-12-14, is about the elite field and gives no prize amounts.",
    "sources_tried": [
     "https://deploy.frankfurt-marathon.com/wp-content/uploads/mainova-frankfurt-marathon_2026-pressemeldungen_PM05_MFM_-19.pdf",
     "https://web.de/magazine/gesundheit/frankfurt-marathon-deutsches-trio-trifft-starke-konkurrenz-42806996",
