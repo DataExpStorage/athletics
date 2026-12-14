@@ -115,18 +115,16 @@ masters prizes, series prizes (for example the Marathon Majors series jackpot).
 ### Current state
 
 Entered for 2026 (14 December 2026), 40 races:
-- high: Tokyo, London, New York, Mexico City, Burj2Burj Half, Delhi Half, Okpekpe 10 km,
-  Dubai (winner), Lisbon Half (places 1–5, from the organiser's regulations PDF);
-- medium: Berlin, Chicago (places 1–5), Singapore, Valencia, Guadalajara Half,
-  Hong Kong–Zhuhai–Macao Bridge Half, Shanghai, Hong Kong (places 1–3), Mumbai (places
-  1–3), Daegu (winner), Bengaluru 10K (winner), Port Gentil 10 km (winner), Beijing
-  (winner), Ljubljana (winner), Istanbul (places 1–3);
-- low: Boston (places 1–3), Nagoya Women's (winner, ¥15,000,000 from one press report,
-  backed by the organiser's 2027 figure; owner's decision), Paris (places 1–3, one Kenyan
-  outlet), Ras Al Khaimah Half (winner), Brașov 10K (men's winner only);
+- high: Tokyo, London, New York, Chicago (places 1–5), Berlin, Mexico City, Valencia,
+  Shanghai, Singapore, Hong Kong, Mumbai, Dubai, Beijing, Istanbul, Burj2Burj Half,
+  Delhi Half, Bengaluru 10K, Okpekpe 10 km, Lisbon Half (places 1–5, from the organiser's
+  regulations PDF);
+- medium: Boston, Ras Al Khaimah Half, Brașov 10K, Guadalajara Half, Hong Kong–Zhuhai–Macao
+  Bridge Half, Daegu (winner), Port Gentil 10 km (winner), Ljubljana (winner);
+- low: Nagoya Women's (winner, ¥15,000,000 from one press report, backed by the organiser's
+  2027 figure; owner's decision), Paris (places 1–3, one Kenyan outlet);
 - Road Running Championships (medium, per event, from Race Results Weekly's annotated
-  results; RRW's 2026 London and Chicago figures match our entries exactly; men's 5 km
-  places 5–8 left out because RRW prints the mile's amounts there);
+  results; men's 5 km places 5–8 left out because RRW prints the mile's amounts there);
 - medium, from Race Results Weekly (rrm.com) "Results Catch-Up" pages, which print what
   each finisher earned: Houston Marathon and Houston Half (with course-record bonuses),
   Seoul (with course-record bonus), Wuxi, Málaga Half (places 1–3), Berlin Half, Sydney
@@ -136,6 +134,17 @@ Entered for 2026 (14 December 2026), 40 races:
   results. RRW lists many more races without amounts ("Not reported", "By private
   arrangement") and does not cover Chongqing, Lagos, Shanghai Half, Meishan, Lille,
   Lanzhou, Dongying or Hangzhou.
+
+On 14 December every earlier 2026 entry that RRW also covers was compared with its page
+text. Every amount we already had agreed with RRW, so RRW's lower places were added and
+the confidence raised (to high where an earlier independent source agreed, to medium where
+that source was weak). RRW also gives the bonuses actually paid: London's time bonuses
+(replacing a press estimate), Berlin's time bonuses and Hong Kong's Marathon Challenge
+bonuses. Valencia now shows what each place was paid, since slower finishers fall into
+lower time bands. Beijing's CNY 60,000 record bonus is converted at the race-day rate
+(USD 8,973); RRW's USD 7,472 fits no 2026 rate. RRW prints no amounts for Daegu, Paris
+("Yes, but not reported"), Port Gentil, Ljubljana, Burj2Burj or the Bridge Half, and
+has no page for Tokyo, Nagoya, Lisbon Half, Mexico City, Guadalajara Half or Okpekpe.
 
 Searched without an entry on 14 December 2026 (see `searched` in the file): every other
 2026 race that was run, 32 in all, each now also checked against RRW. Lagos is

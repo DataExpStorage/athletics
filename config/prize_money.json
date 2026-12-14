@@ -14,48 +14,76 @@
   "7235561": {
    "name": "Boston Marathon",
    "currency": "USD",
-   "places": [150000, 75000, 40000],
-   "places_note": "Only the top three amounts were found; lower places are also paid.",
+   "places": [150000, 75000, 40000, 25000, 18000, 13500, 10500, 8500, 7000, 5500],
+   "places_note": "Open division, same for women and men, top ten. Places 1 to 3 from Sportico; Race Results Weekly prints the amounts each finisher earned, which agree and give places 4 to 10. Masters prizes (marked m) are excluded.",
    "bonus_rules": "Course record $50,000.",
    "awarded_bonuses": [
-    {"gender": "M", "place": 1, "amount": 50000, "note": "Course record bonus (reported)"}
+    {"gender": "M", "place": 1, "amount": 50000, "note": "Course record bonus for 2:01:52 (Sportico and Race Results Weekly)"}
    ],
-   "confidence": "low",
-   "checked": "2026-11-16",
-   "sources": ["https://www.sportico.com/business/sports/2026/boston-marathon-2026-prize-money-1234890539/"]
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://www.sportico.com/business/sports/2026/boston-marathon-2026-prize-money-1234890539/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-april-16-20/"
+   ]
   },
   "7235562": {
    "name": "TCS London Marathon",
    "currency": "USD",
    "places": [55000, 30000, 22500, 15000, 10000, 7500, 5000, 4000, 3000, 2000],
-   "bonus_rules": "Time bonuses up to $150,000 (men under 2:02:00, women under 2:15:00); course record $25,000; world record $125,000.",
+   "places_note": "Same for women and men, top ten. The table agrees with the amounts Race Results Weekly prints for each finisher, and its bonuses replace an earlier press estimate.",
+   "bonus_rules": "Time bonuses on a sliding scale, cumulative with record bonuses: in 2026 men 1st to 4th received USD 150,000, 5th 75,000 and 6th 50,000; women 1st to 3rd USD 75,000. World record USD 125,000 and course record USD 25,000 (men); women-only world and course record USD 150,000. All as printed by Race Results Weekly.",
    "awarded_bonuses": [
-    {"gender": "M", "place": 1, "amount": 300000, "note": "Time and record bonuses for the 1:59:30 win (press estimate, about $300,000)"}
+    {"gender": "W", "place": 1, "amount": 150000, "note": "Women-only world and course record bonus for 2:15:41 (Race Results Weekly)"},
+    {"gender": "W", "place": 1, "amount": 75000, "note": "Time bonus (Race Results Weekly)"},
+    {"gender": "W", "place": 2, "amount": 75000, "note": "Time bonus (Race Results Weekly)"},
+    {"gender": "W", "place": 3, "amount": 75000, "note": "Time bonus (Race Results Weekly)"},
+    {"gender": "M", "place": 1, "amount": 150000, "note": "World record (USD 125,000) and course record (USD 25,000) bonuses for 1:59:30 (Race Results Weekly)"},
+    {"gender": "M", "place": 1, "amount": 150000, "note": "Time bonus (Race Results Weekly)"},
+    {"gender": "M", "place": 2, "amount": 150000, "note": "Time bonus (Race Results Weekly)"},
+    {"gender": "M", "place": 3, "amount": 150000, "note": "Time bonus (Race Results Weekly)"},
+    {"gender": "M", "place": 4, "amount": 150000, "note": "Time bonus (Race Results Weekly)"},
+    {"gender": "M", "place": 5, "amount": 75000, "note": "Time bonus (Race Results Weekly)"},
+    {"gender": "M", "place": 6, "amount": 50000, "note": "Time bonus (Race Results Weekly)"}
    ],
    "confidence": "high",
-   "checked": "2026-11-16",
+   "checked": "2026-12-14",
    "sources": [
     "https://www.espn.com/olympics/story/_/id/48538473/london-marathon-2026-date-route-schedule-prize-money-how-watch-winners-more",
-    "https://www.sportbible.com/athletics/london-marathon-prize-money-sabastian-sawe-athletics-kenya-190234-20260426"
+    "https://www.sportbible.com/athletics/london-marathon-prize-money-sabastian-sawe-athletics-kenya-190234-20260426",
+    "https://rrm.com/2026/news/rrw-results-catch-up-april-21-26/"
    ]
   },
   "7235580": {
    "name": "BMW Berlin Marathon",
    "currency": "EUR",
    "places": [30000, 15000, 10000, 8000, 6500, 5000, 4000, 3000, 2000, 1500],
-   "bonus_rules": "Time and world record bonuses exist; sources disagree on the amounts.",
-   "confidence": "medium",
-   "checked": "2026-11-16",
-   "sources": ["https://news.bet365.de/de-de/article/80000-euro-so-hoch-ist-das-preisgeld-beim-berlin-marathon/2026092513254601411"]
+   "places_note": "Same for women and men, top ten. The table from a pre-race article agrees with the amounts Race Results Weekly prints for each finisher.",
+   "bonus_rules": "Time bonuses (Race Results Weekly): EUR 30,000 for a women's winner under 2:15, EUR 15,000 for a woman second under 2:17, EUR 15,000 for a man first or second under 2:03. World record bonuses exist; amounts not confirmed.",
+   "awarded_bonuses": [
+    {"gender": "W", "place": 1, "amount": 30000, "note": "Time bonus for a winner under 2:15 (Race Results Weekly)"},
+    {"gender": "W", "place": 2, "amount": 15000, "note": "Time bonus for second place under 2:17 (Race Results Weekly)"},
+    {"gender": "M", "place": 1, "amount": 15000, "note": "Time bonus for first or second under 2:03 (Race Results Weekly)"}
+   ],
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://news.bet365.de/de-de/article/80000-euro-so-hoch-ist-das-preisgeld-beim-berlin-marathon/2026092513254601411",
+    "https://rrm.com/2026/news/rrw-results-catch-up-september-20-29/"
+   ]
   },
   "7235563": {
    "name": "Bank of America Chicago Marathon",
    "currency": "USD",
    "places": [100000, 75000, 50000, 30000, 25000],
+   "places_note": "Open prizes for places 1 to 5, same for women and men; lower places pay US citizens only and are excluded. The table agrees with the amounts Race Results Weekly prints for each finisher.",
    "bonus_rules": "Course record $50,000.",
-   "confidence": "medium",
-   "checked": "2026-11-16",
-   "sources": ["https://marathonhandbook.com/ultimate-guide-to-chicago-marathon/"]
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://marathonhandbook.com/ultimate-guide-to-chicago-marathon/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-9-11-first-batch/"
+   ]
   },
   "7235564": {
    "name": "TCS New York City Marathon",
@@ -70,27 +98,29 @@
    "name": "BYD Singapore International Marathon presented by Adidas",
    "currency": "USD",
    "places": [50000, 20000, 10000, 5000, 4000, 3000, 2000, 1000],
-   "places_note": "International elite marathon, same for women and men; top eight paid. The organiser's page does not show the year, but a 2026 race report confirms the USD 50,000 winner prizes.",
+   "places_note": "International elite marathon, same for women and men; top eight paid. The organiser's page does not show the year, but a 2026 race report confirms the USD 50,000 winner prizes. Race Results Weekly prints the same amounts for each finisher.",
    "bonus_rules": "No bonuses are listed on the organiser's page.",
-   "confidence": "medium",
-   "checked": "2026-12-10",
+   "confidence": "high",
+   "checked": "2026-12-14",
    "sources": [
     "https://singaporeinternationalmarathon.com/events/professional-field/",
-    "https://littlebigreddot.com/byd-singapore-international-marathon-2026-closes-52000-runners/"
+    "https://littlebigreddot.com/byd-singapore-international-marathon-2026-closes-52000-runners/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-december-4-6/"
    ]
   },
   "7235578": {
    "name": "Maratón Valencia Trinidad Alfonso Zurich",
    "currency": "EUR",
-   "places": [80000, 48000, 32000, 18000, 10000, 8000, 6000, 5000, 4000, 3000, 2500, 2000],
-   "places_note": "Amounts are the fastest time band (men under 2:04:00, women under 2:19:00), which both 2026 winners met. Slower bands pay less, for example 50,000 for first place in the middle band and 35,000 in the slowest. The organiser's own table is an image that could not be read.",
+   "places": {"W": [80000, 48000, 32000, 18000, 10000, 8000, 4000, 3000, 1500, 1200, 1100, 1000], "M": [80000, 48000, 32000, 10000, 7000, 5000, 4000, 1800, 1500, 1200, 1100, 1000]},
+   "places_note": "What each place was paid in 2026, as Race Results Weekly prints it. Prizes depend on time bands: the fastest band (men under 2:04:00, women under 2:19:00) pays 80,000 / 48,000 / 32,000 / 18,000 / 10,000 / 8,000 / 6,000 / 5,000 / 4,000 / 3,000 / 2,500 / 2,000, and slower finishers get less, which is why women from 7th and men from 4th were paid below that table. The full-band amounts agree with the published table.",
    "bonus_rules": "Course record 30,000 EUR on top of the place prize; world record 1,000,000 EUR instead of other prizes (not cumulative). Spanish-record bonus and Spanish-national prizes are excluded.",
-   "confidence": "medium",
-   "checked": "2026-12-10",
+   "confidence": "high",
+   "checked": "2026-12-14",
    "sources": [
     "https://therunningchannel.com/valencia-marathon-prize-money/",
     "https://kenyans.co.ke/news/130049-agnes-ngetich-pocket-millions-after-winning-valencia-marathon-debut",
-    "https://www.valenciaciudaddelrunning.com/en/marathon/marathon-regulations/"
+    "https://www.valenciaciudaddelrunning.com/en/marathon/marathon-regulations/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-december-4-6/"
    ]
   },
   "7237360": {
@@ -123,22 +153,21 @@
    "name": "Shanghai Marathon",
    "currency": "USD",
    "places": [55000, 23000, 15000, 7000, 6000, 5000, 4000, 3000],
-   "places_note": "Same for women and men, top eight by gun time. The winner's prize is halved if the men's race is won slower than 2:07:30 or the women's slower than 2:23:00. Taken from the full text of the 2026 regulations (section 13) as reposted on a marathon news site; the organiser's site could not be reached, also not from a browser; Marathon Handbook gives the same table. Separate Chinese-athlete prizes are excluded. Both 2026 winners beat the time limits (2:07:00 and 2:22:09), so the full first prize applies.",
+   "places_note": "Same for women and men, top eight by gun time. The winner's prize is halved if the men's race is won slower than 2:07:30 or the women's slower than 2:23:00; both 2026 winners were faster (2:07:00 and 2:22:09). From the 2026 regulations (section 13) as reposted on a marathon news site; Marathon Handbook and Race Results Weekly give the same amounts. Separate Chinese-athlete prizes are excluded.",
    "bonus_rules": "Course record USD 20,000 (winner only). All prizes are subject to 20 percent income tax.",
-   "confidence": "medium",
+   "confidence": "high",
    "checked": "2026-12-14",
    "sources": [
     "https://www.malasong5.com/news/20260419577/19577.html",
-    "https://marathonhandbook.com/ultimate-guide-to-shanghai-marathon/"
+    "https://marathonhandbook.com/ultimate-guide-to-shanghai-marathon/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-december-4-6/"
    ]
   },
   "7236072": {
    "name": "Nagoya Women's Marathon",
    "currency": "JPY",
-   "places": [
-    15000000
-   ],
-   "places_note": "Winner only. Pulse Sports reports 15 million yen for the 2026 winner; Capital FM reported USD 250,000, possibly an older amount (World Athletics reported a prize increase for 2022). The 2026 elite regulations, race outline and prize page give no amounts. The organiser's 2027 outline gives 15,000,000 yen for first place, with other places set separately by result; entered at low confidence on the owner's decision (2026-12-14), as an exception to the rule against using another year's figures.",
+   "places": [15000000],
+   "places_note": "Winner only. Pulse Sports reports 15 million yen for the 2026 winner; Capital FM's USD 250,000 is probably an older amount. The 2026 elite regulations, race outline and prize page give no amounts; the organiser's 2027 outline gives the same 15,000,000 yen for first place, with other places set according to results.",
    "bonus_rules": "None found.",
    "confidence": "low",
    "checked": "2026-12-14",
@@ -150,38 +179,53 @@
   "7235568": {
    "name": "Standard Chartered Hong Kong Marathon",
    "currency": "USD",
-   "places": [65000, 30000, 15000],
-   "places_note": "Only places 1 to 3 were found for 2026; the top ten are paid, same for women and men (total purse USD 314,800). Taken from an hk01 race-day article; the organiser's prize page now shows the 2027 edition. Hong Kong resident and HKAAA prizes are excluded.",
+   "places": [65000, 30000, 15000, 10000, 6000, 3000, 2000, 1600, 1200, 1000],
+   "places_note": "Top ten, same for women and men (total purse USD 314,800). Places 1 to 3 from an hk01 race-day article; Race Results Weekly prints the amounts each finisher earned, which agree for places 1 to 3 and give places 4 to 10. The organiser's prize page now shows the 2027 edition. Hong Kong resident and HKAAA prizes are excluded.",
    "bonus_rules": "Marathon Challenge time bonus: men under 2:10:00 USD 8,000, under 2:11:00 USD 5,000; women under 2:27:00 USD 8,000, under 2:28:00 USD 5,000. Course record (2:09:20 men, 2:26:13 women) USD 12,000, not paid together with a time bonus.",
-   "confidence": "medium",
+   "awarded_bonuses": [
+    {"gender": "M", "place": 1, "amount": 8000, "note": "Marathon Challenge time bonus, under 2:10:00 (Race Results Weekly)"},
+    {"gender": "M", "place": 2, "amount": 8000, "note": "Marathon Challenge time bonus, under 2:10:00 (Race Results Weekly)"},
+    {"gender": "M", "place": 3, "amount": 8000, "note": "Marathon Challenge time bonus, under 2:10:00 (Race Results Weekly)"},
+    {"gender": "M", "place": 4, "amount": 5000, "note": "Marathon Challenge time bonus, under 2:11:00 (Race Results Weekly)"},
+    {"gender": "M", "place": 5, "amount": 5000, "note": "Marathon Challenge time bonus, under 2:11:00 (Race Results Weekly)"},
+    {"gender": "M", "place": 6, "amount": 5000, "note": "Marathon Challenge time bonus, under 2:11:00 (Race Results Weekly)"},
+    {"gender": "M", "place": 7, "amount": 5000, "note": "Marathon Challenge time bonus, under 2:11:00 (Race Results Weekly)"},
+    {"gender": "M", "place": 8, "amount": 5000, "note": "Marathon Challenge time bonus, under 2:11:00 (Race Results Weekly)"}
+   ],
+   "confidence": "high",
    "checked": "2026-12-14",
-   "sources": ["https://www.hk01.com/%E8%B7%91%E6%AD%A5/60313733"]
+   "sources": [
+    "https://www.hk01.com/%E8%B7%91%E6%AD%A5/60313733",
+    "https://rrm.com/2026/news/rrw-results-catch-up-jan-16-18/"
+   ]
   },
   "7235567": {
    "name": "Tata Mumbai Marathon",
    "currency": "USD",
-   "places": [50000, 25000, 15000],
-   "places_note": "International elite, same for women and men. Only places 1 to 3 were found; lower places are also paid. The organiser's prize pages now show the 2027 edition. Indian elite prizes in rupees are excluded.",
+   "places": [50000, 25000, 15000, 10000, 7000, 6000, 4500, 3500, 2500, 1500],
+   "places_note": "International elite, same for women and men, top ten. Places 1 to 3 from race reports; Race Results Weekly prints the amounts each finisher earned, which agree and give places 4 to 10. The organiser's prize pages now show the 2027 edition. Indian elite prizes in rupees are excluded.",
    "bonus_rules": "A pre-race report gives USD 15,000 for each event record broken; no thresholds in the sources opened.",
-   "confidence": "medium",
+   "confidence": "high",
    "checked": "2026-12-14",
    "sources": [
     "https://www.tribuneindia.com/news/sports/ethiopias-tadu-abate-deme-and-yeshi-kalayu-chekole-crowned-champions-at-mumbai-marathon-2026/",
     "https://www.freepressjournal.in/sports/tata-mumbai-marathon-2026-prize-money-asias-richest-road-race-returns-prize-pool-exceeds-35-crore",
-    "https://www.freepressjournal.in/sports/tadu-abate-deme-clinches-international-elite-mens-title-at-tata-mumbai-marathon-2026"
+    "https://www.freepressjournal.in/sports/tadu-abate-deme-clinches-international-elite-mens-title-at-tata-mumbai-marathon-2026",
+    "https://rrm.com/2026/news/rrw-results-catch-up-jan-16-18/"
    ]
   },
   "7237781": {
    "name": "Ras Al Khaimah Half Marathon",
    "currency": "USD",
-   "places": [20000],
-   "places_note": "Winner only. A January 2026 preview gives USD 20,000 for first place in the open half marathon, with prizes down to tenth place; a Kenyan report confirms the men's winner received USD 20,000. Neither source says whether women are paid the same.",
+   "places": [20000, 10000, 6000, 5000, 4000, 3500, 3000, 2500, 2000, 1000],
+   "places_note": "Same for women and men, top ten, as Race Results Weekly prints the amounts each finisher earned. A January 2026 preview and a Kenyan report give the same USD 20,000 for first place.",
    "bonus_rules": "None found.",
-   "confidence": "low",
+   "confidence": "medium",
    "checked": "2026-12-14",
    "sources": [
     "https://filipinotimes.net/?p=310742",
-    "https://www.pulse.co.ke/story/geoffrey-kamworor-fires-london-marathon-warning-to-jacob-kiplimo-sebastian-sawe-and-co-with-big-win-at-rak-half-marathon-2026022505123256440"
+    "https://www.pulse.co.ke/story/geoffrey-kamworor-fires-london-marathon-warning-to-jacob-kiplimo-sebastian-sawe-and-co-with-big-win-at-rak-half-marathon-2026022505123256440",
+    "https://rrm.com/2026/news/rrw-results-catch-up-feb-11-15/"
    ]
   },
   "7235573": {
@@ -211,19 +255,20 @@
   "7236016": {
    "name": "TCS World 10K Bengaluru",
    "currency": "USD",
-   "places": [26000],
-   "places_note": "Winner only, same for women and men, from pre-race reports of a USD 210,000 total purse; lower places are paid but no amounts were found. The organiser's prize page now shows the 2027 edition without details. Indian elite prizes in rupees are excluded.",
+   "places": [26000, 17000, 10000, 5000, 4000, 3000, 2500, 2000, 1500, 1000],
+   "places_note": "Same for women and men, top ten, from a USD 210,000 total purse. The winner's prize is from pre-race and post-race reports; Race Results Weekly prints the amounts each finisher earned, which agree and give places 2 to 10. Indian elite prizes in rupees are excluded.",
    "bonus_rules": "Event record bonus USD 8,000 (from post-race reports); no other bonus amounts found.",
    "awarded_bonuses": [
-    {"gender": "M", "place": 1, "amount": 8000, "note": "Event record bonus for 27:31 (reported; total earnings USD 34,000)"}
+    {"gender": "M", "place": 1, "amount": 8000, "note": "Event record bonus for 27:31 (post-race reports and Race Results Weekly)"}
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "checked": "2026-12-14",
    "sources": [
     "https://www.newkerala.com/news/a/fast-fabulous-set-shine-world-10k-bengaluru-688.htm",
     "https://newsable.asianetnews.com/amp/sports/world-10k-bengaluru-top-runners-to-compete-for-usd-210000-prize-articleshow-o2srafn",
     "https://www.freepressjournal.in/sports/kwizera-sets-new-record-niyonkuru-shines-on-debut-at-tcs-world-10k-bengaluru-2026",
-    "https://newsable.asianetnews.com/amp/sports/kwizera-keeps-his-promise-wins-tcs-world-10k-in-a-new-record-articleshow-r34pe72"
+    "https://newsable.asianetnews.com/amp/sports/kwizera-keeps-his-promise-wins-tcs-world-10k-in-a-new-record-articleshow-r34pe72",
+    "https://rrm.com/2026/news/rrw-results-catch-up-april-21-26/"
    ]
   },
   "7241271": {
@@ -284,17 +329,18 @@
   "7235591": {
    "name": "Bank of China Beijing Marathon",
    "currency": "USD",
-   "places": [50000],
-   "places_note": "Winner only, same for women and men, from Global Times on race day; no official 2026 prize table was found and lower places are not given.",
-   "bonus_rules": "Course record CNY 60,000 for the winner (about USD 8,967 per Global Times).",
+   "places": [50000, 20000, 10000, 5000, 4000, 3000, 2000, 1000],
+   "places_note": "Same for women and men, top eight. The winner's prize is from Global Times on race day; Race Results Weekly prints the amounts each finisher earned, which agree and give places 2 to 8.",
+   "bonus_rules": "Course record CNY 60,000 for the winner.",
    "awarded_bonuses": [
-    {"gender": "M", "place": 1, "amount": 8967, "note": "Course record bonus of CNY 60,000 for 2:03:10, given as about USD 8,967 (reported)"}
+    {"gender": "M", "place": 1, "amount": 8973, "note": "Course record bonus CNY 60,000 for 2:03:10, at the race-day rate (Global Times gives about USD 8,967; Race Results Weekly prints USD 7,472, which fits no 2026 rate)"}
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "checked": "2026-12-14",
    "sources": [
     "https://www.globaltimes.cn/page/202610/1372459.shtml",
-    "https://marathonhandbook.com/tamirat-tola-beijing-marathon-course-record/"
+    "https://marathonhandbook.com/tamirat-tola-beijing-marathon-course-record/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-16-18-first-batch/"
    ]
   },
   "7235593": {
@@ -317,63 +363,67 @@
   "7236424": {
    "name": "Vedanta Delhi Half Marathon",
    "currency": "USD",
-   "places": [27000],
-   "places_note": "Winner only, same for women and men, from race-day reports of a USD 275,732 total purse; lower places are paid but no 2026 amounts were found, and the organiser's prize pages could not be read. Indian elite prizes in rupees are excluded.",
-   "bonus_rules": "Event record USD 12,000; one report also gives USD 3,000 for breaking 60 minutes.",
+   "places": [27000, 20000, 13000, 8000, 6000, 5000, 4000, 3000, 2000, 1000],
+   "places_note": "Same for women and men, top ten, from a USD 275,732 total purse. The winner's prize is from race-day reports; Race Results Weekly prints the amounts each finisher earned, which agree and give places 2 to 10. Indian elite prizes in rupees are excluded.",
+   "bonus_rules": "Event record USD 12,000; USD 3,000 time bonus for a man under 59:00.",
    "awarded_bonuses": [
     {"gender": "M", "place": 1, "amount": 12000, "note": "Event record bonus for 58:52 (reported)"},
-    {"gender": "M", "place": 1, "amount": 3000, "note": "Sub-60 bonus (one report, total earnings USD 42,000)"}
+    {"gender": "M", "place": 1, "amount": 3000, "note": "Time bonus for under 59:00 (one report and Race Results Weekly)"}
    ],
    "confidence": "high",
    "checked": "2026-12-14",
    "sources": [
     "https://www.thehansindia.com/sports/charles-matata-wins-delhi-half-marathon-mens-race-with-course-record-alemu-takes-womens-crown-1133480",
     "https://newsonair.gov.in/kenyas-charles-matata-breaks-course-record-to-win-mens-elite-race-at-vedanta-delhi-half-marathon/",
-    "https://athleticsillustrated.com/charles-matata-sets-event-record-at-vedanta-delhi-half-marathon-wudinesh-alemu-claims-womens-title/"
+    "https://athleticsillustrated.com/charles-matata-sets-event-record-at-vedanta-delhi-half-marathon-wudinesh-alemu-claims-womens-title/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-16-18-second-batch/"
    ]
   },
   "7235596": {
    "name": "Istanbul Marathon",
    "currency": "USD",
-   "places": [50000, 20000, 10000],
-   "places_note": "Only places 1 to 3 are known, same for women and men, from Turkish race-day reports that agree; no official 2026 prize table was opened. The top eight women and men are paid from a reported USD 190,000 in total, without a per-place split. Prizes for Turkish athletes in lira are excluded.",
+   "places": [50000, 20000, 10000, 5000, 4000, 3000, 2000, 1000],
+   "places_note": "Same for women and men, top eight, from a reported USD 190,000 in total. Places 1 to 3 from Turkish race-day reports; Race Results Weekly prints the amounts each finisher earned, which agree and give places 4 to 8. Prizes for Turkish athletes in lira are excluded.",
    "bonus_rules": "Course record USD 5,000 extra for a winner who breaks it (men's record before the race 2:09:44).",
    "awarded_bonuses": [
-    {"gender": "M", "place": 1, "amount": 5000, "note": "Course record bonus (reported)"}
+    {"gender": "M", "place": 1, "amount": 5000, "note": "Course record bonus for 2:08:45 (race-day reports and Race Results Weekly)"}
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "checked": "2026-12-14",
    "sources": [
     "https://ntv.com.tr/sporskor/48-istanbul-maratonu-basladi-1748853",
     "https://www.timeturk.com/turkiye-is-bankasi-48-istanbul-maratonunda-yedi-yil-sonra-gelen-rekor",
     "https://www.yeniasir.com.tr/spor/2026/11/02/istanbul-maratonu-sonrasi-oduller-verildi",
-    "https://beinsports.com.tr/haber/istanbul-maratonu-48-kez-gerceklestirildi"
+    "https://beinsports.com.tr/haber/istanbul-maratonu-48-kez-gerceklestirildi",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-31-november-1/"
    ]
   },
   "7237510": {
    "name": "Dubai Marathon",
    "currency": "USD",
-   "places": [80000],
-   "places_note": "Winner only, same for women and men, from the Dubai Media Office release on race day; a pre-race article gives the same figure and says places down to tenth are paid, but no amounts for places 2 to 10 were found.",
+   "places": [80000, 40000, 20000, 10000, 5000, 4000, 3000, 2500, 2000, 1500],
+   "places_note": "Same for women and men, top ten. The winner's USD 80,000 is from the Dubai Media Office release on race day; places 2 to 10 are the amounts Race Results Weekly prints for each finisher.",
    "bonus_rules": "None found.",
    "confidence": "high",
    "checked": "2026-12-14",
    "sources": [
     "https://mediaoffice.ae/en/news/2026/february/01-02/nibret-melak-and-anchinalu-dessie-produce",
-    "https://curlytales.com/middle-east/trending/dubai-marathon-marks-years-with-a-track-crossing-iconic-landmarks/"
+    "https://curlytales.com/middle-east/trending/dubai-marathon-marks-years-with-a-track-crossing-iconic-landmarks/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-jan-30-feb-1/"
    ]
   },
   "7237512": {
    "name": "tRUNsylvania International 10K Brasov",
    "currency": "USD",
-   "places": {"M": [5000]},
-   "places_note": "Men's winner only. An Athletics Illustrated race report (the same text also runs on RunBlogRun) mentions the $5,000 first prize in the men's race. No source gives the women's prizes or lower places, and the organiser's pages (now showing 2027) publish no 2026 table.",
+   "places": [5000, 2500, 2000, 1500, 1000, 800, 600],
+   "places_note": "Same for women and men, places 1 to 7, as Race Results Weekly prints the amounts each finisher earned; an Athletics Illustrated report gives the same USD 5,000 for the men's winner. Prizes in lei for Romanian athletes are excluded.",
    "bonus_rules": "None found.",
-   "confidence": "low",
+   "confidence": "medium",
    "checked": "2026-12-14",
    "sources": [
     "https://athleticsillustrated.com/bejiga-and-abreha-deliver-ethiopian-sweep-at-the-2026-trunsylvania-10k/",
-    "https://www.runblogrun.com/?p=112686"
+    "https://www.runblogrun.com/?p=112686",
+    "https://rrm.com/2026/news/rrw-results-catch-up-september-27-to-october-4/"
    ]
   },
   "7236103": {
@@ -460,66 +510,15 @@
   "7204187": {
    "name": "World Athletics Road Running Championships",
    "currency": "USD",
-   "places_by_event": {
-    "mile": [
-     10000,
-     6000,
-     3500,
-     2000,
-     1250,
-     1000,
-     750,
-     500
-    ],
-    "5km": {
-     "W": [
-      10000,
-      7500,
-      6000,
-      3000,
-      2500,
-      2000,
-      1500,
-      1000
-     ],
-     "M": [
-      10000,
-      7500,
-      6000,
-      3000
-     ]
-    },
-    "half-marathon": [
-     30000,
-     15000,
-     12000,
-     9000,
-     8000,
-     7000,
-     6000,
-     5000,
-     4000,
-     3000,
-     2000,
-     1000
-    ]
-   },
-   "places_note": "Individual prizes per event as printed by Race Results Weekly's annotated results (23 Sep 2026); World Athletics publishes no breakdown. Mile and half marathon: the same table for women and men (places 1 to 8 and 1 to 12). 5 km: RRW prints USD 2,500 / 2,000 / 1,500 / 1,000 for women's places 5 to 8 but 1,250 / 1,000 / 750 / 500 (the mile's scale) for men's; as one of the two is likely a copying slip, only men's places 1 to 4, where both agree, are entered. RRW's figures for London and Chicago 2026 match our entries exactly, and its results for this championship match the World Athletics results.",
-   "bonus_rules": "World record bonus USD 50,000 (World Athletics). Team prizes, if any, are not included (RRW lists team results without amounts).",
+   "places_by_event": {"mile": [10000, 6000, 3500, 2000, 1250, 1000, 750, 500], "5km": {"W": [10000, 7500, 6000, 3000, 2500, 2000, 1500, 1000], "M": [10000, 7500, 6000, 3000]}, "half-marathon": [30000, 15000, 12000, 9000, 8000, 7000, 6000, 5000, 4000, 3000, 2000, 1000]},
+   "places_note": "Individual prizes per event as printed by Race Results Weekly's annotated results (23 Sep 2026); World Athletics publishes no breakdown. Mile and half marathon: the same table for women and men (places 1 to 8 and 1 to 12). 5 km: RRW prints USD 2,500 / 2,000 / 1,500 / 1,000 for women's places 5 to 8 but 1,250 / 1,000 / 750 / 500 (the mile's scale) for men's; as one of the two is likely a copying slip, only men's places 1 to 4, where both agree, are entered.",
+   "bonus_rules": "World record bonus USD 50,000 (World Athletics). Team prizes, if any, are not included (Race Results Weekly lists team results without amounts).",
    "awarded_bonuses": [
-    {
-     "gender": "W",
-     "place": 1,
-     "amount": 50000,
-     "event": "half-marathon",
-     "note": "Women-only world record 1:05:15 (World Athletics bonus, reported)"
-    }
+    {"gender": "W", "place": 1, "amount": 50000, "event": "half-marathon", "note": "Women-only world record 1:05:15 (World Athletics bonus, reported)"}
    ],
    "confidence": "medium",
    "checked": "2026-12-14",
-   "sources": [
-    "https://rrm.com/2026/news/rrw-world-athletics-road-runinng-championships-annotated-results-with-stories-prize-money/"
-   ]
+   "sources": ["https://rrm.com/2026/news/rrw-world-athletics-road-runinng-championships-annotated-results-with-stories-prize-money/"]
   },
   "7235560": {
    "name": "Chevron Houston Marathon",
@@ -528,7 +527,7 @@
    "places_note": "Amounts each finisher earned as printed by Race Results Weekly; the same for women and men, places 1 to 8. Masters prizes (marked m) are excluded. The table adds up to the $220,000 minimum total announced before the race.",
    "bonus_rules": "Course record $35,000.",
    "awarded_bonuses": [
-    {"gender": "M", "place": 1, "amount": 35000, "note": "Course record bonus for 2:05:45 (reported by RRW)"}
+    {"gender": "M", "place": 1, "amount": 35000, "note": "Course record bonus for 2:05:45 (Race Results Weekly)"}
    ],
    "confidence": "medium",
    "checked": "2026-12-14",
@@ -541,7 +540,7 @@
    "places_note": "Amounts each finisher earned as printed by Race Results Weekly; the same for women and men, places 1 to 6. The table adds up to the $80,000 minimum total announced before the race.",
    "bonus_rules": "Course record $15,000.",
    "awarded_bonuses": [
-    {"gender": "M", "place": 1, "amount": 15000, "note": "Course record bonus for 59:01 (reported by RRW)"}
+    {"gender": "M", "place": 1, "amount": 15000, "note": "Course record bonus for 59:01 (Race Results Weekly)"}
    ],
    "confidence": "medium",
    "checked": "2026-12-14",
@@ -551,10 +550,10 @@
    "name": "Seoul Marathon",
    "currency": "USD",
    "places": {"W": [80000, 40000, 20000, 10000, 7500, 5000, 1500, 1000], "M": [100000, 50000, 30000, 20000, 10000, 7500, 3000, 2000]},
-   "places_note": "Amounts each finisher earned in 2026 as printed by Race Results Weekly, places 1 to 8. RRW says the prize for each place depended on finishing time, so these are the amounts paid this year, not a fixed table.",
+   "places_note": "Amounts each finisher earned in 2026 as printed by Race Results Weekly, places 1 to 8. Race Results Weekly says the prize for each place depended on finishing time, so these are the amounts paid this year, not a fixed table.",
    "bonus_rules": "Course record USD 100,000.",
    "awarded_bonuses": [
-    {"gender": "M", "place": 1, "amount": 100000, "note": "Course record bonus for 2:04:22 (reported by RRW)"}
+    {"gender": "M", "place": 1, "amount": 100000, "note": "Course record bonus for 2:04:22 (Race Results Weekly)"}
    ],
    "confidence": "medium",
    "checked": "2026-12-14",
@@ -574,7 +573,7 @@
    "name": "Wuxi Marathon",
    "currency": "USD",
    "places": {"W": [45000, 24000, 12000, 5000, 4000, 3000, 2000, 1000], "M": [50000, 24000, 12000, 5000, 4000, 3000, 2000, 1000]},
-   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 8. RRW does not explain why the men's winner received USD 5,000 more than the women's winner; places 2 to 8 are the same for women and men.",
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 8. Race Results Weekly does not explain why the men's winner received USD 5,000 more than the women's winner; places 2 to 8 are the same for women and men.",
    "bonus_rules": "No bonuses are printed by Race Results Weekly.",
    "confidence": "medium",
    "checked": "2026-12-14",
@@ -607,7 +606,7 @@
    "name": "Mainova Frankfurt Marathon",
    "currency": "EUR",
    "places": {"W": [30000, 18000, 7000, 4200, 3500, 2100, 1400, 700], "M": [30000, 18000, 10000, 4200, 3500, 2100, 1400, 700]},
-   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 8. Prizes were time-graded: RRW says they were cut by 30% for women slower than 2:21:30 and men slower than 2:06:30, which applied to women from 3rd and men from 4th. German-citizen prizes are excluded.",
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 8. Prizes were time-graded: Race Results Weekly says they were cut by 30% for women slower than 2:21:30 and men slower than 2:06:30, which applied to women from 3rd and men from 4th. German-citizen prizes are excluded.",
    "bonus_rules": "No bonuses are printed by Race Results Weekly.",
    "confidence": "medium",
    "checked": "2026-12-14",
@@ -617,7 +616,7 @@
    "name": "Medio Marathon Valencia Trinidad Alfonso Zurich",
    "currency": "EUR",
    "places": {"W": [35000, 25000, 15000, 10000, 6000, 5000, 1500, 1200, 1100, 1000], "M": [35000, 25000, 15000, 6000, 3000, 2000, 1500, 1200, 1100, 1000]},
-   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 10. RRW says prizes were graded by the level of the performances, so women and men differ from 4th place. Spanish-citizen prizes are excluded; small amounts RRW shows for Spanish women at 23rd to 25th were treated as national prizes.",
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 10. Race Results Weekly says prizes were graded by the level of the performances, so women and men differ from 4th place. Spanish-citizen prizes are excluded; small amounts Race Results Weekly shows for Spanish women at 23rd to 25th were treated as national prizes.",
    "bonus_rules": "Spanish record bonus EUR 6,000 (national, excluded). No other bonus is printed by Race Results Weekly.",
    "confidence": "medium",
    "checked": "2026-12-14",
@@ -639,7 +638,7 @@
    "name": "C&D Xiamen Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's site showed no 2026 regulations or prize amounts, and Chinese race-day press reports give only results. An aggregator lists a total purse of $638,000 without a breakdown or a clear year.",
+   "note": "The organiser's site showed no 2026 regulations or prize amounts, and Chinese race-day press reports give only results. An aggregator lists a total purse of $638,000 without a breakdown or a clear year. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://www.xmim.org/",
     "https://mybestruns.com/XIAMENINTERNATIONALMARAT?b=prz",
@@ -652,7 +651,7 @@
    "name": "Osaka Women's Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The official 2026 regulations name awards for places 1 to 8 but give no amounts; the current Japanese and English regulations (2027 edition) also list awards for places 1 to 8 only. Race reports do not mention prize money.",
+   "note": "The official 2026 regulations name awards for places 1 to 8 but give no amounts; the current Japanese and English regulations (2027 edition) also list awards for places 1 to 8 only. Race reports do not mention prize money. Race Results Weekly lists its prize money as by private arrangement.",
    "sources_tried": [
     "https://www.osaka-marathon.jp/wp-content/uploads/2026_owm_requirements_3.pdf",
     "https://www.osaka-marathon.jp/wp-content/uploads/2026_owm_requirements_2.pdf",
@@ -666,7 +665,7 @@
    "name": "Meishan Renshou Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "No 2026 regulations or prize amounts were found; Xinhua's race coverage gives results and attendance only.",
+   "note": "No 2026 regulations or prize amounts were found; Xinhua's race coverage gives results and attendance only. Race Results Weekly's results pages for that weekend do not include the race.",
    "sources_tried": [
     "https://www.news.cn/sports/20260319/39f5182f37f04bcfa4be1c254ba9cd71/c.html",
     "https://rrm.com/2026/news/rrw-results-catch-up-march-12-15/"
@@ -676,7 +675,7 @@
    "name": "Yangzhou Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "Local press previews and reports of the 2026 race, in which both course records fell, give no prize or record-bonus amounts.",
+   "note": "Local press previews and reports of the 2026 race, in which both course records fell, give no prize or record-bonus amounts. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://www.yzwb.net/news/ty/202603/t20260329_336532.html",
     "https://www.yzwb.net/news/ty/202603/t20260327_336145.html",
@@ -687,7 +686,7 @@
    "name": "TCS Amsterdam Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "Marathon Handbook states the organiser did not publish a 2026 prize schedule, and the organiser's race report and Dutch press give no amounts.",
+   "note": "Marathon Handbook states the organiser did not publish a 2026 prize schedule, and the organiser's race report and Dutch press give no amounts. Race Results Weekly lists its prize money as not reported.",
    "sources_tried": [
     "https://marathonhandbook.com/amsterdam-marathon-ultimate-guide/",
     "https://www.tcsamsterdammarathon.nl/en/",
@@ -701,7 +700,7 @@
    "name": "Sharqiyah International Race - 5km",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 race page lists only age-group prizes in Saudi riyals (excluded), with no elite or open table; no press report gives elite amounts.",
+   "note": "The organiser's 2026 race page lists only age-group prizes in Saudi riyals (excluded), with no elite or open table; no press report gives elite amounts. Race Results Weekly had not yet published results for 12 December on 14 December 2026.",
    "sources_tried": [
     "https://runningrace.com.sa/ar/race-info/",
     "https://runningrace.com.sa/",
@@ -714,7 +713,7 @@
    "name": "Doha Marathon by Ooredoo",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser reports a total prize pool of QR 1,000,000 across all race categories without an elite breakdown; its terms say prizes are paid in Qatari riyals (QAR has a rate since 2026-12-14, but there is still no table to enter).",
+   "note": "The organiser reports a total prize pool of QR 1,000,000 across all race categories, without an elite breakdown; its terms say prizes are paid in Qatari riyals. Race Results Weekly lists its prize money as not reported.",
    "sources_tried": [
     "https://www.ooredoo.qa/web/en/press-release/doha-marathon-by-ooredoo-2026-concludes-with-record-breaking-performances/",
     "https://dohamarathonooredoo.com/en/race-info/race-guide",
@@ -727,7 +726,7 @@
    "name": "Chang'an Automobile Chongqing Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "No 2026 regulations or prize amounts were found; Xinhua's race report gives only the winners, and a Chinese news page found is the 2027 entry notice without prizes.",
+   "note": "No 2026 regulations or prize amounts were found; Xinhua's race report gives only the winners, and a Chinese news page found is the 2027 entry notice without prizes. Race Results Weekly's results pages for that weekend do not include the race.",
    "sources_tried": [
     "https://www.news.cn/sports/20260118/11c5b0a8f0ed4896b25babc12d5f77f7/c.html",
     "https://c.m.163.com/news/a/L5O042C005299CP6.html",
@@ -739,7 +738,7 @@
    "name": "Access Bank Lagos City Marathon",
    "checked": "2026-12-14",
    "outcome": "conflicting",
-   "note": "The organisers' pre-race release (via Premium Times) gives USD 50,000, 20,000 and 15,000 for places 1 to 3, but TVC News and Daily Trust report USD 40,000 and 30,000 paid for men's second and third. The organiser's own prize page labels its matching table 2025.",
+   "note": "The organisers' pre-race release (via Premium Times) gives USD 50,000, 20,000 and 15,000 for places 1 to 3, but TVC News and Daily Trust report USD 40,000 and 30,000 paid for men's second and third. The organiser's own prize page labels its matching table 2025. Race Results Weekly's results pages for that weekend do not include the race.",
    "sources_tried": [
     "https://allafrica.com/stories/202602020356.html",
     "https://www.tvcnews.tv/kenyan-runner-kering-clinches-2026-access-bank-lagos-city-marathon-title",
@@ -753,7 +752,7 @@
    "name": "Hyundai Mitja Marató de Barcelona by Brooks",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "No 2026 regulations or prize amounts were found; the AIMS race report gives results only, and the organiser's regulations page could not be reached.",
+   "note": "No 2026 regulations or prize amounts were found; the AIMS race report gives results only, and the organiser's regulations page could not be reached. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://aims-worldrunning.org/articles/2948-ethiopians-triumph-in-barcelona.html",
     "https://mitjamarato.barcelona/?p=6553",
@@ -764,7 +763,7 @@
    "name": "Osaka Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 outline lists awards for the top eight without any cash amounts, and race reports do not mention prize money.",
+   "note": "The organiser's 2026 outline lists awards for the top eight without any cash amounts, and race reports do not mention prize money. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://www.osaka-marathon.com/2026/en",
     "https://www.osaka-marathon.com/2026/en/info/gist/",
@@ -776,7 +775,7 @@
    "name": "New Taipei City Wan Jin Shi Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's regulation pages now show the 2027 edition and no 2026 version could be opened. The organiser's 2026 race report and UDN race-day articles give no amounts.",
+   "note": "The organiser's regulation pages now show the 2027 edition and no 2026 version could be opened. The organiser's 2026 race report and UDN race-day articles give no amounts. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://wanjinshi-marathon.com.tw/en/2025-race-regulation/",
     "https://wanjinshi-marathon.com.tw/",
@@ -790,7 +789,7 @@
    "name": "Shanghai Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "No 2026 regulations or place prizes were found; Shanghai government and city news reports give results only. A search summary mentioned a new 20,000 yuan course-record prize, not confirmed on an opened page.",
+   "note": "No 2026 regulations or place prizes were found; Shanghai government and city news reports give results only. A search summary mentioned a new 20,000 yuan course-record prize, not confirmed on an opened page. Race Results Weekly's results pages for that weekend do not include the race.",
    "sources_tried": [
     "https://news.ifeng.com/c/8rVucP7WJg3",
     "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260316/bffb1a5c6d9b405295fdd0646e18e41e.html",
@@ -804,7 +803,7 @@
    "name": "NN Marathon Rotterdam",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "No press report of the 2026 race gives prize amounts. The organiser's 2026 press kit PDF, read as text on 2026-12-14, gives the field, history and records but no prize amounts.",
+   "note": "No press report of the 2026 race gives prize amounts. The organiser's 2026 press kit PDF, read as text on 2026-12-14, gives the field, history and records but no prize amounts. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://nnmarathonrotterdam.nl/wp-content/uploads/sites/52/2026/04/Persmap-NN-Marathon-Rotterdam-2026-compressed.pdf",
     "https://rrm.com/2026/news/rrw-big-results-catch-up-april-9-12/"
@@ -814,7 +813,7 @@
    "name": "Istanbul Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "Turkish race-day reports and the AIMS race report give results only; the organiser's site refused access.",
+   "note": "Turkish race-day reports and the AIMS race report give results only; the organiser's site refused access. Race Results Weekly lists its prize money as not reported.",
    "sources_tried": [
     "https://www.ntv.com.tr/sporskor/istanbul-yari-maratonunda-kazananlar-belli-oldu-1720808",
     "https://www.cumhuriyet.com.tr/spor/istanbul-yari-maratonu-nu-erkekler-ve-kadinlarda-kazananlar-belli-oldu-2496466",
@@ -827,7 +826,7 @@
    "name": "Gifu Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "No 2026 prize amounts were found; the race report gives results only and the organiser's site could not be reached.",
+   "note": "No 2026 prize amounts were found; the race report gives results only and the organiser's site could not be reached. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://athleticsillustrated.com/kenya-sweeps-gifu-half-marathon-as-nyaboke-omare-and-patrick-mosin-win/",
     "https://www.gifu-marathon.jp/en/?p=3648",
@@ -838,7 +837,7 @@
    "name": "Lanzhou Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "No 2026 regulations or prize amounts were found; the race report and the city's pre-race press conference give none.",
+   "note": "No 2026 regulations or prize amounts were found; the race report and the city's pre-race press conference give none. Race Results Weekly's results pages for that weekend do not include the race.",
    "sources_tried": [
     "https://news.qq.com/rain/a/20260524A075F700",
     "https://news.qq.com/rain/a/20260515A09TYJ00",
@@ -851,7 +850,7 @@
    "name": "Taiyuan Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "A news report on the release of the 2026 regulations and Xinhua's race report give no prize amounts; the regulations text itself was not found.",
+   "note": "A news report on the release of the 2026 regulations and Xinhua's race report give no prize amounts; the regulations text itself was not found. Race Results Weekly lists its prize money as not reported.",
    "sources_tried": [
     "https://c.m.163.com/news/a/L1S2O6HS0552FDTY.html",
     "https://www.xinhuanet.com/sports/20260927/d0a0c72b5a934a3ebf5c5c640c79fa1a/c.html",
@@ -863,7 +862,7 @@
    "name": "Yellow River Estuary Dongying Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The city's press release on the 2026 race gives no amounts. An aggregator shows a USD table (USD 40,000 for first) with no year, next to 2024 results, so it was not used.",
+   "note": "The city's press release on the 2026 race gives no amounts. An aggregator shows a USD table (USD 40,000 for first) with no year, next to 2024 results, so it was not used. Race Results Weekly's results pages for that weekend do not include the race.",
    "sources_tried": [
     "https://kyodonewsprwire.jp/release/202610218399",
     "https://mybestruns.com/YellowRiverEstuaryIntern?details=Y",
@@ -876,7 +875,7 @@
    "name": "Jakarta Running Festival - Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's half marathon page now shows the 2027 edition, with open prizes in rupiah marked to be announced; Indonesian reports on the 2026 race give no amounts. Rupiah also has no rate in usd_rates.",
+   "note": "The organiser's half marathon page now shows the 2027 edition, with open prizes in rupiah marked to be announced; Indonesian reports on the 2026 race give no amounts. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://jakartarunningfestival.id/event/half-marathon",
     "https://www.goodnewsfromindonesia.id/indonesiana/olahraga/robi-syianturi-dan-odekta-naibaho-kuasai-kategori-nasional-di-jrf-2026",
@@ -888,7 +887,7 @@
    "name": "Hangzhou Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "Pre-race reports give only the prize pool and course-record bonus for Chinese athletes in yuan (excluded); no open-division table or 2026 regulations text was found.",
+   "note": "Pre-race reports give only the prize pool and course-record bonus for Chinese athletes in yuan (excluded); no open-division table or 2026 regulations text was found. Race Results Weekly's results pages for that weekend do not include the race.",
    "sources_tried": [
     "https://hznews.hangzhou.com.cn/chengshi/content/2026-06/23/content_9243537.htm",
     "https://m.thepaper.cn/newsDetail_forward_33434249",
@@ -900,7 +899,7 @@
    "name": "ADNOC Abu Dhabi Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "Race-day reports of the 2026 race give results only; the prize figures that searches turned up were for earlier editions.",
+   "note": "Race-day reports of the 2026 race give results only; the prize figures that searches turned up were for earlier editions. Race Results Weekly had not yet published results for 12 December on 14 December 2026.",
    "sources_tried": [
     "https://www.khaleejtimes.com/sports/local-sports/ethiopia-regasa-chekole-crowned-champions-among-40000-runners-at-abu-dhabi-marathon",
     "https://gulfnews.com/sport/ethiopian-runners-sweep-top-honours-at-abu-dhabi-marathon-1.500781277",
@@ -913,7 +912,7 @@
    "name": "Sharqiyah International Race - Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 race page lists only amateur age-group prizes in Saudi riyals (excluded), with no elite or open table; no report of the 2026 race giving elite amounts was found.",
+   "note": "The organiser's 2026 race page lists only amateur age-group prizes in Saudi riyals (excluded), with no elite or open table; no report of the 2026 race giving elite amounts was found. Race Results Weekly had not yet published results for 12 December on 14 December 2026.",
    "sources_tried": [
     "https://runningrace.com.sa/ar/race-info/",
     "https://rrm.com/2026-news-archives/"
@@ -923,7 +922,7 @@
    "name": "10K Valencia Ibercaja by Kiprun",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 elite page, registration information and race report give no amounts. The current rules (2027 edition) mention cash prizes but list only trophies. The 2026 data PDF (Datos-2026), read as text on 2026-12-14, gives course and record facts but no prize amounts.",
+   "note": "The organiser's 2026 elite page, registration information and race report give no amounts. The current rules (2027 edition) mention cash prizes but list only trophies. The 2026 data PDF (Datos-2026), read as text on 2026-12-14, gives course and record facts but no prize amounts. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://10kvalencia.com/en/elite-10k-valencia-2026/",
     "https://registration.10kvalencia.com/inscripcion/10k-valencia-ibercaja-by-kiprun-2026/informacion",
@@ -937,7 +936,7 @@
    "name": "78th Kagawa Marugame International Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's site already shows the 2027 edition, and the 2026 PDFs from the organiser and the prefecture could not be read as text; race reports of the 2026 race give no prize amounts. The 2026 entry guide PDF (half-EG) was downloaded on 2026-12-14, but its Japanese text could not be extracted.",
+   "note": "The organiser's site already shows the 2027 edition, and the 2026 entry guide and the prefecture's PDF are in Japanese text that could not be extracted; reports of the 2026 race give no prize amounts. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://www.km-half.com/",
     "https://www.km-half.com/wp-content/uploads/2026/01/half-EG.pdf",
@@ -949,7 +948,7 @@
    "name": "Zurich Maratón Sevilla",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's site and awards page now show the 2027 edition without cash amounts; the 2026 race magazine PDF, which contains the regulations, was too large to open, and no press report gives 2026 amounts.",
+   "note": "The organiser's site and awards page now show the 2027 edition without cash amounts; the 2026 race magazine PDF, which contains the regulations, was too large to open, and no press report gives 2026 amounts. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://www.zurichmaratonsevilla.es/",
     "https://www.zurichmaratonsevilla.es/zms-premiacion",
@@ -960,7 +959,7 @@
    "name": "10K Facsa Castellón",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "No 2026 regulations with prize amounts were found, and the race reports opened give results only.",
+   "note": "No 2026 regulations with prize amounts were found, and the race reports opened give results only. Race Results Weekly's results for the race print no prize amounts.",
    "sources_tried": [
     "https://mozzartsport.co.ke/athletics/news/kenyan-athlete-moves-inside-world-all-time-top-10-list-after-winning-race-in-spain/62819",
     "https://rrm.com/2026/news/rrw-results-catch-up-feb-19-22-plus-some-older-results/"
@@ -970,7 +969,7 @@
    "name": "Zurich Marató de Barcelona",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 race report gives no amounts, and its current regulations (2027 edition) mention a cash prize but leave the prize article empty.",
+   "note": "The organiser's 2026 race report gives no amounts, and its current regulations (2027 edition) mention a cash prize but leave the prize article empty. Race Results Weekly lists its prize money as not reported.",
    "sources_tried": [
     "https://zurichmaratobarcelona.es/en/2026/03/20/fotyen-tesfay-wins-zurich-barcelona-marathon-with-the-second-fastest-time-marathon-in-her-debut/",
     "https://zurichmaratobarcelona.es/en/?p=13907",
@@ -981,7 +980,7 @@
    "name": "Urban Trail de Lille - 5 et 10km",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "Race reports and a pre-race preview give no prize amounts for the 5 km or 10 km; the French federation's race listing could not be opened.",
+   "note": "Race reports and a pre-race preview give no prize amounts for the 5 km or 10 km; the French federation's race listing could not be opened. Race Results Weekly published no results for that weekend that include the race.",
    "sources_tried": [
     "https://reference-trail.fr/urban-trail-lille-2026-classement-et-resultats-5-et-10km/",
     "https://www2.u-trail.com/les-favoris-de-lurban-trail-de-lille-2026/",
@@ -994,7 +993,7 @@
    "name": "40. Haspa Marathon Hamburg",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's elite-field announcement and race report give no amounts; press reports of the course record name no bonus. The 2026 programme PDF, read as text on 2026-12-14, is a race-day schedule with no prize amounts.",
+   "note": "The organiser's elite-field announcement and race report give no amounts; press reports of the course record name no bonus. The 2026 programme PDF, read as text on 2026-12-14, is a race-day schedule with no prize amounts. Race Results Weekly lists its prize money as not reported.",
    "sources_tried": [
     "https://haspa-marathon-hamburg.de/wp-content/uploads/2026/04/HHM26_Programm_EN.pdf",
     "https://haspa-marathon-hamburg.de/en/our-elite-athletes-for-the-40th-haspa-marathon-hamburg-2026/",
@@ -1006,7 +1005,7 @@
    "name": "Antrim Coast Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The Athletics Weekly race report gives no amounts. An aggregator lists a $30,000 total without a breakdown, on a page mixing the 2022, 2026 and 2027 editions, so it was not used.",
+   "note": "The Athletics Weekly race report gives no amounts. An aggregator lists a $30,000 total without a breakdown, on a page mixing the 2022, 2026 and 2027 editions, so it was not used. Race Results Weekly lists its prize money as not reported.",
    "sources_tried": [
     "https://athleticsweekly.com/news/lasoi-leads-kenyan-surge-to-course-record-in-antrim-coast-1040012755/",
     "https://mybestruns.com/AntrimCoastHalfMarathon?details=Y",
@@ -1017,7 +1016,7 @@
    "name": "Media Maratón Ciudad de Buenos Aires",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "Reports of the 2026 race, in which the men's winner set a world half marathon record, give no prize or record-bonus amounts; no 2026 regulations were found, and the World Athletics report could not be opened.",
+   "note": "Reports of the 2026 race, in which the men's winner set a world half marathon record, give no prize or record-bonus amounts; no 2026 regulations were found, and the World Athletics report could not be opened. Race Results Weekly lists its prize money as not reported.",
    "sources_tried": [
     "https://buenosairesherald.com/sports/ethiopian-runner-sets-new-21k-world-record-in-buenos-aires",
     "https://worldathletics.org/news/report/world-half-marathon-record-buenos-aires-2026-yomif-kejelcha",

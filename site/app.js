@@ -405,7 +405,7 @@
     var html = '<div class="card"><h2>Priority races ' + D.season + '</h2>' + (apps.length ? simpleTable([['Date'], ['Race'], ['Place', 1], ['Time'], ['Prize', 1]], apps.map(function (p) {
       return '<tr><td class="nowrap">' + fmtDate(p.r.startDate) + '</td><td>' + raceLink(p.r) + (p.r.distance === 'multi' ? '<div class="muted">' + esc(p.ev.event) + '</div>' : '') +
         '</td><td class="num">' + esc(p.x.place) + '</td><td class="mark">' + esc(p.x.mark) + '</td><td class="num">' +
-        (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="Prize money not researched yet">?</span>') + '</td></tr>';
+        (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="' + esc(prizeUnknownTitle(p.r)) + '">?</span>') + '</td></tr>';
     })) : '<p class="muted">No top-20 finish in a priority race this season.</p>');
     if (apps.length) {
       html += '<h3>Known prize money ' + D.season + '</h3><p style="margin:0"><b style="font-size:20px">' + (t ? money(t.usd, 'USD') : '$0') + '</b>' + (t ? confGlyph(t.conf, 'Total (weakest race counted)') : '') + ' ' +
@@ -604,7 +604,7 @@
       '<span class="muted">' + rows.length + ' races</span></div><div class="scroll"><table><thead><tr><th>Date</th><th>Race</th><th>Label</th><th>Distance</th><th>Women</th><th>Men</th><th class="num">1st prize</th></tr></thead><tbody>' +
       rows.map(function (r) {
         var multi = r.distance === 'multi';
-        var first = r.prize && r.prize.first ? money(r.prize.first, r.prize.currency) + confGlyph(r.prize.confidence) : '<span class="muted">' + (isRun(r) ? '?' : '') + '</span>';
+        var first = r.prize && r.prize.first ? money(r.prize.first, r.prize.currency) + confGlyph(r.prize.confidence) : '<span class="muted" title="' + esc(prizeUnknownTitle(r)) + '">' + (isRun(r) ? '?' : '') + '</span>';
         return '<tr><td class="nowrap">' + fmtDate(r.startDate) + '</td><td>' + raceLink(r) + '<div class="muted">' + esc(r.venue) + '</div></td><td class="nowrap">' +
           tierBadge(r) + '</td><td class="nowrap">' + distName(r.distance) + '</td>' +
           (multi ? '<td colspan="2">' + (isRun(r) ? '<a href="#/race/' + esc(r.id) + '">' + r.events.length + ' events</a>' : '<span class="muted">–</span>') + '</td>'
@@ -620,7 +620,22 @@
           '</td><td>' + esc(r.nat) + '</td><td class="num">' + esc(r.born) + '</td>' + (p ? '<td class="num">' + prizeCell(r, race) + '</td>' : '') + '</tr>';
       }).join('') + '</tbody></table></div>';
   }
+  // A note naming Race Results Weekly links that name to the race's RRW page among its sources.
+  function noteHtml(text, urls) {
+    var html = esc(text), rrw = (urls || []).filter(function (u) { return /^https?:\/\/(www\.)?rrm\.com\/\d{4}\//i.test(safeUrl(u)); })[0];
+    return rrw ? html.replace(/Race Results Weekly|RRW/, function (m) { return '<a href="' + esc(rrw) + '" target="_blank" rel="noopener noreferrer">' + m + ' ↗</a>'; }) : html;
+  }
+  var SEARCH_OUTCOME = { 'not found': 'No published amounts found', 'conflicting': 'Sources disagree, so nothing is entered', 'currency not listed': 'Amounts found in a currency without an exchange rate' };
+  function prizeUnknownTitle(r) {
+    return r.prizeSearched ? (SEARCH_OUTCOME[r.prizeSearched.outcome] || 'Searched') + ' (searched ' + fmtDate(r.prizeSearched.checked, true) + ')' : 'Prize money not researched yet';
+  }
   function prizeCard(r) {
+    if (!r.prize && r.prizeSearched) {
+      var s = r.prizeSearched;
+      return '<div class="card"><h2>Prize money</h2><dl class="kv"><dt>Searched</dt><dd>' + esc(SEARCH_OUTCOME[s.outcome] || s.outcome) +
+        ' <span class="muted">· ' + fmtDate(s.checked, true) + '</span></dd>' + (s.note ? '<dt>Note</dt><dd>' + noteHtml(s.note, s.sources) + '</dd>' : '') +
+        '<dt>Checked</dt><dd>' + (s.sources || []).map(srcLink).filter(Boolean).join(', ') + '</dd></dl></div>';
+    }
     if (!r.prize) {
       return '<div class="card"><h2>Prize money</h2><p class="muted" style="margin:0">Not researched yet for this race. World Athletics does not publish prize money, so it is added race by race from organisers and press.</p></div>';
     }
@@ -632,8 +647,8 @@
           [['women', w.W], ['men', w.M]].filter(function (g) { return g[1]; }).map(function (g) { return money(g[1], p.currency) + ' for ' + g[0]; }).join(', ') + usd(Math.max(w.W || 0, w.M || 0));
         return '<dt>Winner' + (w.event ? ' · ' + esc(w.event) : '') + '</dt><dd>' + both + '</dd>';
       }).join('') +
-      (p.bonusRules ? '<dt>Bonuses</dt><dd>' + esc(p.bonusRules) + '</dd>' : '') +
-      (p.placesNote ? '<dt>Note</dt><dd>' + esc(p.placesNote) + '</dd>' : '') +
+      (p.bonusRules ? '<dt>Bonuses</dt><dd>' + noteHtml(p.bonusRules, p.sources) + '</dd>' : '') +
+      (p.placesNote ? '<dt>Note</dt><dd>' + noteHtml(p.placesNote, p.sources) + '</dd>' : '') +
       '<dt>Confidence</dt><dd>' + confTag(p.confidence) + ' <span class="muted">· checked ' + fmtDate(p.checked, true) + '</span></dd>' +
       '<dt>Sources</dt><dd>' + (p.sources || []).map(srcLink).filter(Boolean).join(', ') + '</dd></dl>' +
       '<p class="muted" style="margin:10px 0 0">Open-division place prizes, plus bonuses reported as paid. Appearance fees, sponsor bonuses and national-division prizes are not included.</p></div>';

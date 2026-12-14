@@ -257,8 +257,12 @@ def main():
                 } for r in ev["results"]],
             } for ev in res["events"]]
         entry = prize_cfg["races"].get(str(race["id"]))
+        searched = (prize_cfg.get("searched") or {}).get(str(race["id"]))
         if entry:
             add_prize_money(race, entry, rates)
+        elif searched:  # researched without a usable table: say so instead of "not researched"
+            race["prizeSearched"] = {"checked": searched.get("checked"), "outcome": searched.get("outcome"),
+                                     "note": searched.get("note"), "sources": searched.get("sources_tried", [])}
         races.append(race)
 
     toplists = {}

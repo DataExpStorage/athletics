@@ -74,6 +74,10 @@ Arguments: `$ARGUMENTS`
   `half-marathon`), each value a table like `places` (a list, or `{"W": [...], "M": [...]}`).
   Individual prizes only: describe team prizes in `bonus_rules`; they are never added to
   an athlete. An awarded bonus in such a race also names its event: `"event": "mile"`.
+- Notes (`places_note`, `bonus_rules`, bonus `note`) are shown on the race's dashboard
+  page: they describe this race and its sources only, not other races or how the search
+  went. Name Race Results Weekly in full where its figures are used, and put its page in
+  `sources`; the dashboard links the name to that page.
 
 ## A search without an entry
 
@@ -92,7 +96,12 @@ Arguments: `$ARGUMENTS`
 - `outcome`: `not found` (no table for this year), `conflicting` (sources disagree and no
   official source settles it) or `currency not listed` (the code is not under `currencies`
   in `data/exchange_rates.json`).
-- `note`: what you found and why it is not enough; one or two sentences.
+- `note`: what you found and why it is not enough; one or two sentences, about this race
+  only. If you checked Race Results Weekly, end with one sentence on what it showed
+  ("Race Results Weekly's results for the race print no prize amounts.", "... lists its
+  prize money as not reported." or "Race Results Weekly's results pages for that weekend
+  do not include the race.") and list the page covering the race first among the rrm.com
+  links in `sources_tried`; the dashboard links the name to it.
 - `sources_tried`: the pages you actually opened, at least one.
 - When a race gets an entry under `races`, remove it from `searched`.
 
