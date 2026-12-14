@@ -23,6 +23,11 @@ Arguments: `$ARGUMENTS`
    id, in the same shape as the existing entries. The file's `_about` field and section 2
    of `docs/DATA_GATHERING.md` explain every field. Do not change existing entries unless
    you are completing or correcting them from a better source, and say so in your report.
+4. If you end without an entry for a race (no table for this year, sources that conflict,
+   a currency without a rate), record the search under `searched` instead (see below), so
+   that the race is not handed out again next week. The work list waits 28 days before it
+   gives you a searched race again; then search again and update its entry.
+5. In your report, for every race: the outcome and the pages you checked.
 
 ## The entry
 
@@ -54,4 +59,26 @@ Arguments: `$ARGUMENTS`
 - Never copy an earlier year's table. A race with several events (a championship) does
   not fit this format: leave it out.
 
-You may change only `config/prize_money.json`, and in it only the `races` section.
+## A search without an entry
+
+```json
+"searched": {
+ "7235565": {
+  "name": "C&D Xiamen Marathon",
+  "checked": "<today>",
+  "outcome": "not found",
+  "note": "The organiser's site and the 2026 regulations give no amounts; press reports only the winners' times.",
+  "sources_tried": ["https://...", "https://..."]
+ }
+}
+```
+
+- `outcome`: `not found` (no table for this year), `conflicting` (sources disagree and no
+  official source settles it) or `currency not listed` (no rate in `usd_rates`).
+- `note`: what you found and why it is not enough; one or two sentences.
+- `sources_tried`: the pages you actually opened, at least one.
+- When a race gets an entry under `races`, remove it from `searched`.
+- Do not record a championship (tier `Championship`); it is never handed out.
+
+You may change only `config/prize_money.json`, and in it only the `races` and `searched`
+sections.

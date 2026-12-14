@@ -2,6 +2,7 @@
  "_about": "Prize money per race, entered by hand from organisers and press because World Athletics does not publish it. 'places' are open-division place prizes, the same for women and men unless given as {\"W\": [...], \"M\": [...]}. 'awarded_bonuses' are bonuses reported as actually paid. Appearance fees, sponsor bonuses and national-division prizes are never included. 'confidence': high = organiser or several agreeing sources; medium = one source; low = partial or conflicting.",
  "usd_rates": {"USD": 1.0, "EUR": 1.10, "AUD": 0.65, "GBP": 1.28, "JPY": 0.0067},
  "usd_rates_note": "Approximate fixed rates, used only to add up season totals in US dollars.",
+ "searched_about": "Races searched for without a usable prize table for this year, keyed by race id: name, checked (date), outcome (not found, conflicting, currency not listed), note (what was found and why it was not entered), sources_tried (the pages checked). A race leaves this section when it gets an entry under races. The weekly work list waits 28 days before handing a searched race out again.",
  "races": {
   "7236397": {
    "name": "Tokyo Marathon",
@@ -92,6 +93,147 @@
     "https://therunningchannel.com/valencia-marathon-prize-money/",
     "https://kenyans.co.ke/news/130049-agnes-ngetich-pocket-millions-after-winning-valencia-marathon-debut",
     "https://www.valenciaciudaddelrunning.com/en/marathon/marathon-regulations/"
+   ]
+  },
+  "7237360": {
+   "name": "XL Medio Maratón Internacional Guadalajara Electrolit",
+   "currency": "USD",
+   "places": [13000, 7000, 6000, 5000, 4000, 3000, 2000, 1000],
+   "places_note": "Top eight overall paid in US dollars. Both 2026 press previews give a single table and do not say whether women and men are paid separately. No official 2026 regulations were found.",
+   "bonus_rules": "An extra 20,000 Mexican pesos each goes to the first woman and first man, to the first woman and man from Jalisco, and to a woman and man who break the course record (pesos, no rate listed).",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://www.adn40.mx/deportes/2026-02-03/medio-maraton-guadalajara-registro-kits-premios/",
+    "https://playersoflife.com/guadalajara/medio-maraton-guadalajara-2026-fecha-horarios-y-toda-la-informacion-del-21kgdl-electrolit/"
+   ]
+  },
+  "7241749": {
+   "name": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
+   "currency": "USD",
+   "places": [15000, 7500, 6000, 4500, 3000, 1500, 1200, 900, 500, 300],
+   "places_note": "Prizes for the men's and women's half-marathon challenge category, one table for both, as published by hk01 before the 2026 race; a post-race hk01 report confirms USD 15,000 for each winner. Prizes in HKD for Hong Kong permanent residents are excluded.",
+   "bonus_rules": "No record bonus is given in the sources found.",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://global.hk01.com/%E8%B7%91%E6%AD%A5/60358910",
+    "https://global.hk01.com/%E8%B7%91%E6%AD%A5/60410932"
+   ]
+  },
+  "7235577": {
+   "name": "Shanghai Marathon",
+   "currency": "USD",
+   "places": [55000, 23000, 15000, 7000, 6000, 5000, 4000, 3000],
+   "places_note": "Same for women and men, top eight by gun time. The winner's prize is halved if the men's race is won slower than 2:07:30 or the women's slower than 2:23:00. Taken from the 2026 regulations as reposted on a marathon news site (the organiser's site could not be reached); Marathon Handbook gives the same table. Separate Chinese-athlete prizes are excluded. Both 2026 winners beat the time limits (2:07:00 and 2:22:09), so the full first prize applies.",
+   "bonus_rules": "Course record USD 20,000 (winner only). All prizes are subject to 20 percent income tax.",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://www.malasong5.com/news/20260419577/19577.html",
+    "https://marathonhandbook.com/ultimate-guide-to-shanghai-marathon/"
+   ]
+  }
+ },
+ "searched": {
+  "7235565": {
+   "name": "C&D Xiamen Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's site showed no 2026 regulations or prize amounts, and Chinese race-day press reports give only results. An aggregator lists a total purse of $638,000 without a breakdown or a clear year.",
+   "sources_tried": [
+    "https://www.xmim.org/",
+    "https://mybestruns.com/XIAMENINTERNATIONALMARAT?b=prz",
+    "https://m.jiemian.com/article/13871299.html",
+    "https://news.qq.com/rain/a/20260111A034GV00"
+   ]
+  },
+  "7235936": {
+   "name": "Osaka Women's Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The official 2026 regulations name awards for places 1 to 8 but give no amounts; race reports do not mention prize money.",
+   "sources_tried": [
+    "https://www.osaka-marathon.jp/wp-content/uploads/2026_owm_requirements_3.pdf",
+    "https://www.osaka-marathon.jp/wp-content/uploads/2026_owm_requirements_2.pdf",
+    "https://japanrunningnews.blogspot.com/2026/01/chesang-wins-osaka-womens-marathon-yada.html"
+   ]
+  },
+  "7236072": {
+   "name": "Nagoya Women's Marathon",
+   "checked": "2026-12-14",
+   "outcome": "conflicting",
+   "note": "For the 2026 winner, Pulse Sports reports 15 million yen while Capital FM (via AllAfrica) reports USD 250,000. The organiser's 2026 elite regulations and prize page only redirected and could not be read.",
+   "sources_tried": [
+    "https://www.pulse.co.ke/story/kenyan-star-pockets-ksh12-million-after-conquering-nagoya-womens-marathon-2026030810222274322",
+    "https://allafrica.com/stories/202603090037.html",
+    "https://womens-marathon.nagoya/"
+   ]
+  },
+  "7235697": {
+   "name": "Meishan Renshou Half Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "No 2026 regulations or prize amounts were found; Xinhua's race coverage gives results and attendance only.",
+   "sources_tried": [
+    "https://www.news.cn/sports/20260319/39f5182f37f04bcfa4be1c254ba9cd71/c.html"
+   ]
+  },
+  "7235569": {
+   "name": "Seoul Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The Seoul city press release on the 2026 race and the official site (already showing the 2027 edition) give no prize amounts.",
+   "sources_tried": [
+    "https://www.seoul.go.kr/news/news_report.do?nttNo=453367",
+    "https://www.seoul-marathon.com/",
+    "https://seoul-marathon.com/96"
+   ]
+  },
+  "7235575": {
+   "name": "Yangzhou Half Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "Local press previews and reports of the 2026 race, in which both course records fell, give no prize or record-bonus amounts.",
+   "sources_tried": [
+    "https://www.yzwb.net/news/ty/202603/t20260329_336532.html",
+    "https://www.yzwb.net/news/ty/202603/t20260327_336145.html"
+   ]
+  },
+  "7235579": {
+   "name": "TCS Sydney Marathon Presented by ASICS",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "No 2026 open-division table was found. A Kenyan outlet gives only shilling conversions of what the winners earned, and an aggregator gives 2025 figures; the organiser's results release names no amounts.",
+   "sources_tried": [
+    "https://media.destinationnsw.com.au/media-releases/three-records-fall-tcs-sydney-marathon-fastest-marathon-ever-run-australian-soil",
+    "https://thekenyatimes.com/latest-kenya-times-news/peres-jepchirchir-irine/",
+    "https://rundreamachieve.com/sydney-marathon-prize-money/"
+   ]
+  },
+  "7235581": {
+   "name": "TCS Amsterdam Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "Marathon Handbook states the organiser did not publish a 2026 prize schedule, and the organiser's race report and Dutch press give no amounts.",
+   "sources_tried": [
+    "https://marathonhandbook.com/amsterdam-marathon-ultimate-guide/",
+    "https://www.tcsamsterdammarathon.nl/en/",
+    "https://www.tcsamsterdammarathon.nl/en/buze-diriba-runs-course-record-at-tcs-amsterdam-marathon",
+    "https://www.nhnieuws.nl/nieuws/364490/berhanu-wint-de-amsterdam-marathon-diriba-pakt-parcoursrecord-bij-vrouwen",
+    "https://nltimes.nl/node/92491"
+   ]
+  },
+  "7244308": {
+   "name": "Sharqiyah International Race - 5km",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's 2026 race page lists only age-group prizes in Saudi riyals (excluded), with no elite or open table; no press report gives elite amounts.",
+   "sources_tried": [
+    "https://runningrace.com.sa/ar/race-info/",
+    "https://runningrace.com.sa/",
+    "https://www.worldathletics.org/en/competitions/calendar-results/results/7244308",
+    "https://2peak.com/training/race_details.php?id=73442"
    ]
   }
  }

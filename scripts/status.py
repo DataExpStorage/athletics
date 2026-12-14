@@ -19,11 +19,16 @@ NEXT_DAYS = 10
 BACKLOG_PER_RUN = 5         # older gaps handed to a stage in one run
 TEAM_NEW_PER_RUN = 15
 TEAM_VERIFY_PER_RUN = 5
+PRIZE_RETRY_DAYS = 28       # a race whose prize table was searched for and not found waits this long
+NO_PRIZE_TABLE_TIERS = ("Championship",)   # several events and team prizes: not in the format
 
 
 def race_rows():
-    prize = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})["races"]
+    prize_cfg = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})
+    prize = prize_cfg.get("races") or {}
+    searched = prize_cfg.get("searched") or {}
     today = wa.today()
+    retry_from = (datetime.date.today() - datetime.timedelta(days=PRIZE_RETRY_DAYS)).isoformat()
     rows = []
     for r in wa.all_races():
         rid = str(r["id"])
@@ -31,6 +36,10 @@ def race_rows():
         rows.append(dict(r, rid=rid, run=run,
                          upcoming=not run and r["endDate"] >= today,
                          has_prize=rid in prize,
+                         # no prize table to look for, or searched for recently without success
+                         prize_waits=r["tier"] in NO_PRIZE_TABLE_TIERS or (
+                             rid in searched and (searched[rid].get("checked") or "") >= retry_from),
+                         prize_searched=(searched.get(rid) or {}).get("checked"),
                          has_report=os.path.exists(os.path.join(wa.DATA, "reports", rid + ".json")),
                          has_entries=os.path.exists(os.path.join(wa.DATA, "entries", rid + ".json")),
                          has_field=field_tracked(rid)))
@@ -58,8 +67,9 @@ def work_list():
     rows = race_rows()
     recent = [r for r in rows if r["run"] and r["startDate"] >= day(-RECENT_DAYS)]
 
-    def backlog(flag):
-        older = [r for r in rows if r["run"] and not r[flag] and r["startDate"] < day(-RECENT_DAYS)]
+    def backlog(flag, skip=None):
+        older = [r for r in rows if r["run"] and not r[flag] and not (skip and r[skip])
+                 and r["startDate"] < day(-RECENT_DAYS)]
         older.sort(key=lambda r: (0 if r.get("major") else 1 if r["tier"] in ("Platinum", "Championship") else 2,
                                   -int(r["startDate"].replace("-", ""))))
         return [brief(r) for r in older[:BACKLOG_PER_RUN]]
@@ -97,7 +107,8 @@ def work_list():
         "races_last_7_days": [brief(r) for r in recent],
         "races_next_10_days": [brief(r) for r in rows if r["upcoming"] and r["startDate"] <= day(NEXT_DAYS)],
         "reports": {"this_week": [brief(r) for r in recent if not r["has_report"]], "backlog": backlog("has_report")},
-        "prize-money": {"this_week": [brief(r) for r in recent if not r["has_prize"]], "backlog": backlog("has_prize")},
+        "prize-money": {"this_week": [brief(r) for r in recent if not r["has_prize"] and not r["prize_waits"]],
+                        "backlog": backlog("has_prize", "prize_waits")},
         "entries": {
             "upcoming": [dict(brief(r), has_file=r["has_entries"]) for r in rows
                          if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS)],
@@ -134,8 +145,8 @@ def main():
         totals["entries"] += r["upcoming"] and r["has_entries"]
         totals["past_entries"] += r["run"] and r["has_field"]
         missing = []
-        if r["run"] and not r["has_prize"]:
-            missing.append("prize money")
+        if r["run"] and not r["has_prize"] and r["tier"] not in NO_PRIZE_TABLE_TIERS:
+            missing.append("prize money" + (" (not found %s)" % r["prize_searched"] if r["prize_searched"] else ""))
         if r["run"] and not r["has_report"]:
             missing.append("race report")
         if (r["upcoming"] and not r["has_entries"]) or (r["run"] and not r["has_field"]):

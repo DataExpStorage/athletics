@@ -20,6 +20,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RELIABILITY = ("official", "reported", "unconfirmed")
 CONFIDENCE = ("high", "medium", "low")
+PRIZE_OUTCOMES = ("not found", "conflicting", "currency not listed")
 EVENT_TYPES = ("announced", "confirmed", "withdrawn")
 MAX_TEXT = 2000
 MAX_NEWSLETTER_BYTES = 20000
@@ -142,6 +143,29 @@ def check_prize_money(c):
             c.fail("%s: at least one source is needed" % label)
         for s in sources if isinstance(sources, list) else []:
             c.url(s, "%s source" % label, required=True)
+    # races searched for without a usable prize table: what was tried, so the search is
+    # not repeated every week (scripts/status.py waits before handing the race out again)
+    searched = data.get("searched") or {}
+    if not isinstance(searched, dict):
+        c.fail("searched must be an object keyed by race id")
+        searched = {}
+    for rid, entry in searched.items():
+        label = "searched race %s" % rid
+        c.digits(rid, "race id")
+        if not isinstance(entry, dict):
+            c.fail("%s is not an object" % label)
+            continue
+        if rid in (data.get("races") or {}):
+            c.fail("%s also has a prize table under races: remove it from searched" % label)
+        c.text(entry.get("name"), "%s name" % label, required=True)
+        c.date(entry.get("checked"), "%s checked" % label)
+        c.choice(entry.get("outcome"), PRIZE_OUTCOMES, "%s outcome" % label)
+        c.text(entry.get("note"), "%s note" % label, required=True)
+        tried = entry.get("sources_tried")
+        if not isinstance(tried, list) or not tried:
+            c.fail("%s: list at least one page that was checked in sources_tried" % label)
+        for s in tried if isinstance(tried, list) else []:
+            c.url(s, "%s sources_tried" % label, required=True)
 
 
 def check_agencies(c):
@@ -418,9 +442,10 @@ def check_links(c):
         except (ValueError, OSError):
             prize = {}
         c.where = "config/prize_money.json"
-        for rid in (prize.get("races") or {}) if isinstance(prize, dict) else {}:
-            if str(rid) not in race_ids:
-                c.fail("race %s is not in any calendar" % rid)
+        for section in ("races", "searched"):
+            for rid in (prize.get(section) or {}) if isinstance(prize, dict) else {}:
+                if str(rid) not in race_ids:
+                    c.fail("%s: race %s is not in any calendar" % (section, rid))
     for path in glob.glob(os.path.join(ROOT, "data", "team", "*.json")):
         if os.path.basename(path)[:-5] not in athlete_ids:
             c.where = "data/team/" + os.path.basename(path)

@@ -222,7 +222,7 @@ Specified in full in DATA_GATHERING.md. In summary:
 
 | Data | File | What it holds |
 |---|---|---|
-| Prize money | `config/prize_money.json` | Place prizes per race, bonus rules, bonuses reported as paid, reliability grade, sources |
+| Prize money | `config/prize_money.json` | Place prizes per race, bonus rules, bonuses reported as paid, reliability grade, sources; races searched without a usable table (`searched`, with the pages checked) |
 | Announced entries | `data/entries/<raceId>.json` | One record per athlete with an append-only history: announced, confirmed, withdrawn (with reason), each graded official / reported / unconfirmed |
 | Race reports | `data/reports/<raceId>.json` | Weather, how each race was won, a note per key athlete, notable non-finishers; a summary in our own words of the World Athletics report |
 | Athlete teams | `data/team/<athleteId>.json`, `config/agencies.json` | Coach and shoe sponsor (researched); manager and agency (from the World Athletics profile where possible), each with reliability, source and a verified flag |

@@ -89,28 +89,42 @@ masters prizes, series prizes (for example the Marathon Majors series jackpot).
   athlete by gender and finishing place.
 - `confidence`: `high` = official source or several agreeing sources; `medium` = one
   source; `low` = partial or conflicting.
-- A currency not yet in `usd_rates` needs a rate added there. Rates are fixed
-  approximations used only for season totals.
+- A currency not yet in `usd_rates` needs a rate, which only the owner adds (the
+  research stage may not change `usd_rates`): until then the stage records the race
+  under `searched` with outcome `currency not listed`, or keeps amounts in another
+  currency as text in `bonus_rules`. Rates are fixed approximations used only for
+  season totals.
 
 ### Rules
 
-- If sources conflict and no official source settles it, do not enter the race; note the
-  conflict in section 7 of this document.
+- If sources conflict and no official source settles it, do not enter the race.
+- A race searched for without an entry (no table for this year, conflicting sources, a
+  currency without a rate) is recorded under `searched` in the same file: `name`,
+  `checked`, `outcome` (`not found`, `conflicting`, `currency not listed`), `note` and
+  `sources_tried`. The weekly work list waits 28 days before handing it out again, so the
+  backlog moves on to other races instead of repeating the same five every week.
 - If only some places are known, enter those and say so in `places_note`.
 - Multi-event championships: not supported by the current format (one prize table per
-  race). Leave out until the format is extended.
+  race). Leave out until the format is extended; the work list never hands them out.
 
 ### Current state
 
-Entered: Tokyo (high), London (high), New York (high), Chicago (medium, places 1–5),
-Berlin (medium, one source), Boston (low, places 1–3 only).
+Entered for 2026 (14 December 2026): Tokyo, London, New York (high); Berlin, Chicago
+(places 1–5), Singapore, Valencia, Guadalajara, Hong Kong–Zhuhai–Macao Bridge, Shanghai
+(medium); Boston (low, places 1–3 only).
+
+Searched without an entry on 14 December 2026 (see `searched` in the file): Xiamen,
+Osaka Women's, Meishan, Seoul, Yangzhou, Sydney, Amsterdam, Sharqiyah 5 km (not found);
+Nagoya Women's (conflicting: 15 million yen or USD 250,000 for the winner; the official
+pages could not be read).
 
 To improve: Boston needs places 4 and lower and a source that could be opened; Chicago
 needs places 6–10 if paid; Berlin needs a second source and its bonus rules; London's
 $300,000 bonus for the winner is a press estimate.
 
-Unresolved: Sydney. Sources disagree on the international elite prizes (one gives
-AUD 100,000 for the win, another calls the figures unconfirmed).
+Unresolved: Sydney. No 2026 open-division table was found; earlier sources disagreed on
+the international elite prizes (one gives AUD 100,000 for the win, another calls the
+figures unconfirmed).
 
 ## 3. Announced elite fields and withdrawals
 
