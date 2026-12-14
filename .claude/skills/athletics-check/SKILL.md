@@ -16,6 +16,16 @@ Arguments: `$ARGUMENTS` (the stage name, then the ISO week)
 2. Read `pipeline/stages.json` to see what this stage is for.
 3. Read every listed file in full and judge it by your reviewing rules.
 4. Stage-specific comparisons:
+   - `integrity`: every case's `decision` is an athleticsintegrity.org or tas-cas.org
+     address. For a case with a decision text in `data/integrity/decisions/` (the file
+     named after the decision PDF), the ban start and length and the disqualification
+     dates agree with the text's operative part; a date that disagrees is a failure. The
+     `status` matches the AIU row in `data/integrity/aiu.json` for that athlete, or a
+     later appeal row. Every `restored` line names a source that is not World Athletics;
+     its race starts inside the disqualification period; the athlete is not already in
+     that event in `data/results/`; and its place is consistent with the athletes behind
+     (they sit one place higher in our file). A `summary` that calls a not-final decision
+     final, or blames anyone beyond what the decision says, is a failure.
    - `reports`: for each file, read `data/results/<raceId>.json`. Winners, places and
      times named in `story` and `performances` should be the official ones from it; a
      report's different figure may follow in brackets. A time or place that differs from
@@ -45,5 +55,6 @@ Arguments: `$ARGUMENTS` (the stage name, then the ISO week)
      or place is a note, a wrong winner is a failure); every link
      address appears as a `source` in `data/news/<week>.json`, `data/entries/`,
      `data/reports/` or `config/prize_money.json`; it has the three sections and is not
-     much over 450 words.
+     much over 450 words. No result annulled by a case in `data/integrity/cases.json`
+     (its athlete, a race inside the disqualification period) is presented as standing.
 5. Answer in the exact verdict form from your instructions.

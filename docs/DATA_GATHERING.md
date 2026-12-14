@@ -10,7 +10,8 @@ format, to what standard, and what is still outstanding.
 The overall project is described in [SPECIFICATION.md](SPECIFICATION.md). Each kind of
 data is gathered by its own pipeline stage, a skill under `.claude/skills/`
 (`athletics-prize-money`, `athletics-entries`, `athletics-reports`, `athletics-team`,
-and `athletics-news` for the week's news). The skills are the operational short form of
+`athletics-news` for the week's news, and `athletics-integrity` for doping and integrity
+decisions, section 5b). The skills are the operational short form of
 this document; if a skill and this document disagree, this document is right and the
 skill should be corrected. Every stage's output is checked by `scripts/check_stage.py`
 and the `athletics-check` reviewer before the next stage uses it.
@@ -511,6 +512,46 @@ After each of these races is run, its prize money and race report join the backl
 5. Announced entries and withdrawals for the races already run: the Majors first
    (Tokyo, Boston, London, Sydney, Berlin, Chicago, New York), then Platinum, then Gold,
    most recent first.
+
+## 5b. Integrity decisions (doping bans that annul results)
+
+### What to collect
+Every decision of the Athletics Integrity Unit (or, on appeal, the Court of Arbitration
+for Sport) that annuls a result we hold: athlete, decision date and status, ban,
+disqualification period, decision and press release links, and later the appeal and its
+outcome. Recorded in `data/integrity/cases.json` (format in the `athletics-integrity`
+skill).
+
+### Where it comes from
+- `scripts/fetch_integrity.py` (part of every fetch) reads the AIU's
+  [first-instance decisions](https://www.athleticsintegrity.org/disciplinary-process/first-instance-decisions/),
+  [pending appeals](https://www.athleticsintegrity.org/disciplinary-process/pending-appeals/),
+  [appeal decisions](https://www.athleticsintegrity.org/disciplinary-process/appeal-decisions/)
+  and [news archive](https://www.athleticsintegrity.org/knowledge-centre/news-archive/)
+  into `data/integrity/aiu.json`, matches the rows to athletes in our results and top
+  lists (name and nationality), and stores each matched decision PDF as text.
+- The decision text gives the exact disqualification period ("results on and since …").
+- A ban reported in the news before the AIU lists it is not recorded until the AIU (or
+  CAS) publishes it.
+
+### Rules
+- **The original result is never removed.** It stays on its line with its time, struck
+  through, with a note and the decision link, on the results page and on the athlete's
+  page. The prize money passes to the athletes moved up; the banned athlete's page keeps
+  the forfeited amount.
+- Decisions are processed when they are published, including "AIU decision appealable".
+  After that the stage follows the case: an appeal listed under pending appeals is
+  recorded (the disqualification stays in force), and an appeal decision updates the ban
+  and disqualification period, keeping the earlier values in the case's history.
+- When World Athletics has already removed the line, it is restored from a dated
+  secondary source that printed the result before the annulment (for example Race Results
+  Weekly), named in the case.
+
+### Current state (14 December 2026)
+Six AIU decisions since 2025 name athletes in our data (Ruti Aga, Philemon Kiplimo,
+Tiruye Mesfin, Ruth Chepngetich, Cornelius Kibet Kiplagat, Judy Jelagat Kemboi). Peres
+Jepchirchir's ban was reported in the news on 19 November 2026 but was not yet in the AIU
+tables.
 
 ## 6. Continuing into 2027 and later seasons
 

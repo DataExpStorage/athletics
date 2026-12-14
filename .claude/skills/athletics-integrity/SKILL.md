@@ -1,0 +1,158 @@
+---
+name: athletics-integrity
+description: Pipeline stage. Records doping and integrity decisions (Athletics Integrity Unit, CAS) that annul results we hold, in data/integrity/cases.json - new decisions when they are published (appealable ones included), then appeals and appeal outcomes. The build strikes annulled results through, keeps them on their line, and moves their prize money to the athletes moved up. Run by the athletics-weekly skill, or alone for named athletes.
+argument-hint: "[week such as 2026-W51] [athlete names, optional]"
+context: fork
+agent: athletics-researcher
+---
+
+# Stage: integrity decisions
+
+Arguments: `$ARGUMENTS` (the ISO week; optionally athlete names to do only those)
+
+The owner's rule: **an annulled result is never deleted.** It stays on the line where the
+athlete finished, with the time, struck through, with a note and a link to the decision.
+The athletes behind move up and the prize money passes to them; the banned athlete's page
+still shows what was annulled and forfeited. You do not do the striking: you record the
+decision in `data/integrity/cases.json` and the build does the rest.
+
+## What you get
+
+`pipeline/runs/<week>/worklist.json`, part `integrity`:
+
+- `new`: rows of the AIU first-instance table that name an athlete in our data and are not
+  yet in `cases.json`. Each has the AIU row (date, respondent, nat, violation, outcome,
+  links, status), the matched `athleteId` and `name`, and `decisionText`: file names in
+  `data/integrity/decisions/` holding the decision PDF as text (read by the fetch script).
+- `changed`: recorded cases whose status in the AIU table differs from ours
+  (`recordedStatus`), e.g. "AIU decision appealable" became "Final AIU decision".
+- `appealed`: recorded, not yet final cases that now appear in the AIU's pending-appeals
+  table (https://www.athleticsintegrity.org/disciplinary-process/pending-appeals/).
+- `appeal_decided`: recorded cases that now appear in the AIU's appeal-decisions table
+  (https://www.athleticsintegrity.org/disciplinary-process/appeal-decisions/).
+- `reported`: bans in our weekly news (`data/news/`) for athletes in our data that no AIU
+  table lists yet.
+
+The fetched copy of all AIU tables and the news archive is `data/integrity/aiu.json`.
+Fetched files (`data/integrity/aiu.json`, `data/integrity/decisions/`, `data/results/`,
+`data/toplists/`, `data/calendar/`) are read-only for you.
+
+## What to do
+
+Work through `new`, then `changed`, `appealed`, `appeal_decided`, `reported`.
+
+### A new decision (`new`)
+Decisions are recorded as soon as they are published, **appealable ones included**.
+
+1. **Same person?** Compare the decision text (`data/integrity/decisions/<file>`) with
+   our data: name, nationality, and where the text gives them, birth date and discipline.
+   A mismatch: leave the item out and say so in your report.
+2. **Read the decision.** From the decision text (the operative part, usually headed
+   "Consequences" or "the following Consequences"), take:
+   - the ban: start date and length in years (or the end date);
+   - the disqualification period: the first date ("results on and since …", "from …")
+     and, if given, the last date ("until …"). Copy the dates exactly. When there is no
+     decision text, use the AIU table's outcome text and say so in `summary`.
+   - Violation: the AIU table's violation text, shortened if needed.
+   - Press release: if `data/integrity/aiu.json` → `news` has an item about this
+     athlete, use its link as `press`.
+3. **Our results inside the period.** Look in `data/results/` for every race of a season
+   calendar whose `startDate` falls inside the disqualification period:
+   - the athlete is listed: nothing more to do. The build strikes the line and moves the
+     athletes behind up one place.
+   - the athlete is **not** listed although they ran: World Athletics has already removed
+     the line. Find the original line (place and time) in a dated secondary source that
+     printed the result before the annulment, such as Race Results Weekly
+     (rrm.com), the organiser's results, or a specialist outlet. Check that the athletes
+     behind sit one place higher in our file than in that source. Add it under
+     `restored` with that source. If you cannot find it, do not guess: say so in the report.
+4. Write the case (format below), with `recorded`, `updated` and `checked` set to today.
+
+### A status change (`changed`)
+Set `status` and `final` from the AIU table. Add a `history` entry. Set `updated` and
+`checked` to today.
+
+### An appeal filed (`appealed`)
+Set `appeal` to `{"filed", "appellant", "status"}` from the pending-appeals row (that
+table has no links). The disqualification stays in force while the appeal runs. Set
+`status` to "Under appeal" (keep `final` false), add a `history` entry, set `updated` and
+`checked`.
+
+### An appeal decided (`appeal_decided`)
+1. Read the appeal-decisions row and, where it links one, the CAS award (open the PDF).
+2. Fill `appeal.decided`, `appeal.outcome` (the table's outcome words) and `appeal.link`.
+3. If the outcome changes the sanction, update `ban` and `dq` to the new values. The old
+   values go into a `history` entry ("First-instance values: ban …, results disqualified
+   since …"). If the appeal sets the decision aside so that no result stays annulled,
+   keep the case and set `"lifted": true`: the build then strikes nothing for it.
+4. Results outside the new period lose their strike at the next build, and their places
+   and prizes come back. A `restored` line outside the new period: leave it and say so in
+   the report (the owner decides whether World Athletics has reinstated it).
+5. Set `status` "Final CAS decision", `final` true, `updated` and `checked` to today.
+
+### A ban reported in the news (`reported`)
+Look for the AIU's own publication: the first-instance table in
+`data/integrity/aiu.json` (by name), then the AIU news archive and press releases on
+athleticsintegrity.org. Only a decision or press release on athleticsintegrity.org (or a
+CAS award on tas-cas.org) may start a case. If you find one, record the case as under
+`new`, with that page as `decision`. If not, record nothing and list the athlete in your
+report as "waiting for the AIU publication".
+
+## The file: `data/integrity/cases.json`
+
+```json
+{
+ "cases": [
+  {
+   "athleteId": "15001325",
+   "name": "Tiruye MESFIN",
+   "nat": "ETH",
+   "body": "AIU",
+   "decisionDate": "2026-09-02",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Use of a Prohibited Substance/Method (Article 2.2), Athlete Biological Passport",
+   "ban": {"from": "2026-08-10", "years": 3},
+   "dq": {"from": "2025-06-25", "until": null},
+   "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/....pdf",
+   "press": "https://www.athleticsintegrity.org/downloads/pdfs/other/....pdf",
+   "appeal": null,
+   "history": [],
+   "summary": "One or two plain sentences in your own words.",
+   "recorded": "2026-12-14",
+   "updated": "2026-12-14",
+   "checked": "2026-12-14",
+   "restored": [
+    {"raceId": 7235569, "event": "Women's Marathon", "place": "5", "mark": "2:20:45",
+     "birthDate": "11 SEP 2002", "source": "https://rrm.com/..."}
+   ]
+  }
+ ]
+}
+```
+
+- `athleteId` and `name` as World Athletics writes them in our data.
+- `body`: "AIU" for a first-instance AIU or Disciplinary Tribunal decision, "CAS" when a
+  CAS award is the only decision, "national" for a national anti-doping body.
+- `status`: the AIU table's words: "AIU decision appealable", "DT decision appealable",
+  "Final AIU decision", "Final DT decision", "Case Resolution Agreement"; or "Under appeal",
+  "Pending before CAS", "Final CAS decision". `final` is true only for the "Final …" ones
+  and "Case Resolution Agreement".
+- `ban`: `from` plus `years` (99 for life) or `until`.
+- `dq.until`: null when the decision gives no end ("on and since").
+- `decision`: the decision PDF (or the AIU page that states it); `press` may be null.
+- `restored`: only for lines World Athletics has removed, each with its `source`. The
+  `event` is the event name exactly as in `data/results/<raceId>.json`, `place` is the
+  place the athlete finished in, `mark` the time.
+- `history`: `{"date", "change", "link"}` entries, oldest first.
+- `lifted`: leave it out, or `true` only when an appeal left no result annulled.
+- Keep cases in order of `decisionDate`, newest first. Never delete a case.
+
+You may write only `data/integrity/cases.json`.
+
+## Final report
+
+Which cases you added or changed, the results each one annuls (race, place, time),
+every restored line with its source, anything you could not establish, the `reported`
+athletes still waiting for the AIU, and "Corrections for the owner" if a recorded case
+looks wrong. No file contents.

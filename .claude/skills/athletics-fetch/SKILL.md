@@ -1,8 +1,8 @@
 ---
 name: athletics-fetch
-description: Pipeline stage. Runs the project's fetch scripts to bring in the latest calendar, race results, athlete profiles and report texts from World Athletics (season top lists are frozen since the site's December 2026 redesign). Runs fixed scripts only; no research. Run by the athletics-weekly skill, or alone to refresh the data.
+description: Pipeline stage. Runs the project's fetch scripts to bring in the latest calendar, race results, athlete profiles and report texts from World Athletics and the AIU's decision tables (season top lists are frozen since the site's December 2026 redesign). Runs fixed scripts only; no research. Run by the athletics-weekly skill, or alone to refresh the data.
 argument-hint: "[discipline, default road-running]"
-allowed-tools: Bash(python scripts/fetch_calendar.py), Bash(python scripts/fetch_results.py), Bash(python scripts/fetch_toplists.py), Bash(python scripts/update_focus.py), Bash(python scripts/fetch_athletes.py), Bash(python scripts/fetch_reports.py), Read
+allowed-tools: Bash(python scripts/fetch_calendar.py), Bash(python scripts/fetch_results.py), Bash(python scripts/fetch_toplists.py), Bash(python scripts/update_focus.py), Bash(python scripts/fetch_athletes.py), Bash(python scripts/fetch_reports.py), Bash(python scripts/fetch_integrity.py), Read
 ---
 
 # Stage: fetch
@@ -20,6 +20,9 @@ Run these, one at a time, from the project folder, in this order:
    web requests)
 5. `python scripts/fetch_athletes.py`
 6. `python scripts/fetch_reports.py`
+7. `python scripts/fetch_integrity.py` (the Athletics Integrity Unit's decision tables,
+   pending appeals, appeal decisions and news archive; decision PDFs of athletes in our
+   data are stored as text)
 
 Rules:
 
@@ -44,7 +47,9 @@ Rules:
   - calendar changes printed by `fetch_calendar.py` ("* added", "* removed", "* kept",
     "* changed"): races appear, move and change label during a season; list them;
   - "new label level ... not followed" and "distance not recognised from the name" (name
-    them in the report: the owner decides).
+    them in the report: the owner decides);
+  - `fetch_integrity.py`: its summary and the rows it lists as naming athletes in our
+    data; "Could not read …" or "pdftotext is not installed" (the stored AIU data is kept).
 
 Report in a few lines: what each script printed as its summary line, and any refusal or
 failure. The caller then runs the checker (`python scripts/check_stage.py gate fetch`).

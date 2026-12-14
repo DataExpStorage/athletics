@@ -37,7 +37,48 @@
     var evs = r.events.filter(function (e) { return e.gender === gender; });
     if (!evs.length) return null;
     var ev = evs.filter(function (e) { return e.distance === r.distance; })[0] || evs[0];
-    return ev.results[0] ? { row: ev.results[0], event: ev } : null;
+    var first = standing(ev.results)[0];
+    return first ? { row: first, event: ev } : null;
+  }
+  /* ---------- integrity decisions (data/integrity/cases.json) ----------
+     An annulled result is never removed: its row carries "dq", the index of its case. */
+  function caseOf(row) { return row && row.dq !== undefined && row.dq !== null ? (D.integrity || [])[row.dq] || null : null; }
+  function standing(rows) { return rows.filter(function (x) { return !caseOf(x); }); }
+  function caseFor(id, iso) {     // the case whose disqualification period covers this date
+    return (D.integrity || []).filter(function (c) {
+      return c.athleteId === id && !c.lifted && iso && c.dq && iso >= c.dq.from && (!c.dq.until || iso <= c.dq.until);
+    })[0] || null;
+  }
+  function decisionWords(c) {
+    return (c.body === 'CAS' ? 'CAS award' : c.body === 'national' ? 'Decision' : 'AIU decision') + ' of ' + fmtDate(c.decisionDate, true) +
+      (c.final ? '' : ' (' + (c.appeal && !c.appeal.decided ? 'under appeal' : 'can still be appealed') + ')');
+  }
+  function dqTag(c) {
+    return ' <span class="badge dqtag" title="' + esc('Result annulled: ' + decisionWords(c) + '. Results disqualified ' + dqPeriod(c) + '.') + '">DQ</span>';
+  }
+  function dqPeriod(c) {
+    return c.dq.until ? 'from ' + fmtDate(c.dq.from, true) + ' to ' + fmtDate(c.dq.until, true) : 'since ' + fmtDate(c.dq.from, true);
+  }
+  function appealWords(c) {
+    var a = c.appeal;
+    if (!a) return '';
+    return a.decided ? ' Appeal by ' + esc(a.appellant) + ' decided ' + fmtDate(a.decided, true) + ': ' + esc(a.outcome) + (safeUrl(a.link) ? ' ' + srcLink(a.link) : '') + '.'
+      : ' Appeal by ' + esc(a.appellant) + (a.filed ? ' filed ' + fmtDate(a.filed, true) : '') + ': ' + esc(a.status) + '.';
+  }
+  function decisionLinks(c) {
+    return '<a href="' + esc(safeUrl(c.decision)) + '" target="_blank" rel="noopener noreferrer">Decision ↗</a>' +
+      (safeUrl(c.press) ? ' · <a href="' + esc(c.press) + '" target="_blank" rel="noopener noreferrer">Press release ↗</a>' : '');
+  }
+  // the note under a results table, one per annulled line
+  function dqNote(row) {
+    var c = caseOf(row);
+    return '<p class="dqnote"><b>' + esc(row.name) + '</b>: result annulled (doping: ' + esc(c.violation) + '). ' + decisionWords(c) + ', results disqualified ' + dqPeriod(c) +
+      ', ban of ' + banWords(c) + '. The line is kept as it finished, struck through; the athletes behind move up and the prize money passes to them.' + appealWords(c) + ' ' + decisionLinks(c) +
+      (row.restored ? ' <span class="muted">World Athletics has removed this line; it is shown as reported by <a href="' + esc(safeUrl(row.restored)) + '" target="_blank" rel="noopener noreferrer">this source ↗</a>.</span>' : '') + '</p>';
+  }
+  function banWords(c) {
+    var b = c.ban || {};
+    return (b.years === 99 ? 'life' : b.years ? b.years + ' year' + (b.years === 1 ? '' : 's') : '') + (b.from ? ' from ' + fmtDate(b.from, true) : '') + (b.until ? ' to ' + fmtDate(b.until, true) : '');
   }
   function winnerText(r, gender) {
     var w = winner(r, gender);
@@ -55,8 +96,9 @@
   function listRank(list, mark) {
     var s = secs(mark);
     if (s === null) return undefined;
-    var rank = 1 + list.rows.filter(function (x) { var t = secs(x.mark); return t !== null && t < s; }).length;
-    return rank <= list.rows.length ? rank : null;
+    var rows = standing(list.rows);
+    var rank = 1 + rows.filter(function (x) { var t = secs(x.mark); return t !== null && t < s; }).length;
+    return rank <= rows.length ? rank : null;
   }
   // Priority-race top 20s plus, from the season top lists, marks set at other races
   // (the lists hold each athlete's season best only). The window is the 30 days up to
@@ -68,7 +110,7 @@
       if (key.slice(-g.length - 1) !== '-' + g) return;
       var dist = key.slice(0, -g.length - 1);
       D.toplists[key].rows.forEach(function (x) {
-        if (!x.date || x.date > TODAY) return;
+        if (!x.date || x.date > TODAY || caseOf(x)) return;
         var atPriority = run.some(function (r) {
           return x.date >= r.startDate && x.date <= r.endDate && (r.venue === x.venue ||
             r.events.some(function (ev) { return ev.results.some(function (y) { return y.id && y.id === x.id; }); }));
@@ -93,7 +135,7 @@
       r.events.filter(function (ev) { return ev.gender === gender; }).forEach(function (ev) {
         var list = D.toplists[ev.distance + '-' + g];
         if (!list) return;
-        ev.results.forEach(function (x) {
+        standing(ev.results).forEach(function (x) {
           var rank = listRank(list, x.mark);
           if (rank !== undefined) rows.push({ r: r, dist: ev.distance, date: r.startDate, x: x, place: x.place, rank: rank });
         });
@@ -384,6 +426,7 @@
   var CONF_LEGEND = 'Confidence: ' + confDot('high') + ' high (organiser or several agreeing sources), ' + confDot('medium') +
     ' medium (one source), ' + confDot('low') + ' low (partial or conflicting sources).';
   function prizeCell(row, race) {
+    if (caseOf(row)) return row.forfeited ? '<s title="Forfeited: re-allocated after the disqualification">' + money(row.forfeited, race.prize.currency) + '</s>' : '';
     if (!row.prize && !row.bonus) return '';
     var c = race.prize.currency;
     return (row.prize ? money(row.prize, c) + confGlyph(race.prize.confidence) : '') + (row.bonus ? '<div class="muted" title="' + esc(row.bonusNote) + '">+ ' + money(row.bonus, c) + ' bonus' + (row.prize ? '' : confGlyph(race.prize.confidence)) + '</div>' : '');
@@ -404,13 +447,18 @@
     var apps = appearances(id), t = prizeTotals[id];
     var html = '<div class="card"><h2>Priority races ' + D.season + '</h2>' + (apps.length ? simpleTable([['Date'], ['Race'], ['Place', 1], ['Time'], ['Prize', 1]], apps.map(function (p) {
       return '<tr><td class="nowrap">' + fmtDate(p.r.startDate) + '</td><td>' + raceLink(p.r) + (p.r.distance === 'multi' ? '<div class="muted">' + esc(p.ev.event) + '</div>' : '') +
-        '</td><td class="num">' + esc(p.x.place) + '</td><td class="mark">' + esc(p.x.mark) + '</td><td class="num">' +
+        '</td><td class="num">' + placeHtml(p.x) + '</td><td class="mark">' + (caseOf(p.x) ? '<s>' + esc(p.x.mark) + '</s>' + dqTag(caseOf(p.x)) : esc(p.x.mark)) + '</td><td class="num">' +
         (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="' + esc(prizeUnknownTitle(p.r)) + '">?</span>') + '</td></tr>';
     })) : '<p class="muted">No top-20 finish in a priority race this season.</p>');
+    var lost = apps.filter(function (p) { return caseOf(p.x) && p.x.forfeited; });
     if (apps.length) {
       html += '<h3>Known prize money ' + D.season + '</h3><p style="margin:0"><b style="font-size:20px">' + (t ? money(t.usd, 'USD') : '$0') + '</b>' + (t ? confGlyph(t.conf, 'Total (weakest race counted)') : '') + ' ' +
         '<span class="muted">from ' + (t ? t.races : 0) + ' race' + (t && t.races === 1 ? '' : 's') + '. Prize money is known for ' + prizeCoverage() +
         ' (“?” = not known). Excludes appearance fees and sponsor bonuses. ' + CONF_LEGEND + ' A total shows the lowest confidence among its races.</span></p>';
+      if (lost.length) {
+        html += '<p class="dqnote">Forfeited after a disqualification: <b>' + money(lost.reduce(function (t, p) { return t + (p.x.forfeitedUsd || 0); }, 0), 'USD') + '</b> <span class="muted">(' +
+          lost.map(function (p) { return esc(p.r.name) + ' ' + money(p.x.forfeited, p.r.prize.currency); }).join(', ') + '; not counted above, re-allocated to the athletes moved up).</span></p>';
+      }
     }
     return html;
   }
@@ -576,7 +624,7 @@
       ['women', 'men'].forEach(function (g) {
         var t = D.toplists[d + '-' + g];
         if (!t) return;
-        html += '<h3>' + (g === 'women' ? 'Women' : 'Men') + '</h3><table>' + t.rows.slice(0, 3).map(function (r) {
+        html += '<h3>' + (g === 'women' ? 'Women' : 'Men') + '</h3><table>' + standing(t.rows).slice(0, 3).map(function (r) {
           return '<tr><td class="mark">' + esc(r.mark) + '</td><td>' + athleteLink(r.id, r.name) + ' <span class="muted">' + esc(r.nat) + '</span></td></tr>';
         }).join('') + '</table>';
       });
@@ -616,9 +664,18 @@
     var p = !!race.prize;
     return '<div class="scroll"><table><thead><tr><th class="num">#</th><th>Time</th><th>Athlete</th><th>Country</th><th class="num">Born</th>' + (p ? '<th class="num">Prize</th>' : '') + '</tr></thead><tbody>' +
       ev.results.map(function (r) {
-        return '<tr><td class="num">' + esc(r.place) + '</td><td class="mark">' + esc(r.mark) + records(r.records) + '</td><td>' + athleteLink(r.id, r.name) +
+        var c = caseOf(r);
+        if (c) {
+          return '<tr class="dq"><td class="num"><s>' + esc(r.place) + '</s></td><td class="mark"><s>' + esc(r.mark) + '</s></td><td><s>' + athleteLink(r.id, r.name) + '</s>' + dqTag(c) +
+            '</td><td><s>' + esc(r.nat) + '</s></td><td class="num"><s>' + esc(r.born) + '</s></td>' + (p ? '<td class="num">' + prizeCell(r, race) + '</td>' : '') + '</tr>';
+        }
+        return '<tr><td class="num">' + placeHtml(r) + '</td><td class="mark">' + esc(r.mark) + records(r.records) + '</td><td>' + athleteLink(r.id, r.name) +
           '</td><td>' + esc(r.nat) + '</td><td class="num">' + esc(r.born) + '</td>' + (p ? '<td class="num">' + prizeCell(r, race) + '</td>' : '') + '</tr>';
-      }).join('') + '</tbody></table></div>';
+      }).join('') + '</tbody></table></div>' + ev.results.filter(caseOf).map(dqNote).join('');
+  }
+  function placeHtml(r) {
+    if (caseOf(r)) return '<s>' + esc(r.place) + '</s>';
+    return r.origPlace ? '<span title="' + esc('Finished ' + r.origPlace + ' on the day; moved up after a disqualification') + '">' + esc(r.place) + '*</span>' : esc(r.place);
   }
   // A note naming Race Results Weekly links that name to the race's RRW page among its sources.
   function noteHtml(text, urls) {
@@ -649,6 +706,7 @@
       }).join('') +
       (p.bonusRules ? '<dt>Bonuses</dt><dd>' + noteHtml(p.bonusRules, p.sources) + '</dd>' : '') +
       (p.placesNote ? '<dt>Note</dt><dd>' + noteHtml(p.placesNote, p.sources) + '</dd>' : '') +
+      (p.reallocated ? '<dt>Disqualification</dt><dd>Prizes are shown re-allocated to the official order after a disqualification (see the results above). The annulled line shows the prize forfeited, struck through.</dd>' : '') +
       '<dt>Confidence</dt><dd>' + confTag(p.confidence) + ' <span class="muted">· checked ' + fmtDate(p.checked, true) + '</span></dd>' +
       '<dt>Sources</dt><dd>' + (p.sources || []).map(srcLink).filter(Boolean).join(', ') + '</dd></dl>' +
       '<p class="muted" style="margin:10px 0 0">Open-division place prizes, plus bonuses reported as paid. Appearance fees, sponsor bonuses and national-division prizes are not included.</p></div>';
@@ -683,7 +741,8 @@
         return '<button data-gender="' + g + '"' + (g === listGender ? ' class="on" aria-pressed="true"' : '') + '>' + (g === 'women' ? 'Women' : 'Men') + '</button>';
       }).join('') + '</div></div><div class="scroll"><table><thead><tr><th class="num">#</th><th>Time</th><th>Athlete</th><th>Country</th><th class="num">Born</th><th class="num">Place</th><th>Where</th><th>Date</th></tr></thead><tbody>' +
       t.rows.map(function (r) {
-        return '<tr><td class="num">' + esc(r.rank) + '</td><td class="mark">' + esc(r.mark) + '</td><td>' + athleteLink(r.id, r.name) + '</td><td>' + esc(r.nat) +
+        var c = caseOf(r), x = function (h) { return c ? '<s>' + h + '</s>' : h; };
+        return '<tr' + (c ? ' class="dq"' : '') + '><td class="num">' + x(esc(r.rank)) + '</td><td class="mark">' + x(esc(r.mark)) + '</td><td>' + x(athleteLink(r.id, r.name)) + (c ? dqTag(c) : '') + '</td><td>' + esc(r.nat) +
           '</td><td class="num">' + esc(r.born) + '</td><td class="num">' + esc(r.pos) + '</td><td>' + esc(r.venue) + '</td><td class="nowrap">' + fmtDate(r.date) + '</td></tr>';
       }).join('') + '</tbody></table></div><p style="margin:10px 0 0"><a href="' + esc(t.source) + '" target="_blank" rel="noopener">Full list at World Athletics ↗</a></p></div>';
     html += '<div class="card"><h2>Priority ' + distName(d).toLowerCase() + ' races (' + races.length + ')</h2><ul class="racelist">' + races.map(raceItem).join('') + '</ul></div>';
@@ -743,6 +802,27 @@
         s.reasons.slice(0, 4).map(focusReason).join('; ') + (s.reasons.length > 4 ? '; and ' + (s.reasons.length - 4) + ' more' : '') + '</span>';
     }).join('<br>') + '</p>';
   }
+  // the athlete's doping and integrity decisions, with what they annulled and forfeited
+  function integrityCard(id) {
+    var cases = (D.integrity || []).filter(function (c) { return c.athleteId === id; });
+    if (!cases.length) return '';
+    return '<div class="card integrity"><h2>Integrity</h2>' + cases.map(function (c) {
+      var lost = [];
+      ALL.races.forEach(function (r) {
+        (r.events || []).forEach(function (ev) { ev.results.forEach(function (x) { if (x.id === id && caseOf(x) === c) lost.push({ r: r, x: x }); }); });
+      });
+      var usd = lost.reduce(function (t, p) { return t + (p.x.forfeitedUsd || 0); }, 0);
+      return '<dl class="kv"><dt>Decision</dt><dd>' + decisionWords(c) + ' · ' + decisionLinks(c) + '</dd>' +
+        '<dt>Violation</dt><dd>' + esc(c.violation) + '</dd>' +
+        '<dt>Ban</dt><dd>' + banWords(c) + '</dd>' +
+        '<dt>Results annulled</dt><dd>' + dqPeriod(c) + (lost.length ? ': ' + lost.map(function (p) {
+          return raceLink(p.r) + ' <s>' + esc(p.x.place) + ', ' + esc(p.x.mark) + '</s>' + (p.x.forfeited ? ' <span class="muted">(prize ' + money(p.x.forfeited, p.r.prize.currency) + ' forfeited)</span>' : '');
+        }).join('; ') : '') + '</dd>' +
+        (usd ? '<dt>Prize money forfeited</dt><dd>' + money(usd, 'USD') + ' <span class="muted">at race-day rates, re-allocated to the athletes moved up</span></dd>' : '') +
+        (c.appeal ? '<dt>Appeal</dt><dd>' + appealWords(c).trim() + '</dd>' : '') +
+        '<dt>Summary</dt><dd>' + esc(c.summary) + ' <span class="muted">· checked ' + fmtDate(c.checked, true) + '</span></dd></dl>';
+    }).join('') + '</div>';
+  }
   function viewAthlete(id) {
     if (!known[id]) return Promise.resolve(notFound());
     var k = known[id];
@@ -755,14 +835,15 @@
       var name = full ? (a.givenName || '') + ' ' + (a.familyName || '') : k.name;
       var age = /^\d{4}-/.test(a.birthDate || '') ? Math.floor((Date.parse(TODAY) - Date.parse(a.birthDate)) / 31557600000) : null;
       var html = '<a class="back" href="#/" data-back>← Back</a><div class="ath-head"><h1>' + esc(name) + '</h1>' + shoeHeader(id) + '</div><p class="sub">' + esc(a.countryName || a.country || k.nat) +
-        (a.birthDate ? ' · born ' + fmtDate(a.birthDate, true) + (age !== null ? ' (age ' + age + ')' : '') : (k.born ? ' · born ' + esc(k.born) : '')) + '</p>' + focusLine(id);
+        (a.birthDate ? ' · born ' + fmtDate(a.birthDate, true) + (age !== null ? ' (age ' + age + ')' : '') : (k.born ? ' · born ' + esc(k.born) : '')) + '</p>' + focusLine(id) + integrityCard(id);
       if (!full) {
         var best = [];
         Object.keys(D.toplists).forEach(function (key) {
           D.toplists[key].rows.forEach(function (r) { if (r.id === id) best.push({ d: key.replace(/-(women|men)$/, ''), r: r }); });
         });
         html += '<div class="grid2"><div class="card"><h2>Season bests ' + D.season + '</h2>' + (best.length ? simpleTable([['Distance'], ['Time'], ['World rank', 1], ['Where'], ['Date']], best.map(function (b) {
-          return '<tr><td><a href="#/distance/' + b.d + '">' + distName(b.d) + '</a></td><td class="mark">' + esc(b.r.mark) + '</td><td class="num">' + esc(b.r.rank) + '</td><td>' + esc(b.r.venue) + '</td><td class="nowrap">' + fmtDate(b.r.date) + '</td></tr>';
+          var c = caseOf(b.r);
+          return '<tr' + (c ? ' class="dq"' : '') + '><td><a href="#/distance/' + b.d + '">' + distName(b.d) + '</a></td><td class="mark">' + (c ? '<s>' + esc(b.r.mark) + '</s>' + dqTag(c) : esc(b.r.mark)) + '</td><td class="num">' + (c ? '<s>' + esc(b.r.rank) + '</s>' : esc(b.r.rank)) + '</td><td>' + esc(b.r.venue) + '</td><td class="nowrap">' + fmtDate(b.r.date) + '</td></tr>';
         })) : '<p class="muted">Not in the season top 100 at marathon, half marathon or 10 km.</p>') + '</div>' +
           appsCard(id) + '</div></div>' + athleteNotesCard(id) + athleteEntriesCard(id);
         return html + '<p class="muted">Career details (personal bests, full results, honours) are added gradually, a few athletes per update. ' +
@@ -799,9 +880,9 @@
 
       if ((a.seasonResults || []).length) {
         html += '<div class="card"><h2>All results ' + esc(a.seasonYear || '') + '</h2>' + simpleTable([['Date'], ['Event'], ['Competition'], ['Place', 1], ['Mark']], a.seasonResults.map(function (s) {
-          var race = raceById[s.competitionId];
-          return '<tr><td class="nowrap">' + fmtDate(s.date) + '</td><td>' + esc(s.discipline) + '</td><td>' + (race ? raceLink(race) : esc(s.competition)) +
-            '</td><td class="num">' + esc(s.place) + '</td><td class="mark">' + esc(s.mark) + '</td></tr>';
+          var race = raceById[s.competitionId], c = caseFor(id, s.date), x = function (h) { return c ? '<s>' + h + '</s>' : h; };
+          return '<tr' + (c ? ' class="dq"' : '') + '><td class="nowrap">' + fmtDate(s.date) + '</td><td>' + esc(s.discipline) + '</td><td>' + (race ? raceLink(race) : esc(s.competition)) +
+            '</td><td class="num">' + x(esc(s.place)) + '</td><td class="mark">' + x(esc(s.mark)) + (c ? dqTag(c) : '') + '</td></tr>';
         })) + '</div>';
       }
       var prog = (a.roadProgression || []).filter(function (p) { return FEATURED.indexOf(p.discipline) >= 0 && p.results && p.results.length; }).sort(byLength);
@@ -819,8 +900,9 @@
         if (!res.length) return;
         res.sort(function (x, y) { var dx = isoDate(x.date), dy = isoDate(y.date); return dx < dy ? -1 : dx > dy ? 1 : 0; });
         honRows += '<tr class="grp"><th colspan="5">' + g[1] + '</th></tr>' + res.map(function (x) {
-          return '<tr><td class="nowrap">' + fmtDate(isoDate(x.date), true) + '</td><td class="num">' + esc((x.place || '').replace(/\.$/, '')) + '</td><td>' + esc(x.discipline) +
-            '</td><td>' + esc(x.competition) + '</td><td class="mark">' + esc(x.mark) + '</td></tr>';
+          var c = caseFor(id, isoDate(x.date)), st = function (h) { return c ? '<s>' + h + '</s>' : h; };
+          return '<tr' + (c ? ' class="dq"' : '') + '><td class="nowrap">' + fmtDate(isoDate(x.date), true) + '</td><td class="num">' + st(esc((x.place || '').replace(/\.$/, ''))) + '</td><td>' + esc(x.discipline) +
+            '</td><td>' + esc(x.competition) + '</td><td class="mark">' + st(esc(x.mark)) + (c ? dqTag(c) : '') + '</td></tr>';
         }).join('');
       });
       if (honRows) {

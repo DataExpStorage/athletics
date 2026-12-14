@@ -12,6 +12,7 @@ import os
 import sys
 
 import wa
+from fetch_integrity import match as aiu_match, our_athletes, tokens as name_tokens
 
 ENTRY_WINDOW_DAYS = 42      # entries are tracked from six weeks before a race
 RECENT_DAYS = 7
@@ -21,6 +22,63 @@ TEAM_NEW_PER_RUN = 15
 TEAM_VERIFY_PER_RUN = 5
 PRIZE_UPCOMING_PER_RUN = 8  # races of the next six weeks whose prize table may be out already
 PRIZE_RETRY_DAYS = 28       # a race whose prize table was searched for and not found waits this long
+DOPING_WORDS = ("ban", "doping", "suspen", "annul", "disqualif", "aiu", "integrity", "epo", "anti-doping")
+
+
+def integrity_work():
+    """Decisions to record or update (stage integrity). The fetch stage stores the AIU
+    tables in data/integrity/aiu.json; the cases already recorded are in
+    data/integrity/cases.json."""
+    aiu = wa.load_json(os.path.join(wa.DATA, "integrity", "aiu.json")) or {}
+    cases = (wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}).get("cases") or []
+    known = set((str(c.get("athleteId")), c.get("decisionDate")) for c in cases)
+    tracked = set(str(c.get("athleteId")) for c in cases)
+    people = our_athletes()
+    out = {"new": [], "changed": [], "appealed": [], "appeal_decided": [], "reported": []}
+    for m in aiu.get("matches") or []:
+        if m["table"] != "firstInstance":
+            continue
+        row = aiu["firstInstance"][m["index"]]
+        item = dict(row, athleteId=m["athleteId"], name=m["name"], decisionText=m.get("decisionText", []))
+        if (m["athleteId"], row["date"]) not in known:
+            out["new"].append(item)
+            continue
+        case = next(c for c in cases if (str(c.get("athleteId")), c.get("decisionDate")) == (m["athleteId"], row["date"]))
+        if row.get("status") != case.get("status") and not (case.get("appeal") or {}).get("decided"):
+            out["changed"].append(dict(item, recordedStatus=case.get("status")))
+
+    def case_of(row, fields):
+        for f in fields:
+            p = aiu_match(row.get(f), row.get("nat"), people)
+            if p and p[0] in tracked:
+                return next(c for c in reversed(cases) if str(c.get("athleteId")) == p[0])
+        return None
+
+    for row in aiu.get("pendingAppeals") or []:
+        case = case_of(row, ("appellant", "respondent"))
+        if case and not case.get("final") and not case.get("appeal"):
+            out["appealed"].append(dict(row, athleteId=case["athleteId"], name=case["name"]))
+    for row in aiu.get("appealDecisions") or []:
+        case = case_of(row, ("appellant", "respondent"))
+        if case and row.get("date", "") >= case.get("decisionDate", "") and not (case.get("appeal") or {}).get("decided"):
+            out["appeal_decided"].append(dict(row, athleteId=case["athleteId"], name=case["name"]))
+    # bans reported in the week's news before the AIU tables list them: the stage looks
+    # for the AIU's own publication; nothing changes until one is found
+    matched = set(m["athleteId"] for m in aiu.get("matches") or [])
+    for path in sorted(glob.glob(os.path.join(wa.DATA, "news", "*.json")))[-8:]:
+        for it in (wa.load_json(path) or {}).get("items") or []:
+            text = ("%s %s" % (it.get("headline"), it.get("summary"))).lower()
+            if not any(w in text for w in DOPING_WORDS):
+                continue
+            for name in it.get("athletes") or []:
+                t = name_tokens(name)
+                hits = [p for p in people if len(t) >= 2 and (p[3] == t or t <= p[3])]
+                if len(hits) == 1 and hits[0][0] not in matched and hits[0][0] not in tracked \
+                        and hits[0][3] & name_tokens(it.get("headline")):
+                    out["reported"].append({"athleteId": hits[0][0], "name": hits[0][1], "nat": hits[0][2],
+                                            "headline": it.get("headline"), "date": it.get("date"),
+                                            "source": it.get("source"), "races": it.get("races") or []})
+    return out
 
 
 def race_rows():
@@ -123,6 +181,7 @@ def work_list():
         "team": {"new_profiles": no_team[:TEAM_NEW_PER_RUN], "to_verify": unverified[:TEAM_VERIFY_PER_RUN],
                  "waiting": max(0, len(no_team) - TEAM_NEW_PER_RUN)},
         "calendar": calendar,
+        "integrity": integrity_work(),
     }
 
 

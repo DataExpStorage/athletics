@@ -1,6 +1,6 @@
 ---
 name: athletics-weekly
-description: Runs the whole weekly Athletics tracker update as a pipeline of stages (fetch, race reports, prize money, entries, athlete teams, news, newsletter, publish), with a checker after every stage. Use when asked to run the weekly update, the weekly pipeline, or to produce this week's newsletter.
+description: Runs the whole weekly Athletics tracker update as a pipeline of stages (fetch, integrity decisions, race reports, prize money, entries, athlete teams, news, newsletter, publish), with a checker after every stage. Use when asked to run the weekly update, the weekly pipeline, or to produce this week's newsletter.
 argument-hint: "[no-fetch]"
 allowed-tools: Bash(python scripts/check_stage.py *), Bash(python scripts/status.py *), Skill, Read
 ---
@@ -46,15 +46,16 @@ what each may write and what each needs are defined in `pipeline/stages.json`.
 3. **Work list.** `python scripts/status.py --json --out pipeline/runs/<week>/worklist.json`
    Read that file. It says what each research stage has to do this week.
 
-4. **Research stages**, in this order: `reports`, `prize-money`, `entries`, `team`, `news`.
+4. **Research stages**, in this order: `integrity`, `reports`, `prize-money`, `entries`, `team`, `news`.
    For each stage:
-   a. If its work list is empty (for `reports`: both `this_week` and `backlog` empty; for
+   a. If its work list is empty (for `integrity`: `new`, `changed`, `appealed`,
+      `appeal_decided` and `reported` all empty; for `reports`: both `this_week` and `backlog` empty; for
       `prize-money`: `this_week`, `upcoming` and `backlog` empty; for `entries`: `upcoming`, `just_run` and `backlog` empty; for `team`:
       `new_profiles` and `to_verify` empty), record
       `python scripts/check_stage.py skip <stage> nothing to do` and go to the next stage.
       `news` is never skipped.
    b. `python scripts/check_stage.py can-start <stage>`. If it cannot start, go on.
-   c. Run the stage's skill (`athletics-reports`, `athletics-prize-money`,
+   c. Run the stage's skill (`athletics-integrity`, `athletics-reports`, `athletics-prize-money`,
       `athletics-entries`, `athletics-team`, `athletics-news`) with the week as argument.
    d. `python scripts/check_stage.py gate <stage>`
       - "PASSED" (nothing changed): go to the next stage.

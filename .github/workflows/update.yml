@@ -42,6 +42,13 @@ jobs:
         # the race-date rate of each non-USD prize currency (stored once); on a push the
         # rate is used for the build and committed by the next scheduled run
         run: python scripts/fetch_rates.py || echo "Exchange rates could not be fetched; stored rates are used."
+      - name: Fetch AIU decisions
+        # the Athletics Integrity Unit's decision, pending-appeal and appeal tables; decision
+        # PDFs of athletes in our data are stored as text (pdftotext, from poppler-utils)
+        if: github.event_name != 'push'
+        run: |
+          sudo apt-get install -y -qq poppler-utils > /dev/null || echo "poppler-utils not installed"
+          python scripts/fetch_integrity.py || echo "AIU decisions could not be fetched; stored data is used."
       - name: Check fetched data
         # never commit a download that fails the project's checks (the stored data stays)
         if: github.event_name != 'push'

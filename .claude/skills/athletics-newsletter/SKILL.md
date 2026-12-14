@@ -18,8 +18,8 @@ issue stays available. It should read in about three minutes.
 
 1. `pipeline/runs/<week>/worklist.json`: today's date, the races of the last 7 days and
    the next 10 days.
-2. The handoff records `pipeline/runs/<week>/<stage>.json` for `reports`, `prize-money`,
-   `entries`, `team` and `news`. Read each one's `status`:
+2. The handoff records `pipeline/runs/<week>/<stage>.json` for `integrity`, `reports`,
+   `prize-money`, `entries`, `team` and `news`. Read each one's `status`:
    - `passed` or `skipped`: you may use that kind of data. If a `passed` record has a
      `rejected` list, the files named there lost this week's update: for those races or
      athletes use what was already in the repository and say it is last week's record;
@@ -38,7 +38,12 @@ issue stays available. It should read in about three minutes.
    - what's next: `data/calendar/` (every season file), and `data/entries/<raceId>.json`
      for races in the next 10 days, plus any entry file whose `history` has events dated
      in the last 7 days (new names, withdrawals with reasons);
-   - news: `data/news/<week>.json`.
+   - news: `data/news/<week>.json`;
+   - integrity decisions: `data/integrity/cases.json`. A case whose `recorded` or
+     `updated` date falls in the last 7 days is a news item: who, the decision and its
+     status (appealable, under appeal, final), which of our results it annuls (race,
+     place, time) and who moves up into which place, with the `decision` link as the
+     source. Several cases may share one bullet.
 
 If `newsletters/<week>.md` already exists, stop and report that this week's issue is done.
 
@@ -64,6 +69,10 @@ Write `newsletters/<week>.md` exactly in this shape:
 ## Rules
 
 - Maximum 450 words. In a quiet week write less.
+- An annulled result is never presented as standing. In "Top results" and anywhere else,
+  a race whose result was annulled by a case in `data/integrity/cases.json` (the athlete,
+  a race date inside `dq`) gives the official order after the disqualification and says
+  in a few words that the original finisher's result was annulled.
 - Every result, time, place and name comes from the data files. Every news item and every
   entry change carries the `source` link from its data file, copied exactly.
 - "Top results" lines carry no links.

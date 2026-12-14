@@ -50,13 +50,23 @@ def add_prize_money(race, entry, rates):
         for r in ev["results"]:
             if not r["place"].isdigit():
                 continue
+            # places count after disqualifications; bonuses were recorded against the
+            # place the athlete crossed the line in
             n = int(r["place"])
+            line = int(r.get("origPlace", r["place"]))
             amount = places[n - 1] if n <= len(places) else 0
             bonus, notes = 0, []
             for b in entry.get("awarded_bonuses", []):
-                if b["gender"] == ev["gender"] and b["place"] == n and b.get("event", ev.get("distance")) == ev.get("distance"):
+                if b["gender"] == ev["gender"] and b["place"] == line and b.get("event", ev.get("distance")) == ev.get("distance"):
                     bonus += b["amount"]
                     notes.append(b.get("note", "Bonus"))
+            if "dq" in r:  # annulled: the prize goes to the athletes moved up, shown here as forfeited
+                race["prize"]["reallocated"] = True
+                if amount or bonus:
+                    r["forfeited"] = amount + bonus
+                    if rate:
+                        r["forfeitedUsd"] = int(round((amount + bonus) * rate))
+                continue
             if amount or bonus:
                 r["prize"] = amount
                 if bonus:
@@ -64,6 +74,48 @@ def add_prize_money(race, entry, rates):
                     r["bonusNote"] = "; ".join(notes)
                 if rate:
                     r["usd"] = int(round((amount + bonus) * rate))
+
+
+def load_cases():
+    """Doping and integrity decisions (data/integrity/cases.json, checked by validate.py)."""
+    return (wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}).get("cases") or []
+
+
+def in_dq(case, date):
+    dq = case.get("dq") or {}
+    return not case.get("lifted") and bool(dq.get("from") and date) and date >= dq["from"] and (not dq.get("until") or date <= dq["until"])
+
+
+def apply_integrity(race, cases):
+    """Annulled results stay on their line, marked "dq" (the index of their case). A line
+    World Athletics has already removed is put back from the case's "restored" list; where
+    World Athletics still lists the athlete, the athletes behind move up one place and keep
+    their place on the day as "origPlace"."""
+    for i, case in enumerate(cases):
+        if not in_dq(case, race["startDate"]):
+            continue
+        aid = str(case["athleteId"])
+        for ev in race["events"]:
+            rows = ev["results"]
+            hit = [r for r in rows if str(r["id"]) == aid]
+            for r in hit:
+                r["dq"] = i
+            for line in case.get("restored") or []:
+                if str(line["raceId"]) != str(race["id"]) or line["event"] != ev["event"] or hit:
+                    continue
+                place = int(line["place"])
+                pos = next((k for k, r in enumerate(rows) if r["place"].isdigit() and int(r["place"]) >= place), len(rows))
+                rows.insert(pos, {"place": str(place), "mark": line["mark"], "name": case["name"], "nat": case["nat"],
+                                  "id": aid, "born": (line.get("birthDate") or "")[-4:], "records": "", "dq": i,
+                                  "restored": line["source"]})
+    for ev in race["events"]:
+        gone = 0
+        for r in ev["results"]:
+            if "dq" in r:
+                gone += "restored" not in r and r["place"].isdigit()
+            elif gone and r["place"].isdigit():
+                r["origPlace"] = r["place"]
+                r["place"] = str(int(r["place"]) - gone)
 
 
 RELIABILITY_ORDER = {"official": 0, "reported": 1, "unconfirmed": 2}
@@ -239,6 +291,7 @@ def main():
         sys.exit(1)
     prize_cfg = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})
     rates = wa.load_json(os.path.join(wa.DATA, "exchange_rates.json"), {}).get("rates") or {}
+    cases = load_cases()
     races = []
     for race in wa.all_races():
         race = dict(race)
@@ -256,6 +309,7 @@ def main():
                     "id": r["athleteId"], "born": (r.get("birthDate") or "")[-4:], "records": r["records"],
                 } for r in ev["results"]],
             } for ev in res["events"]]
+            apply_integrity(race, cases)
         entry = prize_cfg["races"].get(str(race["id"]))
         searched = (prize_cfg.get("searched") or {}).get(str(race["id"]))
         if entry:
@@ -279,6 +333,10 @@ def main():
                 "born": r["birthDate"][-4:], "pos": r["pos"], "venue": r["venue"], "date": r["date"],
             } for r in t["rows"]],
         }
+        for r in toplists[str(t["season"])]["%s-%s" % (t["distance"], t["gender"])]["rows"]:
+            for i, case in enumerate(cases):
+                if str(r["id"]) == str(case["athleteId"]) and in_dq(case, r["date"]):
+                    r["dq"] = i
 
     out_athletes = os.path.join(SITE_DATA, "athletes")
     if os.path.isdir(out_athletes):
@@ -317,6 +375,8 @@ def main():
         "frozenProfiles": sorted(set(athlete_ids) - set(update_focus.kept_up_to_date())),
         "focus": build_focus(),
         "newsletters": newsletters,
+        # result rows and top-list rows marked "dq" point into this list
+        "integrity": cases,
     })
     print("Site data: %d races (%d with results), %d top lists, %d athletes, %d newsletters" % (
         len(races), len([r for r in races if r.get("events")]), sum(len(v) for v in toplists.values()), len(athlete_ids), len(newsletters)))

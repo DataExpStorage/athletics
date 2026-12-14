@@ -1,7 +1,7 @@
 """Check the hand-written and agent-written files before they are built, published or sent.
 
 These files (config/prize_money.json, config/agencies.json, data/entries, data/reports,
-data/team, newsletters) are written from web research, so their content is treated as
+data/team, data/news, data/integrity/cases.json, newsletters) are written from web research, so their content is treated as
 untrusted: the dashboard must never receive markup, non-web links or
 malformed values from them.
 
@@ -23,6 +23,10 @@ CONFIDENCE = ("high", "medium", "low")
 MAX_PLACE_USD = 2000000
 PRIZE_OUTCOMES = ("not found", "conflicting", "currency not listed")
 EVENT_TYPES = ("announced", "confirmed", "withdrawn")
+# AIU statuses: a decision is final when no appeal can still change it
+FINAL_STATUSES = ("Final AIU decision", "Final DT decision", "Case Resolution Agreement", "Final CAS decision")
+OPEN_STATUSES = ("AIU decision appealable", "DT decision appealable", "Under appeal", "Pending before CAS")
+DECISION_URL = re.compile(r"^https://(www\.)?(athleticsintegrity\.org|tas-cas\.org)/")
 MAX_TEXT = 2000
 MAX_NEWSLETTER_BYTES = 20000
 
@@ -398,6 +402,45 @@ def check_fetched(c):
                     if not re.match(r"^[A-Z]{3}$", str(cur)) or not isinstance(rate, (int, float)) \
                             or isinstance(rate, bool) or not 0 < rate < 100000:
                         c.fail("%s: %r is not a currency code with a positive rate" % (date, cur))
+    path = os.path.join(ROOT, "data", "integrity", "aiu.json")
+    if os.path.exists(path):
+        aiu = load(c, path)
+        if isinstance(aiu, dict):
+            c.date(aiu.get("fetched"), "fetched")
+            tables = {"firstInstance": ("respondent", "nat", "outcome", "status"),
+                      "pendingAppeals": ("appellant", "respondent", "nat", "status"),
+                      "appealDecisions": ("appellant", "respondent", "nat", "outcome"),
+                      "news": ("title",)}
+            for table, fields in tables.items():
+                rows = aiu.get(table)
+                if not isinstance(rows, list):
+                    c.fail("%s must be a list" % table)
+                    continue
+                for row in rows:
+                    if not isinstance(row, dict):
+                        c.fail("%s: a row is not an object" % table)
+                        continue
+                    c.date(row.get("date"), "%s date" % table)
+                    for f in fields:
+                        c.text(row.get(f), "%s %s" % (table, f))
+                    for u in row.get("links") or []:
+                        c.url(u, "%s link" % table)
+                    if row.get("link") is not None:
+                        c.url(row["link"], "%s link" % table)
+            for m in aiu.get("matches") or []:
+                if not isinstance(m, dict) or m.get("table") not in tables or not isinstance(m.get("index"), int):
+                    c.fail("a match does not name a table row")
+                    continue
+                c.digits(m.get("athleteId"), "match athleteId")
+                for name in m.get("decisionText") or []:
+                    if not re.match(r"^[A-Za-z0-9._-]{1,200}\.txt$", str(name)):
+                        c.fail("decision text name is not a plain file name: %r" % (name,))
+    for path in sorted(glob.glob(os.path.join(ROOT, "data", "integrity", "decisions", "*"))):
+        c.where = "data/integrity/decisions/" + os.path.basename(path)
+        if not re.match(r"^[A-Za-z0-9._-]{1,200}\.txt$", os.path.basename(path)):
+            c.fail("unexpected file name")
+        elif os.path.getsize(path) > 3000000:
+            c.fail("larger than 3 MB")
     for path, cal in json_files(c, "calendar", "*.json"):
         name = os.path.basename(path)
         if not re.match(r"^\d{4}\.json$", name) or str(cal.get("season")) != name[:-5]:
@@ -545,6 +588,137 @@ def check_focus(c):
                     c.fail("this list was closed and must not change")
 
 
+# ---------------------------------------------------------------- integrity decisions
+def calendar_races():
+    out = {}
+    for path in glob.glob(os.path.join(ROOT, "data", "calendar", "*.json")):
+        try:
+            with open(path, encoding="utf-8") as f:
+                for r in json.load(f).get("races", []):
+                    if isinstance(r, dict):
+                        out[str(r.get("id"))] = r
+        except (ValueError, OSError):
+            pass
+    return out
+
+
+def check_integrity(c):
+    """data/integrity/cases.json: doping and integrity decisions that annul results we hold.
+    A result is never deleted: the build strikes it through. A line that World Athletics
+    has already removed may be restored here, but only with a dated source."""
+    path = os.path.join(ROOT, "data", "integrity", "cases.json")
+    if not os.path.exists(path):
+        return
+    data = load(c, path)
+    if not isinstance(data, dict):
+        return
+    cases = data.get("cases")
+    if not isinstance(cases, list):
+        c.fail("cases must be a list")
+        return
+    races = calendar_races()
+    seen = set()
+    for case in cases:
+        if not isinstance(case, dict):
+            c.fail("a case is not an object")
+            continue
+        what = "case %r" % (case.get("name"),)
+        c.digits(case.get("athleteId"), "%s athleteId" % what)
+        c.text(case.get("name"), "%s name" % what, required=True)
+        c.text(case.get("nat"), "%s nat" % what, required=True)
+        c.choice(case.get("body"), ("AIU", "CAS", "national"), "%s body" % what)
+        key = (str(case.get("athleteId")), case.get("decisionDate"))
+        if key in seen:
+            c.fail("%s is listed twice" % what)
+        seen.add(key)
+        for f in ("decisionDate", "recorded", "updated", "checked"):
+            c.date(case.get(f), "%s %s" % (what, f))
+        status = case.get("status")
+        c.choice(status, FINAL_STATUSES + OPEN_STATUSES, "%s status" % what)
+        if not isinstance(case.get("final"), bool):
+            c.fail("%s final must be true or false" % what)
+        elif case["final"] != (status in FINAL_STATUSES):
+            c.fail("%s final (%s) does not agree with status %r" % (what, case["final"], status))
+        c.text(case.get("violation"), "%s violation" % what, required=True)
+        c.text(case.get("summary"), "%s summary" % what, required=True)
+        for f in ("decision", "press"):
+            u = case.get(f)
+            c.url(u, "%s %s" % (what, f), required=(f == "decision"))
+            if isinstance(u, str) and not DECISION_URL.match(u):
+                c.fail("%s %s must be on athleticsintegrity.org or tas-cas.org" % (what, f))
+        ban = case.get("ban")
+        if not isinstance(ban, dict):
+            c.fail("%s ban must be an object" % what)
+        else:
+            c.date(ban.get("from"), "%s ban from" % what)
+            c.date(ban.get("until"), "%s ban until" % what, required=False)
+            y = ban.get("years")
+            if y is not None and (not isinstance(y, (int, float)) or isinstance(y, bool) or not 0 <= y <= 99):
+                c.fail("%s ban years must be a number of years (99 for life)" % what)
+            if y is None and ban.get("until") is None:
+                c.fail("%s ban needs years or until" % what)
+        dq = case.get("dq")
+        if not isinstance(dq, dict):
+            c.fail("%s dq must be an object" % what)
+            dq = {}
+        else:
+            c.date(dq.get("from"), "%s dq from" % what)
+            c.date(dq.get("until"), "%s dq until" % what, required=False)
+            if dq.get("until") and str(dq["until"]) < str(dq.get("from")):
+                c.fail("%s dq ends before it starts" % what)
+        if case.get("lifted") is not None and not isinstance(case["lifted"], bool):
+            c.fail("%s lifted must be true or false" % what)
+        appeal = case.get("appeal")
+        if appeal is not None:
+            if not isinstance(appeal, dict):
+                c.fail("%s appeal must be an object or null" % what)
+            else:
+                c.date(appeal.get("filed"), "%s appeal filed" % what, required=False)
+                c.text(appeal.get("appellant"), "%s appeal appellant" % what, required=True)
+                c.text(appeal.get("status"), "%s appeal status" % what, required=True)
+                c.date(appeal.get("decided"), "%s appeal decided" % what, required=False)
+                c.text(appeal.get("outcome"), "%s appeal outcome" % what)
+                c.url(appeal.get("link"), "%s appeal link" % what)
+                if appeal.get("decided") and not appeal.get("outcome"):
+                    c.fail("%s a decided appeal needs its outcome" % what)
+        for h in case.get("history") or []:
+            if not isinstance(h, dict):
+                c.fail("%s history entry is not an object" % what)
+                continue
+            c.date(h.get("date"), "%s history date" % what)
+            c.text(h.get("change"), "%s history change" % what, required=True)
+            c.url(h.get("link"), "%s history link" % what)
+        for r in case.get("restored") or []:
+            if not isinstance(r, dict):
+                c.fail("%s restored line is not an object" % what)
+                continue
+            rid = str(r.get("raceId"))
+            race = races.get(rid)
+            if race is None:
+                c.fail("%s restored race %s is not in any calendar" % (what, rid))
+                continue
+            c.text(r.get("event"), "%s restored event" % what, required=True)
+            c.digits(r.get("place"), "%s restored place" % what)
+            c.text(r.get("mark"), "%s restored mark" % what, required=True)
+            c.url(r.get("source"), "%s restored source (a restored line must name its source)" % what, required=True)
+            start = str(race.get("startDate", ""))
+            if dq.get("from") and (start < str(dq["from"]) or (dq.get("until") and start > str(dq["until"]))):
+                c.fail("%s restored race %s (%s) is outside the dq period" % (what, rid, start))
+            res_path = os.path.join(ROOT, "data", "results", rid + ".json")
+            if os.path.exists(res_path):
+                try:
+                    with open(res_path, encoding="utf-8") as f:
+                        res = json.load(f)
+                except (ValueError, OSError):
+                    res = {}
+                events = [e for e in res.get("events", []) if e.get("event") == r.get("event")]
+                if not events:
+                    c.fail("%s restored event %r is not in race %s" % (what, r.get("event"), rid))
+                for e in events:
+                    if any(str(x.get("athleteId")) == str(case.get("athleteId")) for x in e.get("results", [])):
+                        c.fail("%s is still in race %s %s: strike it, do not restore it" % (what, rid, r.get("event")))
+
+
 CHECKS = {
     "prize_money": check_prize_money,
     "agencies": check_agencies,
@@ -556,8 +730,10 @@ CHECKS = {
     "fetched": check_fetched,
     "links": check_links,
     "focus": check_focus,
+    "integrity": check_integrity,
 }
-ORDER = ("fetched", "focus", "prize_money", "agencies", "entries", "reports", "team", "news", "newsletters", "links")
+ORDER = ("fetched", "focus", "integrity", "prize_money", "agencies", "entries", "reports", "team", "news", "newsletters",
+         "links")
 
 
 def check(kinds=None):

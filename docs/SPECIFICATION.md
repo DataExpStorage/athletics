@@ -127,6 +127,7 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 | `config/disciplines/road-running.json` | Seasons followed, tiers followed, Majors, extra races, distance overrides, top list distances, limits |
 | `config/prize_money.json` | Researched prize money per race, in the race's own currency |
 | `scripts/fetch_rates.py` | Exchange rate of each non-USD prize currency on its race date → `data/exchange_rates.json` (one source: currency-api daily rates) |
+| `scripts/fetch_integrity.py` | Athletics Integrity Unit tables (first-instance decisions, pending appeals, appeal decisions, news archive) → `data/integrity/aiu.json`; decision PDFs of athletes in our data as text → `data/integrity/decisions/` |
 | `scripts/wa.py` | The only module that knows how World Athletics pages are built: polite fetching, cache, parsing helpers |
 | `scripts/fetch_calendar.py` | Label calendar → `data/calendar/<season>.json` |
 | `scripts/fetch_results.py` | Results of races run → `data/results/<raceId>.json` |
@@ -145,6 +146,7 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 | `.claude/skills/athletics-*/` | One skill per stage, the reviewer skill and the coordinator |
 | `.claude/agents/athletics-*.md` | The researcher, writer and checker subagents with their tool limits |
 | `data/news/<week>.json` | The week's news items with sources, input to the newsletter |
+| `data/integrity/cases.json` | Researched doping and integrity decisions that annul results we hold, with their appeals |
 | `scripts/serve.py` | Local preview at http://localhost:8765 (served without caching, so a refresh always shows the latest build) |
 | `config/agencies.json` | Maps a World Athletics representative to an agency, by website or by name |
 | `data/team/<athleteId>.json` | Researched coach and shoe sponsor per athlete |
@@ -227,7 +229,19 @@ Specified in full in DATA_GATHERING.md. In summary:
 | Announced entries | `data/entries/<raceId>.json` | One record per athlete with an append-only history: announced, confirmed, withdrawn (with reason), each graded official / reported / unconfirmed |
 | Race reports | `data/reports/<raceId>.json` | Weather, how each race was won, a note per key athlete, notable non-finishers; a summary in our own words of the World Athletics report |
 | Athlete teams | `data/team/<athleteId>.json`, `config/agencies.json` | Coach and shoe sponsor (researched); manager and agency (from the World Athletics profile where possible), each with reliability, source and a verified flag |
+| Integrity decisions | `data/integrity/cases.json` | Per decision: athlete, status (appealable, under appeal, final), ban, disqualification period, decision and press release links, appeal, history, and any result line World Athletics has already removed (`restored`, with its source) |
 | Newsletter | `newsletters/<week>.md` | Top results, news and stories, what's next |
+
+**Annulled results are never deleted.** The build keeps an annulled line where the
+athlete finished, marked as disqualified (struck through on the dashboard, with a note and
+the decision link); where World Athletics still lists the athlete, the athletes behind
+move up one place (their place on the day stays visible). Place prizes follow the new
+order; the annulled line shows its prize as forfeited, and the athlete's page shows the
+decision, the annulled results and the forfeited total. Decisions are recorded when they
+are published, appealable ones included; each weekly fetch reads the AIU's pending-appeals
+and appeal-decisions tables, and a case that appears there is updated by the integrity
+stage (an appeal that changes the disqualification period changes what is struck at the
+next build).
 
 Athletes named in researched data are matched to World Athletics athlete ids at build
 time: exact name match first, then a unique athlete whose name contains all the given
@@ -298,13 +312,14 @@ Display rules:
 
 ### The weekly pipeline
 
-The weekly work is a pipeline of eight stages. Each stage is a saved skill
+The weekly work is a pipeline of nine stages. Each stage is a saved skill
 (`.claude/skills/athletics-<stage>/`) with only the tools it needs, and each is followed
 by a checker before the next stage may use its output.
 
 | # | Stage | Skill | Run by | Tools | May write |
 |---|---|---|---|---|---|
-| 1 | fetch | `athletics-fetch` | coordinator | the five fetch scripts | `data/calendar/`, `results/`, `toplists/`, `athletes/` |
+| 1 | fetch | `athletics-fetch` | coordinator | the fetch scripts | `data/calendar/`, `results/`, `toplists/`, `athletes/`, `integrity/aiu.json`, `integrity/decisions/` |
+| 1a | integrity | `athletics-integrity` | researcher subagent | web, read, write | `data/integrity/cases.json` |
 | 2 | reports | `athletics-reports` | researcher subagent | web, read, write | `data/reports/` |
 | 3 | prize-money | `athletics-prize-money` | researcher subagent | web, read, write | `config/prize_money.json` |
 | 4 | entries | `athletics-entries` | researcher subagent | web, read, write | `data/entries/` |
