@@ -30,7 +30,10 @@ issue stays available. It should read in about three minutes.
    - results: `data/results/<raceId>.json` for each race of the last 7 days (top 20);
    - context for those results: `data/reports/<raceId>.json` (how the race was won,
      conditions, non-finishers) and `data/toplists/<season>/` (does a time enter the
-     season's top 10?);
+     season's top 10?). The lists are frozen since World Athletics' redesign of
+     14 Dec 2026: compare only against a list whose `updated` date is after the race,
+     say "as of <updated>" when you use one, and say nothing about lists for a season
+     that has none;
    - prize money: `config/prize_money.json`, when the race has an entry;
    - what's next: `data/calendar/` (every season file), and `data/entries/<raceId>.json`
      for races in the next 10 days, plus any entry file whose `history` has events dated

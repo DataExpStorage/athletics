@@ -18,6 +18,7 @@ import wa
 
 ROAD_WORDS = ("marathon", "kilometres", "road", "mile")
 TABS = ("bests", "results", "progression", "honours", "current_world_ranking")
+KEEP_FILLED = ("personalBests", "roadProgression", "honours")  # never replaced by an empty list
 
 
 def wanted(cfg):
@@ -77,10 +78,20 @@ def city(venue):
     return re.sub(r"\s*\([A-Z]{3}\)\s*$", "", venue or "")
 
 
-def tables(text):
-    """The result tables of a tab page: the objects that hold 'rows' or 'data' lists."""
-    items = wa.rsc_items(text)
-    return items, wa.rsc_find_all(text, "rows", items)
+class MissingTable(RuntimeError):
+    """A tab page has neither its table nor a 'no information' note: its layout changed.
+    The profile is not saved, so a good stored profile is never replaced by an empty one."""
+
+
+def says_nothing(text):
+    """True when the tab page states it has nothing to show, e.g. 'No honours
+    information is available for this athlete.'"""
+    return any(re.match(r"^No .*\bavailable\b", t) for t in wa.rsc_texts(text))
+
+
+def require(found, text, tab):
+    if found is None and not says_nothing(text):
+        raise MissingTable("the %s page has no table and no 'not available' note (layout changed?)" % tab)
 
 
 def parse_header(texts, aid):
@@ -137,7 +148,7 @@ def bests_row(r, season=False):
 
 
 def parse_bests(text):
-    _, found = tables(text)
+    found = wa.rsc_find_all(text, "rows")
     pbs = sbs = None
     year = None
     for o in found:
@@ -156,12 +167,14 @@ def parse_bests(text):
         male = False
     ids = dict((r.get("disciplineId"), event_name(r.get("discipline"))) for o in found
                for r in (o.get("rows") or []) if isinstance(r, dict) and r.get("disciplineId"))
+    require(pbs, text, "bests")
     return pbs or [], sbs or [], year, male, ids
 
 
 def parse_results(text):
     by_season = wa.rsc_find(text, "rowsBySeason")
     selected = wa.rsc_find(text, "selectedSeason")
+    require(by_season, text, "results")
     rows = (by_season or {}).get(str(selected)) or []
     season = []
     for r in rows:
@@ -186,12 +199,13 @@ ROAD_CODES = {"MAR": "Marathon", "HMAR": "Half Marathon", "MILER": "Mile Road", 
 
 def parse_progression(text, names):
     progression = []
-    blocks = []
+    blocks = None
     for o in wa.rsc_find_all(text, "disciplineLabels"):
         if isinstance(o.get("data"), list):
             blocks = o["data"]
             break
-    for block in blocks:
+    require(blocks, text, "progression")
+    for block in blocks or []:
         if not isinstance(block, dict) or not isinstance(block.get("rows"), list):
             continue
         disc = block.get("discipline") or {}
@@ -229,7 +243,9 @@ def parse_progression(text, names):
 
 def parse_honours(text):
     honours = []
-    for cat in wa.rsc_find(text, "categories") or []:
+    categories = wa.rsc_find(text, "categories")
+    require(categories, text, "honours")
+    for cat in categories or []:
         if not isinstance(cat, dict):
             continue
         honours.append({
@@ -248,7 +264,9 @@ def parse_honours(text):
 def parse_rankings(texts):
     """'Current world ranking positions', then per event group: name, Place, n, Score, n."""
     if "Current world ranking positions" not in texts:
-        return []
+        if any(re.match(r"^No .*\bavailable\b", t) for t in texts):
+            return []
+        raise MissingTable("the world ranking page has no rankings and no 'not available' note (layout changed?)")
     part = texts[texts.index("Current world ranking positions") + 1:]
     if "Highest world ranking positions" in part:
         part = part[:part.index("Highest world ranking positions")]
@@ -291,12 +309,12 @@ def fetch_profile(aid, path, old=None):
     pages = dict((tab, wa.fetch("%s/%s" % (path, tab))) for tab in TABS)
     header = parse_header(wa.rsc_texts(pages["bests"]), aid)
     if not header:
-        return None
+        raise MissingTable("no athlete header with the id %s (layout changed?)" % aid)
     pbs, sbs, sb_year, male, names = parse_bests(pages["bests"])
     season, year = parse_results(pages["results"])
     old = old or {}
+    representative = old.get("representative")
     return {
-        "id": None,
         "givenName": header["givenName"],
         "familyName": header["familyName"],
         "country": header["country"],
@@ -311,8 +329,10 @@ def fetch_profile(aid, path, old=None):
         "roadProgression": parse_progression(pages["progression"], names),
         "honours": parse_honours(pages["honours"]),
         "worldRankings": parse_rankings(wa.rsc_texts(pages["current_world_ranking"])),
-        # no longer on World Athletics profiles: the last one read is kept (see the docstring)
-        "representative": old.get("representative"),
+        # no longer on World Athletics profiles: the last one read is kept (see the
+        # docstring), with the date it was read (the old profile's date, before the redesign)
+        "representative": representative,
+        "representativeAsOf": (old.get("representativeAsOf") or old.get("fetched")) if representative else None,
     }
 
 
@@ -349,10 +369,17 @@ def main():
         except Exception as e:
             profile = None
             print("  ! athlete %s: %s" % (aid, e))
+        old = wa.load_json(out) or {}
+        lost = [k for k in KEEP_FILLED if old.get(k) and not (profile or {}).get(k)]
+        if profile and lost:
+            # careers do not disappear: an empty list where the stored profile had data
+            # means the page was not read properly
+            print("  ! athlete %s: %s empty now, stored profile kept" % (aid, ", ".join(lost)))
+            profile = None
         if not profile:
             failed += 1
             continue
-        profile["id"] = aid
+        profile = dict([("id", aid)] + list(profile.items()))
         profile["fetched"] = today.isoformat()
         profile["source"] = wa.BASE + path
         wa.save_json(out, profile)

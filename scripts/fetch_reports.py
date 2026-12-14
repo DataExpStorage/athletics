@@ -8,7 +8,8 @@ summaries written from them go in data/reports/{raceId}.json (see
 routine/newsletter_prompt.md).
 
 Usage: python scripts/fetch_reports.py          list articles and save new ones
-       python scripts/fetch_reports.py --cached use the last downloaded lists, no request
+       python scripts/fetch_reports.py --cached use the downloaded lists and texts (only
+                                                what is not in the cache yet is requested)
 """
 import os
 import re

@@ -223,12 +223,14 @@ From the World Athletics race report for each priority race:
 
 ### Where to look
 
-1. `python scripts/fetch_reports.py` lists the most recent World Athletics road reports
-   and saves their text under `.cache/reports/` (not committed: the text is World
-   Athletics' copyright).
-2. For older races, search worldathletics.org for the report. Reports sit under
-   `/news/report/<slug>` or `/competitions/world-athletics-label-road-races/news/<slug>`.
-   Only the latest dozen are listed on the site, so older ones are found by search.
+1. `python scripts/fetch_reports.py` lists the label road race stories among the site's
+   latest 100 stories and saves their text under `.cache/reports/` (not committed: the
+   text is World Athletics' copyright).
+2. For older races, search worldathletics.org for the report. Since the redesign of
+   14 Dec 2026 reports sit under
+   `https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/<slug>`
+   (older `/news/report/<slug>` addresses no longer open); the text is also at
+   `https://dapi.worldathletics.org/v2/content/en-gb/stories/<slug>`.
 3. Smaller races often get only a short item inside a bigger race's report from the same
    weekend. That is enough for a short summary; say so in `title`.
 4. If World Athletics published nothing, write no file. Organiser or press reports may be
@@ -241,7 +243,7 @@ From the World Athletics race report for each priority race:
 {
  "raceId": 7235563,
  "title": "Feysa and Kipruto triumph in swift Chicago races",
- "source": "https://worldathletics.org/news/report/...",
+ "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/...",
  "published": "2026-10-11",
  "written": "2026-11-16",
  "weather": null,
@@ -291,8 +293,8 @@ the current **coach**, **manager**, **agency** and **shoe sponsor**.
 
 | Item | Source | How |
 |---|---|---|
-| Manager | The athlete's World Athletics profile lists an "athlete representative" | Automatic, stored with the profile (name, country and business website only; contact details are never stored). Graded Official |
-| Agency | The website World Athletics lists for the representative, mapped to an agency name in `config/agencies.json` (`by_website`) | Automatic once the website is in the map. For a representative with no website, research the agency once and add it under `by_representative` with a grade and source; it then applies to all their athletes |
+| Manager | The "athlete representative" the World Athletics profile listed until the site's redesign of 14 Dec 2026; WA no longer shows it | Kept from the last profile read before the redesign (name, country and business website only; contact details are never stored), with its date (`representativeAsOf`). Graded Reported, not verified. To be reviewed with the finished site: if WA does not show representatives again, another source is needed |
+| Agency | The website World Athletics listed for the representative, mapped to an agency name in `config/agencies.json` (`by_website`) | Automatic once the website is in the map; graded Reported like the manager. For a representative with no website, research the agency once and add it under `by_representative` with a grade and source; it then applies to all their athletes |
 | Coach | Organiser, agency and brand pages; interviews; specialist press | Researched |
 | Shoe sponsor | The brand's own announcement or athlete page; the agency's profile; press that names the sponsor | Researched |
 
@@ -326,8 +328,9 @@ the current **coach**, **manager**, **agency** and **shoe sponsor**.
   pages group athletes by name. Brands: adidas, Nike, ASICS, PUMA, New Balance, Under
   Armour, On, HOKA, Saucony, Brooks, Mizuno, Li-Ning, Xtep, 361°, Anta.
 - On a change, update the value and keep the previous one in the note with the date.
-- World Athletics is taken as right about the current representative. If the press names
-  someone else, record it in `manager_note`.
+- World Athletics was taken as right about the current representative. Its listing is
+  now frozen at the redesign (14 Dec 2026), so a newer press report naming someone else
+  may simply be more recent: record it in `manager_note` with its date.
 
 ### Current state (29 profiles)
 
@@ -469,7 +472,7 @@ What carries over and what does not:
 Timetable around the turn of the year:
 
 - **October to December:** watch for the new season's label calendar (the update prints
-  "label calendar not published yet" until it appears). Elite fields for the January
+  "no label races in the World Athletics calendar yet" until it appears). Elite fields for the January
   races (Xiamen, Houston, Osaka Women's, Mumbai, Hong Kong, Doha and others) are
   announced from November.
 - **Before the calendar is published:** January races have no World Athletics id, so no

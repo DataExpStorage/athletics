@@ -16,10 +16,11 @@ Arguments: `$ARGUMENTS`
    `pipeline/runs/<week>/worklist.json`: `team.new_profiles` (athletes with a profile but
    no team file) and `team.to_verify` (existing files with unverified entries).
 2. **New profiles.** For each athlete, read `data/athletes/<athleteId>.json`. Its
-   `representative` field is the manager as World Athletics lists it; you do not research
-   or record the manager. Research the **coach** and the **shoe sponsor**, then write
-   `data/team/<athleteId>.json`. The model is `data/team/14833335.json`; the rules are in
-   section 5 of `docs/DATA_GATHERING.md`.
+   `representative` field is the manager as World Athletics last listed it (WA stopped
+   showing representatives on 14 Dec 2026; the stored one is kept and shown as reported,
+   with its date); you do not research or record the manager. Research the **coach** and
+   the **shoe sponsor**, then write `data/team/<athleteId>.json`. The model is
+   `data/team/14833335.json`; the rules are in section 5 of `docs/DATA_GATHERING.md`.
 3. **To verify.** For each file, open the `source` of every entry with
    `"verified": false`. If the page states the fact, set `verified` to `true`. If it does
    not, find a source that does, or correct the entry, or set `value` to `null` with a

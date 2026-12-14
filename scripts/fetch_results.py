@@ -71,7 +71,9 @@ def fetch_race(race, top_n, max_age_hours=0):
     """max_age_hours > 0 re-reads the page from the local cache when it is that fresh."""
     merged = {}
     order = []
-    view = wa.rsc_find(wa.fetch(RESULTS_PAGE % race["id"], max_age_hours=max_age_hours), "initialView") or {}
+    view = wa.rsc_find(wa.fetch(RESULTS_PAGE % race["id"], max_age_hours=max_age_hours), "initialView")
+    if not isinstance(view, dict):
+        raise RuntimeError("no results view on the page (layout changed?)")
     days = view.get("dayOptions") or []
     race["_days"] = len(days)
     if len(days) > 1:
@@ -119,7 +121,7 @@ def main():
     force = "--force" in sys.argv
     cfg = wa.config()
     today = wa.today()
-    got = missing = kept = 0
+    got = missing = kept = errors = incomplete = 0
     for race in wa.all_races():
         if race["startDate"] > today:
             continue
@@ -133,7 +135,17 @@ def main():
             raise
         except Exception as e:
             print("  ! %s: %s" % (race["name"].encode("ascii", "replace").decode(), e))
-            events = []
+            errors += 1
+            continue
+        if (race.get("_days", 1) > 1 and events and race.get("distance") != "multi"
+                and not any(ev["distance"] == race.get("distance") for ev in events)):
+            # A multi-day race whose own distance is not on the first day's page (e.g. a
+            # marathon with a 5 km the day before): saving it would store the race without
+            # its main result for good, since stored races are not fetched again.
+            print("  ! %s: the %s is not on the first day's page - not saved, read by hand"
+                  % (race["name"].encode("ascii", "replace").decode(), race.get("distance")))
+            incomplete += 1
+            continue
         old = wa.load_json(path) if race.get("_days", 1) > 1 else None
         if old:
             # only the first day was read: keep the stored events of the other days
@@ -150,7 +162,13 @@ def main():
             "events": events,
         })
         got += 1
-    print("Results: %d new, %d already stored, %d without results" % (got, kept, missing))
+    print("Results: %d new, %d already stored, %d without results%s%s" % (
+        got, kept, missing,
+        ", %d incomplete (multi-day, not saved)" % incomplete if incomplete else "",
+        ", %d could not be read" % errors if errors else ""))
+    if errors and not got and not missing:
+        # every results page that was tried failed: most likely a layout change
+        sys.exit("No results page could be read - stopping so that nothing is committed.")
 
 
 if __name__ == "__main__":

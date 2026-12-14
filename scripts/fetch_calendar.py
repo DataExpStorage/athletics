@@ -4,8 +4,12 @@ Every active season (see wa.active_seasons) is read from the calendar that the W
 Athletics label road races page uses (/en/api/odm-calendar/<circuit>), which serves any
 season on request and gives each race its label level. A season the site does not list
 yet keeps its stored calendar.
+
+A download that does not add up is refused (the run stops and the stored calendar
+stays): the race count must match the totals the calendar itself gives, every race must
+have a label level, and a season may not lose more than a fifth of its races.
 """
-import re
+import collections
 import unicodedata
 
 import wa
@@ -14,6 +18,11 @@ LABEL_PAGE = "/en/competitions/world-athletics-label-road-races"
 CIRCUIT = 3775  # competition group "World Athletics Label Road Races"
 SERIE = "world-athletics-label-road-races"
 CALENDAR_API = "/en/api/odm-calendar/%d?season=%d&competitionSerieSlug=%s"
+MAX_SHRINK = 0.8  # a season keeping less than this share of its stored races is refused
+
+
+class BadCalendar(RuntimeError):
+    """The calendar download does not add up: nothing is saved."""
 
 
 def tier_of(item):
@@ -27,29 +36,39 @@ def tier_of(item):
 
 
 def season_events(season):
-    """The season's label road races, in the fields save_season reads."""
+    """The season's label road races, checked against the calendar's own totals."""
     data = wa.fetch_json(CALENDAR_API % (CIRCUIT, season, SERIE))
     served = str((data.get("requestParameters") or {}).get("season") or "")
     if served != str(season):
-        raise RuntimeError("Asked the calendar for season %s, got %r" % (season, served))
+        raise BadCalendar("Asked the calendar for season %s, got %r" % (season, served))
+    items = data.get("items")
+    groups = data.get("competitionSubGroups")
+    if not isinstance(items, list) or not isinstance(groups, list):
+        raise BadCalendar("Season %s: the calendar has no items or level totals (layout changed?)" % season)
     events = []
-    for it in data.get("items") or []:
+    for it in items:
         venue = it.get("venue") or {}
         events.append({
             "id": it.get("id"),
             "name": it.get("name"),
             "venue": venue.get("displayName"),
-            "countryCode": venue.get("countryCode"),
+            "country": venue.get("countryCode"),
             "startDate": it.get("ISOStartDate"),
             "endDate": it.get("ISOEndDate"),
-            "competitionSubgroup": tier_of(it),
+            "tier": tier_of(it),
         })
+    # the calendar gives its totals: all races (the entry without a label) and per level
+    total = [g.get("count") for g in groups if not g.get("label")]
+    per_level = dict((g["label"], g.get("count") or 0) for g in groups if g.get("label"))
+    counted = collections.Counter(e["tier"] for e in events)
+    if None in counted:
+        raise BadCalendar("Season %s: %d race(s) without a label level (layout changed?)" % (season, counted[None]))
+    if total and total[0] != len(events):
+        raise BadCalendar("Season %s: the calendar says %s races but lists %d" % (season, total[0], len(events)))
+    wrong = ["%s %d/%d" % (k, counted.get(k, 0), n) for k, n in per_level.items() if counted.get(k, 0) != n]
+    if wrong:
+        raise BadCalendar("Season %s: races per level do not match the calendar's totals (%s)" % (season, ", ".join(wrong)))
     return events
-
-
-def venue_country(venue):
-    m = re.search(r"\(([A-Z]{3})\)\s*$", venue or "")
-    return m.group(1) if m else None
 
 
 def is_major(cfg, name, tier, distance):
@@ -72,14 +91,14 @@ def match_extra(cfg, event):
     return None
 
 
-def save_season(cfg, season, cal, source=LABEL_PAGE):
-    events = [e for e in cal["results"] if str(e.get("startDate", "")).startswith(str(season))]
+def save_season(cfg, season, events, source=LABEL_PAGE):
+    events = [e for e in events if str(e.get("startDate", "")).startswith(str(season))]
     overrides = cfg.get("distance_overrides", {})
 
     all_tiers = {}
     races = []
     for e in events:
-        tier = e.get("competitionSubgroup")
+        tier = e.get("tier")
         try:
             e["id"] = int(e["id"])  # the id becomes a file name and a link: numbers only
         except (KeyError, TypeError, ValueError):
@@ -96,7 +115,7 @@ def save_season(cfg, season, cal, source=LABEL_PAGE):
             "id": e["id"],
             "name": e["name"],
             "venue": e.get("venue"),
-            "country": e.get("countryCode") or e.get("country") or venue_country(e.get("venue")),
+            "country": e.get("country"),
             "startDate": e["startDate"],
             "endDate": e.get("endDate") or e["startDate"],
             "tier": tier,
@@ -109,6 +128,17 @@ def save_season(cfg, season, cal, source=LABEL_PAGE):
             race.setdefault("major", False)
             races.append(race)
 
+    stored = wa.load_json(wa.calendar_path(season)) or {}
+    before, after = sum((stored.get("labelRaceCounts") or {}).values()), sum(all_tiers.values())
+    if before and after < MAX_SHRINK * before:
+        raise BadCalendar("Season %s: %d label races now, %d stored - refused, the stored calendar is kept"
+                          % (season, after, before))
+    new_levels = sorted(set(all_tiers) - set(stored.get("labelRaceCounts") or all_tiers) - set(cfg["tiers"]))
+    for level in new_levels:
+        # a label level World Athletics did not use before (e.g. "Elite Platinum"): not
+        # followed unless config "tiers" lists it, so say so
+        print("  ! Season %s: new label level %r (%d races), not followed - add it to 'tiers' if it should be"
+              % (season, level, all_tiers[level]))
     if len(races) < 20:
         # early in the publication cycle the list can be short; store it, but say so
         print("Season %s: only %d priority races listed so far" % (season, len(races)))
@@ -160,7 +190,7 @@ def main():
     for season in seasons:
         events = season_events(season)
         if events:
-            save_season(cfg, season, {"results": events})
+            save_season(cfg, season, events)
         else:
             add_extras(cfg, season)
             print("Season %s: no label races in the World Athletics calendar yet; keeping the stored calendar." % season)

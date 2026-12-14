@@ -2,6 +2,7 @@
 
 Output: site/data/site.json, site/data/athletes/{id}.json
 """
+import datetime
 import glob
 import os
 import re
@@ -141,12 +142,29 @@ def website_domain(url):
     return text.split("/")[0]
 
 
+OLD_SITE = "https://worldathletics.org/"  # addresses stored before the redesign of 2026-12-14
+
+
+def profile_link(aid, source):
+    """A World Athletics profile address that still opens (old ones are refused)."""
+    return source if source and not source.startswith(OLD_SITE) else wa.BASE + "/en/athletes/%s" % aid
+
+
+def human_date(iso):
+    try:
+        return datetime.datetime.strptime(iso, "%Y-%m-%d").strftime("%d %b %Y").lstrip("0")
+    except (TypeError, ValueError):
+        return None
+
+
 def build_team():
     """Per athlete with a profile: coach, manager, agency and shoe sponsor.
 
-    The manager comes from the World Athletics profile (official). The agency comes from
-    the representative's website or from config/agencies.json. Coach and shoe sponsor
-    are researched (data/team/<athleteId>.json), which can also override the other two.
+    The manager is the representative World Athletics listed on the profile. Since the
+    redesign of 2026-12-14 WA no longer shows it, so the last one read is shown as
+    reported, with its date. The agency comes from the representative's website or from
+    config/agencies.json. Coach and shoe sponsor are researched
+    (data/team/<athleteId>.json), which can also override the other two.
     """
     agencies = wa.load_json(os.path.join(wa.ROOT, "config", "agencies.json"), {})
     by_site = agencies.get("by_website", {})
@@ -159,14 +177,21 @@ def build_team():
         entry = {"checked": team.get("checked")}
         rep = prof.get("representative")
         if rep:
-            entry["manager"] = {"value": rep["name"], "reliability": "official", "verified": True,
-                                "source": prof.get("source"), "note": "Representative listed by World Athletics" +
-                                (" (%s)." % rep["country"] if rep.get("country") else ".")}
+            source = prof.get("source") or ""
+            # profiles read before the redesign carry the old address and their date is the
+            # date the representative was read
+            as_of = prof.get("representativeAsOf") or (prof.get("fetched") if source.startswith(OLD_SITE) else None)
+            when = "on %s" % human_date(as_of) if human_date(as_of) else "before 14 Dec 2026"
+            link = profile_link(aid, source)
+            entry["manager"] = {"value": rep["name"], "reliability": "reported", "verified": False,
+                                "source": link, "note": "Representative last listed by World Athletics %s%s; "
+                                "World Athletics no longer shows representatives." % (
+                                    when, " (%s)" % rep["country"] if rep.get("country") else "")}
             domain = website_domain(rep.get("website"))
             if domain and domain in by_site:
-                entry["agency"] = {"value": by_site[domain], "reliability": "official", "verified": True,
-                                   "source": prof.get("source"),
-                                   "note": "From the website World Athletics lists for the representative (%s)." % domain}
+                entry["agency"] = {"value": by_site[domain], "reliability": "reported", "verified": False,
+                                   "source": link,
+                                   "note": "From the website World Athletics listed for the representative %s (%s)." % (when, domain)}
             elif rep["name"].lower() in by_rep:
                 m = by_rep[rep["name"].lower()]
                 entry["agency"] = {"value": m["agency"], "reliability": m.get("reliability", "unconfirmed"),
@@ -207,7 +232,8 @@ def main():
         race = dict(race)
         res = wa.load_json(os.path.join(wa.DATA, "results", "%s.json" % race["id"]))
         if res:
-            race["source"] = res["source"]
+            race["source"] = res["source"] if not res["source"].startswith(OLD_SITE) else \
+                wa.BASE + "/en/competitions/calendar-results/results/%s" % race["id"]
             race["events"] = [{
                 "event": ev["event"],
                 "gender": ev["gender"],
@@ -230,7 +256,8 @@ def main():
         if t["season"] not in shown:
             continue  # e.g. last season's lists, kept only for the focus thresholds
         toplists.setdefault(str(t["season"]), {})["%s-%s" % (t["distance"], t["gender"])] = {
-            "source": t["source"],
+            # the old filtered top list addresses now open the site's default list
+            "source": t["source"] if not t["source"].startswith(OLD_SITE) else wa.BASE + "/en/stats/top-lists",
             "rows": [{
                 "rank": r["rank"], "mark": r["mark"], "name": r["name"], "nat": r["nat"], "id": r["athleteId"],
                 "born": r["birthDate"][-4:], "pos": r["pos"], "venue": r["venue"], "date": r["date"],
@@ -243,8 +270,11 @@ def main():
     os.makedirs(out_athletes)
     athlete_ids = []
     for f in glob.glob(os.path.join(wa.DATA, "athletes", "*.json")):
-        shutil.copy(f, out_athletes)
-        athlete_ids.append(os.path.splitext(os.path.basename(f))[0])
+        aid = os.path.splitext(os.path.basename(f))[0]
+        prof = wa.load_json(f)
+        prof["source"] = profile_link(aid, prof.get("source"))
+        wa.save_json(os.path.join(out_athletes, os.path.basename(f)), prof)
+        athlete_ids.append(aid)
 
     newsletters = []
     for f in sorted(glob.glob(os.path.join(wa.ROOT, "newsletters", "*.md")), reverse=True):

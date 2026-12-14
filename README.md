@@ -19,7 +19,7 @@ Needs Python 3.7 or newer; no extra packages.
 |---|---|
 | `config/disciplines/road-running.json` | Season, label tiers to follow, Marathon Majors, extra races (by World Athletics event ID), limits |
 | `scripts/wa.py` | Everything that knows how World Athletics pages are built |
-| `scripts/fetch_*.py` | Calendar, race results, season top lists, athlete profiles → `data/` |
+| `scripts/fetch_*.py` | Calendar, race results, season top lists (frozen, see below), athlete profiles → `data/` |
 | `scripts/build_index.py` | Merges `data/` and `newsletters/` into `site/data/` |
 | `site/` | The dashboard (static page) |
 | `newsletters/` | One Markdown file per week; all of them are shown in the dashboard's Newsletter section |
@@ -28,11 +28,17 @@ Needs Python 3.7 or newer; no extra packages.
 
 ## Things to know
 
-- World Athletics has no official public data feed. The scripts read the same pages a
-  browser does, slowly (one request per second). If the site changes, the fix belongs in
-  `scripts/wa.py`.
+- World Athletics has no official public data feed. The scripts read the same pages and
+  site endpoints a browser does, slowly (at most one request per second, one every six
+  seconds for profiles). If the site changes, the fix belongs in `scripts/wa.py`. The site
+  was relaunched on 14 Dec 2026; the scripts were adapted the same day. Since then the
+  **season top lists are frozen** (the new site no longer serves them by address: the
+  stored lists are kept) and athlete profiles no longer show the **representative** (the
+  last one read is kept, shown as reported). Both are to be reviewed once WA finishes its
+  rollout. Fetches that do not add up (a calendar that lost races, a profile page without
+  its table, a multi-day race without its main distance) are refused rather than saved.
 - The site refuses bulk requests for athlete profiles. Profiles are collected in small
-  batches (12, twice a day) for the **athletes in focus**: a yearly list of top finishers
+  batches (8 athletes, 40 pages, twice a day) for the **athletes in focus**: a yearly list of top finishers
   of the priority races and leaders of the season lists who beat last year's 20th mark
   (`data/focus/<season>.json`, built by `scripts/update_focus.py`). The list grows during
   the year, is reduced to a final list at the end of it, and that final list is kept up

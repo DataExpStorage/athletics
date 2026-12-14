@@ -32,8 +32,8 @@ Priority races for a season ("the priority set"):
 
 | Group | 2026 count | How identified |
 |---|---|---|
-| World Athletics Platinum Label road races | 20 | `competitionSubgroup = Platinum` in the label calendar |
-| World Athletics Gold Label road races | 41 | `competitionSubgroup = Gold` |
+| World Athletics Platinum Label road races | 20 | Label level `Platinum` in the label road races calendar |
+| World Athletics Gold Label road races | 41 | Label level `Gold` |
 | Championship road races | 1 | Listed by hand in `config/disciplines/road-running.json` (`extra_races`) |
 | Extra races (consistently fast) | 15 | 13 label races matched by name each season (`extra_label_races`); Hamburg Marathon, Lille 10 km and Herzogenaurach 10 km have no label and are added by hand each year (`extra_unlabelled_races`, `extra_races`). Herzogenaurach had no 2026 edition |
 
@@ -124,12 +124,12 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 
 | Path | Contents |
 |---|---|
-| `config/disciplines/road-running.json` | Seasons followed, tiers followed, Majors, extra races, distance overrides, top list addresses, limits |
+| `config/disciplines/road-running.json` | Seasons followed, tiers followed, Majors, extra races, distance overrides, top list distances, limits |
 | `config/prize_money.json` | Researched prize money per race, currency rates |
 | `scripts/wa.py` | The only module that knows how World Athletics pages are built: polite fetching, cache, parsing helpers |
 | `scripts/fetch_calendar.py` | Label calendar → `data/calendar/<season>.json` |
 | `scripts/fetch_results.py` | Results of races run → `data/results/<raceId>.json` |
-| `scripts/fetch_toplists.py` | Season top 100 per distance and gender → `data/toplists/<season>/` |
+| `scripts/fetch_toplists.py` | Season top 100 per distance and gender → `data/toplists/<season>/`. Frozen since the site's redesign of 14 Dec 2026: it keeps the stored lists (see section 5) |
 | `scripts/update_focus.py` | Yearly lists of athletes in focus → `data/focus/<season>.json` |
 | `scripts/fetch_athletes.py` | Profiles of the athletes in focus → `data/athletes/<athleteId>.json` |
 | `scripts/profile_batch.py` | One scheduled batch of profiles: fetch, check, commit, log |
@@ -157,22 +157,27 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 
 ## 5. Fetched data
 
-All of it is read from the JSON embedded in World Athletics pages (`__NEXT_DATA__`) or,
-for top lists, from the HTML table. No key or login is involved.
+World Athletics relaunched its site on 14 December 2026. Since then the data is read from
+the site's own JSON endpoints (calendar, report texts) or from the data embedded in its
+pages (the React Server Components stream: `wa.rsc_items`, `wa.rsc_find`,
+`wa.rsc_texts`). All addresses are under `https://www.worldathletics.org/en/`. No key or
+login is involved.
 
 | Data | Source page | Stored | Notes |
 |---|---|---|---|
-| Calendar | `/competitions/world-athletics-label-road-races` | id, name, venue, country, dates, tier, Major flag, distance | The page has no distance field: distance is derived from the race name, with overrides in `config/disciplines/road-running.json` |
-| Results | `/competition/calendar-results/results/<raceId>` | Per event: top 20 with place, time, name, nationality, athlete id, records; number of finishers | Multi-day championships are read day by day. Where a race lists its elite field and a second field separately, they are merged and re-ranked by time |
-| Top lists | `/records/toplists/road-running/<distance>/outdoor/<gender>/senior/<season>` | Top 100, best time per athlete | Marathon, half marathon, 10 km |
-| Athlete profile | `/athletes/<country>/<slug>` | Personal bests, season results, progression by season on the road, honours, world ranking | See the limit below |
+| Calendar | `/en/api/odm-calendar/3775?season=<season>&competitionSerieSlug=world-athletics-label-road-races` (the calendar of the label road races page) | id, name, venue, country, dates, tier, Major flag, distance | One request per season. The calendar has no distance field: distance is derived from the race name, with overrides in `config/disciplines/road-running.json`. A download whose race count does not match the calendar's own totals, or that loses more than a fifth of a season's races, is refused and the stored calendar kept |
+| Results | `/en/competitions/calendar-results/results/<raceId>` | Per event: top 20 with place, time, name, nationality, athlete id, records; number of finishers | The page serves the first day only: a multi-day race whose own distance is not on it is not saved (read by hand); stored events of other days are kept. Where a race lists its elite field and a second field separately, they are merged and re-ranked by time |
+| Top lists | formerly `/records/toplists/road-running/<distance>/outdoor/<gender>/senior/<season>` | Top 100, best time per athlete | Marathon, half marathon, 10 km. **Frozen**: the new `/en/stats/top-lists` page ignores the season, event and gender in its address (the browser filters through an internal call). The stored lists are kept until a review of the finished site |
+| Athlete profile | `/en/athletes/<slug or id>/` + `bests`, `results`, `progression`, `honours`, `current_world_ranking` | Personal bests, season results, progression by season on the road, honours, world ranking | Five pages per athlete. A page without its table (and without a "not available" note) stops the profile, and a profile is never saved with fewer personal bests, progression or honours than before. The representative is no longer shown: the one read before 14 Dec 2026 is kept and shown as reported, with its date |
+| Report texts | `https://dapi.worldathletics.org/v2/content/en-gb/stories` (the latest 100), filtered on the label road races tag | Title, kind, date, public address, text (local cache only) | Public address: `/en/competitions/world-athletics-label-road-races/news/<slug>` |
 
 Rules for fetching:
 
-- At most one request per second; athlete profiles one every six seconds.
+- At most one request per second; athlete profile pages one every six seconds (8 athletes,
+  40 pages, per batch).
 - **World Athletics refuses bulk requests.** After about 15 profile pages in a short time
-  it answered with empty pages. The fetcher treats an empty page or a 403/429 as a
-  refusal, stops the run, and never retries or disguises itself.
+  it answered with empty pages (before the redesign). The fetcher treats an empty page or
+  a 403/429 as a refusal, stops the run, and never retries or disguises itself.
 - **Who gets a profile: the yearly lists of athletes in focus** (`data/focus/<season>.json`,
   built by `scripts/update_focus.py` in the weekly fetch; criteria in `profile_rule` in the
   discipline settings). An athlete is in focus for season Y if, in Y, they finish in the
@@ -185,6 +190,9 @@ Rules for fetching:
   - *At the end of Y* (on 1 February of Y+1, once the December results are in) the list
     is closed: everyone on it is checked against the final Y results and lists, and those
     who still meet the criteria form the **final list**. A closed list never changes.
+    *Open point (Dec 2026):* with the top lists frozen, closing 2026 would use the lists
+    of 10 Dec 2026, and 2027 has no season lists at all; to be settled in the review of
+    the finished World Athletics site, before 1 Feb 2027.
   - *One year of grace:* in calendar year Z, profiles are kept up to date for the final
     list of Z-1 and everyone on the Z list so far. An athlete on the final Z-1 list who
     does not join the Z list stops being updated when the Z list is closed.

@@ -43,7 +43,7 @@ Arguments: `$ARGUMENTS`
 {
  "raceId": 7235563,
  "title": "the report's headline",
- "source": "https://worldathletics.org/...",
+ "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/...",
  "published": "2026-10-11",
  "written": "<today>",
  "weather": null,

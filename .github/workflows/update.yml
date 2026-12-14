@@ -38,6 +38,10 @@ jobs:
           python fetch_toplists.py
           python update_focus.py
           python fetch_athletes.py
+      - name: Check fetched data
+        # never commit a download that fails the project's checks (the stored data stays)
+        if: github.event_name != 'push'
+        run: python scripts/validate.py
       - name: Commit data
         if: github.event_name != 'push'
         run: |

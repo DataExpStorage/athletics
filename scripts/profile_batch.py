@@ -96,6 +96,10 @@ def main():
     log(note)
     if stats["fetched"]:
         build_index.main()  # so the dashboard shows the new profiles
+    if stats["failed"] and not stats["fetched"]:
+        # every profile tried failed: likely a page layout change; fail the job so it shows
+        log("failed: no profile could be read (layout change?)")
+        return 1
     return 0
 
 
