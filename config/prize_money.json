@@ -520,6 +520,118 @@
    "sources": [
     "https://rrm.com/2026/news/rrw-world-athletics-road-runinng-championships-annotated-results-with-stories-prize-money/"
    ]
+  },
+  "7235560": {
+   "name": "Chevron Houston Marathon",
+   "currency": "USD",
+   "places": [55000, 25000, 12500, 7500, 4000, 3000, 2000, 1000],
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly; the same for women and men, places 1 to 8. Masters prizes (marked m) are excluded. The table adds up to the $220,000 minimum total announced before the race.",
+   "bonus_rules": "Course record $35,000.",
+   "awarded_bonuses": [
+    {"gender": "M", "place": 1, "amount": 35000, "note": "Course record bonus for 2:05:45 (reported by RRW)"}
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-world-athletics-cross-country-championships-46th-results/"]
+  },
+  "7236794": {
+   "name": "Aramco Houston Half Marathon",
+   "currency": "USD",
+   "places": [17500, 10000, 5000, 4000, 2500, 1000],
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly; the same for women and men, places 1 to 6. The table adds up to the $80,000 minimum total announced before the race.",
+   "bonus_rules": "Course record $15,000.",
+   "awarded_bonuses": [
+    {"gender": "M", "place": 1, "amount": 15000, "note": "Course record bonus for 59:01 (reported by RRW)"}
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-world-athletics-cross-country-championships-46th-results/"]
+  },
+  "7235569": {
+   "name": "Seoul Marathon",
+   "currency": "USD",
+   "places": {"W": [80000, 40000, 20000, 10000, 7500, 5000, 1500, 1000], "M": [100000, 50000, 30000, 20000, 10000, 7500, 3000, 2000]},
+   "places_note": "Amounts each finisher earned in 2026 as printed by Race Results Weekly, places 1 to 8. RRW says the prize for each place depended on finishing time, so these are the amounts paid this year, not a fixed table.",
+   "bonus_rules": "Course record USD 100,000.",
+   "awarded_bonuses": [
+    {"gender": "M", "place": 1, "amount": 100000, "note": "Course record bonus for 2:04:22 (reported by RRW)"}
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-march-15-march-21-22/"]
+  },
+  "7236008": {
+   "name": "TotalEnergies Medio Maratón de Málaga",
+   "currency": "EUR",
+   "places": [2500, 1500, 1000],
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly; the same for women and men, places 1 to 3 only. A Spanish citizen award shown for the women's fifth place is excluded.",
+   "bonus_rules": "No bonuses are printed by Race Results Weekly.",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-march-12-15/"]
+  },
+  "7235574": {
+   "name": "Wuxi Marathon",
+   "currency": "USD",
+   "places": {"W": [45000, 24000, 12000, 5000, 4000, 3000, 2000, 1000], "M": [50000, 24000, 12000, 5000, 4000, 3000, 2000, 1000]},
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 8. RRW does not explain why the men's winner received USD 5,000 more than the women's winner; places 2 to 8 are the same for women and men.",
+   "bonus_rules": "No bonuses are printed by Race Results Weekly.",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-march-15-march-21-22/"]
+  },
+  "7237042": {
+   "name": "Generali Berliner Halbmarathon",
+   "currency": "EUR",
+   "places": [5000, 2500, 2000, 1500, 1000, 800, 600, 500],
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly; the same for women and men, places 1 to 8.",
+   "bonus_rules": "No bonuses are printed by Race Results Weekly.",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-march-26-29/"]
+  },
+  "7235579": {
+   "name": "TCS Sydney Marathon Presented by ASICS",
+   "currency": "USD",
+   "places": [100000, 60000, 40000, 25000, 15000, 10000, 7000, 5000, 3000, 2000],
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly; the same for women and men, places 1 to 10. AUD prizes marked as Australian national championship money are excluded.",
+   "bonus_rules": "Course record USD 25,000.",
+   "awarded_bonuses": [
+    {"gender": "M", "place": 1, "amount": 25000, "note": "Course record bonus for 2:04:42 (Race Results Weekly)"}
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-august-24-30/"]
+  },
+  "7246125": {
+   "name": "Mainova Frankfurt Marathon",
+   "currency": "EUR",
+   "places": {"W": [30000, 18000, 7000, 4200, 3500, 2100, 1400, 700], "M": [30000, 18000, 10000, 4200, 3500, 2100, 1400, 700]},
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 8. Prizes were time-graded: RRW says they were cut by 30% for women slower than 2:21:30 and men slower than 2:06:30, which applied to women from 3rd and men from 4th. German-citizen prizes are excluded.",
+   "bonus_rules": "No bonuses are printed by Race Results Weekly.",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-october-18-25/"]
+  },
+  "7236005": {
+   "name": "Medio Marathon Valencia Trinidad Alfonso Zurich",
+   "currency": "EUR",
+   "places": {"W": [35000, 25000, 15000, 10000, 6000, 5000, 1500, 1200, 1100, 1000], "M": [35000, 25000, 15000, 6000, 3000, 2000, 1500, 1200, 1100, 1000]},
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly, places 1 to 10. RRW says prizes were graded by the level of the performances, so women and men differ from 4th place. Spanish-citizen prizes are excluded; small amounts RRW shows for Spanish women at 23rd to 25th were treated as national prizes.",
+   "bonus_rules": "Spanish record bonus EUR 6,000 (national, excluded). No other bonus is printed by Race Results Weekly.",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-october-18-25/"]
+  },
+  "7235585": {
+   "name": "Shenzhen Marathon",
+   "currency": "USD",
+   "places": [50000, 20000, 10000, 5000, 4000, 3000, 2000, 1000],
+   "places_note": "Amounts each finisher earned as printed by Race Results Weekly; the same for women and men, places 1 to 8.",
+   "bonus_rules": "Course record bonus USD 20,000 (men under 2:08:19, women under 2:22:07), from the 2026 regulations as reposted by Bendibao; not earned in 2026.",
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-december-4-6/", "https://m.bendibao.com/show1013620.html"]
   }
  },
  "searched": {
@@ -532,7 +644,8 @@
     "https://www.xmim.org/",
     "https://mybestruns.com/XIAMENINTERNATIONALMARAT?b=prz",
     "https://m.jiemian.com/article/13871299.html",
-    "https://news.qq.com/rain/a/20260111A034GV00"
+    "https://news.qq.com/rain/a/20260111A034GV00",
+    "https://rrm.com/2026/news/rrw-more-results-jan-6-11/"
    ]
   },
   "7235936": {
@@ -545,7 +658,8 @@
     "https://www.osaka-marathon.jp/wp-content/uploads/2026_owm_requirements_2.pdf",
     "https://japanrunningnews.blogspot.com/2026/01/chesang-wins-osaka-womens-marathon-yada.html",
     "https://www.osaka-marathon.jp/rules_regulation/",
-    "https://www.osaka-marathon.jp/english/rules_regulation/"
+    "https://www.osaka-marathon.jp/english/rules_regulation/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-jan-21-25/"
    ]
   },
   "7235697": {
@@ -554,18 +668,8 @@
    "outcome": "not found",
    "note": "No 2026 regulations or prize amounts were found; Xinhua's race coverage gives results and attendance only.",
    "sources_tried": [
-    "https://www.news.cn/sports/20260319/39f5182f37f04bcfa4be1c254ba9cd71/c.html"
-   ]
-  },
-  "7235569": {
-   "name": "Seoul Marathon",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "The Seoul city press release on the 2026 race and the official site (already showing the 2027 edition) give no prize amounts.",
-   "sources_tried": [
-    "https://www.seoul.go.kr/news/news_report.do?nttNo=453367",
-    "https://www.seoul-marathon.com/",
-    "https://seoul-marathon.com/96"
+    "https://www.news.cn/sports/20260319/39f5182f37f04bcfa4be1c254ba9cd71/c.html",
+    "https://rrm.com/2026/news/rrw-results-catch-up-march-12-15/"
    ]
   },
   "7235575": {
@@ -575,18 +679,8 @@
    "note": "Local press previews and reports of the 2026 race, in which both course records fell, give no prize or record-bonus amounts.",
    "sources_tried": [
     "https://www.yzwb.net/news/ty/202603/t20260329_336532.html",
-    "https://www.yzwb.net/news/ty/202603/t20260327_336145.html"
-   ]
-  },
-  "7235579": {
-   "name": "TCS Sydney Marathon Presented by ASICS",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "No 2026 open-division table was found. A Kenyan outlet gives only shilling conversions of what the winners earned, and an aggregator gives 2025 figures; the organiser's results release names no amounts.",
-   "sources_tried": [
-    "https://media.destinationnsw.com.au/media-releases/three-records-fall-tcs-sydney-marathon-fastest-marathon-ever-run-australian-soil",
-    "https://thekenyatimes.com/latest-kenya-times-news/peres-jepchirchir-irine/",
-    "https://rundreamachieve.com/sydney-marathon-prize-money/"
+    "https://www.yzwb.net/news/ty/202603/t20260327_336145.html",
+    "https://rrm.com/2026/news/rrw-results-catch-up-march-26-29/"
    ]
   },
   "7235581": {
@@ -599,7 +693,8 @@
     "https://www.tcsamsterdammarathon.nl/en/",
     "https://www.tcsamsterdammarathon.nl/en/buze-diriba-runs-course-record-at-tcs-amsterdam-marathon",
     "https://www.nhnieuws.nl/nieuws/364490/berhanu-wint-de-amsterdam-marathon-diriba-pakt-parcoursrecord-bij-vrouwen",
-    "https://nltimes.nl/node/92491"
+    "https://nltimes.nl/node/92491",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-16-18-first-batch/"
    ]
   },
   "7244308": {
@@ -611,34 +706,8 @@
     "https://runningrace.com.sa/ar/race-info/",
     "https://runningrace.com.sa/",
     "https://www.worldathletics.org/en/competitions/calendar-results/results/7244308",
-    "https://2peak.com/training/race_details.php?id=73442"
-   ]
-  },
-  "7236794": {
-   "name": "Aramco Houston Half Marathon",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "A pre-race guide gives only a minimum total of $80,000 with the breakdown to be announced. The organiser's elite page now shows 2027 minimum totals with the breakdown to be announced, an aggregator shows 2027 figures, the 2026 media guide on Issuu could not be read, and the organiser's race report names no amounts.",
-   "sources_tried": [
-    "https://marathonhandbook.com/everything-you-need-to-know-about-the-2026-houston-marathon-and-half-marathon/",
-    "https://www.chevronhoustonmarathon.com/participants/elites/",
-    "https://www.chevronhoustonmarathon.com/?p=8562",
-    "https://issuu.com/houstonmarathon/docs/chm_media_guide_2026",
-    "https://www.rrmonlineguide.com/events/6523"
-   ]
-  },
-  "7235560": {
-   "name": "Chevron Houston Marathon",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "A pre-race guide gives only a minimum total of $220,000 with the breakdown to be announced. The organiser's elite page now shows 2027 minimum totals with the breakdown to be announced, an aggregator shows 2027 figures, the 2026 media guide on Issuu could not be read, and the organiser's releases name no amounts.",
-   "sources_tried": [
-    "https://marathonhandbook.com/everything-you-need-to-know-about-the-2026-houston-marathon-and-half-marathon/",
-    "https://www.chevronhoustonmarathon.com/participants/elites/",
-    "https://www.chevronhoustonmarathon.com/?p=8562",
-    "https://www.chevronhoustonmarathon.com/?p=8556",
-    "https://issuu.com/houstonmarathon/docs/chm_media_guide_2026",
-    "https://www.rrmonlineguide.com/events/2825"
+    "https://2peak.com/training/race_details.php?id=73442",
+    "https://rrm.com/2026-news-archives/"
    ]
   },
   "7235566": {
@@ -650,7 +719,8 @@
     "https://www.ooredoo.qa/web/en/press-release/doha-marathon-by-ooredoo-2026-concludes-with-record-breaking-performances/",
     "https://dohamarathonooredoo.com/en/race-info/race-guide",
     "https://dohamarathonooredoo.com/en/race-info/terms-conditions",
-    "https://www.gulf-times.com/article/718677/sport/ethiopian-runners-dominate-at-26-doha-marathon-by-ooredoo"
+    "https://www.gulf-times.com/article/718677/sport/ethiopian-runners-dominate-at-26-doha-marathon-by-ooredoo",
+    "https://rrm.com/2026/news/rrw-results-catch-up-jan-16-18/"
    ]
   },
   "7235935": {
@@ -660,7 +730,9 @@
    "note": "No 2026 regulations or prize amounts were found; Xinhua's race report gives only the winners, and a Chinese news page found is the 2027 entry notice without prizes.",
    "sources_tried": [
     "https://www.news.cn/sports/20260118/11c5b0a8f0ed4896b25babc12d5f77f7/c.html",
-    "https://c.m.163.com/news/a/L5O042C005299CP6.html"
+    "https://c.m.163.com/news/a/L5O042C005299CP6.html",
+    "https://rrm.com/2026/news/rrw-results-catch-up-jan-16-18/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-jan-21-25/"
    ]
   },
   "7235572": {
@@ -672,7 +744,9 @@
     "https://allafrica.com/stories/202602020356.html",
     "https://www.tvcnews.tv/kenyan-runner-kering-clinches-2026-access-bank-lagos-city-marathon-title",
     "https://allafrica.com/stories/202602170548.html",
-    "https://lagoscitymarathon.com/prizes/"
+    "https://lagoscitymarathon.com/prizes/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-feb-11-15/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-feb-19-22-plus-some-older-results/"
    ]
   },
   "7237513": {
@@ -682,7 +756,8 @@
    "note": "No 2026 regulations or prize amounts were found; the AIMS race report gives results only, and the organiser's regulations page could not be reached.",
    "sources_tried": [
     "https://aims-worldrunning.org/articles/2948-ethiopians-triumph-in-barcelona.html",
-    "https://mitjamarato.barcelona/?p=6553"
+    "https://mitjamarato.barcelona/?p=6553",
+    "https://rrm.com/2026/news/rrw-results-catch-up-feb-11-15/"
    ]
   },
   "7235570": {
@@ -693,7 +768,8 @@
    "sources_tried": [
     "https://www.osaka-marathon.com/2026/en",
     "https://www.osaka-marathon.com/2026/en/info/gist/",
-    "https://japanrunningnews.blogspot.com/2026/02/hassan-runs-nrcr-for-osaka-win-yoshida.html"
+    "https://japanrunningnews.blogspot.com/2026/02/hassan-runs-nrcr-for-osaka-win-yoshida.html",
+    "https://rrm.com/2026/news/rrw-results-catch-up-feb-19-22-plus-some-older-results/"
    ]
   },
   "7235571": {
@@ -706,7 +782,8 @@
     "https://wanjinshi-marathon.com.tw/",
     "https://wanjinshi-marathon.com.tw/2026/05/2026%e6%96%b0%e5%8c%97%e5%b8%82%e8%90%ac%e9%87%91%e7%9f%b3%e9%a6%ac%e6%8b%89%e6%9d%be%e4%bb%8a%e6%99%a8%e9%96%8b%e8%b7%91-%e8%82%af%e4%ba%9e%e7%94%b7%e5%ad%90enock-onchari%e8%88%87%e5%a5%b3%e5%ad%90ca/",
     "https://udn.com/news/story/7005/9381298",
-    "https://udn.com/news/story/7005/9380727"
+    "https://udn.com/news/story/7005/9380727",
+    "https://rrm.com/2026/news/rrw-results-catch-up-march-12-15/"
    ]
   },
   "7236073": {
@@ -718,25 +795,19 @@
     "https://news.ifeng.com/c/8rVucP7WJg3",
     "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260316/bffb1a5c6d9b405295fdd0646e18e41e.html",
     "https://english.shanghai.gov.cn/en-SportsEvents/20260115/ad34d51608754d069c8fb73be1710d81.html",
-    "https://www.citynewsservice.cn/articles/cns/city-news/shanghai-half-marathon-celebrates-10th-anniversary-3k0epd0n"
-   ]
-  },
-  "7235574": {
-   "name": "Wuxi Marathon",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "The 2026 race announcement mentions new prizes for the top three Chinese athletes and for mass runners but gives no amounts; no 2026 regulations with a prize table were found.",
-   "sources_tried": [
-    "https://m.thepaper.cn/newsDetail_forward_32795390"
+    "https://www.citynewsservice.cn/articles/cns/city-news/shanghai-half-marathon-celebrates-10th-anniversary-3k0epd0n",
+    "https://rrm.com/2026/news/rrw-results-catch-up-march-12-15/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-march-15-march-21-22/"
    ]
   },
   "7235576": {
    "name": "NN Marathon Rotterdam",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 press kit (PDF) could not be read as text, and no press report of the 2026 race gives prize amounts. The 2026 press kit PDF, read as text on 2026-12-14, gives the field, history and records but no prize amounts.",
+   "note": "No press report of the 2026 race gives prize amounts. The organiser's 2026 press kit PDF, read as text on 2026-12-14, gives the field, history and records but no prize amounts.",
    "sources_tried": [
-    "https://nnmarathonrotterdam.nl/wp-content/uploads/sites/52/2026/04/Persmap-NN-Marathon-Rotterdam-2026-compressed.pdf"
+    "https://nnmarathonrotterdam.nl/wp-content/uploads/sites/52/2026/04/Persmap-NN-Marathon-Rotterdam-2026-compressed.pdf",
+    "https://rrm.com/2026/news/rrw-big-results-catch-up-april-9-12/"
    ]
   },
   "7236079": {
@@ -748,7 +819,8 @@
     "https://www.ntv.com.tr/sporskor/istanbul-yari-maratonunda-kazananlar-belli-oldu-1720808",
     "https://www.cumhuriyet.com.tr/spor/istanbul-yari-maratonu-nu-erkekler-ve-kadinlarda-kazananlar-belli-oldu-2496466",
     "https://aims-worldrunning.org/articles/3006-double-triumph-in-istanbul.html",
-    "https://istanbulyarimaratonu.com/en/"
+    "https://istanbulyarimaratonu.com/en/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-april-16-20/"
    ]
   },
   "7236081": {
@@ -758,7 +830,8 @@
    "note": "No 2026 prize amounts were found; the race report gives results only and the organiser's site could not be reached.",
    "sources_tried": [
     "https://athleticsillustrated.com/kenya-sweeps-gifu-half-marathon-as-nyaboke-omare-and-patrick-mosin-win/",
-    "https://www.gifu-marathon.jp/en/?p=3648"
+    "https://www.gifu-marathon.jp/en/?p=3648",
+    "https://rrm.com/2026/news/rrw-results-catch-up-april-21-26/"
    ]
   },
   "7235588": {
@@ -768,7 +841,10 @@
    "note": "No 2026 regulations or prize amounts were found; the race report and the city's pre-race press conference give none.",
    "sources_tried": [
     "https://news.qq.com/rain/a/20260524A075F700",
-    "https://news.qq.com/rain/a/20260515A09TYJ00"
+    "https://news.qq.com/rain/a/20260515A09TYJ00",
+    "https://rrm.com/2026/news/rrw-weekend-results-first-batch/",
+    "https://rrm.com/2026/news/rrw-weekend-results-second-batch/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-may-27-31/"
    ]
   },
   "7235590": {
@@ -778,7 +854,9 @@
    "note": "A news report on the release of the 2026 regulations and Xinhua's race report give no prize amounts; the regulations text itself was not found.",
    "sources_tried": [
     "https://c.m.163.com/news/a/L1S2O6HS0552FDTY.html",
-    "https://www.xinhuanet.com/sports/20260927/d0a0c72b5a934a3ebf5c5c640c79fa1a/c.html"
+    "https://www.xinhuanet.com/sports/20260927/d0a0c72b5a934a3ebf5c5c640c79fa1a/c.html",
+    "https://rrm.com/2026/news/rrw-results-catch-up-september-20-29/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-september-27-to-october-4/"
    ]
   },
   "7235592": {
@@ -788,7 +866,10 @@
    "note": "The city's press release on the 2026 race gives no amounts. An aggregator shows a USD table (USD 40,000 for first) with no year, next to 2024 results, so it was not used.",
    "sources_tried": [
     "https://kyodonewsprwire.jp/release/202610218399",
-    "https://mybestruns.com/YellowRiverEstuaryIntern?details=Y"
+    "https://mybestruns.com/YellowRiverEstuaryIntern?details=Y",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-16-18-first-batch/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-16-18-second-batch/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-18-25/"
    ]
   },
   "7236427": {
@@ -799,17 +880,8 @@
    "sources_tried": [
     "https://jakartarunningfestival.id/event/half-marathon",
     "https://www.goodnewsfromindonesia.id/indonesiana/olahraga/robi-syianturi-dan-odekta-naibaho-kuasai-kategori-nasional-di-jrf-2026",
-    "https://health.detik.com/kebugaran/d-8686928/pertama-di-indonesia-jrf-2026-raih-gold-label-world-athletics-untuk-half-marathon"
-   ]
-  },
-  "7236005": {
-   "name": "Medio Marathon Valencia Trinidad Alfonso Zurich",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "The organiser's regulations pages (English and Spanish) now show the 2027 edition, and their prize table is an image that could not be read. Race reports on the 2026 race give no amounts.",
-   "sources_tried": [
-    "https://www.valenciaciudaddelrunning.com/en/half/regulations-21k-2022/",
-    "https://www.valenciaciudaddelrunning.com/medio/reglamento-21k-2022/"
+    "https://health.detik.com/kebugaran/d-8686928/pertama-di-indonesia-jrf-2026-raih-gold-label-world-athletics-untuk-half-marathon",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-18-25/"
    ]
   },
   "7235594": {
@@ -819,20 +891,9 @@
    "note": "Pre-race reports give only the prize pool and course-record bonus for Chinese athletes in yuan (excluded); no open-division table or 2026 regulations text was found.",
    "sources_tried": [
     "https://hznews.hangzhou.com.cn/chengshi/content/2026-06/23/content_9243537.htm",
-    "https://m.thepaper.cn/newsDetail_forward_33434249"
-   ]
-  },
-  "7235585": {
-   "name": "Shenzhen Marathon",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "The 2026 regulations as reposted by Bendibao pay the top eight in USD, but the table is an image that could not be read; a Sina race-day report says the winner gets up to USD 50,000, which may depend on time, so it was not entered. Course record bonus USD 20,000 (men under 2:08:19, women under 2:22:07).",
-   "sources_tried": [
-    "https://m.bendibao.com/show1013620.html",
-    "https://m.bendibao.com/show1013673.html",
-    "https://m.bendibao.com/show1013672.html",
-    "https://sports.sina.cn/others/2026-12-06/detail-inkcczat7811349.d.html",
-    "https://www.mrjjxw.com/articles/2026-12-06/4671094.html"
+    "https://m.thepaper.cn/newsDetail_forward_33434249",
+    "https://rrm.com/2026/news/rrw-results-catch-up-october-31-november-1/",
+    "https://rrm.com/2026/news/rrw-results-catch-up-november-6-8-first-batch/"
    ]
   },
   "7235587": {
@@ -844,7 +905,8 @@
     "https://www.khaleejtimes.com/sports/local-sports/ethiopia-regasa-chekole-crowned-champions-among-40000-runners-at-abu-dhabi-marathon",
     "https://gulfnews.com/sport/ethiopian-runners-sweep-top-honours-at-abu-dhabi-marathon-1.500781277",
     "https://www.thenationalnews.com/news/uae/2026/12/12/more-than-40000-runners-hit-the-streets-for-abu-dhabi-marathon/",
-    "https://www.emirates247.com/uae/ethiopias-regasa-and-chekole-crowned-champions-of-2026-adnoc-abu-dhabi-marathon/8753"
+    "https://www.emirates247.com/uae/ethiopias-regasa-and-chekole-crowned-champions-of-2026-adnoc-abu-dhabi-marathon/8753",
+    "https://rrm.com/2026-news-archives/"
    ]
   },
   "7243579": {
@@ -853,20 +915,22 @@
    "outcome": "not found",
    "note": "The organiser's 2026 race page lists only amateur age-group prizes in Saudi riyals (excluded), with no elite or open table; no report of the 2026 race giving elite amounts was found.",
    "sources_tried": [
-    "https://runningrace.com.sa/ar/race-info/"
+    "https://runningrace.com.sa/ar/race-info/",
+    "https://rrm.com/2026-news-archives/"
    ]
   },
   "7235984": {
    "name": "10K Valencia Ibercaja by Kiprun",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 elite page, registration information and race report give no amounts, and its 2026 data PDF could not be read as text. The current rules (2027 edition) mention cash prizes but list only trophies. The 2026 data PDF (Datos-2026), read as text on 2026-12-14, gives course and record facts but no prize amounts.",
+   "note": "The organiser's 2026 elite page, registration information and race report give no amounts. The current rules (2027 edition) mention cash prizes but list only trophies. The 2026 data PDF (Datos-2026), read as text on 2026-12-14, gives course and record facts but no prize amounts.",
    "sources_tried": [
     "https://10kvalencia.com/en/elite-10k-valencia-2026/",
     "https://registration.10kvalencia.com/inscripcion/10k-valencia-ibercaja-by-kiprun-2026/informacion",
     "https://10kvalencia.com/en/el-10k-valencia-se-corona-con-tres-nuevos-records-en-una-jornada-historica/",
     "https://10kvalencia.com/en/reglamento-10k/",
-    "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf"
+    "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf",
+    "https://rrm.com/2026/news/rrw-world-athletics-cross-country-championships-46th-results/"
    ]
   },
   "7236069": {
@@ -877,7 +941,8 @@
    "sources_tried": [
     "https://www.km-half.com/",
     "https://www.km-half.com/wp-content/uploads/2026/01/half-EG.pdf",
-    "https://www.pref.kagawa.lg.jp/documents/58916/hafumarason.pdf"
+    "https://www.pref.kagawa.lg.jp/documents/58916/hafumarason.pdf",
+    "https://rrm.com/2026/news/rrw-results-catch-up-jan-30-feb-1/"
    ]
   },
   "7236004": {
@@ -887,7 +952,8 @@
    "note": "The organiser's site and awards page now show the 2027 edition without cash amounts; the 2026 race magazine PDF, which contains the regulations, was too large to open, and no press report gives 2026 amounts.",
    "sources_tried": [
     "https://www.zurichmaratonsevilla.es/",
-    "https://www.zurichmaratonsevilla.es/zms-premiacion"
+    "https://www.zurichmaratonsevilla.es/zms-premiacion",
+    "https://rrm.com/2026/news/rrw-results-catch-up-feb-11-15/"
    ]
   },
   "7237361": {
@@ -896,18 +962,8 @@
    "outcome": "not found",
    "note": "No 2026 regulations with prize amounts were found, and the race reports opened give results only.",
    "sources_tried": [
-    "https://mozzartsport.co.ke/athletics/news/kenyan-athlete-moves-inside-world-all-time-top-10-list-after-winning-race-in-spain/62819"
-   ]
-  },
-  "7236008": {
-   "name": "TotalEnergies Medio Maratón de Málaga",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "A race preview and the city's 2026 press release give no amounts. An aggregator page about the 2027 edition lists 2,500, 1,500 and 1,000 euros for places 1 to 3 without saying which year, so it was not used.",
-   "sources_tried": [
-    "https://www.elespanol.com/malaga/deporte/20260314/media-maraton-malaga-horario-recorrido-principales-novedades/1003744169516_0.html",
-    "https://www.malaga.eu/visorcontenido/ANUDocumentDisplayer/179026/COMUNICADO.pdf",
-    "https://www.finishers.com/es/evento/medio-maraton-de-malaga"
+    "https://mozzartsport.co.ke/athletics/news/kenyan-athlete-moves-inside-world-all-time-top-10-list-after-winning-race-in-spain/62819",
+    "https://rrm.com/2026/news/rrw-results-catch-up-feb-19-22-plus-some-older-results/"
    ]
   },
   "7236009": {
@@ -917,17 +973,8 @@
    "note": "The organiser's 2026 race report gives no amounts, and its current regulations (2027 edition) mention a cash prize but leave the prize article empty.",
    "sources_tried": [
     "https://zurichmaratobarcelona.es/en/2026/03/20/fotyen-tesfay-wins-zurich-barcelona-marathon-with-the-second-fastest-time-marathon-in-her-debut/",
-    "https://zurichmaratobarcelona.es/en/?p=13907"
-   ]
-  },
-  "7237042": {
-   "name": "Generali Berliner Halbmarathon",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "The organiser's 2026 media guide and its race-day release give no prize amounts. An aggregator lists only a dollar total without a breakdown or a clear year.",
-   "sources_tried": [
-    "https://www.generali-berliner-halbmarathon.de/en/media-section/media-guide",
-    "https://rrm.com/2026/news/sccevents-kiptoo-and-amebaw-triumph-in-berlin-petros-breaks-german-record/"
+    "https://zurichmaratobarcelona.es/en/?p=13907",
+    "https://rrm.com/2026/news/rrw-results-catch-up-march-12-15/"
    ]
   },
   "7236174": {
@@ -938,18 +985,21 @@
    "sources_tried": [
     "https://reference-trail.fr/urban-trail-lille-2026-classement-et-resultats-5-et-10km/",
     "https://www2.u-trail.com/les-favoris-de-lurban-trail-de-lille-2026/",
-    "https://www.athle.fr/competitions/241846135846452837161834556849273846"
+    "https://www.athle.fr/competitions/241846135846452837161834556849273846",
+    "https://rrm.com/2026/news/rrw-results-catch-up-march-26-29/",
+    "https://rrm.com/2026/news/rrw-big-results-catch-up-april-9-12/"
    ]
   },
   "7241782": {
    "name": "40. Haspa Marathon Hamburg",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The organiser's 2026 programme PDF could not be read as text, and its elite-field announcement and race report give no amounts; press reports of the course record name no bonus. The 2026 programme PDF, read as text on 2026-12-14, is a race-day schedule with no prize amounts.",
+   "note": "The organiser's elite-field announcement and race report give no amounts; press reports of the course record name no bonus. The 2026 programme PDF, read as text on 2026-12-14, is a race-day schedule with no prize amounts.",
    "sources_tried": [
     "https://haspa-marathon-hamburg.de/wp-content/uploads/2026/04/HHM26_Programm_EN.pdf",
     "https://haspa-marathon-hamburg.de/en/our-elite-athletes-for-the-40th-haspa-marathon-hamburg-2026/",
-    "https://haspa-marathon-hamburg.de/en/?p=34648"
+    "https://haspa-marathon-hamburg.de/en/?p=34648",
+    "https://rrm.com/2026/news/rrw-results-catch-up-april-21-26/"
    ]
   },
   "7238724": {
@@ -959,7 +1009,8 @@
    "note": "The Athletics Weekly race report gives no amounts. An aggregator lists a $30,000 total without a breakdown, on a page mixing the 2022, 2026 and 2027 editions, so it was not used.",
    "sources_tried": [
     "https://athleticsweekly.com/news/lasoi-leads-kenyan-surge-to-course-record-in-antrim-coast-1040012755/",
-    "https://mybestruns.com/AntrimCoastHalfMarathon?details=Y"
+    "https://mybestruns.com/AntrimCoastHalfMarathon?details=Y",
+    "https://rrm.com/2026/news/rrw-results-catch-up-august-16-23/"
    ]
   },
   "7243530": {
@@ -969,19 +1020,8 @@
    "note": "Reports of the 2026 race, in which the men's winner set a world half marathon record, give no prize or record-bonus amounts; no 2026 regulations were found, and the World Athletics report could not be opened.",
    "sources_tried": [
     "https://buenosairesherald.com/sports/ethiopian-runner-sets-new-21k-world-record-in-buenos-aires",
-    "https://worldathletics.org/news/report/world-half-marathon-record-buenos-aires-2026-yomif-kejelcha"
-   ]
-  },
-  "7246125": {
-   "name": "Mainova Frankfurt Marathon",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "A 2026 organiser press release PDF could not be read as text, and a pre-race preview and race-day reports give no prize amounts. The 2026 press-release PDF (PM05), read as text on 2026-12-14, is about the elite field and gives no prize amounts.",
-   "sources_tried": [
-    "https://deploy.frankfurt-marathon.com/wp-content/uploads/mainova-frankfurt-marathon_2026-pressemeldungen_PM05_MFM_-19.pdf",
-    "https://web.de/magazine/gesundheit/frankfurt-marathon-deutsches-trio-trifft-starke-konkurrenz-42806996",
-    "https://www.hessenschau.de/sport/mehr-sport/frankfurt-marathon/amanal-petros-verpasst-heimsieg-beim-frankfurt-marathon-2026-nur-knapp-v1,frankfurt-marathon-ergebnisse-100.html",
-    "https://athleticsillustrated.com/ethiopians-dinki-yimer-win-frankfurt-marathon-germanys-dorfel-runs-22046-in-debut/"
+    "https://worldathletics.org/news/report/world-half-marathon-record-buenos-aires-2026-yomif-kejelcha",
+    "https://rrm.com/2026/news/rrw-results-catch-up-august-16-23/"
    ]
   },
   "7249379": {

@@ -81,6 +81,10 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
 td.mark { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
 td.nowrap { white-space: nowrap; }
 .badge { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; color: var(--ink-2); white-space: nowrap; }
+.conf-wrap { cursor: help; }
+.conf { display: inline-block; width: 9px; height: 9px; border-radius: 50%; border: 1.5px solid var(--ink-2); box-sizing: border-box; vertical-align: 0; }
+.conf.high { background: var(--ink-2); }
+.conf.medium { background: linear-gradient(90deg, var(--ink-2) 50%, transparent 50%); }
 .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
 .dot.Platinum { background: var(--platinum); }
 .dot.Gold { background: var(--gold); }

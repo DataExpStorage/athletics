@@ -114,7 +114,7 @@ masters prizes, series prizes (for example the Marathon Majors series jackpot).
 
 ### Current state
 
-Entered for 2026 (14 December 2026), 30 races:
+Entered for 2026 (14 December 2026), 40 races:
 - high: Tokyo, London, New York, Mexico City, Burj2Burj Half, Delhi Half, Okpekpe 10 km,
   Dubai (winner), Lisbon Half (places 1–5, from the organiser's regulations PDF);
 - medium: Berlin, Chicago (places 1–5), Singapore, Valencia, Guadalajara Half,
@@ -126,10 +126,19 @@ Entered for 2026 (14 December 2026), 30 races:
   outlet), Ras Al Khaimah Half (winner), Brașov 10K (men's winner only);
 - Road Running Championships (medium, per event, from Race Results Weekly's annotated
   results; RRW's 2026 London and Chicago figures match our entries exactly; men's 5 km
-  places 5–8 left out because RRW prints the mile's amounts there).
+  places 5–8 left out because RRW prints the mile's amounts there);
+- medium, from Race Results Weekly (rrm.com) "Results Catch-Up" pages, which print what
+  each finisher earned: Houston Marathon and Houston Half (with course-record bonuses),
+  Seoul (with course-record bonus), Wuxi, Málaga Half (places 1–3), Berlin Half, Sydney
+  (with course-record bonus), Frankfurt, Valencia Half, Shenzhen. Seoul, Frankfurt and
+  Valencia Half graded prizes by time, so their tables are what was paid in 2026. Each
+  was checked against RRW's page text, not a summary, and the winners and times match our
+  results. RRW lists many more races without amounts ("Not reported", "By private
+  arrangement") and does not cover Chongqing, Lagos, Shanghai Half, Meishan, Lille,
+  Lanzhou, Dongying or Hangzhou.
 
 Searched without an entry on 14 December 2026 (see `searched` in the file): every other
-2026 race that was run, 42 in all. Lagos is
+2026 race that was run, 32 in all, each now also checked against RRW. Lagos is
 `conflicting`; the rest are `not found`, mostly because the organiser's pages already
 show 2027 or give the table only as an image. PDFs the research tools cannot read were
 downloaded and read as text on 14 December (Lisbon: entered; Frankfurt, Hamburg,

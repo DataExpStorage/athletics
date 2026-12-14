@@ -20,7 +20,12 @@ Arguments: `$ARGUMENTS`
 2. For each race look for the prize table of **that edition** (the year of the race's
    `startDate` in the calendar), in this order: the race's official website, media guide
    or elite regulations; the organiser's press releases; major or specialist press around
-   race day; aggregator "prize money breakdown" sites only as a last resort. A race that
+   race day; aggregator "prize money breakdown" sites only as a last resort. Race Results
+   Weekly (rrm.com: "RRW: ... Annotated Results" and "RRW: Results Catch-Up" pages) prints
+   the prize money each finisher earned; its 2026 London and Chicago figures matched the
+   organisers' tables exactly, so it counts as specialist press (one source: `medium`).
+   Read its legend: letters after an amount mark other purses (for example `a` = national
+   citizens' prize, `m` = masters, `i` = time incentive), which are never place prizes. A race that
    has not been run yet may be entered from its published table; leave
    `awarded_bonuses` out until results and race reports exist.
 3. Add one entry per race under `races` in `config/prize_money.json`, keyed by the race
