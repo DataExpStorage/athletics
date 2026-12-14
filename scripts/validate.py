@@ -136,10 +136,26 @@ def check_prize_money(c):
             c.fail("%s: currency must be a three-letter code: %r" % (label, cur))
         elif known and cur not in known and cur != "USD":
             c.fail("%s: currency %s is not one the exchange-rate source lists" % (label, cur))
-        places = entry.get("places")
-        tables = list(places.values()) if isinstance(places, dict) else [places]
-        if isinstance(places, dict) and not set(places) <= set(("W", "M")):
-            c.fail("%s: places may only be split into W and M" % label)
+        # one table for the race, or (a championship) one per event distance
+        by_event = entry.get("places_by_event")
+        if ("places" in entry) == (by_event is not None):
+            c.fail("%s: give either places or places_by_event" % label)
+        groups = []
+        if by_event is not None:
+            if not isinstance(by_event, dict) or not by_event:
+                c.fail("%s: places_by_event must map event distances to prize tables" % label)
+            else:
+                for dist, places in by_event.items():
+                    if not re.match(r"^[a-z0-9-]{2,20}$", str(dist)):
+                        c.fail("%s: %r is not an event distance such as half-marathon" % (label, dist))
+                    groups.append(places)
+        else:
+            groups.append(entry.get("places"))
+        tables = []
+        for places in groups:
+            if isinstance(places, dict) and not set(places) <= set(("W", "M")):
+                c.fail("%s: places may only be split into W and M" % label)
+            tables += list(places.values()) if isinstance(places, dict) else [places]
         # a place prize above two million US dollars is a typo or a wrong currency (checked
         # once a rate for the currency is stored)
         rate = latest.get(cur, 0.0)

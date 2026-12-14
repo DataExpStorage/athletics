@@ -32,13 +32,21 @@ def add_prize_money(race, entry, rates):
         "checked": entry.get("checked"),
         "sources": entry.get("sources", []),
         "first": None,
+        "winners": [],  # per event (a championship has several): {"event", "W", "M"}
     }
+    by_event = entry.get("places_by_event")
+
+    def table(distance, gender):
+        places = by_event.get(distance, []) if by_event else entry["places"]
+        return places.get(gender, []) if isinstance(places, dict) else places
+
+    for key in (sorted(by_event) if by_event else [None]):
+        w, m = table(key, "W"), table(key, "M")
+        race["prize"]["winners"].append({"event": key, "W": w[0] if w else None, "M": m[0] if m else None})
+    race["prize"]["first"] = max([x for p in race["prize"]["winners"] for x in (p["W"], p["M"]) if x] or [None]) \
+        if any(p["W"] or p["M"] for p in race["prize"]["winners"]) else None
     for ev in race.get("events", []):
-        places = entry["places"]
-        if isinstance(places, dict):
-            places = places.get(ev["gender"], [])
-        if race["prize"]["first"] is None and places:
-            race["prize"]["first"] = places[0]
+        places = table(ev.get("distance"), ev["gender"])
         for r in ev["results"]:
             if not r["place"].isdigit():
                 continue
@@ -46,7 +54,7 @@ def add_prize_money(race, entry, rates):
             amount = places[n - 1] if n <= len(places) else 0
             bonus, notes = 0, []
             for b in entry.get("awarded_bonuses", []):
-                if b["gender"] == ev["gender"] and b["place"] == n:
+                if b["gender"] == ev["gender"] and b["place"] == n and b.get("event", ev.get("distance")) == ev.get("distance"):
                     bonus += b["amount"]
                     notes.append(b.get("note", "Bonus"))
             if amount or bonus:

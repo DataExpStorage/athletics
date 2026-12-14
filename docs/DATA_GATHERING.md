@@ -108,26 +108,29 @@ masters prizes, series prizes (for example the Marathon Majors series jackpot).
   `sources_tried`. The weekly work list waits 28 days before handing it out again, so the
   backlog moves on to other races instead of repeating the same five every week.
 - If only some places are known, enter those and say so in `places_note`.
-- Multi-event championships: not supported by the current format (one prize table per
-  race). Leave out until the format is extended; the work list never hands them out.
+- Multi-event championships use `places_by_event` instead of `places`: one table per event
+  distance, keyed as in the race's results file (`mile`, `5km`, `half-marathon`).
+  Individual prizes only; team prizes are described in `bonus_rules`.
 
 ### Current state
 
-Entered for 2026 (14 December 2026), 26 races:
-- high: Tokyo, London, New York, Mexico City, Burj2Burj Half, Delhi Half, Okpekpe 10 km;
+Entered for 2026 (14 December 2026), 28 races:
+- high: Tokyo, London, New York, Mexico City, Burj2Burj Half, Delhi Half, Okpekpe 10 km,
+  Dubai (winner);
 - medium: Berlin, Chicago (places 1–5), Singapore, Valencia, Guadalajara Half,
   Hong Kong–Zhuhai–Macao Bridge Half, Shanghai, Hong Kong (places 1–3), Mumbai (places
   1–3), Daegu (winner), Bengaluru 10K (winner), Port Gentil 10 km (winner), Beijing
   (winner), Ljubljana (winner), Istanbul (places 1–3);
 - low: Boston (places 1–3), Nagoya Women's (winner, ¥15,000,000 from one press report,
   backed by the organiser's 2027 figure; owner's decision), Paris (places 1–3, one Kenyan
-  outlet), Ras Al Khaimah Half (winner).
+  outlet), Ras Al Khaimah Half (winner), Brașov 10K (men's winner only).
 
-Searched without an entry on 14 December 2026 (see `searched` in the file): all other
-2026 Platinum and Gold races that were run, 30 in all. Lagos is `conflicting` (pre-race
-release and race reports differ for places 2 and 3); the rest are `not found`, mostly
-because the organiser's pages already show 2027 or give the table only as an image. Not
-yet searched: the 15 Extra races. The Road Running Championships is out of scope.
+Searched without an entry on 14 December 2026 (see `searched` in the file): every other
+2026 race that was run, 44 in all, including the Road Running Championships (World
+Athletics confirms prizes for scoring athletes but publishes no breakdown). Lagos is
+`conflicting`; the rest are `not found`, mostly because the organiser's pages already
+show 2027, give the table only as an image, or hold it in a PDF the research tools
+cannot read as text (Lisbon Half, Marugame Half, Seville, Hamburg, Frankfurt).
 
 To improve: Boston needs places 4 and lower and a source that could be opened; Chicago
 needs places 6–10 if paid; Berlin needs a second source and its bonus rules; London's
@@ -529,8 +532,6 @@ source.
 ## 7. Open questions
 
 - **Sydney prize money:** needs an official source for the international elite prizes.
-- **Championship prize money:** the format holds one prize table per race; the World
-  Road Running Championships has several events and team prizes.
 - **Weather from other sources:** ten of thirteen reports say nothing about the weather.
   If weather matters for every race, a separate, clearly labelled field fed from a
   weather archive would be needed; it should not be mixed into the report summary.

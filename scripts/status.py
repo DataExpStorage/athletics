@@ -20,7 +20,6 @@ BACKLOG_PER_RUN = 5         # older gaps handed to a stage in one run
 TEAM_NEW_PER_RUN = 15
 TEAM_VERIFY_PER_RUN = 5
 PRIZE_RETRY_DAYS = 28       # a race whose prize table was searched for and not found waits this long
-NO_PRIZE_TABLE_TIERS = ("Championship",)   # several events and team prizes: not in the format
 
 
 def race_rows():
@@ -37,8 +36,7 @@ def race_rows():
                          upcoming=not run and r["endDate"] >= today,
                          has_prize=rid in prize,
                          # no prize table to look for, or searched for recently without success
-                         prize_waits=r["tier"] in NO_PRIZE_TABLE_TIERS or (
-                             rid in searched and (searched[rid].get("checked") or "") >= retry_from),
+                         prize_waits=rid in searched and (searched[rid].get("checked") or "") >= retry_from,
                          prize_searched=(searched.get(rid) or {}).get("checked"),
                          has_report=os.path.exists(os.path.join(wa.DATA, "reports", rid + ".json")),
                          has_entries=os.path.exists(os.path.join(wa.DATA, "entries", rid + ".json")),
@@ -145,7 +143,7 @@ def main():
         totals["entries"] += r["upcoming"] and r["has_entries"]
         totals["past_entries"] += r["run"] and r["has_field"]
         missing = []
-        if r["run"] and not r["has_prize"] and r["tier"] not in NO_PRIZE_TABLE_TIERS:
+        if r["run"] and not r["has_prize"]:
             missing.append("prize money" + (" (not found %s)" % r["prize_searched"] if r["prize_searched"] else ""))
         if r["run"] and not r["has_report"]:
             missing.append("race report")

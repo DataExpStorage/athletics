@@ -349,6 +349,32 @@
     "https://www.yeniasir.com.tr/spor/2026/11/02/istanbul-maratonu-sonrasi-oduller-verildi",
     "https://beinsports.com.tr/haber/istanbul-maratonu-48-kez-gerceklestirildi"
    ]
+  },
+  "7237510": {
+   "name": "Dubai Marathon",
+   "currency": "USD",
+   "places": [80000],
+   "places_note": "Winner only, same for women and men, from the Dubai Media Office release on race day; a pre-race article gives the same figure and says places down to tenth are paid, but no amounts for places 2 to 10 were found.",
+   "bonus_rules": "None found.",
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://mediaoffice.ae/en/news/2026/february/01-02/nibret-melak-and-anchinalu-dessie-produce",
+    "https://curlytales.com/middle-east/trending/dubai-marathon-marks-years-with-a-track-crossing-iconic-landmarks/"
+   ]
+  },
+  "7237512": {
+   "name": "tRUNsylvania International 10K Brasov",
+   "currency": "USD",
+   "places": {"M": [5000]},
+   "places_note": "Men's winner only. An Athletics Illustrated race report (the same text also runs on RunBlogRun) mentions the $5,000 first prize in the men's race. No source gives the women's prizes or lower places, and the organiser's pages (now showing 2027) publish no 2026 table.",
+   "bonus_rules": "None found.",
+   "confidence": "low",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://athleticsillustrated.com/bejiga-and-abreha-deliver-ethiopian-sweep-at-the-2026-trunsylvania-10k/",
+    "https://www.runblogrun.com/?p=112686"
+   ]
   }
  },
  "searched": {
@@ -683,6 +709,156 @@
    "note": "The organiser's 2026 race page lists only amateur age-group prizes in Saudi riyals (excluded), with no elite or open table; no report of the 2026 race giving elite amounts was found.",
    "sources_tried": [
     "https://runningrace.com.sa/ar/race-info/"
+   ]
+  },
+  "7235984": {
+   "name": "10K Valencia Ibercaja by Kiprun",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's 2026 elite page, registration information and race report give no amounts, and its 2026 data PDF could not be read as text. The current rules (2027 edition) mention cash prizes but list only trophies.",
+   "sources_tried": [
+    "https://10kvalencia.com/en/elite-10k-valencia-2026/",
+    "https://registration.10kvalencia.com/inscripcion/10k-valencia-ibercaja-by-kiprun-2026/informacion",
+    "https://10kvalencia.com/en/el-10k-valencia-se-corona-con-tres-nuevos-records-en-una-jornada-historica/",
+    "https://10kvalencia.com/en/reglamento-10k/",
+    "https://10kvalencia.com/wp-content/uploads/2026/01/Datos-2026.pdf"
+   ]
+  },
+  "7236069": {
+   "name": "78th Kagawa Marugame International Half Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's site already shows the 2027 edition, and the 2026 PDFs from the organiser and the prefecture could not be read as text; race reports of the 2026 race give no prize amounts.",
+   "sources_tried": [
+    "https://www.km-half.com/",
+    "https://www.km-half.com/wp-content/uploads/2026/01/half-EG.pdf",
+    "https://www.pref.kagawa.lg.jp/documents/58916/hafumarason.pdf"
+   ]
+  },
+  "7236004": {
+   "name": "Zurich Maratón Sevilla",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's site and awards page now show the 2027 edition without cash amounts; the 2026 race magazine PDF, which contains the regulations, was too large to open, and no press report gives 2026 amounts.",
+   "sources_tried": [
+    "https://www.zurichmaratonsevilla.es/",
+    "https://www.zurichmaratonsevilla.es/zms-premiacion"
+   ]
+  },
+  "7237361": {
+   "name": "10K Facsa Castellón",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "No 2026 regulations with prize amounts were found, and the race reports opened give results only.",
+   "sources_tried": [
+    "https://mozzartsport.co.ke/athletics/news/kenyan-athlete-moves-inside-world-all-time-top-10-list-after-winning-race-in-spain/62819"
+   ]
+  },
+  "7236103": {
+   "name": "EDP Lisbon Half Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's 2026 regulations (Portuguese and English PDFs) and a 2026 race PDF could not be read as text, and no press report found gives 2026 prize amounts.",
+   "sources_tried": [
+    "https://maratonaclubedeportugal.com/wp-content/uploads/REGULAMENTO_EDP_MEIA_MARATONA_DE_LISBOA_2026_EN.pdf",
+    "https://maratonaclubedeportugal.com/wp-content/uploads/REGULAMENTO_EDP_MEIA_MARATONA_DE_LISBOA_2026_PT.pdf",
+    "https://publicidade.rtp.pt/wp-content/uploads/2026/02/EDP-MEIA-MARATONA-DE-LISBOA-2026.pdf"
+   ]
+  },
+  "7236008": {
+   "name": "TotalEnergies Medio Maratón de Málaga",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "A race preview and the city's 2026 press release give no amounts. An aggregator page about the 2027 edition lists 2,500, 1,500 and 1,000 euros for places 1 to 3 without saying which year, so it was not used.",
+   "sources_tried": [
+    "https://www.elespanol.com/malaga/deporte/20260314/media-maraton-malaga-horario-recorrido-principales-novedades/1003744169516_0.html",
+    "https://www.malaga.eu/visorcontenido/ANUDocumentDisplayer/179026/COMUNICADO.pdf",
+    "https://www.finishers.com/es/evento/medio-maraton-de-malaga"
+   ]
+  },
+  "7236009": {
+   "name": "Zurich Marató de Barcelona",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's 2026 race report gives no amounts, and its current regulations (2027 edition) mention a cash prize but leave the prize article empty.",
+   "sources_tried": [
+    "https://zurichmaratobarcelona.es/en/2026/03/20/fotyen-tesfay-wins-zurich-barcelona-marathon-with-the-second-fastest-time-marathon-in-her-debut/",
+    "https://zurichmaratobarcelona.es/en/?p=13907"
+   ]
+  },
+  "7237042": {
+   "name": "Generali Berliner Halbmarathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's 2026 media guide and its race-day release give no prize amounts. An aggregator lists only a dollar total without a breakdown or a clear year.",
+   "sources_tried": [
+    "https://www.generali-berliner-halbmarathon.de/en/media-section/media-guide",
+    "https://rrm.com/2026/news/sccevents-kiptoo-and-amebaw-triumph-in-berlin-petros-breaks-german-record/"
+   ]
+  },
+  "7236174": {
+   "name": "Urban Trail de Lille - 5 et 10km",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "Race reports and a pre-race preview give no prize amounts for the 5 km or 10 km; the French federation's race listing could not be opened.",
+   "sources_tried": [
+    "https://reference-trail.fr/urban-trail-lille-2026-classement-et-resultats-5-et-10km/",
+    "https://www2.u-trail.com/les-favoris-de-lurban-trail-de-lille-2026/",
+    "https://www.athle.fr/competitions/241846135846452837161834556849273846"
+   ]
+  },
+  "7241782": {
+   "name": "40. Haspa Marathon Hamburg",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's 2026 programme PDF could not be read as text, and its elite-field announcement and race report give no amounts; press reports of the course record name no bonus.",
+   "sources_tried": [
+    "https://haspa-marathon-hamburg.de/wp-content/uploads/2026/04/HHM26_Programm_EN.pdf",
+    "https://haspa-marathon-hamburg.de/en/our-elite-athletes-for-the-40th-haspa-marathon-hamburg-2026/",
+    "https://haspa-marathon-hamburg.de/en/?p=34648"
+   ]
+  },
+  "7238724": {
+   "name": "Antrim Coast Half Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The Athletics Weekly race report gives no amounts. An aggregator lists a $30,000 total without a breakdown, on a page mixing the 2022, 2026 and 2027 editions, so it was not used.",
+   "sources_tried": [
+    "https://athleticsweekly.com/news/lasoi-leads-kenyan-surge-to-course-record-in-antrim-coast-1040012755/",
+    "https://mybestruns.com/AntrimCoastHalfMarathon?details=Y"
+   ]
+  },
+  "7243530": {
+   "name": "Media Maratón Ciudad de Buenos Aires",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "Reports of the 2026 race, in which the men's winner set a world half marathon record, give no prize or record-bonus amounts; no 2026 regulations were found, and the World Athletics report could not be opened.",
+   "sources_tried": [
+    "https://buenosairesherald.com/sports/ethiopian-runner-sets-new-21k-world-record-in-buenos-aires",
+    "https://worldathletics.org/news/report/world-half-marathon-record-buenos-aires-2026-yomif-kejelcha"
+   ]
+  },
+  "7246125": {
+   "name": "Mainova Frankfurt Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "A 2026 organiser press release PDF could not be read as text, and a pre-race preview and race-day reports give no prize amounts.",
+   "sources_tried": [
+    "https://deploy.frankfurt-marathon.com/wp-content/uploads/mainova-frankfurt-marathon_2026-pressemeldungen_PM05_MFM_-19.pdf",
+    "https://web.de/magazine/gesundheit/frankfurt-marathon-deutsches-trio-trifft-starke-konkurrenz-42806996",
+    "https://www.hessenschau.de/sport/mehr-sport/frankfurt-marathon/amanal-petros-verpasst-heimsieg-beim-frankfurt-marathon-2026-nur-knapp-v1,frankfurt-marathon-ergebnisse-100.html",
+    "https://athleticsillustrated.com/ethiopians-dinki-yimer-win-frankfurt-marathon-germanys-dorfel-runs-22046-in-debut/"
+   ]
+  },
+  "7204187": {
+   "name": "World Athletics Road Running Championships",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "A Marathon Handbook preview states that World Athletics confirms scoring athletes are eligible for prize money but publishes no breakdown; no per-event table for the mile, 5 km or half marathon was found.",
+   "sources_tried": [
+    "https://marathonhandbook.com/world-road-running-championships-copenhagen-preview/",
+    "https://www.finishers.com/en/articles/2026-world-road-running-championships",
+    "https://www.letsrun.com/news/2026/09/2026-world-road-running-preview-can-jakob-avoid-another-copenhagen-disaster-mantz-returns-nuguse-seeks-first-gold/"
    ]
   }
  }

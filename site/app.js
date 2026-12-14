@@ -611,7 +611,12 @@
     }
     var p = r.prize, conf = { high: 'Organiser or several agreeing sources', medium: 'One source', low: 'Partial or conflicting sources' }[p.confidence] || '';
     return '<div class="card"><h2>Prize money</h2><dl class="kv">' +
-      '<dt>Winner</dt><dd>' + money(p.first, p.currency) + ' each for women and men' + (p.currency !== 'USD' && p.usdRate ? ' <span class="muted">(about ' + money(p.first * p.usdRate, 'USD') + ' at the race-day rate)</span>' : '') + '</dd>' +
+      (p.winners || []).map(function (w) {
+        var usd = function (x) { return p.currency !== 'USD' && p.usdRate ? ' <span class="muted">(about ' + money(x * p.usdRate, 'USD') + ' at the race-day rate)</span>' : ''; };
+        var both = w.W && w.W === w.M ? money(w.W, p.currency) + ' each for women and men' + usd(w.W) :
+          [['women', w.W], ['men', w.M]].filter(function (g) { return g[1]; }).map(function (g) { return money(g[1], p.currency) + ' for ' + g[0]; }).join(', ') + usd(Math.max(w.W || 0, w.M || 0));
+        return '<dt>Winner' + (w.event ? ' · ' + esc(w.event) : '') + '</dt><dd>' + both + '</dd>';
+      }).join('') +
       (p.bonusRules ? '<dt>Bonuses</dt><dd>' + esc(p.bonusRules) + '</dd>' : '') +
       (p.placesNote ? '<dt>Note</dt><dd>' + esc(p.placesNote) + '</dd>' : '') +
       '<dt>Reliability</dt><dd>' + conf + ' <span class="muted">· checked ' + fmtDate(p.checked, true) + '</span></dd>' +

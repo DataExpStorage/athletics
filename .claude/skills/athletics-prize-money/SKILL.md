@@ -58,8 +58,13 @@ Arguments: `$ARGUMENTS`
   series jackpots.
 - If sources conflict and no official source settles it, do not enter the race. If only
   some places are known, enter those and say so in `places_note`.
-- Never copy an earlier year's table. A race with several events (a championship) does
-  not fit this format: leave it out.
+- Never copy an earlier year's table.
+- A race with several events (a championship): instead of `places`, give
+  `places_by_event`, keyed by the event distances as they appear in the race's results
+  file `data/results/<raceId>.json` (`distance`: for example `mile`, `5km`,
+  `half-marathon`), each value a table like `places` (a list, or `{"W": [...], "M": [...]}`).
+  Individual prizes only: describe team prizes in `bonus_rules`; they are never added to
+  an athlete. An awarded bonus in such a race also names its event: `"event": "mile"`.
 
 ## A search without an entry
 
@@ -81,7 +86,6 @@ Arguments: `$ARGUMENTS`
 - `note`: what you found and why it is not enough; one or two sentences.
 - `sources_tried`: the pages you actually opened, at least one.
 - When a race gets an entry under `races`, remove it from `searched`.
-- Do not record a championship (tier `Championship`); it is never handed out.
 
 You may change only `config/prize_money.json`, and in it only the `races` and `searched`
 sections.
