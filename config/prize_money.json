@@ -393,6 +393,69 @@
    "sources": [
     "https://maratonaclubedeportugal.com/wp-content/uploads/REGULAMENTO_EDP_MEIA_MARATONA_DE_LISBOA_2026_EN.pdf"
    ]
+  },
+  "7249335": {
+   "name": "Tokyo Marathon",
+   "currency": "USD",
+   "places": [170000, 40000, 20000, 8000, 5000, 3000, 2000, 1000],
+   "places_note": "2027 edition (7 March 2027), from section 19 of the organiser's Elite Entry Information dated 12 November 2026. Top eight paid, same for women and men; all amounts include tax.",
+   "bonus_rules": "World record $200,000; course record $20,000 (winner only, women and men).",
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": ["https://www.marathon.tokyo/pdf/elite_en_2027.pdf"]
+  },
+  "7249336": {
+   "name": "Nagoya Women's Marathon",
+   "currency": "JPY",
+   "places": [15000000],
+   "places_note": "Winner only. The organiser's 2027 outline (race on 14 March 2027) gives 15,000,000 yen for first overall and says prizes for other places are set separately according to results, without amounts.",
+   "bonus_rules": "None given in the outline.",
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": ["https://womens-marathon.nagoya/outline/general/"]
+  },
+  "7250716": {
+   "name": "Standard Chartered Hong Kong Marathon",
+   "currency": "USD",
+   "places": [65000, 30000, 15000, 10000, 6000, 3000, 2000, 1600, 1200, 1000],
+   "places_note": "2027 edition, from the organiser's prize page (total purse USD 314,800); top ten paid, same for women and men. The separate HKAAA registered-athlete table and the HKD award for Hong Kong residents are excluded.",
+   "bonus_rules": "Time bonus: men under 2:10:00 USD 8,000, under 2:11:00 USD 5,000; women under 2:27:00 USD 8,000, under 2:28:30 USD 5,000. Course record (men 2:09:20, women 2:26:13) USD 12,000, not paid together with a time bonus.",
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": ["https://www.hkmarathon.com/prize-money"]
+  },
+  "7250378": {
+   "name": "Aramco Houston Half Marathon",
+   "currency": "USD",
+   "places": [20000],
+   "places_note": "Winner only, same for women and men, from an aggregator listing for the 17 January 2027 race that says six places are paid from USD 80,000 in total. The organiser's elite page gives the same USD 80,000 minimum total but lists the breakdown as to be announced.",
+   "bonus_rules": "Per the aggregator: event record USD 15,000 (men 59:01, women 1:04:37); world record USD 50,000; time bonuses not cumulative. An American-record bonus (USD 10,000) is a national prize and is excluded.",
+   "confidence": "low",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://www.rrmonlineguide.com/events/6523",
+    "https://www.chevronhoustonmarathon.com/participants/elites/"
+   ]
+  },
+  "7249376": {
+   "name": "Tata Mumbai Marathon",
+   "currency": "USD",
+   "places": [60000, 25000, 15000, 10000, 7000, 6000, 4500, 3500, 2500, 1500],
+   "places_note": "2027 edition (17 January 2027), from the organiser's elite prize page; same for women and men, open to Indian and overseas runners. Amounts are the primary band (men under 2:10:00, women under 2:28:00); slower winning marks pay the secondary band, which keeps places 1 and 2 but lowers places 3 to 10 (for example 12,000 for third). Indian elite prizes in rupees are excluded.",
+   "bonus_rules": "Event record USD 12,000 (overall winner); time bonus USD 10,000 for men under 2:08:00 and women under 2:25:00. Indian record and time bonuses in rupees are excluded.",
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": ["https://tatamumbaimarathon.procam.in/race-categories/marathon-elite/prize-money"]
+  },
+  "7249865": {
+   "name": "TotalEnergies Medio Maratón de Málaga",
+   "currency": "EUR",
+   "places": [2500, 1500, 1000],
+   "places_note": "Top three overall, same for women and men, from section 7.1 of the organiser's regulations for the 7 March 2027 race. Halved if the minimum mark is missed (men 1:02:00, women 1:10:00). Prizes for the Spanish classification are excluded.",
+   "bonus_rules": "Event record (men 58:27, women 1:05:46) EUR 2,500, winner only, added to the place prize.",
+   "confidence": "high",
+   "checked": "2026-12-14",
+   "sources": ["https://www.mediamaratonmalaga.com/mlg-reglamento"]
   }
  },
  "searched": {
@@ -491,7 +554,7 @@
    "name": "Aramco Houston Half Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "A pre-race guide gives only a minimum total of $80,000 with the breakdown to be announced. The organiser's elite page and an aggregator now show 2027 figures, the 2026 media guide on Issuu could not be read, and the organiser's race report names no amounts.",
+   "note": "A pre-race guide gives only a minimum total of $80,000 with the breakdown to be announced. The organiser's elite page now shows 2027 minimum totals with the breakdown to be announced, an aggregator shows 2027 figures, the 2026 media guide on Issuu could not be read, and the organiser's race report names no amounts.",
    "sources_tried": [
     "https://marathonhandbook.com/everything-you-need-to-know-about-the-2026-houston-marathon-and-half-marathon/",
     "https://www.chevronhoustonmarathon.com/participants/elites/",
@@ -504,7 +567,7 @@
    "name": "Chevron Houston Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "A pre-race guide gives only a minimum total of $220,000 with the breakdown to be announced. The organiser's elite page and an aggregator now show 2027 figures, the 2026 media guide on Issuu could not be read, and the organiser's releases name no amounts.",
+   "note": "A pre-race guide gives only a minimum total of $220,000 with the breakdown to be announced. The organiser's elite page now shows 2027 minimum totals with the breakdown to be announced, an aggregator shows 2027 figures, the 2026 media guide on Issuu could not be read, and the organiser's releases name no amounts.",
    "sources_tried": [
     "https://marathonhandbook.com/everything-you-need-to-know-about-the-2026-houston-marathon-and-half-marathon/",
     "https://www.chevronhoustonmarathon.com/participants/elites/",
@@ -866,6 +929,26 @@
     "https://marathonhandbook.com/world-road-running-championships-copenhagen-preview/",
     "https://www.finishers.com/en/articles/2026-world-road-running-championships",
     "https://www.letsrun.com/news/2026/09/2026-world-road-running-preview-can-jakob-avoid-another-copenhagen-disaster-mantz-returns-nuguse-seeks-first-gold/"
+   ]
+  },
+  "7249379": {
+   "name": "Standard Chartered Hong Kong Half Marathon",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's 2027 prize page shows only the marathon table; its half marathon tab could not be read, and the 2027 race information and rules pages give no half marathon amounts.",
+   "sources_tried": [
+    "https://www.hkmarathon.com/prize-money",
+    "https://www.hkmarathon.com/race-information",
+    "https://www.hkmarathon.com/official-competition-rules"
+   ]
+  },
+  "7249370": {
+   "name": "Medio Maratón Valencia Trinidad Alfonso",
+   "checked": "2026-12-14",
+   "outcome": "not found",
+   "note": "The organiser's regulations page now covers the 24 October 2027 race, but its prize table (article 12.1) is an embedded image that could not be read; no other 2027 source gives amounts.",
+   "sources_tried": [
+    "https://www.valenciaciudaddelrunning.com/en/half/regulations-21k-2022/"
    ]
   }
  }

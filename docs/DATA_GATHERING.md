@@ -133,6 +133,16 @@ show 2027 or give the table only as an image. PDFs the research tools cannot rea
 downloaded and read as text on 14 December (Lisbon: entered; Frankfurt, Hamburg,
 Rotterdam, Valencia 10K: no amounts; Marugame: Japanese text not extractable).
 
+Entered for 2027 before race day (14 December 2026), from tables organisers have already
+published: Tokyo, Nagoya Women's (winner), Hong Kong, Mumbai, Málaga Half (high); Houston
+Half (low, winner, one aggregator). Searched: Hong Kong Half and Valencia Half (tables not
+readable). Houston Marathon and Wan Jin Shi 2027 also have figures out but are not yet in
+the 2027 label calendar. A race entered before it is run gets no `awarded_bonuses` until
+results exist; non-USD amounts show in their own currency until the race-day rate is
+fetched. Since 14 December 2026 the weekly work list also hands the prize-money stage the
+races of the next six weeks that have no entry (`prize-money.upcoming`, up to 8, nearest
+first).
+
 To improve: Boston needs places 4 and lower and a source that could be opened; Chicago
 needs places 6–10 if paid; Berlin needs a second source and its bonus rules; London's
 $300,000 bonus for the winner is a press estimate.

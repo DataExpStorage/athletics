@@ -19,6 +19,7 @@ NEXT_DAYS = 10
 BACKLOG_PER_RUN = 5         # older gaps handed to a stage in one run
 TEAM_NEW_PER_RUN = 15
 TEAM_VERIFY_PER_RUN = 5
+PRIZE_UPCOMING_PER_RUN = 8  # races of the next six weeks whose prize table may be out already
 PRIZE_RETRY_DAYS = 28       # a race whose prize table was searched for and not found waits this long
 
 
@@ -106,6 +107,11 @@ def work_list():
         "races_next_10_days": [brief(r) for r in rows if r["upcoming"] and r["startDate"] <= day(NEXT_DAYS)],
         "reports": {"this_week": [brief(r) for r in recent if not r["has_report"]], "backlog": backlog("has_report")},
         "prize-money": {"this_week": [brief(r) for r in recent if not r["has_prize"] and not r["prize_waits"]],
+                        # organisers often publish the table before race day
+                        "upcoming": [brief(r) for r in sorted(
+                            (r for r in rows if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS)
+                             and not r["has_prize"] and not r["prize_waits"]),
+                            key=lambda r: r["startDate"])][:PRIZE_UPCOMING_PER_RUN],
                         "backlog": backlog("has_prize", "prize_waits")},
         "entries": {
             "upcoming": [dict(brief(r), has_file=r["has_entries"]) for r in rows

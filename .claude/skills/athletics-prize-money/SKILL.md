@@ -14,11 +14,15 @@ Arguments: `$ARGUMENTS`
 
 1. Find your work list. If the arguments name race ids, do those. Otherwise read
    `pipeline/runs/<week>/worklist.json` and take `prize-money.this_week` first, then
-   `prize-money.backlog`. If both are empty, change nothing and report "nothing to do".
-2. For each race look for **this year's** prize table, in this order: the race's official
-   website, media guide or elite regulations; the organiser's press releases; major or
-   specialist press around race day; aggregator "prize money breakdown" sites only as a
-   last resort.
+   `prize-money.upcoming` (races of the next six weeks: their table is often published
+   before race day), then `prize-money.backlog`. If all three are empty, change nothing
+   and report "nothing to do".
+2. For each race look for the prize table of **that edition** (the year of the race's
+   `startDate` in the calendar), in this order: the race's official website, media guide
+   or elite regulations; the organiser's press releases; major or specialist press around
+   race day; aggregator "prize money breakdown" sites only as a last resort. A race that
+   has not been run yet may be entered from its published table; leave
+   `awarded_bonuses` out until results and race reports exist.
 3. Add one entry per race under `races` in `config/prize_money.json`, keyed by the race
    id, in the same shape as the existing entries. The file's `_about` field and section 2
    of `docs/DATA_GATHERING.md` explain every field. Do not change existing entries unless
