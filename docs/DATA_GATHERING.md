@@ -111,12 +111,11 @@ masters prizes, series prizes (for example the Marathon Majors series jackpot).
 
 Entered for 2026 (14 December 2026): Tokyo, London, New York (high); Berlin, Chicago
 (places 1–5), Singapore, Valencia, Guadalajara, Hong Kong–Zhuhai–Macao Bridge, Shanghai
-(medium); Boston (low, places 1–3 only).
+(medium); Boston (low, places 1–3 only); Nagoya Women's (low, winner only: ¥15,000,000
+from one press report, backed by the organiser's 2027 figure; owner's decision).
 
 Searched without an entry on 14 December 2026 (see `searched` in the file): Xiamen,
-Osaka Women's, Meishan, Seoul, Yangzhou, Sydney, Amsterdam, Sharqiyah 5 km (not found);
-Nagoya Women's (conflicting: 15 million yen or USD 250,000 for the winner; the official
-pages could not be read).
+Osaka Women's, Meishan, Seoul, Yangzhou, Sydney, Amsterdam, Sharqiyah 5 km (not found).
 
 To improve: Boston needs places 4 and lower and a source that could be opened; Chicago
 needs places 6–10 if paid; Berlin needs a second source and its bonus rules; London's

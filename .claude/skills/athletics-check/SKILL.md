@@ -25,7 +25,7 @@ Arguments: `$ARGUMENTS` (the stage name, then the ISO week)
      worldathletics.org address unless `title` says the summary is not from a World
      Athletics report.
    - `prize-money`: only entries under `races` should differ from an ordinary prize table:
-     amounts fall from first place down; a first prize above 500,000 in any currency, or
+     amounts fall from first place down; a first prize above USD 500,000 (converted with `usd_rates`), or
      any change to `usd_rates`, is a failure. An entry under `searched` holds no
      amounts, only what was looked at; its `note` must agree with its `outcome`.
    - `entries`: every `withdrawn` event has a concrete reason or "No reason given.";

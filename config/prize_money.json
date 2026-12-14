@@ -125,13 +125,28 @@
    "name": "Shanghai Marathon",
    "currency": "USD",
    "places": [55000, 23000, 15000, 7000, 6000, 5000, 4000, 3000],
-   "places_note": "Same for women and men, top eight by gun time. The winner's prize is halved if the men's race is won slower than 2:07:30 or the women's slower than 2:23:00. Taken from the 2026 regulations as reposted on a marathon news site (the organiser's site could not be reached); Marathon Handbook gives the same table. Separate Chinese-athlete prizes are excluded. Both 2026 winners beat the time limits (2:07:00 and 2:22:09), so the full first prize applies.",
+   "places_note": "Same for women and men, top eight by gun time. The winner's prize is halved if the men's race is won slower than 2:07:30 or the women's slower than 2:23:00. Taken from the full text of the 2026 regulations (section 13) as reposted on a marathon news site; the organiser's site could not be reached, also not from a browser; Marathon Handbook gives the same table. Separate Chinese-athlete prizes are excluded. Both 2026 winners beat the time limits (2:07:00 and 2:22:09), so the full first prize applies.",
    "bonus_rules": "Course record USD 20,000 (winner only). All prizes are subject to 20 percent income tax.",
    "confidence": "medium",
    "checked": "2026-12-14",
    "sources": [
     "https://www.malasong5.com/news/20260419577/19577.html",
     "https://marathonhandbook.com/ultimate-guide-to-shanghai-marathon/"
+   ]
+  },
+  "7236072": {
+   "name": "Nagoya Women's Marathon",
+   "currency": "JPY",
+   "places": [
+    15000000
+   ],
+   "places_note": "Winner only. Pulse Sports reports 15 million yen for the 2026 winner; Capital FM reported USD 250,000, possibly an older amount (World Athletics reported a prize increase for 2022). The 2026 elite regulations, race outline and prize page give no amounts. The organiser's 2027 outline gives 15,000,000 yen for first place, with other places set separately by result; entered at low confidence on the owner's decision (2026-12-14), as an exception to the rule against using another year's figures.",
+   "bonus_rules": "None found.",
+   "confidence": "low",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://www.pulse.co.ke/story/kenyan-star-pockets-ksh12-million-after-conquering-nagoya-womens-marathon-2026030810222274322",
+    "https://womens-marathon.nagoya/outline/general/"
    ]
   }
  },
@@ -152,22 +167,13 @@
    "name": "Osaka Women's Marathon",
    "checked": "2026-12-14",
    "outcome": "not found",
-   "note": "The official 2026 regulations name awards for places 1 to 8 but give no amounts; race reports do not mention prize money.",
+   "note": "The official 2026 regulations name awards for places 1 to 8 but give no amounts; the current Japanese and English regulations (2027 edition) also list awards for places 1 to 8 only. Race reports do not mention prize money.",
    "sources_tried": [
     "https://www.osaka-marathon.jp/wp-content/uploads/2026_owm_requirements_3.pdf",
     "https://www.osaka-marathon.jp/wp-content/uploads/2026_owm_requirements_2.pdf",
-    "https://japanrunningnews.blogspot.com/2026/01/chesang-wins-osaka-womens-marathon-yada.html"
-   ]
-  },
-  "7236072": {
-   "name": "Nagoya Women's Marathon",
-   "checked": "2026-12-14",
-   "outcome": "conflicting",
-   "note": "For the 2026 winner, Pulse Sports reports 15 million yen while Capital FM (via AllAfrica) reports USD 250,000. The organiser's 2026 elite regulations and prize page only redirected and could not be read.",
-   "sources_tried": [
-    "https://www.pulse.co.ke/story/kenyan-star-pockets-ksh12-million-after-conquering-nagoya-womens-marathon-2026030810222274322",
-    "https://allafrica.com/stories/202603090037.html",
-    "https://womens-marathon.nagoya/"
+    "https://japanrunningnews.blogspot.com/2026/01/chesang-wins-osaka-womens-marathon-yada.html",
+    "https://www.osaka-marathon.jp/rules_regulation/",
+    "https://www.osaka-marathon.jp/english/rules_regulation/"
    ]
   },
   "7235697": {

@@ -20,6 +20,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RELIABILITY = ("official", "reported", "unconfirmed")
 CONFIDENCE = ("high", "medium", "low")
+MAX_PLACE_USD = 2000000
 PRIZE_OUTCOMES = ("not found", "conflicting", "currency not listed")
 EVENT_TYPES = ("announced", "confirmed", "withdrawn")
 MAX_TEXT = 2000
@@ -128,10 +129,12 @@ def check_prize_money(c):
         tables = list(places.values()) if isinstance(places, dict) else [places]
         if isinstance(places, dict) and not set(places) <= set(("W", "M")):
             c.fail("%s: places may only be split into W and M" % label)
+        # a place prize above two million US dollars is a typo or a wrong currency
+        rate = rates.get(cur) if isinstance(rates.get(cur), (int, float)) else 1.0
         for table in tables:
             if not isinstance(table, list) or not table or not all(
-                    isinstance(x, (int, float)) and not isinstance(x, bool) and 0 <= x <= 10000000 for x in table):
-                c.fail("%s: places must be a list of amounts" % label)
+                    isinstance(x, (int, float)) and not isinstance(x, bool) and 0 <= x * rate <= MAX_PLACE_USD for x in table):
+                c.fail("%s: places must be a list of amounts (each at most USD %d)" % (label, MAX_PLACE_USD))
         for b in entry.get("awarded_bonuses") or []:
             if not isinstance(b, dict) or b.get("gender") not in ("W", "M") or not isinstance(b.get("place"), int) \
                     or not isinstance(b.get("amount"), (int, float)) or isinstance(b.get("amount"), bool):
