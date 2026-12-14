@@ -8,29 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:51",
-   "venue": "Bolzano (ITA)",
-   "date": "31 DEC 2014",
-   "resultScore": 1067,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "30:55",
-   "venue": "Praha (CZE)",
-   "date": "05 SEP 2015",
-   "resultScore": 1197,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "20 Kilometres Road",
-   "mark": "1:01:40",
-   "venue": "Ras Al Khaimah (UAE)",
-   "date": "10 FEB 2017",
-   "resultScore": 1231,
+   "discipline": "Marathon",
+   "mark": "2:14:43",
+   "venue": "Valencia (ESP)",
+   "date": "07 DEC 2025",
+   "resultScore": 1264,
    "indoor": false,
    "notLegal": false
   },
@@ -44,11 +26,29 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:14:43",
-   "venue": "Valencia (ESP)",
-   "date": "07 DEC 2025",
-   "resultScore": 1264,
+   "discipline": "20 Kilometres Road",
+   "mark": "1:01:40",
+   "venue": "Ras Al Khaimah (UAE)",
+   "date": "10 FEB 2017",
+   "resultScore": 1231,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:55",
+   "venue": "Praha (CZE)",
+   "date": "05 SEP 2015",
+   "resultScore": 1197,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:51",
+   "venue": "Bolzano (ITA)",
+   "date": "31 DEC 2014",
+   "resultScore": 1067,
    "indoor": false,
    "notLegal": false
   }
@@ -124,12 +124,30 @@
      "mark": "31:59",
      "venue": "Ottawa (CAN)",
      "date": "25 MAY 2019"
+    },
+    {
+     "season": "2022",
+     "mark": "31:19",
+     "venue": "New York, NY (USA)",
+     "date": "11 JUN 2022"
     }
    ]
   },
   {
    "discipline": "20 Kilometres Road",
    "results": [
+    {
+     "season": "2014",
+     "mark": "1:10:04",
+     "venue": "Cassis (FRA)",
+     "date": "26 OCT 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "1:06:01",
+     "venue": "Cassis (FRA)",
+     "date": "25 OCT 2015"
+    },
     {
      "season": "2017",
      "mark": "1:01:40",
@@ -141,6 +159,12 @@
   {
    "discipline": "Half Marathon",
    "results": [
+    {
+     "season": "2014",
+     "mark": "1:09:12",
+     "venue": "Montbéliard (FRA)",
+     "date": "28 SEP 2014"
+    },
     {
      "season": "2015",
      "mark": "1:07:17",
@@ -219,6 +243,12 @@
      "date": "07 NOV 2021"
     },
     {
+     "season": "2022",
+     "mark": "2:21:01",
+     "venue": "Boston, MA (USA)",
+     "date": "18 APR 2022"
+    },
+    {
      "season": "2023",
      "mark": "2:18:38",
      "venue": "London (GBR)",
@@ -235,6 +265,12 @@
      "mark": "2:14:43",
      "venue": "Valencia (ESP)",
      "date": "07 DEC 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:18:31",
+     "venue": "Sydney (AUS)",
+     "date": "30 AUG 2026"
     }
    ]
   }
@@ -258,7 +294,7 @@
     {
      "place": "1.",
      "discipline": "Marathon",
-     "competition": "World Athletics Championships, Tokyo 2025",
+     "competition": "World Athletics Championships Tokyo 2025",
      "mark": "2:24:43",
      "date": "14 SEP 2025"
     }
@@ -270,7 +306,7 @@
     {
      "place": "1.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Half Marathon Championships",
+     "competition": "World Athletics Half Marathon Championships Gdynia 2020",
      "mark": "1:05:16",
      "date": "17 OCT 2020"
     },
@@ -289,7 +325,7 @@
     {
      "place": "1.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Riga 2023",
      "mark": "1:07:25",
      "date": "01 OCT 2023"
     }
@@ -341,11 +377,12 @@
    "rankingScore": 1360
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/peres-jepchirchir-14593938",
  "representative": {
   "name": "Gianni DEMADONNA",
   "country": "Italy",
   "website": "http://www.demadonna.com"
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/peres-jepchirchir-14593938"
 }

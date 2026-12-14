@@ -1,0 +1,370 @@
+{
+ "id": "15041291",
+ "givenName": "Asayech",
+ "familyName": "AYICHEW",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2005-04-03",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "29:43",
+   "venue": "Valencia (ESP)",
+   "date": "12 JAN 2025",
+   "resultScore": 1263,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "45:29",
+   "venue": "Nijmegen (NED)",
+   "date": "15 NOV 2026",
+   "resultScore": 1237,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:26.41",
+   "venue": "China Textile City Sports Centre, Shaoxing/Keqiao (CHN)",
+   "date": "16 MAY 2026",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:47.24",
+   "venue": "Jack Kemp Stadium - Occidental College, Los Angeles, CA (USA)",
+   "date": "12 JUL 2025",
+   "resultScore": 1204,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Miles Road",
+   "mark": "50:05",
+   "venue": "Amsterdam (NED)",
+   "date": "20 SEP 2026",
+   "resultScore": 1203,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "9:23.04",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "04 JUL 2026",
+   "resultScore": 1159,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:46.98",
+   "venue": "Egret Stadium, Xiamen (CHN)",
+   "date": "02 SEP 2023",
+   "resultScore": 1150,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:48.94",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "04 JUL 2026",
+   "resultScore": 1143,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Prefontaine Classic",
+   "listPosition": "111"
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "9:23.04",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "04 JUL 2026",
+   "resultScore": 1159,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Prefontaine Classic",
+   "listPosition": "8"
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:26.41",
+   "venue": "China Textile City Sports Centre, Shaoxing/Keqiao (CHN)",
+   "date": "16 MAY 2026",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Wanda Diamond League",
+   "listPosition": "9"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:01",
+   "venue": "Bilbao (ESP)",
+   "date": "07 MAR 2026",
+   "resultScore": 1247,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "II 10K Internacional de Bilbao",
+   "listPosition": "11"
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "45:29",
+   "venue": "Nijmegen (NED)",
+   "date": "15 NOV 2026",
+   "resultScore": 1237,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Garmin Zevenheuvelenloop",
+   "listPosition": "1"
+  },
+  {
+   "discipline": "10 Miles Road",
+   "mark": "50:05",
+   "venue": "Amsterdam (NED)",
+   "date": "20 SEP 2026",
+   "resultScore": 1203,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Dam tot Damloop",
+   "listPosition": "1"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "15 Kilometres Road",
+   "date": "2026-11-15",
+   "competition": "Garmin Zevenheuvelenloop, Nijmegen",
+   "country": "NED",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "45:29",
+   "score": 1237,
+   "competitionId": "7246259"
+  },
+  {
+   "discipline": "10 Miles Road",
+   "date": "2026-09-20",
+   "competition": "Dam tot Damloop, Amsterdam",
+   "country": "NED",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "50:05",
+   "score": 1203,
+   "competitionId": "7238027"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-08-23",
+   "competition": "Silesia Kamila Skolimowska Memorial, Stadion Śląski, Chorzów",
+   "country": "POL",
+   "category": "GW",
+   "race": "F",
+   "place": "13",
+   "mark": "14:57.92",
+   "score": 1167,
+   "competitionId": "7214026"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-07-04",
+   "competition": "Prefontaine Classic, Hayward Field, Eugene, OR",
+   "country": "USA",
+   "category": "F",
+   "race": "F",
+   "place": "",
+   "mark": "8:48.94",
+   "score": 1143,
+   "competitionId": "7214024"
+  },
+  {
+   "discipline": "2 Miles",
+   "date": "2026-07-04",
+   "competition": "Prefontaine Classic, Hayward Field, Eugene, OR",
+   "country": "USA",
+   "category": "GW",
+   "race": "F",
+   "place": "8",
+   "mark": "9:23.04",
+   "score": 1159,
+   "competitionId": "7214024"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-06-19",
+   "competition": "Doha Meeting, Suhaim bin Hamad Stadium, Doha",
+   "country": "QAT",
+   "category": "GW",
+   "race": "F",
+   "place": "",
+   "mark": "DNF",
+   "score": 0,
+   "competitionId": "7214015"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-05-16",
+   "competition": "Wanda Diamond League, China Textile City Sports Centre, Shaoxing/Keqiao",
+   "country": "CHN",
+   "category": "A",
+   "race": "F",
+   "place": "5",
+   "mark": "14:26.41",
+   "score": 1229,
+   "competitionId": "7214016"
+  },
+  {
+   "discipline": "10 Miles Road",
+   "date": "2026-04-12",
+   "competition": "Credit Union Cherry Blossom 10 Mile, Washington Monument Grounds, Washington, DC",
+   "country": "USA",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "50:37",
+   "score": 1188,
+   "competitionId": "7239460"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-03-07",
+   "competition": "II 10K Internacional de Bilbao, Bilbao",
+   "country": "ESP",
+   "category": "E",
+   "race": "F",
+   "place": "1",
+   "mark": "30:01",
+   "score": 1247,
+   "competitionId": "7235143"
+  },
+  {
+   "discipline": "Cross Country Senior Race",
+   "date": "2026-01-10",
+   "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
+   "country": "USA",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "32:44",
+   "score": 0,
+   "competitionId": "7206650"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "2 Miles",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "9:23.04",
+     "venue": "Hayward Field, Eugene, OR (USA)",
+     "date": "04 JUL 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "32:14",
+     "venue": "Addis Ababa (ETH)",
+     "date": "17 NOV 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "29:43",
+     "venue": "Valencia (ESP)",
+     "date": "12 JAN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "30:01",
+     "venue": "Bilbao (ESP)",
+     "date": "07 MAR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "45:29",
+     "venue": "Nijmegen (NED)",
+     "date": "15 NOV 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Miles Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "51:18",
+     "venue": "Amsterdam (NED)",
+     "date": "22 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "50:56",
+     "venue": "Amsterdam (NED)",
+     "date": "21 SEP 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "50:05",
+     "venue": "Amsterdam (NED)",
+     "date": "20 SEP 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Cross Country Championships",
+   "results": [
+    {
+     "place": "4.",
+     "discipline": "Cross Country Senior Race",
+     "competition": "World Athletics Cross Country Championships Tallahasse 2026",
+     "mark": "32:44",
+     "date": "10 JAN 2026"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 10,000m",
+   "place": 8,
+   "rankingScore": 1243
+  },
+  {
+   "eventGroup": "Women's 5000m",
+   "place": 29,
+   "rankingScore": 1215
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 260,
+   "rankingScore": 1260
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/15041291"
+}

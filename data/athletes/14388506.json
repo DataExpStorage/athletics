@@ -8,29 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "400 Metres",
-   "mark": "54.05",
-   "venue": "Porto Novo (BEN)",
-   "date": "27 JUN 2012",
-   "resultScore": 1048,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "800 Metres",
-   "mark": "1:59.24",
-   "venue": "Stade Olympique de la Pontaise, Lausanne (SUI)",
-   "date": "03 JUL 2014",
-   "resultScore": 1176,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "800 Metres Short Track",
-   "mark": "2:02.01",
-   "venue": "Metz (FRA) (i)",
-   "date": "21 FEB 2016",
-   "resultScore": 1153,
+   "discipline": "Marathon",
+   "mark": "2:11:04",
+   "venue": "Berlin (GER)",
+   "date": "27 SEP 2026",
+   "resultScore": 1300,
    "indoor": false,
    "notLegal": false
   },
@@ -53,11 +35,29 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:11:04",
-   "venue": "Berlin (GER)",
-   "date": "27 SEP 2026",
-   "resultScore": 1300,
+   "discipline": "800 Metres",
+   "mark": "1:59.24",
+   "venue": "Stade Olympique de la Pontaise, Lausanne (SUI)",
+   "date": "03 JUL 2014",
+   "resultScore": 1176,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres Short Track",
+   "mark": "2:02.01",
+   "venue": "Metz (FRA) (i)",
+   "date": "21 FEB 2016",
+   "resultScore": 1153,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "400 Metres",
+   "mark": "54.05",
+   "venue": "Porto Novo (BEN)",
+   "date": "27 JUN 2012",
+   "resultScore": 1048,
    "indoor": false,
    "notLegal": false
   },
@@ -207,7 +207,7 @@
     {
      "place": "2.",
      "discipline": "Marathon",
-     "competition": "World Athletics Championships, Tokyo 2025",
+     "competition": "World Athletics Championships Tokyo 2025",
      "mark": "2:24:45",
      "date": "14 SEP 2025"
     }
@@ -335,11 +335,12 @@
    "rankingScore": 1417
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/ethiopia/tigst-assefa-14388506",
  "representative": {
   "name": "Gianni DEMADONNA",
   "country": "Italy",
   "website": "http://www.demadonna.com"
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/tigst-assefa-14388506"
 }

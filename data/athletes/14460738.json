@@ -8,173 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "100 Metres",
-   "mark": "11.65",
-   "venue": "Sollentuna (SWE)",
-   "date": "09 AUG 2011",
-   "resultScore": 704,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "200 Metres",
-   "mark": "22.88",
-   "venue": "Sollentuna (SWE)",
-   "date": "09 AUG 2011",
-   "resultScore": 809,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "400 Metres",
-   "mark": "48.33",
-   "venue": "Gävle (SWE)",
-   "date": "13 AUG 2011",
-   "resultScore": 960,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "400 Metres Short Track",
-   "mark": "48.38",
-   "venue": "Göteborg (SWE) (i)",
-   "date": "01 MAR 2015",
-   "resultScore": 1018,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "600 Metres",
-   "mark": "1:23.30",
-   "venue": "Sätra (SWE)",
-   "date": "28 MAY 2011",
-   "resultScore": 823,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "800 Metres",
-   "mark": "1:45.59",
-   "venue": "Sollentuna (SWE)",
-   "date": "25 JUN 2015",
-   "resultScore": 1156,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "800 Metres Short Track",
-   "mark": "1:46.56",
-   "venue": "Globe Arena, Stockholm (SWE) (i)",
-   "date": "19 FEB 2015",
-   "resultScore": 1183,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1000 Metres",
-   "mark": "2:21.23",
-   "venue": "Varberg (SWE)",
-   "date": "15 JUL 2019",
-   "resultScore": 1040,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres",
-   "mark": "3:32.00",
-   "venue": "Bislett Stadion, Oslo (NOR)",
-   "date": "15 JUN 2023",
-   "resultScore": 1216,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres Short Track",
-   "mark": "4:04.68",
-   "venue": "Uddevalla (SWE) (i)",
-   "date": "24 FEB 2013",
-   "resultScore": 838,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "2000 Metres",
-   "mark": "5:00.23",
-   "venue": "Sollentunavallen, Sollentuna (SWE)",
-   "date": "10 AUG 2020",
-   "resultScore": 1131,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "7:26.48",
-   "venue": "China Textile City Sports Centre, Shaoxing/Keqiao (CHN)",
-   "date": "16 MAY 2026",
-   "resultScore": 1262,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:34.31",
-   "venue": "Arena Stade Couvert, Liévin (FRA) (i)",
-   "date": "17 FEB 2022",
-   "resultScore": 1237,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "2 Miles",
-   "mark": "8:11.12",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "03 JUL 2026",
-   "resultScore": 1203,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "5000 Metres",
    "mark": "12:44.27",
    "venue": "Olympiastadion, Stockholm (SWE)",
    "date": "15 JUN 2025",
    "resultScore": 1268,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "26:52.87",
-   "venue": "JSerra Catholic HS, San Juan Capistrano, CA (USA)",
-   "date": "16 MAR 2024",
-   "resultScore": 1238,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "13:05",
-   "venue": "Marienlyst Stadion, Drammen (NOR)",
-   "date": "05 APR 2025",
-   "resultScore": 1191,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:45",
-   "venue": "Valencia (ESP)",
-   "date": "11 JAN 2026",
-   "resultScore": 1250,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:45=",
-   "venue": "Castellón (ESP)",
-   "date": "22 FEB 2026",
-   "resultScore": 1250,
    "indoor": false,
    "notLegal": false
   },
@@ -188,12 +26,138 @@
    "notLegal": false
   },
   {
+   "discipline": "3000 Metres",
+   "mark": "7:26.48",
+   "venue": "China Textile City Sports Centre, Shaoxing/Keqiao (CHN)",
+   "date": "16 MAY 2026",
+   "resultScore": 1262,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:45",
+   "venue": "Castellón (ESP)",
+   "date": "22 FEB 2026",
+   "resultScore": 1250,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:45",
+   "venue": "Valencia (ESP)",
+   "date": "11 JAN 2026",
+   "resultScore": 1250,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "26:52.87",
+   "venue": "JSerra Catholic HS, San Juan Capistrano, CA (USA)",
+   "date": "16 MAR 2024",
+   "resultScore": 1238,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:34.31",
+   "venue": "Arena Stade Couvert, Liévin (FRA) (i)",
+   "date": "17 FEB 2022",
+   "resultScore": 1237,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:32.00",
+   "venue": "Bislett Stadion, Oslo (NOR)",
+   "date": "15 JUN 2023",
+   "resultScore": 1216,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "Marathon",
    "mark": "2:06:01",
    "venue": "New York, NY (USA)",
    "date": "01 NOV 2026",
    "resultScore": 1203,
    "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "8:11.12",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "03 JUL 2026",
+   "resultScore": 1203,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "13:05",
+   "venue": "Marienlyst Stadion, Drammen (NOR)",
+   "date": "05 APR 2025",
+   "resultScore": 1191,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres Short Track",
+   "mark": "1:46.56",
+   "venue": "Globe Arena, Stockholm (SWE) (i)",
+   "date": "19 FEB 2015",
+   "resultScore": 1183,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "1:45.59",
+   "venue": "Sollentuna (SWE)",
+   "date": "25 JUN 2015",
+   "resultScore": 1156,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2000 Metres",
+   "mark": "5:00.23",
+   "venue": "Sollentunavallen, Sollentuna (SWE)",
+   "date": "10 AUG 2020",
+   "resultScore": 1131,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "4x800 Metres Relay",
+   "mark": "7:27.65",
+   "venue": "Stockholm (SWE)",
+   "date": "28 MAY 2016",
+   "resultScore": 1064,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres",
+   "mark": "2:21.23",
+   "venue": "Varberg (SWE)",
+   "date": "15 JUL 2019",
+   "resultScore": 1040,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "400 Metres Short Track",
+   "mark": "48.38",
+   "venue": "Göteborg (SWE) (i)",
+   "date": "01 MAR 2015",
+   "resultScore": 1018,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -206,11 +170,47 @@
    "notLegal": false
   },
   {
-   "discipline": "4x800 Metres Relay",
-   "mark": "7:27.65",
-   "venue": "Stockholm (SWE)",
-   "date": "28 MAY 2016",
-   "resultScore": 1064,
+   "discipline": "400 Metres",
+   "mark": "48.33",
+   "venue": "Gävle (SWE)",
+   "date": "13 AUG 2011",
+   "resultScore": 960,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "4:04.68",
+   "venue": "Uddevalla (SWE) (i)",
+   "date": "24 FEB 2013",
+   "resultScore": 838,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "600 Metres",
+   "mark": "1:23.30",
+   "venue": "Sätra (SWE)",
+   "date": "28 MAY 2011",
+   "resultScore": 823,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "200 Metres",
+   "mark": "22.88",
+   "venue": "Sollentuna (SWE)",
+   "date": "09 AUG 2011",
+   "resultScore": 809,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "100 Metres",
+   "mark": "11.65",
+   "venue": "Sollentuna (SWE)",
+   "date": "09 AUG 2011",
+   "resultScore": 704,
    "indoor": false,
    "notLegal": false
   }
@@ -284,7 +284,7 @@
   },
   {
    "discipline": "10 Kilometres Road",
-   "mark": "26:45=",
+   "mark": "26:45",
    "venue": "Castellón (ESP)",
    "date": "22 FEB 2026",
    "resultScore": 1250,
@@ -300,7 +300,7 @@
    "resultScore": 1264,
    "indoor": false,
    "notLegal": false,
-   "competition": "World Athletics Road Running Championships",
+   "competition": "World Athletics Road Running Championships Copenhagen 2026",
    "listPosition": "5"
   },
   {
@@ -312,7 +312,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS New York City Marathon",
-   "listPosition": "93"
+   "listPosition": "97"
   }
  ],
  "seasonYear": 2026,
@@ -332,7 +332,7 @@
   {
    "discipline": "Half Marathon",
    "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
+   "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
    "country": "DEN",
    "category": "GW",
    "race": "F",
@@ -380,7 +380,7 @@
   {
    "discipline": "3000 Metres",
    "date": "2026-07-03",
-   "competition": "Prefontaine Classic, Hayward Field, Eugene, OR - Split times",
+   "competition": "Prefontaine Classic, Hayward Field, Eugene, OR",
    "country": "USA",
    "category": "F",
    "race": "F",
@@ -392,7 +392,7 @@
   {
    "discipline": "2 Miles",
    "date": "2026-07-03",
-   "competition": "Prefontaine Classic, Hayward Field, Eugene, OR - Promotional Events",
+   "competition": "Prefontaine Classic, Hayward Field, Eugene, OR",
    "country": "USA",
    "category": "A",
    "race": "F",
@@ -404,7 +404,7 @@
   {
    "discipline": "5000 Metres",
    "date": "2026-06-28",
-   "competition": "Meeting de Paris, Stade Charléty, Paris - Diamond Discipline",
+   "competition": "Meeting de Paris, Stade Charléty, Paris",
    "country": "FRA",
    "category": "GW",
    "race": "F",
@@ -416,7 +416,7 @@
   {
    "discipline": "5000 Metres",
    "date": "2026-06-10",
-   "competition": "Oslo Bislett Games, Bislett Stadion, Oslo - Diamond Discipline",
+   "competition": "Oslo Bislett Games, Bislett Stadion, Oslo",
    "country": "NOR",
    "category": "GW",
    "race": "F",
@@ -428,7 +428,7 @@
   {
    "discipline": "1500 Metres",
    "date": "2026-06-07",
-   "competition": "BAUHAUS-Galan, Olympiastadion, Stockholm - Diamond Discipline",
+   "competition": "BAUHAUS-Galan, Olympiastadion, Stockholm",
    "country": "SWE",
    "category": "GW",
    "race": "F",
@@ -440,7 +440,7 @@
   {
    "discipline": "5000 Metres",
    "date": "2026-05-23",
-   "competition": "Wanda Diamond League Xiamen, Egret Stadium, Xiamen - Diamond Discipline",
+   "competition": "Wanda Diamond League Xiamen, Egret Stadium, Xiamen",
    "country": "CHN",
    "category": "GW",
    "race": "F",
@@ -452,7 +452,7 @@
   {
    "discipline": "3000 Metres",
    "date": "2026-05-16",
-   "competition": "Wanda Diamond League, China Textile City Sports Centre, Shaoxing/Keqiao - Diamond Discipline",
+   "competition": "Wanda Diamond League, China Textile City Sports Centre, Shaoxing/Keqiao",
    "country": "CHN",
    "category": "GW",
    "race": "F",
@@ -527,12 +527,6 @@
     {
      "season": "2026",
      "mark": "26:45",
-     "venue": "Castellón (ESP)",
-     "date": "22 FEB 2026"
-    },
-    {
-     "season": "2026",
-     "mark": "26:45",
      "venue": "Valencia (ESP)",
      "date": "11 JAN 2026"
     }
@@ -580,7 +574,7 @@
     {
      "place": "3.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Tokyo 2025",
+     "competition": "World Athletics Championships Tokyo 2025",
      "mark": "28:56.02",
      "date": "14 SEP 2025"
     }
@@ -592,7 +586,7 @@
     {
      "place": "1.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Copenhagen 2026",
      "mark": "58:06",
      "date": "20 SEP 2026"
     }
@@ -797,7 +791,7 @@
   },
   {
    "eventGroup": "Men's Marathon",
-   "place": 17,
+   "place": 18,
    "rankingScore": 1309
   },
   {
@@ -806,11 +800,12 @@
    "rankingScore": 1363
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/sweden/andreas-almgren-14460738",
  "representative": {
   "name": "Stina FUNKE",
   "country": "Sweden",
   "website": "http://www.jrssm.com"
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/andreas-almgren-14460738"
 }

@@ -8,6 +8,24 @@
  "male": true,
  "personalBests": [
   {
+   "discipline": "Marathon",
+   "mark": "2:02:50",
+   "venue": "Berlin (GER)",
+   "date": "27 SEP 2026",
+   "resultScore": 1263,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:06",
+   "venue": "New Delhi (IND)",
+   "date": "23 NOV 2014",
+   "resultScore": 1223,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "10,000 Metres",
    "mark": "27:09.78",
    "venue": "Hayward Field, Eugene, OR (USA)",
@@ -22,24 +40,6 @@
    "venue": "Dongio (SUI)",
    "date": "21 APR 2014",
    "resultScore": 1099,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "59:06",
-   "venue": "New Delhi (IND)",
-   "date": "23 NOV 2014",
-   "resultScore": 1223,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:02:50",
-   "venue": "Berlin (GER)",
-   "date": "27 SEP 2026",
-   "resultScore": 1263,
    "indoor": false,
    "notLegal": false
   }
@@ -269,11 +269,12 @@
    "rankingScore": 1338
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/ethiopia/guye-idemo-adola-14629097",
  "representative": {
   "name": "Eric Lilot",
   "country": "United States",
   "website": null
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/guye-idemo-adola-14629097"
 }

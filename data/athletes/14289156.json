@@ -8,60 +8,6 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "800 Metres",
-   "mark": "2:06.41",
-   "venue": "Nairobi (KEN)",
-   "date": "01 AUG 2015",
-   "resultScore": 1050,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "800 Metres",
-   "mark": "2:06.2h",
-   "venue": "Nairobi (KEN)",
-   "date": "11 JUL 2015",
-   "resultScore": 1054,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "1500 Metres",
-   "mark": "4:12.29",
-   "venue": "Sidi Youssef Ben Ali, Marrakech (MAR)",
-   "date": "15 JUL 2005",
-   "resultScore": 1109,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:45.94",
-   "venue": "Somerville, MA (USA)",
-   "date": "02 JUN 2017",
-   "resultScore": 1153,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:54.05",
-   "venue": "Olympic Stadium, London (GBR)",
-   "date": "13 AUG 2017",
-   "resultScore": 1175,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "30:45.81",
-   "venue": "Olympiastadion, Stockholm (SWE)",
-   "date": "04 MAY 2021",
-   "resultScore": 1206,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "10 Kilometres Road",
    "mark": "29:46",
    "venue": "Valencia (ESP)",
@@ -87,6 +33,60 @@
    "resultScore": 1237,
    "indoor": false,
    "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:45.81",
+   "venue": "Olympiastadion, Stockholm (SWE)",
+   "date": "04 MAY 2021",
+   "resultScore": 1206,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:54.05",
+   "venue": "Olympic Stadium, London (GBR)",
+   "date": "13 AUG 2017",
+   "resultScore": 1175,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:45.94",
+   "venue": "Somerville, MA (USA)",
+   "date": "02 JUN 2017",
+   "resultScore": 1153,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:12.29",
+   "venue": "Sidi Youssef Ben Ali, Marrakech (MAR)",
+   "date": "15 JUL 2005",
+   "resultScore": 1109,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "2:06.2h",
+   "venue": "Nairobi (KEN)",
+   "date": "11 JUL 2015",
+   "resultScore": 1054,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "2:06.41",
+   "venue": "Nairobi (KEN)",
+   "date": "01 AUG 2015",
+   "resultScore": 1050,
+   "indoor": false,
+   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -99,7 +99,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Kenya Defence Forces Track and Field Championships",
-   "listPosition": "735"
+   "listPosition": "789"
   },
   {
    "discipline": "10,000 Metres",
@@ -110,7 +110,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Kenya Defence Forces Track and Field Championships",
-   "listPosition": "191"
+   "listPosition": "200"
   },
   {
    "discipline": "Marathon",
@@ -121,7 +121,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Nagoya Women's Marathon",
-   "listPosition": "70"
+   "listPosition": "75"
   }
  ],
  "seasonYear": 2026,
@@ -234,6 +234,12 @@
      "date": "25 JUN 2023"
     },
     {
+     "season": "2024",
+     "mark": "31:09",
+     "venue": "New York, NY (USA)",
+     "date": "08 JUN 2024"
+    },
+    {
      "season": "2025",
      "mark": "32:17",
      "venue": "Boston, MA (USA)",
@@ -279,6 +285,12 @@
      "mark": "1:06:47",
      "venue": "Marugame (JPN)",
      "date": "04 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:09:32",
+     "venue": "South Shields (GBR)",
+     "date": "07 SEP 2025"
     }
    ]
   },
@@ -444,25 +456,26 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 14,
+   "place": 18,
    "rankingScore": 1301
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 145,
+   "place": 148,
    "rankingScore": 1301
   },
   {
    "eventGroup": "Women's 10,000m",
-   "place": 205,
+   "place": 206,
    "rankingScore": 1106
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/sheila-chepkirui-14289156",
  "representative": {
   "name": "Davor SAVIJA",
   "country": "Serbia",
   "website": "www.ikaikasports.com"
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/sheila-chepkirui-14289156"
 }
