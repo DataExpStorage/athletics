@@ -1,0 +1,33 @@
+{
+ "week": "2026-W51",
+ "checked": "2026-12-14",
+ "items": [
+  {
+   "headline": "Izewski sets course record at Marathon Project",
+   "summary": "Josh Izewski won the Marathon Project in Arizona in 2:08:35, beating the 2020 course record, while Natosha Rogers took the women's race in 2:24:16. Both were first marathon wins, and the top three men all ran 2:08.",
+   "date": "2026-12-12",
+   "reliability": "reported",
+   "source": "https://marathonhandbook.com/marathon-project-2026-results/",
+   "athletes": ["Josh Izewski", "Natosha ROGERS"],
+   "races": []
+  },
+  {
+   "headline": "Ramakongoana and Limo win Honolulu Marathon",
+   "summary": "Tebello RAMAKONGOANA of Lesotho won in 2:10:18, short of the course record he targeted. Cynthia Limo took her third Honolulu title in four years in 2:30:18, with Calli HAUGER-THACKERY second.",
+   "date": "2026-12-13",
+   "reliability": "reported",
+   "source": "https://marathonhandbook.com/honolulu-marathon-2026-results/",
+   "athletes": ["Tebello RAMAKONGOANA", "Cynthia Limo", "Calli HAUGER-THACKERY"],
+   "races": []
+  },
+  {
+   "headline": "Kolkata 25K prize purse set at USD 174,296",
+   "summary": "Organisers of the 20 December Gold Label race announced equal prize money for men and women. Indian finishers get separate rupee prizes for the top three places.",
+   "date": "2026-12-07",
+   "reliability": "reported",
+   "source": "https://www.uniindia.com/sports/sports-athletics-tata-steel-world-25k-kolkata/269530",
+   "athletes": [],
+   "races": [7238774]
+  }
+ ]
+}

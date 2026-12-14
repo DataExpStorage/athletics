@@ -1,0 +1,7 @@
+{
+ "athleteId": "14584604",
+ "name": "Haimro ALAME",
+ "checked": "2026-12-14",
+ "coach": {"value": "Yosef Getachew", "reliability": "official", "source": "https://www.moyo-sports.com/?p=803736", "note": "Profile on the Moyo Sports agency site lists him as coach. The page has no date and its latest listed race is from 2024, so it may be out of date.", "verified": true},
+ "shoe": {"value": "ASICS", "reliability": "official", "source": "https://www.moyo-sports.com/?p=803736", "note": "Same undated Moyo Sports profile lists ASICS as sponsor; no newer source found.", "verified": true}
+}

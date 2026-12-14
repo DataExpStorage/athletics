@@ -1,0 +1,46 @@
+{
+ "raceId": 7244308,
+ "title": "Melak and Alemayo triumph in Al Khobar",
+ "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/melak-alemayo-sharqiyah-international-race-5km-al-khobar",
+ "published": "2026-12-12",
+ "written": "2026-12-14",
+ "weather": null,
+ "story": {
+  "W": "Marta Alemayo won in 14:58 and regained the title she took in 2024. The first four women finished within five seconds of each other, Almaz Yohannis and Hawi Abera both clocked 15:00 behind the winner, and the whole top five were aged 18 or 19.",
+  "M": "Nibret Melak won in 13:12 in a tight finish, with the first four men separated by four seconds. Ethiopians filled the first seven places. The race was described as the first World Athletics Platinum Label event over 5km."
+ },
+ "performances": [
+  {
+   "name": "Nibret MELAK",
+   "gender": "M",
+   "note": "Called Biniyam Melak in the report. Won in 13:12, a personal best by 13 seconds, one second clear of Dillu.",
+   "athleteId": "14840778"
+  },
+  {
+   "name": "Yismaw DILLU",
+   "gender": "M",
+   "note": "Second in 13:13, one second behind the winner."
+  },
+  {
+   "name": "Abdrselam WORKU",
+   "gender": "M",
+   "note": "Third in 13:14 in the close three-way finish."
+  },
+  {
+   "name": "Marta ALEMAYO",
+   "gender": "W",
+   "note": "Won in 14:58 and regained the title she won in 2024."
+  },
+  {
+   "name": "Almaz YOHANNIS",
+   "gender": "W",
+   "note": "Second in 15:00, two seconds behind the winner."
+  },
+  {
+   "name": "Hawi ABERA",
+   "gender": "W",
+   "note": "Third in 15:00, level on time with Yohannis."
+  }
+ ],
+ "dnf": []
+}

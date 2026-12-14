@@ -1,0 +1,7 @@
+{
+ "athleteId": "14577962",
+ "name": "Yihunilign ADANE",
+ "checked": "2026-12-14",
+ "coach": {"value": "Nigatu Worku", "reliability": "official", "source": "https://www.moyo-sports.com/?p=802003", "note": "Profile on the Moyo Sports agency site lists him as coach. The page has no date and may be out of date.", "verified": true},
+ "shoe": {"value": "ASICS", "reliability": "official", "source": "https://www.moyo-sports.com/?p=802003", "note": "Same undated Moyo Sports profile lists ASICS as sponsor; no newer source found.", "verified": true}
+}

@@ -1,0 +1,7 @@
+{
+ "athleteId": "14577963",
+ "name": "Zouhair TALBI",
+ "checked": "2026-12-14",
+ "coach": {"value": "Scott Simmons", "reliability": "reported", "source": "https://citiusmag.com/podcast/citius-mag-podcast-Zourhair-Talbi-Boston-marathon", "note": "Citius Mag podcast page of 23 April 2026 says he trains in Colorado Springs with coach Scott Simmons.", "verified": true},
+ "shoe": {"value": null, "note": "No opened source names a shoe sponsor."}
+}

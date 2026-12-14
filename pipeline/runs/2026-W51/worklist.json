@@ -1,0 +1,513 @@
+{
+ "today": "2026-12-14",
+ "week": "2026-W51",
+ "seasons": [
+  2026,
+  2027
+ ],
+ "races_last_7_days": [
+  {
+   "id": 7235587,
+   "name": "ADNOC Abu Dhabi Marathon",
+   "date": "2026-12-12",
+   "tier": "Gold",
+   "major": false,
+   "distance": "marathon",
+   "venue": "Abu Dhabi (UAE)"
+  },
+  {
+   "id": 7244308,
+   "name": "Sharqiyah International Race - 5km",
+   "date": "2026-12-12",
+   "tier": "Platinum",
+   "major": false,
+   "distance": "5km",
+   "venue": "Al Khobar (KSA)"
+  },
+  {
+   "id": 7243579,
+   "name": "Sharqiyah International Race - Half Marathon",
+   "date": "2026-12-12",
+   "tier": "Gold",
+   "major": false,
+   "distance": "half-marathon",
+   "venue": "Al Khobar (KSA)"
+  }
+ ],
+ "races_next_10_days": [
+  {
+   "id": 7238772,
+   "name": "Bangsaen21",
+   "date": "2026-12-20",
+   "tier": "Platinum",
+   "major": false,
+   "distance": "half-marathon",
+   "venue": "Chon Buri (THA)"
+  },
+  {
+   "id": 7235586,
+   "name": "Guangzhou Marathon",
+   "date": "2026-12-20",
+   "tier": "Gold",
+   "major": false,
+   "distance": "marathon",
+   "venue": "Guangzhou (CHN)"
+  },
+  {
+   "id": 7235584,
+   "name": "Taipei Marathon",
+   "date": "2026-12-20",
+   "tier": "Gold",
+   "major": false,
+   "distance": "marathon",
+   "venue": "Taipei City (TPE)"
+  },
+  {
+   "id": 7238774,
+   "name": "Tata Steel World 25K Kolkata",
+   "date": "2026-12-20",
+   "tier": "Gold",
+   "major": false,
+   "distance": "25km",
+   "venue": "Kolkata (IND)"
+  }
+ ],
+ "reports": {
+  "this_week": [
+   {
+    "id": 7235587,
+    "name": "ADNOC Abu Dhabi Marathon",
+    "date": "2026-12-12",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Abu Dhabi (UAE)"
+   },
+   {
+    "id": 7244308,
+    "name": "Sharqiyah International Race - 5km",
+    "date": "2026-12-12",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "5km",
+    "venue": "Al Khobar (KSA)"
+   },
+   {
+    "id": 7243579,
+    "name": "Sharqiyah International Race - Half Marathon",
+    "date": "2026-12-12",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Al Khobar (KSA)"
+   }
+  ],
+  "backlog": [
+   {
+    "id": 7235595,
+    "name": "BYD Singapore International Marathon presented by Adidas",
+    "date": "2026-12-06",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Singapore (SGP)"
+   },
+   {
+    "id": 7235585,
+    "name": "Shenzhen Marathon",
+    "date": "2026-12-06",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Shenzhen (CHN)"
+   },
+   {
+    "id": 7235594,
+    "name": "Hangzhou Marathon",
+    "date": "2026-11-01",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Hangzhou (CHN)"
+   },
+   {
+    "id": 7235596,
+    "name": "Istanbul Marathon",
+    "date": "2026-11-01",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Istanbul (TUR)"
+   },
+   {
+    "id": 7236427,
+    "name": "Jakarta Running Festival - Half Marathon",
+    "date": "2026-10-24",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Jakarta (INA)"
+   }
+  ]
+ },
+ "prize-money": {
+  "this_week": [
+   {
+    "id": 7235587,
+    "name": "ADNOC Abu Dhabi Marathon",
+    "date": "2026-12-12",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Abu Dhabi (UAE)"
+   },
+   {
+    "id": 7244308,
+    "name": "Sharqiyah International Race - 5km",
+    "date": "2026-12-12",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "5km",
+    "venue": "Al Khobar (KSA)"
+   },
+   {
+    "id": 7243579,
+    "name": "Sharqiyah International Race - Half Marathon",
+    "date": "2026-12-12",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Al Khobar (KSA)"
+   }
+  ],
+  "backlog": [
+   {
+    "id": 7235579,
+    "name": "TCS Sydney Marathon Presented by ASICS",
+    "date": "2026-08-30",
+    "tier": "Platinum",
+    "major": true,
+    "distance": "marathon",
+    "venue": "Sydney (AUS)"
+   },
+   {
+    "id": 7235577,
+    "name": "Shanghai Marathon",
+    "date": "2026-12-06",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Shanghai (CHN)"
+   },
+   {
+    "id": 7241749,
+    "name": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
+    "date": "2026-11-15",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Hong Kong (HKG)"
+   },
+   {
+    "id": 7235581,
+    "name": "TCS Amsterdam Marathon",
+    "date": "2026-10-18",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Amsterdam (NED)"
+   },
+   {
+    "id": 7204187,
+    "name": "World Athletics Road Running Championships",
+    "date": "2026-09-19",
+    "tier": "Championship",
+    "major": false,
+    "distance": "multi",
+    "venue": "Copenhagen (DEN)"
+   }
+  ]
+ },
+ "entries": {
+  "upcoming": [
+   {
+    "id": 7238772,
+    "name": "Bangsaen21",
+    "date": "2026-12-20",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Chon Buri (THA)",
+    "has_file": true
+   },
+   {
+    "id": 7235586,
+    "name": "Guangzhou Marathon",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Guangzhou (CHN)",
+    "has_file": true
+   },
+   {
+    "id": 7235584,
+    "name": "Taipei Marathon",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Taipei City (TPE)",
+    "has_file": true
+   },
+   {
+    "id": 7238774,
+    "name": "Tata Steel World 25K Kolkata",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "25km",
+    "venue": "Kolkata (IND)",
+    "has_file": true
+   },
+   {
+    "id": 7236801,
+    "name": "Shanghai Elite 10K Race",
+    "date": "2026-12-27",
+    "tier": "Gold",
+    "major": false,
+    "distance": "10km",
+    "venue": "Shanghai (CHN)",
+    "has_file": true
+   },
+   {
+    "id": 7250685,
+    "name": "10K Valencia Ibercaja by Kiprun",
+    "date": "2027-01-10",
+    "tier": "Extra",
+    "major": false,
+    "distance": "10km",
+    "venue": "Valencia (ESP)",
+    "has_file": false
+   },
+   {
+    "id": 7249329,
+    "name": "2027 C&D Xiamen Marathon",
+    "date": "2027-01-10",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Xiamen (CHN)",
+    "has_file": false
+   },
+   {
+    "id": 7250378,
+    "name": "Aramco Houston Half Marathon",
+    "date": "2027-01-17",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Houston, TX (USA)",
+    "has_file": false
+   },
+   {
+    "id": 7249379,
+    "name": "Standard Chartered Hong Kong Half Marathon",
+    "date": "2027-01-17",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Hong Kong (HKG)",
+    "has_file": false
+   },
+   {
+    "id": 7250716,
+    "name": "Standard Chartered Hong Kong Marathon",
+    "date": "2027-01-17",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Hong Kong (HKG)",
+    "has_file": false
+   },
+   {
+    "id": 7249376,
+    "name": "Tata Mumbai Marathon",
+    "date": "2027-01-17",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Mumbai (IND)",
+    "has_file": false
+   }
+  ],
+  "just_run": [
+   {
+    "id": 7235587,
+    "name": "ADNOC Abu Dhabi Marathon",
+    "date": "2026-12-12",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Abu Dhabi (UAE)"
+   },
+   {
+    "id": 7244308,
+    "name": "Sharqiyah International Race - 5km",
+    "date": "2026-12-12",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "5km",
+    "venue": "Al Khobar (KSA)"
+   },
+   {
+    "id": 7243579,
+    "name": "Sharqiyah International Race - Half Marathon",
+    "date": "2026-12-12",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Al Khobar (KSA)"
+   }
+  ],
+  "backlog": [
+   {
+    "id": 7235561,
+    "name": "Boston Marathon",
+    "date": "2026-04-20",
+    "tier": "Platinum",
+    "major": true,
+    "distance": "marathon",
+    "venue": "Boston, MA (USA)"
+   },
+   {
+    "id": 7236397,
+    "name": "Tokyo Marathon",
+    "date": "2026-03-01",
+    "tier": "Platinum",
+    "major": true,
+    "distance": "marathon",
+    "venue": "Tokyo (JPN)"
+   },
+   {
+    "id": 7235577,
+    "name": "Shanghai Marathon",
+    "date": "2026-12-06",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Shanghai (CHN)"
+   },
+   {
+    "id": 7241749,
+    "name": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
+    "date": "2026-11-15",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Hong Kong (HKG)"
+   },
+   {
+    "id": 7235581,
+    "name": "TCS Amsterdam Marathon",
+    "date": "2026-10-18",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Amsterdam (NED)"
+   }
+  ]
+ },
+ "team": {
+  "new_profiles": [
+   {
+    "athleteId": "14534952",
+    "name": "Shuangshuang XU",
+    "country": "CHN"
+   },
+   {
+    "athleteId": "14555208",
+    "name": "Melaku BELACHEW",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14566477",
+    "name": "Tadese WORKU",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14573513",
+    "name": "Ali KAYA",
+    "country": "TUR"
+   },
+   {
+    "athleteId": "14577962",
+    "name": "Yihunilign ADANE",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14577963",
+    "name": "Zouhair TALBI",
+    "country": "USA"
+   },
+   {
+    "athleteId": "14584604",
+    "name": "Haimro ALAME",
+    "country": "ISR"
+   },
+   {
+    "athleteId": "14585136",
+    "name": "Iliass AOUANI",
+    "country": "ITA"
+   },
+   {
+    "athleteId": "14585615",
+    "name": "Mercy Jerop KWAMBAI",
+    "country": "KEN"
+   },
+   {
+    "athleteId": "14589459",
+    "name": "Tamirat TOLA",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14590678",
+    "name": "Lilian Kasait RENGERUK",
+    "country": "KEN"
+   },
+   {
+    "athleteId": "14590685",
+    "name": "Alexander MUNYAO",
+    "country": "KEN"
+   },
+   {
+    "athleteId": "14590877",
+    "name": "Paige WOOD",
+    "country": "USA"
+   },
+   {
+    "athleteId": "14593390",
+    "name": "Muluhabt TSEGA",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14594119",
+    "name": "Sayaka SATO",
+    "country": "JPN"
+   }
+  ],
+  "to_verify": [
+   {
+    "athleteId": "14894746",
+    "name": "Tadese TAKELE",
+    "checked": "2026-11-16"
+   },
+   {
+    "athleteId": "14276523",
+    "name": "Calli HAUGER-THACKERY",
+    "checked": "2026-11-23"
+   }
+  ],
+  "waiting": 272
+ }
+}

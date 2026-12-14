@@ -1,0 +1,7 @@
+{
+ "athleteId": "14585136",
+ "name": "Iliass AOUANI",
+ "checked": "2026-12-14",
+ "coach": {"value": "Massimo Magnani", "reliability": "reported", "source": "https://www.open.online/2026/03/01/iliass-aouani-record-italiano-maratona-chi-e-video/", "note": "Open article of 1 March 2026 names Magnani as his coach. A search result for a Sportface article reports a change to Giuseppe Giambrone, but that page could not be opened and its date is unknown, so the change is not recorded; recheck.", "verified": true},
+ "shoe": {"value": null, "note": "No opened source names a shoe sponsor."}
+}

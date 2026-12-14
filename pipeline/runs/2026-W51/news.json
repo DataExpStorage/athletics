@@ -1,0 +1,11 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/news/2026-W51.json"
+ ],
+ "review": "Two items rest on one news site and are not in the calendar.",
+ "stage": "news",
+ "week": "2026-W51",
+ "time": "2026-12-14 15:54"
+}

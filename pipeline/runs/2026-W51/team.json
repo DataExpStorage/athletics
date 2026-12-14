@@ -1,0 +1,27 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/team/14276523.json",
+  "data/team/14534952.json",
+  "data/team/14555208.json",
+  "data/team/14566477.json",
+  "data/team/14573513.json",
+  "data/team/14577962.json",
+  "data/team/14577963.json",
+  "data/team/14584604.json",
+  "data/team/14585136.json",
+  "data/team/14585615.json",
+  "data/team/14589459.json",
+  "data/team/14590678.json",
+  "data/team/14590685.json",
+  "data/team/14590877.json",
+  "data/team/14593390.json",
+  "data/team/14594119.json",
+  "data/team/14894746.json"
+ ],
+ "review": "Notes on undated agency profiles and one generous verified flag.",
+ "stage": "team",
+ "week": "2026-W51",
+ "time": "2026-12-14 15:53"
+}
