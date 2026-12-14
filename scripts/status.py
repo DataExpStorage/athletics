@@ -76,6 +76,20 @@ def work_list():
             unverified.append({"athleteId": aid, "name": name, "checked": team.get("checked")})
     unverified.sort(key=lambda t: t.get("checked") or "")
 
+    # calendar changes since the last weekly run, for the owner (the calendar grows and
+    # changes during a season); fetch_calendar.py records them
+    cfg = wa.config()
+    known = set(cfg["tiers"]) | set(cfg.get("label_levels_known", []))
+    calendar = {"changes": [], "unknown_levels": {}, "distance_unknown": []}
+    for season, cal in wa.calendars():
+        calendar["changes"] += [dict((k, c.get(k)) for k in ("date", "season", "change", "id", "name", "detail"))
+                                for c in cal.get("changes") or [] if c.get("date", "") >= day(-RECENT_DAYS)]
+        levels = dict((k, n) for k, n in (cal.get("labelRaceCounts") or {}).items() if k not in known)
+        if levels:
+            calendar["unknown_levels"][str(season)] = levels
+        calendar["distance_unknown"] += [{"id": r["id"], "name": r["name"], "startDate": r["startDate"]}
+                                         for r in cal.get("races") or [] if r.get("distance") == "other"]
+
     return {
         "today": today.isoformat(),
         "week": "%04d-W%02d" % today.isocalendar()[:2],
@@ -93,6 +107,7 @@ def work_list():
         },
         "team": {"new_profiles": no_team[:TEAM_NEW_PER_RUN], "to_verify": unverified[:TEAM_VERIFY_PER_RUN],
                  "waiting": max(0, len(no_team) - TEAM_NEW_PER_RUN)},
+        "calendar": calendar,
     }
 
 

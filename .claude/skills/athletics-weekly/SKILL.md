@@ -86,7 +86,12 @@ what each may write and what each needs are defined in `pipeline/stages.json`.
    - whether a newsletter was written and whether the work was pushed;
    - anything a stage reported as suspicious;
    - any "Corrections for the owner" a stage listed (in your own words, one line each);
-     these are decisions for the owner, not work for this run.
+     these are decisions for the owner, not work for this run;
+   - the `calendar` part of the work list, if not empty: races added, removed, kept,
+     moved or re-labelled in the World Athletics calendar this week, label levels the
+     settings do not know (`unknown_levels`) and races whose distance was not recognised
+     (`distance_unknown`). One line each, as notes for the owner; do not change any file
+     because of them.
 
 ## Running one stage by itself
 

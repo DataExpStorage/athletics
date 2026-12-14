@@ -41,7 +41,10 @@ Rules:
     can check them);
   - "! athlete <id>: ... stored profile kept" or "layout changed?" for single profiles
     (the stored profile stays; name them in the report);
-  - "new label level ... not followed" (name it in the report: the owner decides).
+  - calendar changes printed by `fetch_calendar.py` ("* added", "* removed", "* kept",
+    "* changed"): races appear, move and change label during a season; list them;
+  - "new label level ... not followed" and "distance not recognised from the name" (name
+    them in the report: the owner decides).
 
 Report in a few lines: what each script printed as its summary line, and any refusal or
 failure. The caller then runs the checker (`python scripts/check_stage.py gate fetch`).

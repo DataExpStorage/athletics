@@ -7,6 +7,11 @@
   "Platinum",
   "Gold"
  ],
+ "label_levels_known_about": "Label levels in the World Athletics calendar that are known but not followed. A level in neither 'tiers' nor this list is reported by every calendar fetch and in the weekly report, until it is added to one of the two.",
+ "label_levels_known": [
+  "Elite",
+  "Label"
+ ],
  "majors": [
   "Tokyo Marathon",
   "Boston Marathon",

@@ -340,13 +340,21 @@ def check_fetched(c):
         if not isinstance(races, list):
             c.fail("races must be a list")
             continue
+        seen = set()
         for r in races:
             if not isinstance(r, dict) or not isinstance(r.get("id"), int) or isinstance(r.get("id"), bool):
                 c.fail("a race has no numeric id")
                 continue
+            if r["id"] in seen:
+                c.fail("race %s is listed twice" % r["id"])
+            seen.add(r["id"])
             c.text(r.get("name"), "race %s name" % r["id"], required=True)
             c.date(r.get("startDate"), "race %s startDate" % r["id"])
             c.date(r.get("endDate"), "race %s endDate" % r["id"])
+            if not str(r.get("startDate", "")).startswith(name[:4]):
+                c.fail("race %s starts outside the season (%s)" % (r["id"], r.get("startDate")))
+            if str(r.get("endDate", "")) < str(r.get("startDate", "")):
+                c.fail("race %s ends before it starts" % r["id"])
             c.text(r.get("tier"), "race %s tier" % r["id"], required=True)
             if not isinstance(r.get("distance"), str) or not re.match(r"^[a-z0-9-]{1,20}$", r["distance"]):
                 c.fail("race %s distance is not a plain code: %r" % (r["id"], r.get("distance")))

@@ -472,7 +472,10 @@ What carries over and what does not:
 Timetable around the turn of the year:
 
 - **October to December:** watch for the new season's label calendar (the update prints
-  "no label races in the World Athletics calendar yet" until it appears). Elite fields for the January
+  "no label races in the World Athletics calendar yet" until it appears). Once it is
+  there it keeps growing through the season: new races, label changes and new label
+  levels are listed in the weekly report (work list `calendar`), for the owner to act on
+  (`tiers`, `label_levels_known`, `distance_overrides`, `extra_races`). Elite fields for the January
   races (Xiamen, Houston, Osaka Women's, Mumbai, Hong Kong, Doha and others) are
   announced from November.
 - **Before the calendar is published:** January races have no World Athletics id, so no

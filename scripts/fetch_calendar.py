@@ -10,6 +10,8 @@ stays): the race count must match the totals the calendar itself gives, every ra
 have a label level, and a season may not lose more than a fifth of its races.
 """
 import collections
+import datetime
+import os
 import unicodedata
 
 import wa
@@ -19,6 +21,7 @@ CIRCUIT = 3775  # competition group "World Athletics Label Road Races"
 SERIE = "world-athletics-label-road-races"
 CALENDAR_API = "/en/api/odm-calendar/%d?season=%d&competitionSerieSlug=%s"
 MAX_SHRINK = 0.8  # a season keeping less than this share of its stored races is refused
+CHANGES_KEPT_DAYS = 90  # change records older than this are dropped from the calendar file
 
 
 class BadCalendar(RuntimeError):
@@ -133,12 +136,22 @@ def save_season(cfg, season, events, source=LABEL_PAGE):
     if before and after < MAX_SHRINK * before:
         raise BadCalendar("Season %s: %d label races now, %d stored - refused, the stored calendar is kept"
                           % (season, after, before))
-    new_levels = sorted(set(all_tiers) - set(stored.get("labelRaceCounts") or all_tiers) - set(cfg["tiers"]))
-    for level in new_levels:
+    # More races, and new levels, are expected during a season: they are saved. What
+    # changed is recorded in the file ("changes") so the weekly run can report it.
+    for level in unknown_levels(cfg, all_tiers):
         # a label level World Athletics did not use before (e.g. "Elite Platinum"): not
-        # followed unless config "tiers" lists it, so say so
-        print("  ! Season %s: new label level %r (%d races), not followed - add it to 'tiers' if it should be"
-              % (season, level, all_tiers[level]))
+        # followed unless config "tiers" lists it; said on every run until it is settled
+        print("  ! Season %s: new label level %r (%d races), not followed - add it to 'tiers' (to follow) "
+              "or 'label_levels_known' (to ignore)" % (season, level, all_tiers[level]))
+    changes = compare(season, stored.get("races") or [], races)
+    for c in changes:
+        print("  * %s %s: %s - %s" % (c["change"], c["id"], c["name"].encode("ascii", "replace").decode(), c["detail"]))
+    for r in races:
+        if r["distance"] == "other":
+            print("  ! %s %s: distance not recognised from the name - add it to 'distance_overrides'"
+                  % (r["id"], r["name"].encode("ascii", "replace").decode()))
+    keep_since = (datetime.date.today() - datetime.timedelta(days=CHANGES_KEPT_DAYS)).isoformat()
+    history = [c for c in stored.get("changes") or [] if c.get("date", "") >= keep_since] + changes
     if len(races) < 20:
         # early in the publication cycle the list can be short; store it, but say so
         print("Season %s: only %d priority races listed so far" % (season, len(races)))
@@ -148,6 +161,7 @@ def save_season(cfg, season, events, source=LABEL_PAGE):
         "updated": wa.today(),
         "source": wa.BASE + source,
         "labelRaceCounts": all_tiers,
+        "changes": history,
         "races": races,
     })
 
@@ -160,6 +174,48 @@ def save_season(cfg, season, events, source=LABEL_PAGE):
         print("  %-12s %-14s %d" % (key[0], key[1], summary[key]))
     print("  priority races saved: %d, Majors: %d" % (len(races), len([r for r in races if r["major"]])))
     return True
+
+
+def unknown_levels(cfg, counts):
+    """Label levels in the calendar that the settings neither follow nor know."""
+    known = set(cfg["tiers"]) | set(cfg.get("label_levels_known", []))
+    return sorted(level for level in counts if level not in known)
+
+
+def compare(season, old_races, races):
+    """What changed since the stored calendar, as change records. Changes `races` in one
+    case: a race that left the calendar but already has stored results is kept (marked
+    notInCalendar), so a re-labelled or withdrawn race does not take its results with it."""
+    today = wa.today()
+    if not old_races:
+        return []  # a first download: nothing to compare with
+    old = dict((r["id"], r) for r in old_races)
+    new_ids = set(r["id"] for r in races)
+    out = []
+
+    def note(change, r, detail):
+        out.append({"date": today, "season": season, "change": change, "id": r["id"],
+                    "name": r["name"], "tier": r.get("tier"), "startDate": r.get("startDate"), "detail": detail})
+
+    for r in races:
+        o = old.get(r["id"])
+        if not o:
+            note("added", r, "%s %s on %s" % (r["tier"], r["distance"], r["startDate"]))
+            continue
+        diffs = ["%s %s -> %s" % (k, o.get(k), r.get(k)) for k in ("tier", "startDate", "endDate", "distance", "name")
+                 if o.get(k) != r.get(k)]
+        if diffs:
+            note("changed", r, "; ".join(diffs))
+    for rid, o in old.items():
+        if rid in new_ids:
+            continue
+        if os.path.exists(os.path.join(wa.DATA, "results", "%s.json" % rid)):
+            races.append(dict(o, notInCalendar=o.get("notInCalendar") or today))
+            if not o.get("notInCalendar"):
+                note("kept", o, "no longer among the followed races in the WA calendar; kept because its results are stored")
+        else:
+            note("removed", o, "no longer among the followed races in the WA calendar (cancelled, or label changed)")
+    return out
 
 
 def add_extras(cfg, season):
