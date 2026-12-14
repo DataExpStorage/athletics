@@ -1,0 +1,197 @@
+{
+ "id": "15309271",
+ "givenName": "Bernesh",
+ "familyName": "DESSIE",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2008-02-11",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:43",
+   "venue": "Lille (FRA)",
+   "date": "04 APR 2026",
+   "resultScore": 1196,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:37.02",
+   "venue": "Stade Louis II, Monaco (MON)",
+   "date": "10 JUL 2026",
+   "resultScore": 1184,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:55.85",
+   "venue": "Suhaim bin Hamad Stadium, Doha (QAT)",
+   "date": "19 JUN 2026",
+   "resultScore": 1171,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "32:22",
+   "venue": "Addis Ababa (ETH)",
+   "date": "23 NOV 2025",
+   "resultScore": 1120,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:37.02",
+   "venue": "Stade Louis II, Monaco (MON)",
+   "date": "10 JUL 2026",
+   "resultScore": 1184,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Meeting International d’Athlétisme Herculis EBS",
+   "listPosition": "40"
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:55.85",
+   "venue": "Suhaim bin Hamad Stadium, Doha (QAT)",
+   "date": "19 JUN 2026",
+   "resultScore": 1171,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Doha Meeting",
+   "listPosition": "55"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:43",
+   "venue": "Lille (FRA)",
+   "date": "04 APR 2026",
+   "resultScore": 1196,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Urban Trail de Lille - 5 et 10km",
+   "listPosition": "10"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-12-12",
+   "competition": "Sharqiyah International Race - 5km, Al Khobar",
+   "country": "KSA",
+   "category": "GL",
+   "race": "F",
+   "place": "4",
+   "mark": "15:03",
+   "score": 1157,
+   "competitionId": "7244308"
+  },
+  {
+   "discipline": "3000 Metres",
+   "date": "2026-07-10",
+   "competition": "Meeting International d’Athlétisme Herculis EBS, Stade Louis II, Monaco",
+   "country": "MON",
+   "category": "GW",
+   "race": "F",
+   "place": "12",
+   "mark": "8:37.02",
+   "score": 1184,
+   "competitionId": "7214023"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-06-19",
+   "competition": "Doha Meeting, Suhaim bin Hamad Stadium, Doha",
+   "country": "QAT",
+   "category": "GW",
+   "race": "F",
+   "place": "4",
+   "mark": "14:55.85",
+   "score": 1171,
+   "competitionId": "7214015"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-04-30",
+   "competition": "Ethiopian U20 Championships, Addis Ababa",
+   "country": "ETH",
+   "category": "F",
+   "race": "F",
+   "place": "7",
+   "mark": "15:50.04",
+   "score": 1068,
+   "competitionId": "7234050"
+  },
+  {
+   "discipline": "5000 Metres",
+   "date": "2026-04-27",
+   "competition": "Ethiopian U20 Championships, Addis Ababa",
+   "country": "ETH",
+   "category": "F",
+   "race": "H1",
+   "place": "8",
+   "mark": "16:41.74",
+   "score": 974,
+   "competitionId": "7234050"
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "date": "2026-04-04",
+   "competition": "Urban Trail de Lille - 5 et 10km, Lille",
+   "country": "FRA",
+   "category": "F",
+   "race": "F",
+   "place": "5",
+   "mark": "14:43",
+   "score": 1196,
+   "competitionId": "7236174"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "5 Kilometres Road",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "14:43",
+     "venue": "Lille (FRA)",
+     "date": "04 APR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "32:22",
+     "venue": "Addis Ababa (ETH)",
+     "date": "23 NOV 2025"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 5000m",
+   "place": 60,
+   "rankingScore": 1175
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 1082,
+   "rankingScore": 1175
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/bernesh-dessie-15309271"
+}

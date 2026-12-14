@@ -1,0 +1,204 @@
+{
+ "id": "15006149",
+ "givenName": "Debash",
+ "familyName": "DESTA",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2005-05-11",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:21",
+   "venue": "Valencia (ESP)",
+   "date": "11 JAN 2026",
+   "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:22:12",
+   "venue": "Abu Dhabi (UAE)",
+   "date": "12 DEC 2026",
+   "resultScore": 1191,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:08:10",
+   "venue": "Roma (ITA)",
+   "date": "20 OCT 2024",
+   "resultScore": 1168,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:21",
+   "venue": "Valencia (ESP)",
+   "date": "11 JAN 2026",
+   "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "10K Valencia Ibercaja by Kiprun",
+   "listPosition": "24"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:09:25",
+   "venue": "Lisboa (POR)",
+   "date": "11 OCT 2026",
+   "resultScore": 1142,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Hyundai Half Marathon",
+   "listPosition": "164"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:22:12",
+   "venue": "Abu Dhabi (UAE)",
+   "date": "12 DEC 2026",
+   "resultScore": 1191,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "ADNOC Abu Dhabi Marathon"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Marathon",
+   "date": "2026-12-12",
+   "competition": "ADNOC Abu Dhabi Marathon, Abu Dhabi",
+   "country": "UAE",
+   "category": "A",
+   "race": "F",
+   "place": "2",
+   "mark": "2:22:12",
+   "score": 1191,
+   "competitionId": "7235587"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-10-11",
+   "competition": "Hyundai Half Marathon, Lisboa",
+   "country": "POR",
+   "category": "C",
+   "race": "F",
+   "place": "4",
+   "mark": "1:09:25",
+   "score": 1142,
+   "competitionId": "7236104"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-04-04",
+   "competition": "Urban Trail de Lille - 5 et 10km, Lille",
+   "country": "FRA",
+   "category": "F",
+   "race": "F",
+   "place": "8",
+   "mark": "31:04",
+   "score": 1189,
+   "competitionId": "7236174"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "date": "2026-01-11",
+   "competition": "10K Valencia Ibercaja by Kiprun, Valencia",
+   "country": "ESP",
+   "category": "E",
+   "race": "F",
+   "place": "9",
+   "mark": "30:21",
+   "score": 1228,
+   "competitionId": "7235984"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "30:58",
+     "venue": "Castellón (ESP)",
+     "date": "25 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "31:55",
+     "venue": "Durban (RSA)",
+     "date": "13 JUL 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "30:21",
+     "venue": "Valencia (ESP)",
+     "date": "11 JAN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "1:11:01",
+     "venue": "Lisboa (POR)",
+     "date": "21 NOV 2021"
+    },
+    {
+     "season": "2024",
+     "mark": "1:08:10",
+     "venue": "Roma (ITA)",
+     "date": "20 OCT 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:09:03",
+     "venue": "Ras Al Khaimah (UAE)",
+     "date": "01 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:09:25",
+     "venue": "Lisboa (POR)",
+     "date": "11 OCT 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:22:12",
+     "venue": "Abu Dhabi (UAE)",
+     "date": "12 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's Road Running",
+   "place": 53,
+   "rankingScore": 1190
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 836,
+   "rankingScore": 1190
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/debash-desta-15006149"
+}

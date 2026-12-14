@@ -1,0 +1,54 @@
+{
+ "id": "15362678",
+ "givenName": "Wudinesh",
+ "familyName": "KENENI",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:08:54",
+   "venue": "Al Khobar (KSA)",
+   "date": "12 DEC 2026",
+   "resultScore": 1152,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-12-12",
+   "competition": "Sharqiyah International Race - Half Marathon, Al Khobar",
+   "country": "KSA",
+   "category": "B",
+   "race": "F",
+   "place": "2",
+   "mark": "1:08:54",
+   "score": 1152,
+   "competitionId": "7243579"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:08:54",
+     "venue": "Al Khobar (KSA)",
+     "date": "12 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [],
+ "representative": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/wudinesh-keneni-15362678"
+}

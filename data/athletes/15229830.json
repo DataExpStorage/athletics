@@ -1,0 +1,179 @@
+{
+ "id": "15229830",
+ "givenName": "Fikadu",
+ "familyName": "LICHE",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2004-10-31",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "25RR",
+   "mark": "1:12:09",
+   "venue": "Kolkata (IND)",
+   "date": "21 DEC 2025",
+   "resultScore": 1185,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:34",
+   "venue": "Cardiff (GBR)",
+   "date": "05 OCT 2025",
+   "resultScore": 1164,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:10:17",
+   "venue": "Rotterdam (NED)",
+   "date": "12 APR 2026",
+   "resultScore": 1125,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "28:40",
+   "venue": "Meijijingu Gaien area, Tokyo (JPN)",
+   "date": "03 MAY 2025",
+   "resultScore": 1071,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:53",
+   "venue": "Ras Al Khaimah (UAE)",
+   "date": "14 FEB 2026",
+   "resultScore": 1151,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Ras Al Khaimah Half Marathon",
+   "listPosition": "178"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:10:17",
+   "venue": "Rotterdam (NED)",
+   "date": "12 APR 2026",
+   "resultScore": 1125,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "NN Marathon Rotterdam",
+   "listPosition": "491"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-12-12",
+   "competition": "Sharqiyah International Race - Half Marathon, Al Khobar",
+   "country": "KSA",
+   "category": "B",
+   "race": "F",
+   "place": "2",
+   "mark": "1:01:48",
+   "score": 1115,
+   "competitionId": "7243579"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-10-18",
+   "competition": "TCS Toronto Waterfront Marathon, Toronto",
+   "country": "CAN",
+   "category": "B",
+   "race": "F",
+   "place": "",
+   "mark": "DNF",
+   "score": 0,
+   "competitionId": "7238226"
+  },
+  {
+   "discipline": "Marathon",
+   "date": "2026-04-12",
+   "competition": "NN Marathon Rotterdam, Rotterdam",
+   "country": "NED",
+   "category": "A",
+   "race": "F",
+   "place": "16",
+   "mark": "2:10:17",
+   "score": 1125,
+   "competitionId": "7235576"
+  },
+  {
+   "discipline": "Half Marathon",
+   "date": "2026-02-14",
+   "competition": "Ras Al Khaimah Half Marathon, Ras Al Khaimah",
+   "country": "UAE",
+   "category": "B",
+   "race": "F",
+   "place": "12",
+   "mark": "1:00:53",
+   "score": 1151,
+   "competitionId": "7237781"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "28:40",
+     "venue": "Meijijingu Gaien area, Tokyo (JPN)",
+     "date": "03 MAY 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "1:00:34",
+     "venue": "Cardiff (GBR)",
+     "date": "05 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:00:53",
+     "venue": "Ras Al Khaimah (UAE)",
+     "date": "14 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:10:17",
+     "venue": "Rotterdam (NED)",
+     "date": "12 APR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 281,
+   "rankingScore": 1155
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 1908,
+   "rankingScore": 1155
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-12-14",
+ "source": "https://www.worldathletics.org/en/athletes/fikadu-liche-15229830"
+}
