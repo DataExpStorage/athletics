@@ -456,6 +456,70 @@
    "confidence": "high",
    "checked": "2026-12-14",
    "sources": ["https://www.mediamaratonmalaga.com/mlg-reglamento"]
+  },
+  "7204187": {
+   "name": "World Athletics Road Running Championships",
+   "currency": "USD",
+   "places_by_event": {
+    "mile": [
+     10000,
+     6000,
+     3500,
+     2000,
+     1250,
+     1000,
+     750,
+     500
+    ],
+    "5km": {
+     "W": [
+      10000,
+      7500,
+      6000,
+      3000,
+      2500,
+      2000,
+      1500,
+      1000
+     ],
+     "M": [
+      10000,
+      7500,
+      6000,
+      3000
+     ]
+    },
+    "half-marathon": [
+     30000,
+     15000,
+     12000,
+     9000,
+     8000,
+     7000,
+     6000,
+     5000,
+     4000,
+     3000,
+     2000,
+     1000
+    ]
+   },
+   "places_note": "Individual prizes per event as printed by Race Results Weekly's annotated results (23 Sep 2026); World Athletics publishes no breakdown. Mile and half marathon: the same table for women and men (places 1 to 8 and 1 to 12). 5 km: RRW prints USD 2,500 / 2,000 / 1,500 / 1,000 for women's places 5 to 8 but 1,250 / 1,000 / 750 / 500 (the mile's scale) for men's; as one of the two is likely a copying slip, only men's places 1 to 4, where both agree, are entered. RRW's figures for London and Chicago 2026 match our entries exactly, and its results for this championship match the World Athletics results.",
+   "bonus_rules": "World record bonus USD 50,000 (World Athletics). Team prizes, if any, are not included (RRW lists team results without amounts).",
+   "awarded_bonuses": [
+    {
+     "gender": "W",
+     "place": 1,
+     "amount": 50000,
+     "event": "half-marathon",
+     "note": "Women-only world record 1:05:15 (World Athletics bonus, reported)"
+    }
+   ],
+   "confidence": "medium",
+   "checked": "2026-12-14",
+   "sources": [
+    "https://rrm.com/2026/news/rrw-world-athletics-road-runinng-championships-annotated-results-with-stories-prize-money/"
+   ]
   }
  },
  "searched": {
@@ -918,17 +982,6 @@
     "https://web.de/magazine/gesundheit/frankfurt-marathon-deutsches-trio-trifft-starke-konkurrenz-42806996",
     "https://www.hessenschau.de/sport/mehr-sport/frankfurt-marathon/amanal-petros-verpasst-heimsieg-beim-frankfurt-marathon-2026-nur-knapp-v1,frankfurt-marathon-ergebnisse-100.html",
     "https://athleticsillustrated.com/ethiopians-dinki-yimer-win-frankfurt-marathon-germanys-dorfel-runs-22046-in-debut/"
-   ]
-  },
-  "7204187": {
-   "name": "World Athletics Road Running Championships",
-   "checked": "2026-12-14",
-   "outcome": "not found",
-   "note": "A Marathon Handbook preview states that World Athletics confirms scoring athletes are eligible for prize money but publishes no breakdown; no per-event table for the mile, 5 km or half marathon was found.",
-   "sources_tried": [
-    "https://marathonhandbook.com/world-road-running-championships-copenhagen-preview/",
-    "https://www.finishers.com/en/articles/2026-world-road-running-championships",
-    "https://www.letsrun.com/news/2026/09/2026-world-road-running-preview-can-jakob-avoid-another-copenhagen-disaster-mantz-returns-nuguse-seeks-first-gold/"
    ]
   },
   "7249379": {
