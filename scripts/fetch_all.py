@@ -29,7 +29,7 @@ ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 STEPS = (
     ("fetch_calendar.py", [], True, "World Athletics calendar"),
     ("fetch_results.py", [], True, "race results"),
-    ("fetch_toplists.py", [], False, "season top lists (frozen)"),
+    ("fetch_toplists.py", [], False, "season top lists"),
     ("update_focus.py", [], True, "lists of athletes in focus"),
     ("fetch_reports.py", ["--index-only"], False, "index of race reports"),
     ("fetch_rates.py", [], False, "exchange rates"),

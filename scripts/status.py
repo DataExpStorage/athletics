@@ -158,8 +158,12 @@ def health(rows):
     out = {"aiu_fetched": aiu.get("fetched"), "aiu_age_days": age(aiu.get("fetched")),
            "calendar_updated": dict((str(season), cal.get("updated")) for season, cal in wa.calendars()),
            "last_profile_fetched": None, "past_races_without_results": [], "prize_without_rate": [],
-           "toplists": "frozen since the World Athletics redesign of 2026-12-14; recheck in January 2027",
+           "toplists_updated": {},
            "warnings": []}
+    for f in glob.glob(os.path.join(wa.DATA, "toplists", "*", "*.json")):
+        t = wa.load_json(f) or {}
+        season = str(t.get("season"))
+        out["toplists_updated"][season] = min(out["toplists_updated"].get(season) or "9999", t.get("updated") or "")
     fetched = [((wa.load_json(f) or {}).get("fetched") or "") for f in glob.glob(os.path.join(wa.DATA, "athletes", "*.json"))]
     out["last_profile_fetched"] = max(fetched) if fetched else None
     out["past_races_without_results"] = [brief(r) for r in rows
@@ -178,6 +182,11 @@ def health(rows):
     a = age(out["last_profile_fetched"]) if out["last_profile_fetched"] else None
     if a is None or a > 3:
         w.append("no athlete profile fetched since %s: the profile batches are failing" % out["last_profile_fetched"])
+    for season in wa.active_seasons():
+        updated = out["toplists_updated"].get(str(season))
+        a = age(updated) if updated else None
+        if season <= today.year and today.isoformat() >= "%d-03-01" % season and (a is None or a > AIU_MAX_AGE_DAYS):
+            w.append("season %d top lists last updated %s: the top-list fetch is failing" % (season, updated))
     if out["past_races_without_results"]:
         w.append("%d past race(s) without results" % len(out["past_races_without_results"]))
     if out["prize_without_rate"]:

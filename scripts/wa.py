@@ -73,6 +73,49 @@ def fetch(path, max_age_hours=0):
     raise RuntimeError("Could not fetch %s: %s" % (url, last_error))
 
 
+class ActionGone(RuntimeError):
+    """A Next.js server action id the site no longer knows (it answers 404 after a deploy)."""
+
+
+def post_action(path, action_id, args):
+    """Call one of the site's Next.js server actions (the way its pages load filtered data
+    in the browser) and return the action's result: the JSON on the stream's "1:" line.
+    Same politeness and refusal rules as fetch(); never cached."""
+    url = path if path.startswith("http") else BASE + path
+    body = json.dumps(args).encode("utf-8")
+    last_error = None
+    for attempt in range(4):
+        wait = MIN_INTERVAL - (time.time() - _last_request[0])
+        if wait > 0:
+            time.sleep(wait)
+        _last_request[0] = time.time()
+        try:
+            req = urllib.request.Request(url, data=body, headers={
+                "User-Agent": USER_AGENT, "Accept": "text/x-component",
+                "Content-Type": "text/plain;charset=UTF-8", "Next-Action": action_id})
+            with _opener.open(req, timeout=60) as resp:
+                status = resp.getcode()
+                text = resp.read().decode("utf-8", errors="replace")
+            if status != 200 or not text.strip():
+                raise Refused("World Athletics declined the request (status %s) for %s" % (status, url))
+            for line in text.splitlines():
+                if line.startswith("1:"):
+                    return json.loads(line[2:])
+            raise RuntimeError("the action's answer has no result line (site changed?)")
+        except Refused:
+            raise
+        except urllib.error.HTTPError as e:
+            last_error = e
+            if e.code in (403, 429):
+                raise Refused("World Athletics declined the request (status %s) for %s" % (e.code, url))
+            if e.code == 404:
+                raise ActionGone("server action %s is unknown to the site (redeployed?)" % action_id)
+        except Exception as e:  # network hiccup or a passing 502: retry
+            last_error = e
+        time.sleep(3 * (attempt + 1))
+    raise RuntimeError("Could not call the action at %s: %s" % (url, last_error))
+
+
 def fetch_json(path, max_age_hours=0):
     """Fetch a JSON endpoint of the site (or the content API) and parse it."""
     return json.loads(fetch(path, max_age_hours=max_age_hours))

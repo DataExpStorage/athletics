@@ -62,6 +62,19 @@
   "half-marathon": "half-marathon",
   "10km": "10-kilometres"
  },
+ "toplist_source": {
+  "_about": "Since the World Athletics redesign of 14 Dec 2026 the season lists come from the top-lists page's server action (scripts/fetch_toplists.py). 'events' gives the profile discipline name and the site's discipline id per gender. The action returns marks from courses that are not record-eligible; the old lists left them out. They are recognised from our athlete profiles (marks flagged notLegal) and from 'not_legal' below, for courses no profile flags.",
+  "page": "/en/stats/top-lists",
+  "action": "getTopListsData",
+  "events": {
+   "marathon": {"discipline": "Marathon", "women": 10229534, "men": 10229634},
+   "half-marathon": {"discipline": "Half Marathon", "women": 10229541, "men": 10229633},
+   "10km": {"discipline": "10 Kilometres Road", "women": 10229537, "men": 10229507}
+  },
+  "not_legal": [
+   {"discipline": "Half Marathon", "venue": "Maranello (ITA)", "note": "Left out of the 2025 lists by World Athletics; no profile flags it."}
+  ]
+ },
  "results_top_n": 20,
  "athlete_refresh_days": 28,
  "athlete_max_per_run": 8,

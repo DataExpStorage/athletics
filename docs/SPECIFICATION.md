@@ -144,7 +144,7 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 | `scripts/wa.py` | The only module that knows how World Athletics pages are built: polite fetching, cache, parsing helpers |
 | `scripts/fetch_calendar.py` | Label calendar → `data/calendar/<season>.json` |
 | `scripts/fetch_results.py` | Results of races run → `data/results/<raceId>.json` |
-| `scripts/fetch_toplists.py` | Season top 100 per distance and gender → `data/toplists/<season>/`. Frozen since the site's redesign of 14 Dec 2026: it keeps the stored lists (see section 5) |
+| `scripts/fetch_toplists.py` | Season top 100 per distance and gender → `data/toplists/<season>/`, through the top-lists page's server action since the redesign of 14 Dec 2026 (see section 5) |
 | `scripts/update_focus.py` | Yearly lists of athletes in focus → `data/focus/<season>.json` |
 | `scripts/fetch_athletes.py` | Profiles of the athletes in focus → `data/athletes/<athleteId>.json` |
 | `scripts/profile_batch.py` | One scheduled batch of profiles: fetch, check, commit, log |
@@ -186,7 +186,7 @@ login is involved.
 |---|---|---|---|
 | Calendar | `/en/api/odm-calendar/3775?season=<season>&competitionSerieSlug=world-athletics-label-road-races` (the calendar of the label road races page) | id, name, venue, country, dates, tier, Major flag, distance | One request per season. The calendar has no distance field: distance is derived from the race name, with overrides in `config/disciplines/road-running.json`. A download whose race count does not match the calendar's own totals, or that loses more than a fifth of a season's races, is refused and the stored calendar kept. More races and new label levels are expected during a season and are saved; every change (race added, removed, moved, re-labelled) is recorded in the file's `changes` (kept 90 days) and goes into the weekly report through the work list. A race that leaves the calendar after its results were stored is kept (`notInCalendar`). A label level in neither `tiers` nor `label_levels_known` is reported on every run |
 | Results | `/en/competitions/calendar-results/results/<raceId>` | Per event: top 20 with place, time, name, nationality, athlete id, records; number of finishers | The page serves the first day only: a multi-day race whose own distance is not on it is not saved (read by hand); stored events of other days are kept. Where a race lists its elite field and a second field separately, they are merged and re-ranked by time |
-| Top lists | formerly `/records/toplists/road-running/<distance>/outdoor/<gender>/senior/<season>` | Top 100, best time per athlete | Marathon, half marathon, 10 km. **Frozen**: the new `/en/stats/top-lists` page ignores the season, event and gender in its address (the browser filters through an internal call). The stored lists are kept until a review of the finished site |
+| Top lists | `/en/stats/top-lists`, server action `getTopListsData` (since 15 Dec 2026; formerly `/records/toplists/...`) | Top 100, best time per athlete | Marathon, half marathon, 10 km. The page loads lists through a Next.js server action; the script calls it the same way (season, senior, world, all results, 100 a page). Its id changes with each deploy: the id used is stored in each list, and on a 404 the current one is read from the page's scripts. The action also returns marks from courses that are not record-eligible, which the old lists left out: they are recognised from the profiles' `notLegal` flags (event and venue; around the flagged dates where a venue also has legal races) and from `toplist_source.not_legal` in the settings. Each list records what was left out (`excluded`). Checked on 15 Dec 2026: all six 2025 lists rebuilt identical to the stored ones |
 | Athlete profile | `/en/athletes/<slug or id>/` + `bests`, `results`, `progression`, `honours`, `current_world_ranking` | Personal bests, season results, progression by season on the road, honours, world ranking | Five pages per athlete. A page without its table (and without a "not available" note) stops the profile, and a profile is never saved with fewer personal bests, progression or honours than before. The representative is no longer shown: the one read before 14 Dec 2026 is kept and shown as reported, with its date |
 | Report texts | `https://dapi.worldathletics.org/v2/content/en-gb/stories` (the latest 100), filtered on the label road races tag | Title, kind, date, public address, text (local cache only) | Public address: `/en/competitions/world-athletics-label-road-races/news/<slug>` |
 
@@ -209,9 +209,6 @@ Rules for fetching:
   - *At the end of Y* (on 1 February of Y+1, once the December results are in) the list
     is closed: everyone on it is checked against the final Y results and lists, and those
     who still meet the criteria form the **final list**. A closed list never changes.
-    *Open point (Dec 2026):* with the top lists frozen, closing 2026 would use the lists
-    of 10 Dec 2026, and 2027 has no season lists at all; to be settled in the review of
-    the finished World Athletics site, before 1 Feb 2027.
   - *One year of grace:* in calendar year Z, profiles are kept up to date for the final
     list of Z-1 and everyone on the Z list so far. An athlete on the final Z-1 list who
     does not join the Z list stops being updated when the Z list is closed.

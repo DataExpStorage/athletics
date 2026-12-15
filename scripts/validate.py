@@ -666,6 +666,11 @@ def check_fetched(c):
                 seen.add(who)
     for path, top in json_files(c, "toplists", "*", "*.json"):
         c.url(top.get("source"), "source", required=True)
+        if top.get("action") is not None and not re.match(r"^[0-9a-f]{40,48}$", str(top["action"])):
+            c.fail("action is not a server action id")
+        for e in top.get("excluded") or []:
+            if not isinstance(e, dict) or not isinstance(e.get("results"), int):
+                c.fail("excluded must list venue_date and a number of results")
         for row in top.get("rows") or []:
             if row.get("athleteId") is not None:
                 c.digits(row["athleteId"], "athleteId of %r" % (row.get("name"),))

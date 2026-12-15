@@ -34,10 +34,9 @@ issue stays available. It should read in about three minutes.
      Several cases may share one bullet.
 2. Open a data file only for a detail the input lacks: `data/results/<raceId>.json`
    (beyond the top 5), `data/reports/<raceId>.json`, `config/prize_money.json`, or
-   `data/toplists/<season>/` (does a time enter the season's top 10? The lists are frozen
-   since World Athletics' redesign of 14 Dec 2026: compare only against a list whose
-   `updated` date is after the race, say "as of <updated>", and say nothing about lists
-   for a season that has none).
+   `data/toplists/<season>/` (does a time enter the season's top 10? Compare only against
+   a list whose `updated` date is after the race, and say nothing about lists for a
+   season that has none).
 
 If `already_written` is true (or `newsletters/<week>.md` exists), stop and report that this week's issue is done.
 
