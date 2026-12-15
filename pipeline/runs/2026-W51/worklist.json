@@ -84,15 +84,6 @@
     "venue": "Abu Dhabi (UAE)"
    },
    {
-    "id": 7244308,
-    "name": "Sharqiyah International Race - 5km",
-    "date": "2026-12-12",
-    "tier": "Platinum",
-    "major": false,
-    "distance": "5km",
-    "venue": "Al Khobar (KSA)"
-   },
-   {
     "id": 7243579,
     "name": "Sharqiyah International Race - Half Marathon",
     "date": "2026-12-12",
@@ -151,82 +142,73 @@
   ]
  },
  "prize-money": {
-  "this_week": [
+  "this_week": [],
+  "upcoming": [
    {
-    "id": 7235587,
-    "name": "ADNOC Abu Dhabi Marathon",
-    "date": "2026-12-12",
-    "tier": "Gold",
-    "major": false,
-    "distance": "marathon",
-    "venue": "Abu Dhabi (UAE)"
-   },
-   {
-    "id": 7244308,
-    "name": "Sharqiyah International Race - 5km",
-    "date": "2026-12-12",
+    "id": 7238772,
+    "name": "Bangsaen21",
+    "date": "2026-12-20",
     "tier": "Platinum",
-    "major": false,
-    "distance": "5km",
-    "venue": "Al Khobar (KSA)"
-   },
-   {
-    "id": 7243579,
-    "name": "Sharqiyah International Race - Half Marathon",
-    "date": "2026-12-12",
-    "tier": "Gold",
     "major": false,
     "distance": "half-marathon",
-    "venue": "Al Khobar (KSA)"
-   }
-  ],
-  "backlog": [
-   {
-    "id": 7235579,
-    "name": "TCS Sydney Marathon Presented by ASICS",
-    "date": "2026-08-30",
-    "tier": "Platinum",
-    "major": true,
-    "distance": "marathon",
-    "venue": "Sydney (AUS)"
+    "venue": "Chon Buri (THA)"
    },
    {
-    "id": 7235577,
-    "name": "Shanghai Marathon",
-    "date": "2026-12-06",
-    "tier": "Platinum",
+    "id": 7235586,
+    "name": "Guangzhou Marathon",
+    "date": "2026-12-20",
+    "tier": "Gold",
     "major": false,
     "distance": "marathon",
+    "venue": "Guangzhou (CHN)"
+   },
+   {
+    "id": 7235584,
+    "name": "Taipei Marathon",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Taipei City (TPE)"
+   },
+   {
+    "id": 7238774,
+    "name": "Tata Steel World 25K Kolkata",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "25km",
+    "venue": "Kolkata (IND)"
+   },
+   {
+    "id": 7236801,
+    "name": "Shanghai Elite 10K Race",
+    "date": "2026-12-27",
+    "tier": "Gold",
+    "major": false,
+    "distance": "10km",
     "venue": "Shanghai (CHN)"
    },
    {
-    "id": 7241749,
-    "name": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
-    "date": "2026-11-15",
-    "tier": "Platinum",
+    "id": 7250685,
+    "name": "10K Valencia Ibercaja by Kiprun",
+    "date": "2027-01-10",
+    "tier": "Extra",
     "major": false,
-    "distance": "half-marathon",
-    "venue": "Hong Kong (HKG)"
+    "distance": "10km",
+    "venue": "Valencia (ESP)"
    },
    {
-    "id": 7235581,
-    "name": "TCS Amsterdam Marathon",
-    "date": "2026-10-18",
+    "id": 7249329,
+    "name": "2027 C&D Xiamen Marathon",
+    "date": "2027-01-10",
     "tier": "Platinum",
     "major": false,
     "distance": "marathon",
-    "venue": "Amsterdam (NED)"
-   },
-   {
-    "id": 7204187,
-    "name": "World Athletics Road Running Championships",
-    "date": "2026-09-19",
-    "tier": "Championship",
-    "major": false,
-    "distance": "multi",
-    "venue": "Copenhagen (DEN)"
+    "venue": "Xiamen (CHN)"
    }
-  ]
+  ],
+  "backlog": []
  },
  "entries": {
   "upcoming": [
@@ -390,15 +372,6 @@
     "venue": "Tokyo (JPN)"
    },
    {
-    "id": 7235577,
-    "name": "Shanghai Marathon",
-    "date": "2026-12-06",
-    "tier": "Platinum",
-    "major": false,
-    "distance": "marathon",
-    "venue": "Shanghai (CHN)"
-   },
-   {
     "id": 7241749,
     "name": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
     "date": "2026-11-15",
@@ -415,99 +388,218 @@
     "major": false,
     "distance": "marathon",
     "venue": "Amsterdam (NED)"
+   },
+   {
+    "id": 7204187,
+    "name": "World Athletics Road Running Championships",
+    "date": "2026-09-19",
+    "tier": "Championship",
+    "major": false,
+    "distance": "multi",
+    "venue": "Copenhagen (DEN)"
    }
   ]
  },
  "team": {
   "new_profiles": [
    {
-    "athleteId": "14534952",
-    "name": "Shuangshuang XU",
+    "athleteId": "14605811",
+    "name": "Klara LUKAN",
+    "country": "SLO"
+   },
+   {
+    "athleteId": "14609456",
+    "name": "Christian PACHECO",
+    "country": "PER"
+   },
+   {
+    "athleteId": "14613273",
+    "name": "Yeshi Kalayu CHEKOLE",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14615181",
+    "name": "Asbel KIPLIMO",
+    "country": "KEN"
+   },
+   {
+    "athleteId": "14625896",
+    "name": "Merhawi KESETE",
+    "country": "ERI"
+   },
+   {
+    "athleteId": "14635616",
+    "name": "Getaneh MOLLA",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14639731",
+    "name": "Lemi BERHANU",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14642902",
+    "name": "Mahamed MAHAMED",
+    "country": "GBR"
+   },
+   {
+    "athleteId": "14643341",
+    "name": "Ahmed MUHUMED",
+    "country": "USA"
+   },
+   {
+    "athleteId": "14645612",
+    "name": "Joshua CHEPTEGEI",
+    "country": "UGA"
+   },
+   {
+    "athleteId": "14650107",
+    "name": "Chala REGASA",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14657138",
+    "name": "Leonard LANGAT",
+    "country": "KEN"
+   },
+   {
+    "athleteId": "14661449",
+    "name": "Thierry NDIKUMWENAYO",
+    "country": "ESP"
+   },
+   {
+    "athleteId": "14663881",
+    "name": "Cuomu CIREN",
     "country": "CHN"
    },
    {
-    "athleteId": "14555208",
-    "name": "Melaku BELACHEW",
+    "athleteId": "14672196",
+    "name": "Dera DIDA",
     "country": "ETH"
-   },
-   {
-    "athleteId": "14566477",
-    "name": "Tadese WORKU",
-    "country": "ETH"
-   },
-   {
-    "athleteId": "14573513",
-    "name": "Ali KAYA",
-    "country": "TUR"
-   },
-   {
-    "athleteId": "14577962",
-    "name": "Yihunilign ADANE",
-    "country": "ETH"
-   },
-   {
-    "athleteId": "14577963",
-    "name": "Zouhair TALBI",
-    "country": "USA"
-   },
-   {
-    "athleteId": "14584604",
-    "name": "Haimro ALAME",
-    "country": "ISR"
-   },
-   {
-    "athleteId": "14585136",
-    "name": "Iliass AOUANI",
-    "country": "ITA"
-   },
-   {
-    "athleteId": "14585615",
-    "name": "Mercy Jerop KWAMBAI",
-    "country": "KEN"
-   },
-   {
-    "athleteId": "14589459",
-    "name": "Tamirat TOLA",
-    "country": "ETH"
-   },
-   {
-    "athleteId": "14590678",
-    "name": "Lilian Kasait RENGERUK",
-    "country": "KEN"
-   },
-   {
-    "athleteId": "14590685",
-    "name": "Alexander MUNYAO",
-    "country": "KEN"
-   },
-   {
-    "athleteId": "14590877",
-    "name": "Paige WOOD",
-    "country": "USA"
-   },
-   {
-    "athleteId": "14593390",
-    "name": "Muluhabt TSEGA",
-    "country": "ETH"
-   },
-   {
-    "athleteId": "14594119",
-    "name": "Sayaka SATO",
-    "country": "JPN"
    }
   ],
-  "to_verify": [
+  "to_verify": [],
+  "waiting": 259
+ },
+ "calendar": {
+  "changes": [],
+  "unknown_levels": {},
+  "distance_unknown": []
+ },
+ "integrity": {
+  "new": [
    {
-    "athleteId": "14894746",
-    "name": "Tadese TAKELE",
-    "checked": "2026-11-16"
+    "date": "2026-10-20",
+    "respondent": "Ruti Aga",
+    "nat": "ETH",
+    "violation": "Presence/Use of a Prohibited Substance (Methylprednisolone) (Article 2.1 and Article 2.2) and Tampering or Attempted Tampering with any part of Doping Control (Article 2.5)",
+    "outcome": "6 years from 10 September 2026 DQ results since 15 March 2026",
+    "links": [
+     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-114-26-252-Ruti-AGA-Decision_Final.pdf"
+    ],
+    "status": "AIU decision appealable",
+    "athleteId": "14534530",
+    "name": "Ruti AGA",
+    "decisionText": [
+     "AIU-26-114-26-252-Ruti-AGA-Decision_Final.txt"
+    ]
    },
    {
-    "athleteId": "14276523",
-    "name": "Calli HAUGER-THACKERY",
-    "checked": "2026-11-23"
+    "date": "2026-09-17",
+    "respondent": "Philemon Kiplimo Kimaiyo",
+    "nat": "KEN",
+    "violation": "Presence/Use of Prohibited Substance (Chlortalidone) (Article 2.1 and Article 2.2)",
+    "outcome": "2 years from 1 September 2026.DQ results from 19 July 2026.",
+    "links": [
+     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-319-Kiplimo-Decision-of-the-Athletics-Integrity-Unit.pdf"
+    ],
+    "status": "AIU decision appealable",
+    "athleteId": "14862286",
+    "name": "Philemon KIPLIMO",
+    "decisionText": [
+     "AIU-26-319-Kiplimo-Decision-of-the-Athletics-Integrity-Unit.txt"
+    ]
+   },
+   {
+    "date": "2026-09-02",
+    "respondent": "Tiruye Mesfin",
+    "nat": "ETH",
+    "violation": "Use of a Prohibited Substance/Method (Article 2.2) - ABP case",
+    "outcome": "3 years from 10 August 2026. DQ results since 25 June 2025",
+    "links": [
+     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-99-Tiruye-MESFIN-Decision.pdf"
+    ],
+    "status": "AIU decision appealable",
+    "athleteId": "15001325",
+    "name": "Tiruye MESFIN",
+    "decisionText": [
+     "AIU-26-99-Tiruye-MESFIN-Decision.txt"
+    ]
+   },
+   {
+    "date": "2025-10-21",
+    "respondent": "Ruth Chepng’etich",
+    "nat": "KEN",
+    "violation": "Presence/Use of a Prohibited Substance (Hydrochlorothiazide) (Article 2.1 and Article 2.2)",
+    "outcome": "3 years from 19 April 2025 DQ results since 14 March 2025",
+    "links": [
+     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-059-Ruth-CHEPNGETICH-Decision_FINAL_secured.pdf"
+    ],
+    "status": "Final AIU decision",
+    "athleteId": "14766298",
+    "name": "Ruth CHEPNGETICH",
+    "decisionText": [
+     "AIU-25-059-Ruth-CHEPNGETICH-Decision_FINAL_secured.txt"
+    ]
+   },
+   {
+    "date": "2025-09-26",
+    "respondent": "Cornelius Kibet Kiplagat",
+    "nat": "KEN",
+    "violation": "Presence/Use of a Prohibited Substances (EPO and CERA) (Article 2.1 and Article 2.2)",
+    "outcome": "5 years from 11 September 2025 | DQ results since 29 July 2025",
+    "links": [
+     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-283-Cornelius-Kibet-KIPLAGAT-Decision21.pdf"
+    ],
+    "status": "Final AIU decision",
+    "athleteId": "14748391",
+    "name": "Cornelius Kibet KIPLAGAT",
+    "decisionText": [
+     "AIU-25-283-Cornelius-Kibet-KIPLAGAT-Decision21.txt"
+    ]
+   },
+   {
+    "date": "2025-08-11",
+    "respondent": "Judy Jelagat Kemboi",
+    "nat": "KEN",
+    "violation": "Presence/Use of a Prohibited Substance (Hydrochlorothiazide) (Article 2.1 and Article 2.2)",
+    "outcome": "2 years from 6 August 2025 DQ results since 8 April 2025",
+    "links": [
+     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-097-Judy-Jelegat-KEMBOI-Decision.pdf"
+    ],
+    "status": "Final AIU decision",
+    "athleteId": "15112956",
+    "name": "Judy Jelagat KEMBOI",
+    "decisionText": [
+     "AIU-25-097-Judy-Jelegat-KEMBOI-Decision.txt"
+    ]
    }
   ],
-  "waiting": 272
+  "changed": [],
+  "appealed": [],
+  "appeal_decided": [],
+  "reported": [
+   {
+    "athleteId": "14593938",
+    "name": "Peres JEPCHIRCHIR",
+    "nat": "KEN",
+    "headline": "Jepchirchir banned three years for EPO, loses Sydney title",
+    "date": "2026-11-19",
+    "source": "https://runningmagazine.ca/the-scene/peres-jepchirchir-handed-three-year-doping-ban-over-epo/",
+    "races": [
+     7235579
+    ]
+   }
+  ]
  }
 }

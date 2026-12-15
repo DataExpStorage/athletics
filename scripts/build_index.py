@@ -81,9 +81,30 @@ def load_cases():
     return (wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}).get("cases") or []
 
 
+def dq_end(case):
+    """Last day of the annulment. A decision that disqualifies results "on and since" a date
+    gives no end; results while banned are void too, so it runs to the end of the ban
+    (none for a life ban), and races after the ban stand."""
+    dq, ban = case.get("dq") or {}, case.get("ban") or {}
+    if dq.get("until"):
+        return dq["until"]
+    if ban.get("until"):
+        return ban["until"]
+    years = ban.get("years")
+    if ban.get("from") and years is not None and years < 99:
+        y, m, d = (int(x) for x in ban["from"].split("-"))
+        whole, part = int(years), years - int(years)
+        months = m - 1 + int(round(part * 12))
+        y, m = y + whole + months // 12, months % 12 + 1
+        end = datetime.date(y, m, min(d, 28 if m == 2 else 30 if m in (4, 6, 9, 11) else 31))
+        return (end - datetime.timedelta(days=1)).isoformat()
+    return None
+
+
 def in_dq(case, date):
     dq = case.get("dq") or {}
-    return not case.get("lifted") and bool(dq.get("from") and date) and date >= dq["from"] and (not dq.get("until") or date <= dq["until"])
+    end = case.get("dqEnd")
+    return not case.get("lifted") and bool(dq.get("from") and date) and date >= dq["from"] and (not end or date <= end)
 
 
 def apply_integrity(race, cases):
@@ -292,6 +313,8 @@ def main():
     prize_cfg = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})
     rates = wa.load_json(os.path.join(wa.DATA, "exchange_rates.json"), {}).get("rates") or {}
     cases = load_cases()
+    for case in cases:
+        case["dqEnd"] = dq_end(case)
     races = []
     for race in wa.all_races():
         race = dict(race)

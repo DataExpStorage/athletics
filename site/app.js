@@ -46,7 +46,7 @@
   function standing(rows) { return rows.filter(function (x) { return !caseOf(x); }); }
   function caseFor(id, iso) {     // the case whose disqualification period covers this date
     return (D.integrity || []).filter(function (c) {
-      return c.athleteId === id && !c.lifted && iso && c.dq && iso >= c.dq.from && (!c.dq.until || iso <= c.dq.until);
+      return c.athleteId === id && !c.lifted && iso && c.dq && iso >= c.dq.from && (!c.dqEnd || iso <= c.dqEnd);
     })[0] || null;
   }
   function decisionWords(c) {
@@ -305,7 +305,7 @@
       var res = null;
       (x.r.events || []).forEach(function (ev) { ev.results.forEach(function (y) { if (y.id === id) res = y; }); });
       return '<li><div>' + raceLink(x.r) + ' <span class="muted">' + fmtDate(x.r.startDate, true) + '</span></div><div class="meta"><span><b>' +
-        (x.dnf ? 'Did not finish' : res ? 'Place ' + esc(res.place) + ' · ' + esc(res.mark) : 'Outside the top 20') + '</b></span>' +
+        (x.dnf ? 'Did not finish' : res ? (caseOf(res) ? '<s>Place ' + esc(res.place) + ' · ' + esc(res.mark) + '</s>' + dqTag(caseOf(res)) : 'Place ' + esc(res.place) + ' · ' + esc(res.mark)) : 'Outside the top 20') + '</b></span>' +
         (x.d.weather ? '<span>Weather: ' + esc(x.d.weather) + '</span>' : '') + '</div><div class="win">' + esc(x.p.note) + ' <span>' + srcLink(x.d.source) + '</span></div></li>';
     }).join('') + '</ul></div>';
   }
@@ -721,7 +721,8 @@
     }
     var evs = r.events.slice().sort(function (a, b) { return (a.distance < b.distance ? -1 : a.distance > b.distance ? 1 : 0) || (a.gender === 'W' ? -1 : 1); });
     html += reportCard(r) + '<div class="grid2">' + evs.map(function (ev) {
-      return '<div class="card"><h2>' + esc(ev.event) + '</h2>' + resultsTable(ev, r) + '<p class="muted" style="margin:10px 0 0">Top ' + ev.results.length +
+      var shown = ev.results.filter(function (x) { return /^\d+$/.test(x.place) && !caseOf(x); }).length;
+      return '<div class="card"><h2>' + esc(ev.event) + '</h2>' + resultsTable(ev, r) + '<p class="muted" style="margin:10px 0 0">Top ' + Math.min(shown, ev.finishers) +
         ' of ' + ev.finishers + ' listed finishers.</p></div>';
     }).join('') + '</div>' + prizeCard(r) + entriesCard(r);
     return html + '<p><a href="' + esc(r.source) + '" target="_blank" rel="noopener">Full results at World Athletics ↗</a></p>';
@@ -889,7 +890,9 @@
       if (prog.length) {
         html += '<div class="grid' + (prog.length > 2 ? 3 : 2) + '">' + prog.map(function (p) {
           return '<div class="card"><h2>' + esc(p.discipline) + ' by season</h2>' + simpleTable([['Season'], ['Best'], ['Where']], p.results.slice().sort(function (x, y) { return x.season - y.season; }).map(function (x) {
-            return '<tr><td>' + esc(x.season) + '</td><td class="mark">' + esc(x.mark) + '</td><td>' + esc(x.venue) + '</td></tr>';
+            // a season best set at an annulled race (same season and time)
+            var c = (a.seasonResults || []).concat([]).map(function (s) { return String(s.date || '').slice(0, 4) === String(x.season) && s.mark === x.mark ? caseFor(id, s.date) : null; }).filter(Boolean)[0];
+            return '<tr' + (c ? ' class="dq"' : '') + '><td>' + esc(x.season) + '</td><td class="mark">' + (c ? '<s>' + esc(x.mark) + '</s>' + dqTag(c) : esc(x.mark)) + '</td><td>' + esc(x.venue) + '</td></tr>';
           })) + '</div>';
         }).join('') + '</div>';
       }
