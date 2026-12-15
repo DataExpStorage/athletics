@@ -81,8 +81,10 @@ stay in the repository and on the dashboard.
   until the year it was picked in ends, so from 1 January everyone opens on the new
   season.
 - One page per athlete, covering every season: the selector does not change it.
-  Priority races (with each season's known prize money), All results and Season bests
-  are shown per season, newest first; a season with no result is left out. The
+  Priority races has a season picker (newest season first, each with its known prize
+  money); All results has a card per season, newest first; Race Reports and
+  Announcements and Withdrawals run newest first across seasons; Season bests (athletes
+  without a full profile) is one table that gains a line per season and distance. The
   selector sets the season of the Overview, Races, distance lists, Latest runs and the
   prize money page.
 - Profiles keep every season's results they have read (`resultsBySeason`). World

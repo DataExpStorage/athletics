@@ -178,3 +178,5 @@ table.pb th:nth-child(4) { width: 20%; }
 .racelist.latest .winners { font-size: 13px; }
 .racelist.latest .winners .g { font-size: 11px; }
 .cardnote { font-size: 12.5px; margin: 10px 0 0; }
+.cardhead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.apps-season { font: inherit; font-size: 13px; padding: 2px 6px; border: 1px solid var(--axis); border-radius: 6px; background: var(--wash); color: var(--ink); }

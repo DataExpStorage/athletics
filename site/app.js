@@ -481,34 +481,37 @@
     });
     return apps.reverse();
   }
-  // every season the athlete finished a priority race in, newest first
+  // one block per season with a priority-race finish; a picker shows one at a time,
+  // the newest first
   function appsCard(id) {
     var apps = appearances(id), thisYear = parseInt(TODAY.slice(0, 4), 10);
-    var html = '<div class="card"><h2>Priority races</h2>';
-    if (!apps.length) return html + '<p class="muted">No top-20 finish in a priority race so far.</p>';
     var seasons = [];
     apps.forEach(function (p) { if (seasons.indexOf(p.r.season) < 0) seasons.push(p.r.season); });
     seasons.sort(function (a, b) { return b - a; });
+    var html = '<div class="card"><div class="cardhead"><h2>Priority races</h2>' + (seasons.length > 1 ? '<select class="apps-season" aria-label="Season">' + seasons.map(function (season) {
+      return '<option value="' + season + '">' + season + '</option>';
+    }).join('') + '</select>' : '') + '</div>';
+    if (!apps.length) return html + '<p class="muted">No top-20 finish in a priority race so far.</p>';
     if (seasons[0] < thisYear && ALL.races.some(function (r) { return r.season === thisYear; })) {
       html += '<p class="muted" style="margin:0 0 10px">No priority race yet in ' + thisYear + '.</p>';
     }
-    var lost = apps.filter(function (p) { return caseOf(p.x) && p.x.forfeited; });
     seasons.forEach(function (season, i) {
-      var t = totalsFor(season)[id];
-      html += '<h3 class="prizehead"' + (i ? ' style="margin-top:18px"' : '') + '>Known prize money ' + season + ': <b>' + (t ? money(t.usd, 'USD') : '$0') + '</b>' + (t ? confGlyph(t.conf, 'Total (weakest race counted)') : '') +
-        ' <span class="muted">from ' + (t ? t.races : 0) + ' race' + (t && t.races === 1 ? '' : 's') + '</span></h3>';
-      html += simpleTable([['Date'], ['Race'], ['Place', 1], ['Time'], ['Prize', 1]], apps.filter(function (p) { return p.r.season === season; }).map(function (p) {
-        return '<tr><td class="nowrap">' + fmtDate(p.r.startDate) + '</td><td>' + raceLink(p.r) + (p.r.distance === 'multi' ? '<div class="muted">' + esc(p.ev.event) + '</div>' : '') +
-          '</td><td class="num">' + placeHtml(p.x) + '</td><td class="mark">' + (caseOf(p.x) ? '<s>' + esc(p.x.mark) + '</s>' + dqTag(caseOf(p.x)) : esc(p.x.mark)) + '</td><td class="num">' +
-          (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="' + esc(prizeUnknownTitle(p.r)) + '">?</span>') + '</td></tr>';
-      }));
+      var t = totalsFor(season)[id], mine = apps.filter(function (p) { return p.r.season === season; });
+      var lost = mine.filter(function (p) { return caseOf(p.x) && p.x.forfeited; });
+      html += '<div class="apps-block" data-season="' + season + '"' + (i ? ' hidden' : '') + '>' +
+        '<h3 class="prizehead">Known prize money ' + season + ': <b>' + (t ? money(t.usd, 'USD') : '$0') + '</b>' + (t ? confGlyph(t.conf, 'Total (weakest race counted)') : '') +
+        ' <span class="muted">from ' + (t ? t.races : 0) + ' race' + (t && t.races === 1 ? '' : 's') + '</span></h3>' +
+        simpleTable([['Date'], ['Race'], ['Place', 1], ['Time'], ['Prize', 1]], mine.map(function (p) {
+          return '<tr><td class="nowrap">' + fmtDate(p.r.startDate) + '</td><td>' + raceLink(p.r) + (p.r.distance === 'multi' ? '<div class="muted">' + esc(p.ev.event) + '</div>' : '') +
+            '</td><td class="num">' + placeHtml(p.x) + '</td><td class="mark">' + (caseOf(p.x) ? '<s>' + esc(p.x.mark) + '</s>' + dqTag(caseOf(p.x)) : esc(p.x.mark)) + '</td><td class="num">' +
+            (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="' + esc(prizeUnknownTitle(p.r)) + '">?</span>') + '</td></tr>';
+        })) +
+        '<p class="dqnote muted">Prize money is known for ' + prizeCoverage(season) + ' (“?” = not known). Excludes appearance fees and sponsor bonuses. ' +
+        CONF_LEGEND + ' A total shows the lowest confidence among its races.</p>' +
+        (lost.length ? '<p class="dqnote">Forfeited after a disqualification: <b>' + money(lost.reduce(function (t, p) { return t + (p.x.forfeitedUsd || 0); }, 0), 'USD') + '</b> <span class="muted">(' +
+          lost.map(function (p) { return esc(p.r.name) + ' ' + money(p.x.forfeited, p.r.prize.currency); }).join(', ') + '; not counted above, re-allocated to the athletes moved up).</span></p>' : '') +
+        '</div>';
     });
-    html += '<p class="dqnote muted">Prize money is known for ' + seasons.map(function (season) { return prizeCoverage(season) + (seasons.length > 1 ? ' in ' + season : ''); }).join(', ') +
-      ' (“?” = not known). Excludes appearance fees and sponsor bonuses. ' + CONF_LEGEND + ' A total shows the lowest confidence among its races.</p>';
-    if (lost.length) {
-      html += '<p class="dqnote">Forfeited after a disqualification: <b>' + money(lost.reduce(function (t, p) { return t + (p.x.forfeitedUsd || 0); }, 0), 'USD') + '</b> <span class="muted">(' +
-        lost.map(function (p) { return esc(p.r.name) + ' ' + money(p.x.forfeited, p.r.prize.currency); }).join(', ') + '; not counted above, re-allocated to the athletes moved up).</span></p>';
-    }
     return html;
   }
   function records(rec) {
@@ -903,18 +906,16 @@
         (a.birthDate ? ' · born ' + fmtDate(a.birthDate, true) + (age !== null ? ' (age ' + age + ')' : '') : (k.born ? ' · born ' + esc(k.born) : '')) + '</p>' + focusLine(id) + banLine(id) +
         '<p class="muted cardnote" style="margin:0 0 12px">This page covers every season; the season menu does not change it.</p>' + integrityCard(id);
       if (!full) {
-        var bests = '';
-        Object.keys(ALL.toplists).sort().reverse().forEach(function (season) {
-          var best = [];
+        var best = [];
+        Object.keys(ALL.toplists).sort().forEach(function (season) {
           Object.keys(ALL.toplists[season]).forEach(function (key) {
-            ALL.toplists[season][key].rows.forEach(function (r) { if (r.id === id) best.push({ d: key.replace(/-(women|men)$/, ''), r: r }); });
+            ALL.toplists[season][key].rows.forEach(function (r) { if (r.id === id) best.push({ s: season, d: key.replace(/-(women|men)$/, ''), r: r }); });
           });
-          if (!best.length) return;
-          bests += '<h3 class="prizehead"' + (bests ? ' style="margin-top:18px"' : '') + '>' + season + '</h3>' + simpleTable([['Distance'], ['Time'], ['World rank', 1], ['Where'], ['Date']], best.map(function (b) {
-            var c = caseOf(b.r);
-            return '<tr' + (c ? ' class="dq"' : '') + '><td><a href="#/distance/' + b.d + '">' + distName(b.d) + '</a></td><td class="mark">' + (c ? '<s>' + esc(b.r.mark) + '</s>' + dqTag(c) : esc(b.r.mark)) + '</td><td class="num">' + (c ? '<s>' + esc(b.r.rank) + '</s>' : esc(b.r.rank)) + '</td><td>' + esc(b.r.venue) + '</td><td class="nowrap">' + fmtDate(b.r.date) + '</td></tr>';
-          }));
         });
+        var bests = best.length ? simpleTable([['Season'], ['Distance'], ['Time'], ['World rank', 1], ['Where'], ['Date']], best.map(function (b) {
+          var c = caseOf(b.r);
+          return '<tr' + (c ? ' class="dq"' : '') + '><td>' + b.s + '</td><td><a href="#/distance/' + b.d + '">' + distName(b.d) + '</a></td><td class="mark">' + (c ? '<s>' + esc(b.r.mark) + '</s>' + dqTag(c) : esc(b.r.mark)) + '</td><td class="num">' + (c ? '<s>' + esc(b.r.rank) + '</s>' : esc(b.r.rank)) + '</td><td>' + esc(b.r.venue) + '</td><td class="nowrap">' + fmtDate(b.r.date) + '</td></tr>';
+        })) : '';
         html += '<div class="grid2"><div class="card"><h2>Season bests</h2>' + (bests || '<p class="muted">Not in a season top 100 at marathon, half marathon or 10 km.</p>') + '</div>' +
           appsCard(id) + '</div></div>' + athleteNotesCard(id) + athleteEntriesCard(id);
         return html + '<p class="muted">Career details (personal bests, full results, honours) are added gradually, a few athletes per update. ' +
@@ -1072,6 +1073,11 @@
       t.parentNode.replaceChild(span, t);
     }
   }, true);
+  app.addEventListener('change', function (e) {
+    if (!e.target.classList.contains('apps-season')) return;
+    var card = e.target.closest('.card');
+    Array.prototype.forEach.call(card.querySelectorAll('.apps-block'), function (b) { b.hidden = b.getAttribute('data-season') !== e.target.value; });
+  });
   app.addEventListener('click', function (e) {
     var back = e.target.closest('[data-back]');
     if (back && history.length > 1) { e.preventDefault(); history.back(); return; }
