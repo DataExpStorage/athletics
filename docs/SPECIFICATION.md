@@ -77,6 +77,17 @@ stay in the repository and on the dashboard.
 - The dashboard has a season selector. Upcoming races, Running next and the newsletter
   work across the year boundary: in December they include the January races of the next
   season, once those are known.
+- The site opens on the current year's season. A season picked in the selector is kept
+  until the year it was picked in ends, so from 1 January everyone opens on the new
+  season.
+- One page per athlete, covering every season: the selector does not change it.
+  Priority races (with each season's known prize money), All results and Season bests
+  are shown per season, newest first; a season with no result is left out. The
+  selector sets the season of the Overview, Races, distance lists, Latest runs and the
+  prize money page.
+- Profiles keep every season's results they have read (`resultsBySeason`). World
+  Athletics shows the current season only, so a refresh replaces that season, keeps the
+  earlier ones, and never replaces a stored list with an empty one.
 
 Limits found when building this:
 

@@ -4,6 +4,10 @@ Who gets a profile is decided by the yearly focus lists (scripts/update_focus.py
 Profiles are refreshed when older than the configured number of days, or when the
 athlete has a newer qualifying result than the profile.
 
+A profile keeps every season's results it has read (resultsBySeason): the results tab
+shows the current season only, so a refresh replaces that season and keeps the earlier
+ones, and an empty list never replaces a stored one.
+
 Since the World Athletics redesign of 2026-12-14 a profile is spread over several tab
 pages (TABS); each carries the athlete header. The representative (manager) is no longer
 shown: the one read before the redesign is kept as it was.
@@ -304,6 +308,17 @@ def country_name(code):
     return COUNTRY_NAMES.get(code)
 
 
+def results_by_season(old, season, year):
+    """The stored seasons' results with the season just read put in. Older profiles hold
+    one season as seasonResults/seasonYear; they are carried over."""
+    by = dict((old or {}).get("resultsBySeason") or {})
+    if (old or {}).get("seasonResults") and old.get("seasonYear"):
+        by.setdefault(str(old["seasonYear"]), old["seasonResults"])
+    if year and (season or not by.get(str(year))):
+        by[str(year)] = season
+    return dict(sorted(by.items(), reverse=True))
+
+
 def fetch_profile(aid, path, old=None):
     """The athlete's profile in the stored format, read from the tab pages."""
     pages = dict((tab, wa.fetch("%s/%s" % (path, tab))) for tab in TABS)
@@ -324,8 +339,7 @@ def fetch_profile(aid, path, old=None):
         "male": male if male is not None else old.get("male"),
         "personalBests": pbs,
         "seasonBests": sbs,
-        "seasonYear": year or (int(sb_year) if str(sb_year or "").isdigit() else None),
-        "seasonResults": season,
+        "resultsBySeason": results_by_season(old, season, year or (int(sb_year) if str(sb_year or "").isdigit() else None)),
         "roadProgression": parse_progression(pages["progression"], names),
         "honours": parse_honours(pages["honours"]),
         "worldRankings": parse_rankings(wa.rsc_texts(pages["current_world_ranking"])),
