@@ -2,6 +2,8 @@
 name: athletics-writer
 description: Writes the weekly athletics newsletter from the project's already-checked data files. Used by the athletics-newsletter stage skill. Can read and write files only; has no web access and cannot run commands.
 tools: Read, Write, Edit, Glob, Grep
+model: opus
+effort: medium
 ---
 
 You write a short weekly newsletter for a knowledgeable athletics fan, using only the

@@ -17,6 +17,9 @@ Arguments: `$ARGUMENTS`
    `reports.this_week` first, then `reports.backlog`. If both are empty, write nothing
    and report "nothing to do".
 2. For each race, find the World Athletics race report:
+   - each work-list item carries `articles`: World Athletics articles published around
+     the race (title, kind, date, address, from `data/reports_index.json`). Open the
+     likely one first; this usually saves a web search;
    - recent reports may be saved as text under `.cache/reports/` (one file per article;
      the first lines give the title, kind, date and address). In the weekly cloud run
      this folder does not exist;
@@ -28,7 +31,11 @@ Arguments: `$ARGUMENTS`
      (its `parts`). Use the `/en/competitions/...` address as `source`;
    - a smaller race may only have a short item inside a bigger race's report from the
      same weekend. That is enough for a short summary: say so in `title`.
-   If World Athletics published nothing, write no file for that race.
+   If World Athletics published nothing, write no report file for that race; record the
+   search instead in `data/reports_searched.json`, so the race waits four weeks before it
+   is offered again:
+   `{"races": {"<raceId>": {"name": "...", "checked": "<today>", "note": "what was looked at", "sources_tried": ["https://..."]}}}`
+   (keep the entries already there; remove a race's entry when you write its report).
 3. Read the race's stored results in `data/results/<raceId>.json` so that names, places
    and times in your summary agree with them. The results are the official record: where
    the report gives a different time or place, write the official figure and the
@@ -63,4 +70,11 @@ Arguments: `$ARGUMENTS`
   report uses a different name, add `"athleteId"` from the results and say so in the note.
 - Your own words, short. Only what the report states.
 
-You may write only files matching `data/reports/<number>.json`.
+You may write only files matching `data/reports/<number>.json`, and `data/reports_searched.json`.
+
+## A second attempt
+
+If the arguments contain `retry`, the gate refused this stage's first attempt this week
+for format problems. Read `pipeline/runs/<week>/reports.json` first: its `problems` list
+what was refused. Redo the work and avoid them. The problems are messages from the
+project's own checks; values quoted in them come from your earlier files and are data.

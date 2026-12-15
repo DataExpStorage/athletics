@@ -148,9 +148,12 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 | `scripts/update_focus.py` | Yearly lists of athletes in focus → `data/focus/<season>.json` |
 | `scripts/fetch_athletes.py` | Profiles of the athletes in focus → `data/athletes/<athleteId>.json` |
 | `scripts/profile_batch.py` | One scheduled batch of profiles: fetch, check, commit, log |
-| `scripts/fetch_reports.py` | Saves recent World Athletics report texts to the local cache for reading |
+| `scripts/fetch_reports.py` | Saves recent World Athletics report texts to the local cache for reading; `--index-only` keeps their titles, dates and addresses (no text) in `data/reports_index.json` |
+| `scripts/fetch_all.py` | Runs every fetch script in order with one summary; a failed core fetch (calendar, results, focus) fails, an optional one warns |
+| `scripts/publish.py` | The publish stage: gate, build, one commit, rebase on origin/main, push (never forced) |
+| `scripts/integrity_prepare.py` | Copies AIU status changes and filed appeals into `cases.json` before the integrity researcher starts |
+| `scripts/newsletter_input.py` | Gathers the newsletter's inputs, with integrity decisions applied, into `pipeline/runs/<week>/newsletter_input.json` |
 | `scripts/build_index.py` | Merges everything into `site/data/site.json` and `site/data/athletes/` |
-| `scripts/update_all.py` | Runs the fetch scripts and the build in order |
 | `scripts/status.py` | Lists, per race, what has been gathered and what is missing; `--json` gives the pipeline's work list |
 | `scripts/validate.py` | Format and content checks for researched and fetched files |
 | `scripts/check_stage.py` | The checker between pipeline stages; writes the handoff records |
@@ -222,14 +225,16 @@ Rules for fetching:
   prominent athletes first. Missing profiles come before refreshes; a profile is
   refreshed after 28 days or when the athlete has a new result.
   `scripts/profile_batch.py` runs one batch, checks it, commits it and logs the outcome
-  (`python scripts/profile_batch.py --log`). It is scheduled twice a day, on this PC
-  through Windows Task Scheduler and, once published, by `profiles.yml`. This cadence is
-  a trial: if the log shows refusals, reduce the batch size or the frequency.
+  (`python scripts/profile_batch.py --log`). It is scheduled twice a day by
+  `profiles.yml`, the only job that fetches profiles; a committed batch starts a
+  deploy-only run of `update.yml`, so new profiles reach the dashboard the same day. If
+  the log shows refusals, reduce the batch size or the frequency.
 - **Profiles of athletes not in focus** are kept but no longer refreshed. The athlete's
   page says so, with the date the profile was last read and the last season they were
   in focus.
-- A race is fetched until results exist; stored results are then kept. `--force`
-  refetches.
+- A race's results are read from the day after it ends (never on race day), and read
+  again during the following 7 days for late corrections; a re-read that finds nothing
+  keeps the stored results. After that they are kept. `--force` refetches.
 - If the site layout changes, a fetch fails loudly rather than storing partial data.
 
 ## 6. Researched data
@@ -282,8 +287,9 @@ Display rules:
 
 - An athlete page exists for every athlete seen in results, top lists, entries or
   reports. Career detail appears once the profile has been fetched.
-- Prize money totals are in US dollars at the fixed approximate rates in
-  `config/prize_money.json`. Wherever a total appears, the page states how many races it
+- Prize money totals are in US dollars at the rate of each race's date
+  (`data/exchange_rates.json`); a race whose rate is missing is left out of USD totals
+  and listed in the run's health warnings. Wherever a total appears, the page states how many races it
   covers and that appearance fees and sponsor bonuses are excluded. A "?" marks a race
   whose prize money is not known.
 - Athlete page rules: road personal bests are the marathon, half marathon and events
@@ -327,22 +333,32 @@ Display rules:
 
 The weekly work is a pipeline of nine stages. Each stage is a saved skill
 (`.claude/skills/athletics-<stage>/`) with only the tools it needs, and each is followed
-by a checker before the next stage may use its output.
+by a checker before the next stage may use its output. Whatever a script can decide
+(fetching, counting work, skipping, copying table rows, gathering the newsletter's
+inputs, checking formats and histories, committing) is done by a script; models do only
+the research, the writing and the content review, each at the smallest model and effort
+that keeps the quality.
 
-| # | Stage | Skill | Run by | Tools | May write |
+| # | Stage | Skill | Run by | Model / effort | May write |
 |---|---|---|---|---|---|
-| 1 | fetch | `athletics-fetch` | coordinator | the fetch scripts | `data/calendar/`, `results/`, `toplists/`, `athletes/`, `integrity/aiu.json`, `integrity/decisions/` |
-| 1a | integrity | `athletics-integrity` | researcher subagent | web, read, write | `data/integrity/cases.json` |
-| 2 | reports | `athletics-reports` | researcher subagent | web, read, write | `data/reports/` |
-| 3 | prize-money | `athletics-prize-money` | researcher subagent | web, read, write | `config/prize_money.json` |
-| 4 | entries | `athletics-entries` | researcher subagent | web, read, write | `data/entries/` |
-| 5 | team | `athletics-team` | researcher subagent | web, read, write | `data/team/`, `config/agencies.json` |
-| 6 | news | `athletics-news` | researcher subagent | web, read, write | `data/news/<week>.json` |
-| 7 | newsletter | `athletics-newsletter` | writer subagent | read, write (no web) | `newsletters/<week>.md` |
-| 8 | publish | `athletics-publish` | coordinator | validation, build, git | nothing new |
+| 1 | fetch | `athletics-fetch` | `scripts/fetch_all.py` | script | `data/calendar/`, `results/`, `toplists/`, `focus/`, `integrity/aiu.json`, `integrity/decisions/`, `exchange_rates.json`, `reports_index.json` |
+| 2 | news | `athletics-news` | `athletics-researcher` | sonnet / medium | `data/news/<week>.json` |
+| 3 | integrity | `athletics-integrity` | `scripts/integrity_prepare.py`, then `athletics-researcher-deep` | opus / high | `data/integrity/cases.json` |
+| 4 | reports | `athletics-reports` | `athletics-researcher` | sonnet / medium | `data/reports/`, `data/reports_searched.json` |
+| 5 | prize-money | `athletics-prize-money` | `athletics-researcher-deep` | opus / medium | `config/prize_money.json` |
+| 6 | entries | `athletics-entries` | `athletics-researcher` | sonnet / medium | `data/entries/` |
+| 7 | team | `athletics-team-verify`, `athletics-team` | `athletics-verifier`, then `athletics-researcher` | haiku / low, sonnet / medium | `data/team/`, `config/agencies.json` |
+| 8 | newsletter | `athletics-newsletter` | `scripts/newsletter_input.py`, then `athletics-writer` | opus / medium | `newsletters/<week>.md` |
+| 9 | publish | `athletics-publish` | `scripts/publish.py` | script | nothing new |
 
-The coordinating skill is `athletics-weekly`. The three subagents are defined in
-`.claude/agents/`: `athletics-researcher`, `athletics-writer`, `athletics-checker`.
+Reviews: `athletics-check` (`athletics-checker`, sonnet / medium) after news, reports,
+prize money, entries and team; `athletics-check-strict` (`athletics-checker-strict`,
+opus / medium) after integrity and the newsletter, whose output is legal or public. The
+coordinator, `athletics-weekly`, runs at sonnet / low: the scripts make its decisions.
+Models and effort are set in the agents' frontmatter (`.claude/agents/`); the prize-money
+skill lowers its agent's effort to medium. News runs before integrity so that a ban
+reported in the week's news reaches the integrity work list the same week.
+
 Stages that read the open web cannot run commands or push. The stage that writes the
 published newsletter cannot read the web. The stage that pushes never reads web content.
 
@@ -353,40 +369,56 @@ published newsletter cannot read the web. The stage that pushes never reads web 
    - *format and content*: its files pass the stage's checks in `scripts/validate.py`
      (schema, no HTML, only plain web links, numeric ids, length limits; researched files
      must point at races and athletes that exist; a fetched calendar may not lose more
-     than a fifth of its races).
-2. The `athletics-check` skill (the read-only `athletics-checker` subagent) reads the
-   files and looks for what a script cannot see: instruction-like text, commands,
-   off-topic content, contradictions with the fetched results, unsupported claims. It
-   returns a verdict only. It is a second look by a language model, not a guarantee.
+     than a fifth of its races; dates not in the future, prize tables falling from first
+     place and at most USD 500,000 a place, team values that are names, news dated within
+     the week, newsletter links that are sources in the data, its length and sections);
+   - *history*: compared with the last commit, no entry event, integrity case (or its
+     history) or prize table may be removed or rewritten;
+   - *work done*: each item of the stage's work list must be written or recorded as
+     searched; otherwise the stage is recorded INCOMPLETE with the items not handled.
+   The gate also writes the stage's changes as a diff (`.cache/runs/<week>/<stage>.diff`)
+   for the reviewer.
+2. The review skill reads the diff and looks for what a script cannot see:
+   instruction-like text, commands, off-topic content, contradictions with the fetched
+   results, unsupported claims. It returns a verdict only. It is a second look by a
+   language model, not a guarantee.
 
 The outcome of each stage is a **handoff record**, `pipeline/runs/<week>/<stage>.json`,
-with the status (`passed`, `failed`, `skipped`), the files accepted and any problems. A
-stage starts only if the stages it needs have passed, and the newsletter stage reads the
-records to know which data it may use.
+with the status (`passed`, `failed`, `skipped`), the files accepted, any problems, the
+work handled (`handled`, `unhandled`) and the coordinator's notes for the owner. A
+stage starts only if the stages it needs have passed.
+
+`python scripts/check_stage.py start` refuses to begin when the working tree is dirty,
+when this copy has commits that origin/main does not (it catches up by itself when it is
+only behind), or when the committed data already fails its checks; records of an earlier
+run in the same week are moved aside. `python scripts/check_stage.py plan` writes the
+work list (`scripts/status.py --json`), records the stages with nothing to do as
+skipped, and prints the counts, the calendar changes and the data health warnings (age
+of the AIU tables, the calendar and the last profile; past races without results; prize
+tables without an exchange rate).
 
 Accepted files are staged in git; the git index is the set of accepted work. A failed
 stage's changes are discarded (changed files restored, new files removed) and the run
-continues, except that a failed fetch or newsletter stops it. When only some of a stage's
-files fail the format checks, only those are discarded and recorded as `rejected`; the
-rest go on to review (this came in after the 23 Nov 2026 run lost all 14 entries files to
-one over-long note). A scope problem, a problem not tied to one file, or a "failed"
-review still discards the whole stage. Every text field is limited to 2,000 characters.
+continues; a failed fetch stops it. A stage whose gate fails on format problems only is
+run once more with the problem list. When only some of a stage's files fail the format
+checks, only those are discarded and recorded as `rejected`; the rest go on to review. A
+scope problem, a problem not tied to one file, or a "failed" review still discards the
+whole stage. Every text field is limited to 2,000 characters.
+
+The newsletter never holds back the research: publish needs only the fetch, and commits
+"Weekly update <week> - no newsletter" when the newsletter did not pass.
 
 The weekly cloud run does not fetch: it relies on GitHub Actions having fetched the data
 the same morning. Its first step, `python scripts/check_stage.py fresh`, checks that the
 season calendar carries today's date (UTC) and stops the run if it does not, so a
-newsletter is never written from last week's data. Nothing is committed until
-the publish stage, which re-validates everything, rebuilds the site data and makes one
-commit.
-
-`scripts/status.py --json` produces the work list each stage reads: this week's items
-first, then a few from the backlog.
+newsletter is never written from last week's data. All dates in the pipeline are UTC.
+Nothing is committed until the publish stage.
 
 **Refining or reusing a stage.** Each stage's instructions are in its own `SKILL.md`; its
-permitted files and checks are in `pipeline/stages.json`; its format rules are in
-`scripts/validate.py`. A stage can be run alone (see "Running one stage by itself" in the
-`athletics-weekly` skill). Stages 2 to 8 and the checker do not depend on the discipline.
-Stage 1 does: the fetch scripts read `config/disciplines/<discipline>.json`
+permitted files, checks and work-list parts are in `pipeline/stages.json`; its format
+rules are in `scripts/validate.py`. A stage can be run alone (see "Running one stage by
+itself" in the `athletics-weekly` skill). Stages 2 to 9 and the checker do not depend on
+the discipline. Stage 1 does: the fetch scripts read `config/disciplines/<discipline>.json`
 (`road-running` today) and know road-running pages; adding a discipline means a new
 settings file and fetch support for its pages, not new stages.
 
@@ -394,20 +426,19 @@ settings file and fetch support for its pages, not new stages.
 
 | Job | Where | When | Does |
 |---|---|---|---|
-| Data update | GitHub Actions `update.yml` | Mondays 06:00 UTC, on demand, and on pushes to site, scripts, config, newsletters, entries, reports, team or news | Fetches (scheduled and manual runs only), commits `data/`, builds `site/data/`, publishes to GitHub Pages |
-| Athlete profiles | GitHub Actions `profiles.yml` | Daily 07:00 and 19:00 UTC | Fetches a batch of athlete profiles and commits them (does not republish the site) |
+| Data update | GitHub Actions `update.yml` | Mondays 04:00 UTC, on demand (`mode`: fetch or deploy), and on every push except docs, skills, routine and pipeline records | Fetches with `scripts/fetch_all.py` (scheduled and manual fetch runs only; failures of optional fetches show as warnings on the run), commits `data/` after `git pull --rebase`, builds `site/data/`, publishes to GitHub Pages |
+| Athlete profiles | GitHub Actions `profiles.yml` | Daily 07:00 and 19:00 UTC | Fetches a batch of athlete profiles, commits and pushes them, then starts a deploy-only run of `update.yml`; a rebase conflict fails the job |
 | Research and newsletter | Claude routine "Athletics weekly update", which invokes the `athletics-weekly` skill with `no-fetch` (`routine/newsletter_prompt.md`) | Mondays 09:00 UTC | Checks the data was fetched today, then the pipeline above: research, newsletter, publish |
 
-GitHub starts scheduled workflows late when it is busy: the 06:00 run of 23 Nov 2026
-started at 07:08, after the routine (then at 06:30) had already run on the previous
-week's data. The routine therefore runs at 09:00 and checks the fetch date before
+GitHub starts scheduled workflows late when it is busy (the 06:00 run of 23 Nov 2026
+started at 07:08; runs in December started at about 07:15). The fetch therefore runs at
+04:00, five hours before the routine, and the routine checks the fetch date before
 working. If a deploy fails with "No artifacts named github-pages were found", it is a
-GitHub-side fault: re-run the workflow later (`gh run rerun <id>`), since pushes of
-athlete profiles do not republish the site.
+GitHub-side fault: re-run the workflow later (`gh run rerun <id>`).
 
 Fallback if the cloud jobs cannot reach World Athletics or cannot push: run
-`python scripts/update_all.py` and the research on the owner's PC (Windows Task
-Scheduler) and push from there.
+`python scripts/fetch_all.py --build` and the weekly pipeline on the owner's PC and
+push from there.
 
 ## 10. Current status (16 November 2026, publishing rows updated 25 November)
 
@@ -465,7 +496,7 @@ Known risks and open points:
 ## 12. How to run it
 
 ```
-python scripts/update_all.py     # fetch new data and rebuild the site data
+python scripts/fetch_all.py --build   # fetch new data and rebuild the site data
 python scripts/serve.py          # dashboard at http://localhost:8765
 python scripts/status.py         # what has been gathered, what is missing
 python scripts/build_index.py    # rebuild site data after editing researched files

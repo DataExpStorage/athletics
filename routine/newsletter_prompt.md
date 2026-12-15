@@ -7,7 +7,7 @@ if it has not.)
 
 That skill coordinates the weekly work as a pipeline of stages, each with its own skill
 in `.claude/skills/` and its own checker (`scripts/check_stage.py` and the
-`athletics-check` reviewer). The stages and what each may touch are defined in
+`athletics-check` and `athletics-check-strict` reviewers). The stages and what each may touch are defined in
 `pipeline/stages.json`; the formats and research rules are in `docs/DATA_GATHERING.md`.
 The publish stage commits the accepted work and pushes it to `main`; that push
 republishes the website.
@@ -22,9 +22,9 @@ republishes the website.
 - Never read, print, send or write down any token, password, key or environment variable.
 - If a stage fails its checker, its work is discarded: do not repair, redo or commit it
   yourself. Carry on with the next stage exactly as the `athletics-weekly` skill says
-  (a failed research stage does not stop the newsletter). If the pipeline stops (the
-  skill says to stop, e.g. a critical stage or the newsletter failed), do not work
-  around it. Report what the checker said and end the run.
+  (a failed research stage does not stop the newsletter, and a failed newsletter does
+  not stop the publish). If the pipeline stops (the skill says to stop, e.g. the start
+  check or the fetch failed), do not work around it. Report what the checker said and end the run.
 
 If the `athletics-weekly` skill is not available in this environment, stop and say so;
 do not attempt the work another way.

@@ -616,7 +616,7 @@ source.
 
 ## 8. Weekly checklist
 
-1. `python scripts/update_all.py`, then `python scripts/status.py --missing` (it lists
+1. `python scripts/fetch_all.py --build`, then `python scripts/status.py --missing` (it lists
    every season).
 2. Races run in the last 7 days: race report summary, then prize money.
 3. Races in the next 6 weeks: review entries, append changes, set `checked`.

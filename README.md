@@ -7,7 +7,7 @@ championship road races and 15 consistently fast "extra" races. Data comes from 
 ## Use it on this PC
 
 ```
-python scripts/update_all.py   # fetch new data and rebuild the site data
+python scripts/fetch_all.py --build   # fetch new data and rebuild the site data
 python scripts/serve.py        # open the dashboard at http://localhost:8765
 ```
 

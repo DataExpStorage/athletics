@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # to start a deploy-only run of update.yml after a committed batch
 
 concurrency:
   group: update
@@ -28,6 +29,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          before=$(git rev-parse HEAD)
           python scripts/profile_batch.py
-          git pull --rebase -q || true
-          git push
+          if [ "$(git rev-parse HEAD)" = "$before" ]; then exit 0; fi   # nothing committed
+          if ! git pull --rebase -q origin main; then
+            git rebase --abort || true
+            echo "::error::The profile batch could not be put on top of main (conflict); it was not pushed."
+            exit 1
+          fi
+          git push origin HEAD:main
+          # pushes made with the Actions token start no workflow: ask for a deploy so the
+          # new profiles reach the dashboard today
+          gh workflow run update.yml -f mode=deploy || echo "::warning::Could not start the deploy; the profiles appear with the next deploy."
+        env:
+          GH_TOKEN: ${{ github.token }}

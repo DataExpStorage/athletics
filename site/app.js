@@ -768,8 +768,12 @@
     if (!r) return notFound();
     var html = '<a class="back" href="#/races">← All races</a><h1>' + esc(r.name) + '</h1><p class="sub">' + fmtDate(r.startDate, true) + ' · ' + esc(r.venue) +
       ' · ' + distName(r.distance) + ' &nbsp; ' + tierBadge(r) + '</p>';
+    if (r.notInCalendar) {
+      html += '<p class="muted cardnote" style="margin:0 0 12px">No longer in the World Athletics calendar since ' + fmtDate(r.notInCalendar, true) +
+        ' (cancelled or re-labelled); kept here because results or research refer to it.</p>';
+    }
     if (!isRun(r)) {
-      return html + '<div class="card">' + (r.startDate > TODAY ? 'This race has not been run yet.' : 'Results are not available from World Athletics yet.') + '</div>' + entriesCard(r);
+      return html + '<div class="card">' + (r.notInCalendar ? 'No results: the race is no longer in the World Athletics calendar.' : r.startDate > TODAY ?'This race has not been run yet.' : 'Results are not available from World Athletics yet.') + '</div>' + entriesCard(r);
     }
     var evs = r.events.slice().sort(function (a, b) { return (a.distance < b.distance ? -1 : a.distance > b.distance ? 1 : 0) || (a.gender === 'W' ? -1 : 1); });
     html += reportCard(r) + '<div class="grid2">' + evs.map(function (ev) {

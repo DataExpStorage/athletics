@@ -3,6 +3,7 @@
 A race is fetched until results are found; after that the stored file is kept.
 Run with --force to refetch everything.
 """
+import datetime
 import os
 import re
 import sys
@@ -10,6 +11,7 @@ import sys
 import wa
 
 RESULTS_PAGE = "/en/competitions/calendar-results/results/%s"
+RECHECK_DAYS = 7  # stored results are read again for this many days after the race
 GENDER = {"m": "M", "w": "W", "x": "X"}
 
 
@@ -122,11 +124,15 @@ def main():
     cfg = wa.config()
     today = wa.today()
     got = missing = kept = errors = incomplete = 0
+    recheck_from = (wa.today_date() - datetime.timedelta(days=RECHECK_DAYS)).isoformat()
     for race in wa.all_races():
-        if race["startDate"] > today:
-            continue
+        if race.get("endDate", race["startDate"]) >= today:
+            continue  # results are read the day after the race ends, never on race day
         path = os.path.join(wa.DATA, "results", "%s.json" % race["id"])
-        if os.path.exists(path) and not force:
+        stored = os.path.exists(path)
+        # stored results are read again during the week after the race: late finishers,
+        # corrected times and disqualifications reach the results page in those days
+        if stored and not force and race.get("endDate", race["startDate"]) < recheck_from:
             kept += 1
             continue
         try:
@@ -152,8 +158,14 @@ def main():
             have = set((e["eventId"], e["gender"]) for e in events)
             events = events + [e for e in old["events"] if (e["eventId"], e["gender"]) not in have]
         if not events:
+            if stored:
+                kept += 1  # a re-read that found nothing keeps what is stored
+                continue
             missing += 1
             print("  no results yet:", race["startDate"], race["name"].encode("ascii", "replace").decode())
+            continue
+        if stored and (wa.load_json(path) or {}).get("events") == events:
+            kept += 1  # re-read, unchanged
             continue
         wa.save_json(path, {
             "id": race["id"],
@@ -162,7 +174,7 @@ def main():
             "events": events,
         })
         got += 1
-    print("Results: %d new, %d already stored, %d without results%s%s" % (
+    print("Results: %d new or updated, %d already stored, %d without results%s%s" % (
         got, kept, missing,
         ", %d incomplete (multi-day, not saved)" % incomplete if incomplete else "",
         ", %d could not be read" % errors if errors else ""))

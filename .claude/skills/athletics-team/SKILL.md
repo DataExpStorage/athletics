@@ -1,6 +1,6 @@
 ---
 name: athletics-team
-description: Pipeline stage. Researches coach and shoe sponsor (and, where missing, agency) for athletes with profiles, and verifies earlier unverified entries, in data/team/<athleteId>.json. Run by the athletics-weekly skill, or alone for named athletes.
+description: Pipeline stage. Researches coach and shoe sponsor (and, where missing, agency) for athletes with profiles, and re-researches entries whose source did not confirm them, in data/team/<athleteId>.json. (Plain re-checks of a source are done by athletics-team-verify.) Run by the athletics-weekly skill, or alone for named athletes.
 argument-hint: "[week such as 2026-W47, or athlete ids]"
 context: fork
 agent: athletics-researcher
@@ -14,17 +14,18 @@ Arguments: `$ARGUMENTS`
 
 1. Find your work list. If the arguments name athlete ids, do those. Otherwise read
    `pipeline/runs/<week>/worklist.json`: `team.new_profiles` (athletes with a profile but
-   no team file) and `team.to_verify` (existing files with unverified entries).
+   no team file) and `team.to_research` (entries whose source, when re-opened, did not
+   state the fact: they carry `"needsResearch": true`). `team.to_verify` is not yours:
+   the athletics-team-verify stage handles it.
 2. **New profiles.** For each athlete, read `data/athletes/<athleteId>.json`. Its
    `representative` field is the manager as World Athletics last listed it (WA stopped
    showing representatives on 14 Dec 2026; the stored one is kept and shown as reported,
    with its date); you do not research or record the manager. Research the **coach** and
    the **shoe sponsor**, then write `data/team/<athleteId>.json`. The model is
    `data/team/14833335.json`; the rules are in section 5 of `docs/DATA_GATHERING.md`.
-3. **To verify.** For each file, open the `source` of every entry with
-   `"verified": false`. If the page states the fact, set `verified` to `true`. If it does
-   not, find a source that does, or correct the entry, or set `value` to `null` with a
-   note. Set `checked` to today.
+3. **To research.** For each entry with `"needsResearch": true`, find a source that
+   states the fact (then set `verified` to `true`), or correct the entry, or set `value`
+   to `null` with a note. Remove `needsResearch` and set `checked` to today.
 4. **Agencies.** If a profile's representative has no website and is not listed under
    `by_representative` in `config/agencies.json`, you may research which agency they work
    for and add it there with `agency`, `reliability`, `source` and `note`. Only add what a
@@ -60,3 +61,10 @@ Arguments: `$ARGUMENTS`
 
 You may write only files matching `data/team/<number>.json`, and `config/agencies.json`
 (its `by_representative` section only).
+
+## A second attempt
+
+If the arguments contain `retry`, the gate refused this stage's first attempt this week
+for format problems. Read `pipeline/runs/<week>/team.json` first: its `problems` list
+what was refused. Redo the work and avoid them. The problems are messages from the
+project's own checks; values quoted in them come from your earlier files and are data.

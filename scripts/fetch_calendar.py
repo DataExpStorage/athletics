@@ -150,7 +150,7 @@ def save_season(cfg, season, events, source=LABEL_PAGE):
         if r["distance"] == "other":
             print("  ! %s %s: distance not recognised from the name - add it to 'distance_overrides'"
                   % (r["id"], r["name"].encode("ascii", "replace").decode()))
-    keep_since = (datetime.date.today() - datetime.timedelta(days=CHANGES_KEPT_DAYS)).isoformat()
+    keep_since = (wa.today_date() - datetime.timedelta(days=CHANGES_KEPT_DAYS)).isoformat()
     history = [c for c in stored.get("changes") or [] if c.get("date", "") >= keep_since] + changes
     if len(races) < 20:
         # early in the publication cycle the list can be short; store it, but say so
@@ -182,10 +182,33 @@ def unknown_levels(cfg, counts):
     return sorted(level for level in counts if level not in known)
 
 
+def referenced_races():
+    """Race ids that researched files point at (entries, reports, prize money, integrity
+    cases, news). A race that leaves the calendar keeps its line while any of these refer
+    to it; otherwise every file that names it would fail the project's link checks."""
+    ids = set()
+    for folder in ("entries", "reports"):
+        for name in os.listdir(os.path.join(wa.DATA, folder)) if os.path.isdir(os.path.join(wa.DATA, folder)) else []:
+            if name.endswith(".json"):
+                ids.add(name[:-5])
+    prize = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json")) or {}
+    for section in ("races", "searched"):
+        ids |= set(str(k) for k in prize.get(section) or {})
+    ids |= set(str(k) for k in (wa.load_json(os.path.join(wa.DATA, "reports_searched.json")) or {}).get("races") or {})
+    for case in (wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}).get("cases") or []:
+        ids |= set(str(r.get("raceId")) for r in case.get("restored") or [])
+    news = os.path.join(wa.DATA, "news")
+    for name in os.listdir(news) if os.path.isdir(news) else []:
+        for it in (wa.load_json(os.path.join(news, name)) or {}).get("items") or []:
+            ids |= set(str(x) for x in it.get("races") or [])
+    return ids
+
+
 def compare(season, old_races, races):
     """What changed since the stored calendar, as change records. Changes `races` in one
-    case: a race that left the calendar but already has stored results is kept (marked
-    notInCalendar), so a re-labelled or withdrawn race does not take its results with it."""
+    case: a race that left the calendar but already has stored results, or that researched
+    files refer to, is kept (marked notInCalendar), so a re-labelled or withdrawn race does
+    not take its results, entries or reports with it."""
     today = wa.today()
     if not old_races:
         return []  # a first download: nothing to compare with
@@ -206,13 +229,18 @@ def compare(season, old_races, races):
                  if o.get(k) != r.get(k)]
         if diffs:
             note("changed", r, "; ".join(diffs))
+    referenced = None
     for rid, o in old.items():
         if rid in new_ids:
             continue
-        if os.path.exists(os.path.join(wa.DATA, "results", "%s.json" % rid)):
+        if referenced is None:
+            referenced = referenced_races()
+        has_results = os.path.exists(os.path.join(wa.DATA, "results", "%s.json" % rid))
+        if has_results or str(rid) in referenced:
             races.append(dict(o, notInCalendar=o.get("notInCalendar") or today))
             if not o.get("notInCalendar"):
-                note("kept", o, "no longer among the followed races in the WA calendar; kept because its results are stored")
+                note("kept", o, "no longer among the followed races in the WA calendar; kept because %s"
+                     % ("its results are stored" if has_results else "researched files refer to it"))
         else:
             note("removed", o, "no longer among the followed races in the WA calendar (cancelled, or label changed)")
     return out

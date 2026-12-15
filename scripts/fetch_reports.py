@@ -7,9 +7,14 @@ copyright, so they stay in the local cache and are never committed or published.
 summaries written from them go in data/reports/{raceId}.json (see
 routine/newsletter_prompt.md).
 
-Usage: python scripts/fetch_reports.py          list articles and save new ones
-       python scripts/fetch_reports.py --cached use the downloaded lists and texts (only
-                                                what is not in the cache yet is requested)
+The list itself (title, kind, date and address of each article, no text) is kept in
+data/reports_index.json, which is committed: the weekly cloud run, which has no cache,
+uses it to find the report of each race without searching the web.
+
+Usage: python scripts/fetch_reports.py              list articles and save new ones
+       python scripts/fetch_reports.py --cached     use the downloaded lists and texts (only
+                                                    what is not in the cache yet is requested)
+       python scripts/fetch_reports.py --index-only update data/reports_index.json only
 """
 import os
 import re
@@ -20,6 +25,8 @@ import wa
 TAG = "world-athletics-label-road-races"
 STORY_PAGE = "/en/competitions/world-athletics-label-road-races/news/%s"
 OUT = os.path.join(wa.CACHE, "reports")
+INDEX = os.path.join(wa.DATA, "reports_index.json")
+INDEX_KEEP_DAYS = 120  # articles older than this are dropped from the index
 KIND = {"previews": "preview", "reports": "report"}
 MAX_STORIES = 100  # the API serves the latest 100 stories of the whole site
 
@@ -53,11 +60,27 @@ def body(story, max_age_hours):
     return "\n\n".join(paragraphs)
 
 
+def save_index(found):
+    """Merge the listed articles into data/reports_index.json (metadata only)."""
+    import datetime
+    old = (wa.load_json(INDEX) or {}).get("articles") or []
+    by_slug = dict((a["slug"], a) for a in old if isinstance(a, dict) and a.get("slug"))
+    for a in found:
+        by_slug[a["slug"]] = a
+    keep_from = (wa.today_date() - datetime.timedelta(days=INDEX_KEEP_DAYS)).isoformat()
+    articles = sorted((a for a in by_slug.values() if (a.get("date") or "") >= keep_from),
+                      key=lambda a: (a.get("date") or "", a["slug"]), reverse=True)
+    wa.save_json(INDEX, {"source": wa.DAPI + "/stories", "updated": wa.today(), "articles": articles})
+    print("Report index: %d articles listed now, %d kept (last %d days)." % (len(found), len(articles), INDEX_KEEP_DAYS))
+
+
 def main():
     cached = "--cached" in sys.argv
+    index_only = "--index-only" in sys.argv
     age = 24 * 365 if cached else 0
     os.makedirs(OUT, exist_ok=True)
     seen = set()
+    listed = []
     for story in stories(age):
         slug = story.get("slug")
         # the slug becomes a file name: accept plain slugs only
@@ -69,6 +92,11 @@ def main():
         context = story.get("context") if isinstance(story.get("context"), dict) else {}
         kind = KIND.get(context.get("slug"), "news")
         url = wa.BASE + STORY_PAGE % slug
+        title = wa.clean(str(story.get("title") or ""))[:200]
+        listed.append({"slug": slug, "title": title, "kind": kind,
+                       "date": str(story.get("contentDate") or "")[:10], "url": url})
+        if index_only:
+            continue
         target = os.path.join(OUT, slug + ".txt")
         new = not os.path.exists(target)
         if new:
@@ -82,6 +110,7 @@ def main():
             with open(target, "w", encoding="utf-8") as f:
                 f.write("%s\n%s | %s | %s\n\n%s\n" % (story.get("title"), kind, str(story.get("contentDate") or "")[:10], url, text))
         print("%-8s %s %s  %s" % (kind, "NEW" if new else "   ", slug, url))
+    save_index(listed)
 
 
 if __name__ == "__main__":

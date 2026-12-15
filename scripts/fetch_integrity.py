@@ -373,6 +373,23 @@ def main():
     if not out["firstInstance"]:
         print("The first-instance table could not be read; stored data kept.")
         return 1
+    # a table that read as empty while the stored copy has rows is a bad read, not news:
+    # keep the stored rows (the summary says so)
+    stored = wa.load_json(OUT) or {}
+    kept = []
+    for table in ("pendingAppeals", "appealDecisions", "news"):
+        if not out[table] and stored.get(table):
+            out[table] = stored[table]
+            kept.append(table)
+    failed_texts = []
+
+    def text_of(u):
+        try:
+            return save_decision_text(u)
+        except Exception as e:  # noqa: BLE001 - one unreadable decision must not stop the rest
+            failed_texts.append(u)
+            print("  ! decision text not read for %s: %s" % (u, e))
+            return None
     people = our_athletes()
     dates = result_dates()
     focus = in_focus()
@@ -389,7 +406,7 @@ def main():
                         p = None
                 if p:
                     entry = {"table": table, "index": i, "athleteId": p[0], "name": p[1], "nat": p[2]}
-                    texts = [t for t in (save_decision_text(u) for u in row.get("links", [])) if t]
+                    texts = [t for t in (text_of(u) for u in row.get("links", [])) if t]
                     if texts:
                         entry["decisionText"] = texts
                     out["matches"].append(entry)
@@ -401,6 +418,10 @@ def main():
     for m in out["matches"]:
         row = out[m["table"]][m["index"]]
         print("  %s %s: %s (%s) %s" % (m["table"], row["date"], m["name"], m["athleteId"], row.get("status", "")))
+    if kept:
+        print("WARNING: read as empty, stored rows kept: %s" % ", ".join(kept))
+    if failed_texts:
+        print("WARNING: %d decision text(s) could not be read" % len(failed_texts))
     return 0
 
 

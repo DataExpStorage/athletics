@@ -58,7 +58,8 @@ def main():
     currencies = set(store.get("currencies") or [])
     prize = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})
     missing = sorted(p for p in needed(prize, wa.all_races(), wa.today()) if p[1] not in rates.get(p[0], {}))
-    failed = 0
+    failed = stored = 0
+    unlisted = []
     for date in sorted(set(d for d, _ in missing)):
         table = download(date)
         if table is None:
@@ -71,15 +72,18 @@ def main():
             per_usd = table.get(cur.lower())
             if not per_usd:
                 print("  %s: the source has no rate for %s" % (date, cur))
+                unlisted.append("%s %s" % (date, cur))
                 continue
             rates.setdefault(date, {})[cur] = round(1.0 / per_usd, 8)
+            stored += 1
             print("  %s %s = %.6f USD" % (date, cur, rates[date][cur]))
     if not currencies:  # first run with nothing to convert: still learn the currency list
         table = download(wa.today())
         currencies = set(k.upper() for k in table or {})
     wa.save_json(PATH, {"source": SOURCE, "rates": dict(sorted(rates.items())),
                         "currencies": sorted(currencies)})
-    print("Exchange rates: %d fetched, %d dates could not be fetched." % (len(missing), failed))
+    print("Exchange rates: %d needed, %d stored now, %d dates could not be fetched, %d rates not listed by the source."
+          % (len(missing), stored, failed, len(unlisted)))
     if failed and failed == len(set(d for d, _ in missing)):
         sys.exit(1)  # the source is unreachable: nothing new, stored rates stay
 

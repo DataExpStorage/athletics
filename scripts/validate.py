@@ -7,20 +7,26 @@ malformed values from them.
 
 The files the fetch scripts store from World Athletics are checked by the same rules.
 
+Researched files are also compared with the last commit (git HEAD): their histories
+are append-only, so an entry's events, an integrity case and a prize table may be added
+to but never removed or rewritten.
+
 Usage: python scripts/validate.py              run every check
        python scripts/validate.py reports team run only the named checks
 Exits 1 and lists every problem if any is found.
 """
+import datetime
 import glob
 import json
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RELIABILITY = ("official", "reported", "unconfirmed")
 CONFIDENCE = ("high", "medium", "low")
-MAX_PLACE_USD = 2000000
+MAX_PLACE_USD = 500000    # a place prize above this is a typo or a wrong currency
 PRIZE_OUTCOMES = ("not found", "conflicting", "currency not listed")
 EVENT_TYPES = ("announced", "confirmed", "withdrawn")
 # AIU statuses: a decision is final when no appeal can still change it
@@ -31,6 +37,10 @@ OPEN_STATUSES = ("AIU decision appealable", "DT decision appealable", "Under app
 DECISION_URL = re.compile(r"^https://((www\.)?athleticsintegrity\.org|athleticsintegrity\.sharepoint\.com|(www\.)?tas-cas\.org)/")
 MAX_TEXT = 2000
 MAX_NEWSLETTER_BYTES = 20000
+MAX_NEWSLETTER_WORDS = 500  # the writer's limit is 450; a little slack for how words are counted
+NEWSLETTER_HEADINGS = ("## Top results", "## News and stories", "## What's next")
+MAX_TEAM_VALUE = 80         # a coach, shoe brand or agency is a name, not a sentence
+NEWS_MAX_AGE_DAYS = 7       # a week's news item is at most this much older than the file's check
 
 URL = re.compile(r"^https?://[^\s<>\"']+$")
 DIGITS = re.compile(r"^\d{1,12}$")
@@ -111,6 +121,24 @@ def load(c, path):
     return data
 
 
+def head_json(rel):
+    """The file as committed at git HEAD, or None (new file, no git, not readable)."""
+    try:
+        res = subprocess.run(["git", "show", "HEAD:" + rel], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    except OSError:
+        return None
+    if res.returncode != 0:
+        return None
+    try:
+        return json.loads(res.stdout.decode("utf-8"))
+    except ValueError:
+        return None
+
+
+def today():
+    return datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+
+
 def check_prize_money(c):
     path = os.path.join(ROOT, "config", "prize_money.json")
     data = load(c, path) if os.path.exists(path) else None
@@ -169,6 +197,8 @@ def check_prize_money(c):
             if not isinstance(table, list) or not table or not all(
                     isinstance(x, (int, float)) and not isinstance(x, bool) and 0 <= x * rate <= MAX_PLACE_USD for x in table):
                 c.fail("%s: places must be a list of amounts (each at most USD %d)" % (label, MAX_PLACE_USD))
+            elif any(table[i] < table[i + 1] for i in range(len(table) - 1)):
+                c.fail("%s: a place prize is higher than the one above it: %r" % (label, table))
         for b in entry.get("awarded_bonuses") or []:
             if not isinstance(b, dict) or b.get("gender") not in ("W", "M") or not isinstance(b.get("place"), int) \
                     or not isinstance(b.get("amount"), (int, float)) or isinstance(b.get("amount"), bool):
@@ -203,6 +233,13 @@ def check_prize_money(c):
             c.fail("%s: list at least one page that was checked in sources_tried" % label)
         for s in tried if isinstance(tried, list) else []:
             c.url(s, "%s sources_tried" % label, required=True)
+    # append-only: a prize table, once recorded, is corrected but never removed
+    before = head_json("config/prize_money.json")
+    if isinstance(before, dict):
+        c.where = "config/prize_money.json"
+        for rid in (before.get("races") or {}):
+            if rid not in (data.get("races") or {}):
+                c.fail("race %s had a prize table at the last commit; it may be corrected but not removed" % rid)
 
 
 def check_agencies(c):
@@ -240,8 +277,33 @@ def numbered_files(c, folder):
     return out
 
 
+def entry_key(e):
+    return str(e.get("athleteId")) if e.get("athleteId") is not None else "%s/%s" % (e.get("name"), e.get("gender"))
+
+
 def check_entries(c):
+    now = today()
     for rid, data in numbered_files(c, "entries"):
+        c.where = "data/entries/%s.json" % rid  # numbered_files leaves it at the last file
+        before = head_json("data/entries/%s.json" % rid)
+        if isinstance(before, dict) and isinstance(data.get("entries"), list):
+            # the history is append-only: every committed event must still be there, unchanged
+            now_by = dict((entry_key(e), e) for e in data["entries"] if isinstance(e, dict))
+            for old in before.get("entries") or []:
+                if not isinstance(old, dict):
+                    continue
+                new = now_by.get(entry_key(old))
+                if new is None:
+                    c.fail("entry %r was in the last commit and has been removed (history is append-only)" % (old.get("name"),))
+                    continue
+                # an event's note may be added to later; what it records may not change
+                bare = lambda h: dict((k, v) for k, v in h.items() if k != "note") if isinstance(h, dict) else h  # noqa: E731
+                kept = [bare(x) for x in new.get("history") or []]
+                for h in old.get("history") or []:
+                    if bare(h) not in kept:
+                        c.fail("entry %r: a committed %s event of %s was removed or changed (history is append-only)"
+                               % (old.get("name"), h.get("type") if isinstance(h, dict) else "?",
+                                  h.get("date") if isinstance(h, dict) else "?"))
         if str(data.get("raceId")) != rid:
             c.fail("raceId does not match the file name")
         c.date(data.get("checked"), "checked")
@@ -270,6 +332,8 @@ def check_entries(c):
                 c.choice(h.get("type"), EVENT_TYPES, "%s event type" % who)
                 c.choice(h.get("reliability"), RELIABILITY, "%s reliability" % who)
                 c.date(h.get("date"), "%s event date" % who)
+                if isinstance(h.get("date"), str) and h["date"] > now:
+                    c.fail("%s has an event dated in the future (%s)" % (who, h["date"]))
                 c.url(h.get("source"), "%s source" % who, required=True)
                 if h.get("type") == "withdrawn":
                     c.text(h.get("reason"), "%s withdrawal reason" % who, required=True)
@@ -277,10 +341,27 @@ def check_entries(c):
 
 def check_reports(c):
     for rid, data in numbered_files(c, "reports"):
+        c.where = "data/reports/%s.json" % rid  # numbered_files leaves it at the last file
         if str(data.get("raceId")) != rid:
             c.fail("raceId does not match the file name")
         c.text(data.get("title"), "title", required=True)
         c.url(data.get("source"), "source", required=True)
+        c.date(data.get("published"), "published")
+        c.date(data.get("written"), "written")
+        # an athlete the report says did not finish cannot be among the stored finishers
+        try:
+            with open(os.path.join(ROOT, "data", "results", rid + ".json"), encoding="utf-8") as f:
+                res = json.load(f)
+            finishers = set((str(x.get("name", "")).lower(), str(x.get("athleteId")))
+                            for e in res.get("events", []) for x in e.get("results", []))
+        except (OSError, ValueError, AttributeError):
+            finishers = set()
+        names = set(n for n, _ in finishers)
+        ids = set(i for _, i in finishers)
+        for p in data.get("dnf") or []:
+            if isinstance(p, dict) and (str(p.get("name", "")).lower() in names
+                                        or (p.get("athleteId") is not None and str(p["athleteId"]) in ids)):
+                c.fail("dnf %r is among the race's finishers in data/results/%s.json" % (p.get("name"), rid))
         c.text(data.get("weather"), "weather")
         story = data.get("story") or {}
         if not isinstance(story, dict) or not set(story) <= set(("W", "M")):
@@ -299,10 +380,36 @@ def check_reports(c):
                 c.text(p.get("note"), "%s note for %r" % (key, p.get("name")), required=True)
                 if p.get("athleteId") is not None:
                     c.digits(p["athleteId"], "%s athleteId" % key)
+    # races searched for without finding a World Athletics report (scripts/status.py
+    # waits before handing them out again)
+    path = os.path.join(ROOT, "data", "reports_searched.json")
+    if os.path.exists(path):
+        data = load(c, path)
+        races = data.get("races") if isinstance(data, dict) else None
+        if not isinstance(races, dict):
+            c.fail("races must be an object keyed by race id")
+            races = {}
+        for rid, entry in races.items():
+            label = "race %s" % rid
+            c.digits(rid, "race id")
+            if not isinstance(entry, dict):
+                c.fail("%s is not an object" % label)
+                continue
+            if os.path.exists(os.path.join(ROOT, "data", "reports", "%s.json" % rid)):
+                c.fail("%s has a report in data/reports: remove it from this file" % label)
+            c.text(entry.get("name"), "%s name" % label, required=True)
+            c.date(entry.get("checked"), "%s checked" % label)
+            c.text(entry.get("note"), "%s note" % label, required=True)
+            tried = entry.get("sources_tried")
+            if not isinstance(tried, list) or not tried:
+                c.fail("%s: list at least one page that was checked in sources_tried" % label)
+            for s in tried if isinstance(tried, list) else []:
+                c.url(s, "%s sources_tried" % label, required=True)
 
 
 def check_team(c):
     for aid, data in numbered_files(c, "team"):
+        c.where = "data/team/%s.json" % aid  # numbered_files leaves it at the last file
         if str(data.get("athleteId")) != aid:
             c.fail("athleteId does not match the file name")
         c.date(data.get("checked"), "checked", required=False)
@@ -314,14 +421,46 @@ def check_team(c):
                 c.fail("%s must be an object" % role)
                 continue
             c.text(item.get("value"), "%s value" % role)
+            v = item.get("value")
+            if isinstance(v, str) and (len(v) > MAX_TEAM_VALUE or re.search(r"[.!?]\s+\S", v)):
+                c.fail("%s value must be a name, not a sentence: %r" % (role, v[:60]))
             c.url(item.get("source"), "%s source" % role, required=bool(item.get("value")))
             if item.get("value") or item.get("reliability") is not None:
                 c.choice(item.get("reliability"), RELIABILITY, "%s reliability" % role)
             if "verified" in item and not isinstance(item["verified"], bool):
                 c.fail("%s verified must be true or false" % role)
+            if "needsResearch" in item and not isinstance(item["needsResearch"], bool):
+                c.fail("%s needsResearch must be true or false" % role)
+
+
+def data_sources():
+    """Every web address the researched data cites: a newsletter may link only to these."""
+    found = set()
+
+    def walk(o):
+        if isinstance(o, dict):
+            o = list(o.values())
+        if isinstance(o, list):
+            for v in o:
+                if isinstance(v, str):
+                    if v.startswith("http"):
+                        found.add(v)
+                else:
+                    walk(v)
+    paths = [os.path.join(ROOT, "config", "prize_money.json"), os.path.join(ROOT, "data", "integrity", "cases.json")]
+    for folder in ("news", "reports", "entries", "team"):
+        paths += glob.glob(os.path.join(ROOT, "data", folder, "*.json"))
+    for path in paths:
+        try:
+            with open(path, encoding="utf-8") as f:
+                walk(json.load(f))
+        except (OSError, ValueError):
+            pass
+    return found
 
 
 def check_newsletters(c):
+    sources = data_sources()
     for path in sorted(glob.glob(os.path.join(ROOT, "newsletters", "*"))):
         name = os.path.basename(path)
         c.where = "newsletters/" + name
@@ -341,6 +480,16 @@ def check_newsletters(c):
         for target in re.findall(r"\]\(([^)]*)\)", text):
             if not URL.match(target):
                 c.fail("link target is not a plain http(s) link: %r" % target)
+            elif target not in sources:
+                c.fail("links to %s, which is not a source in the project's data" % target)
+        words = len(re.findall(r"[\w'’-]+", re.sub(r"\]\([^)]*\)", "]", text)))
+        if words > MAX_NEWSLETTER_WORDS:
+            c.fail("%d words; the limit is 450" % words)
+        if not text.startswith("# Road running weekly:"):
+            c.fail("must start with the title line '# Road running weekly: <dates>'")
+        for h in NEWSLETTER_HEADINGS:
+            if h not in text.splitlines():
+                c.fail("the heading %r is missing" % h)
 
 
 def check_news(c):
@@ -371,6 +520,15 @@ def check_news(c):
             c.text(it.get("headline"), "headline", required=True)
             c.text(it.get("summary"), "%s summary" % what, required=True)
             c.date(it.get("date"), "%s date" % what)
+            d, ck = it.get("date"), data.get("checked")
+            if isinstance(d, str) and isinstance(ck, str) and len(d) == 10 and len(ck) == 10:
+                try:
+                    age = (datetime.date.fromisoformat(ck) - datetime.date.fromisoformat(d)).days
+                except ValueError:
+                    age = 0
+                if age > NEWS_MAX_AGE_DAYS or age < 0:
+                    c.fail("%s is dated %s, not within the %d days before the file's check (%s)"
+                           % (what, d, NEWS_MAX_AGE_DAYS, ck))
             c.choice(it.get("reliability"), RELIABILITY, "%s reliability" % what)
             c.url(it.get("source"), "%s source" % what, required=True)
             for key in ("athletes", "races"):
@@ -404,6 +562,19 @@ def check_fetched(c):
                     if not re.match(r"^[A-Z]{3}$", str(cur)) or not isinstance(rate, (int, float)) \
                             or isinstance(rate, bool) or not 0 < rate < 100000:
                         c.fail("%s: %r is not a currency code with a positive rate" % (date, cur))
+    path = os.path.join(ROOT, "data", "reports_index.json")
+    if os.path.exists(path):
+        c.where = "data/reports_index.json"
+        idx = load(c, path)
+        for a in (idx.get("articles") or []) if isinstance(idx, dict) else []:
+            if not isinstance(a, dict) or not re.match(r"^[A-Za-z0-9._-]{1,150}$", str(a.get("slug"))):
+                c.fail("an article has no plain slug")
+                continue
+            c.text(a.get("title"), "article %s title" % a["slug"])
+            c.date(a.get("date"), "article %s date" % a["slug"], required=False)
+            if not str(a.get("url", "")).startswith("https://worldathletics.org/") and \
+                    not str(a.get("url", "")).startswith("https://www.worldathletics.org/"):
+                c.fail("article %s: url is not a World Athletics page" % a["slug"])
     path = os.path.join(ROOT, "data", "integrity", "aiu.json")
     if os.path.exists(path):
         aiu = load(c, path)
@@ -540,6 +711,28 @@ def check_links(c):
             for rid in (prize.get(section) or {}) if isinstance(prize, dict) else {}:
                 if str(rid) not in race_ids:
                     c.fail("%s: race %s is not in any calendar" % (section, rid))
+    path = os.path.join(ROOT, "data", "reports_searched.json")
+    if os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                searched = json.load(f).get("races") or {}
+        except (ValueError, OSError, AttributeError):
+            searched = {}
+        c.where = "data/reports_searched.json"
+        for rid in searched:
+            if str(rid) not in race_ids:
+                c.fail("race %s is not in any calendar" % rid)
+    for path in glob.glob(os.path.join(ROOT, "data", "news", "*.json")):
+        try:
+            with open(path, encoding="utf-8") as f:
+                items = json.load(f).get("items") or []
+        except (ValueError, OSError, AttributeError):
+            items = []
+        c.where = "data/news/" + os.path.basename(path)
+        for it in items:
+            for rid in (it.get("races") or []) if isinstance(it, dict) else []:
+                if str(rid) not in race_ids:
+                    c.fail("item %r: race %s is not in any calendar" % (it.get("headline"), rid))
     for path in glob.glob(os.path.join(ROOT, "data", "team", "*.json")):
         if os.path.basename(path)[:-5] not in athlete_ids:
             c.where = "data/team/" + os.path.basename(path)
@@ -626,6 +819,18 @@ def check_integrity(c):
         c.fail("cases must be a list")
         return
     races = calendar_races()
+    before = head_json("data/integrity/cases.json")
+    if isinstance(before, dict):
+        # a case is never deleted, and its history is only added to
+        now_by = dict(((str(x.get("athleteId")), x.get("decisionDate")), x) for x in cases if isinstance(x, dict))
+        for old in before.get("cases") or []:
+            if not isinstance(old, dict):
+                continue
+            new = now_by.get((str(old.get("athleteId")), old.get("decisionDate")))
+            if new is None:
+                c.fail("case %r of %s was in the last commit and has been removed" % (old.get("name"), old.get("decisionDate")))
+            elif (new.get("history") or [])[:len(old.get("history") or [])] != (old.get("history") or []):
+                c.fail("case %r: its committed history was changed (history is append-only)" % (old.get("name"),))
     for r in data.get("notSame") or []:
         if not isinstance(r, dict):
             c.fail("notSame: an entry is not an object")

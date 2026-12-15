@@ -16,36 +16,30 @@ issue stays available. It should read in about three minutes.
 
 ## What you may use
 
-1. `pipeline/runs/<week>/worklist.json`: today's date, the races of the last 7 days and
-   the next 10 days.
-2. The handoff records `pipeline/runs/<week>/<stage>.json` for `integrity`, `reports`,
-   `prize-money`, `entries`, `team` and `news`. Read each one's `status`:
-   - `passed` or `skipped`: you may use that kind of data. If a `passed` record has a
-     `rejected` list, the files named there lost this week's update: for those races or
-     athletes use what was already in the repository and say it is last week's record;
-   - `failed` or missing: that stage's new work was thrown away this week. Do not look for
-     it; use only what was already in the repository, and say in your final report which
-     section is thinner for it.
-3. Data files:
-   - results: `data/results/<raceId>.json` for each race of the last 7 days (top 20);
-   - context for those results: `data/reports/<raceId>.json` (how the race was won,
-     conditions, non-finishers) and `data/toplists/<season>/` (does a time enter the
-     season's top 10?). The lists are frozen since World Athletics' redesign of
-     14 Dec 2026: compare only against a list whose `updated` date is after the race,
-     say "as of <updated>" when you use one, and say nothing about lists for a season
-     that has none;
-   - prize money: `config/prize_money.json`, when the race has an entry;
-   - what's next: `data/calendar/` (every season file), and `data/entries/<raceId>.json`
-     for races in the next 10 days, plus any entry file whose `history` has events dated
-     in the last 7 days (new names, withdrawals with reasons);
-   - news: `data/news/<week>.json`;
-   - integrity decisions: `data/integrity/cases.json`. A case whose `recorded` or
-     `updated` date falls in the last 7 days is a news item: who, the decision and its
-     status (appealable, under appeal, final), which of our results it annuls (race,
-     place, time) and who moves up into which place, with the `decision` link as the
-     source. Several cases may share one bullet.
+1. **`pipeline/runs/<week>/newsletter_input.json`** - read this first; it holds almost
+   everything (scripts/newsletter_input.py writes it before you start):
+   - `stages`: this week's research stages. `passed` or `skipped`: use that kind of data.
+     A `rejected` list names files that lost this week's update: for those use what is
+     there and say it is last week's record. `failed` or `not run`: that stage's new work
+     was thrown away; say in your final report which section is thinner for it;
+   - `results`: the races of the last 7 days, top 5 per event with integrity decisions
+     already applied (`annulled` lists struck-through lines; the athletes in `top` have
+     already moved up), prize money where known, and the race report's summary;
+   - `next`: races of the next 10 days with their announced fields; `entry_changes`:
+     entry events of the last 7 days (new names, withdrawals with reasons);
+   - `news`: this week's news items;
+   - `integrity`: cases recorded or updated in the last 7 days - each is a news item: who,
+     the decision and its status (appealable, under appeal, final), which of our results
+     it annuls (race, place, time) and who moves up, with the `decision` link as source.
+     Several cases may share one bullet.
+2. Open a data file only for a detail the input lacks: `data/results/<raceId>.json`
+   (beyond the top 5), `data/reports/<raceId>.json`, `config/prize_money.json`, or
+   `data/toplists/<season>/` (does a time enter the season's top 10? The lists are frozen
+   since World Athletics' redesign of 14 Dec 2026: compare only against a list whose
+   `updated` date is after the race, say "as of <updated>", and say nothing about lists
+   for a season that has none).
 
-If `newsletters/<week>.md` already exists, stop and report that this week's issue is done.
+If `already_written` is true (or `newsletters/<week>.md` exists), stop and report that this week's issue is done.
 
 ## Format
 

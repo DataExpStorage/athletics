@@ -94,8 +94,9 @@ def main():
             log("fetched but could not commit: " + note)
             return 1
     log(note)
-    if stats["fetched"]:
-        build_index.main()  # so the dashboard shows the new profiles
+    if stats["fetched"] and os.environ.get("GITHUB_ACTIONS") != "true":
+        # a local run rebuilds the dashboard data; in GitHub Actions the deploy run does
+        build_index.main()
     if stats["failed"] and not stats["fetched"]:
         # every profile tried failed: likely a page layout change; fail the job so it shows
         log("failed: no profile could be read (layout change?)")

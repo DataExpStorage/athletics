@@ -274,11 +274,12 @@ def config():
 
 
 def today_date():
-    """Today, or the date in ATHLETICS_TODAY (YYYY-MM-DD) to try the rules on another day."""
+    """Today in UTC (GitHub Actions, the cloud routine and a local run agree on the date),
+    or the date in ATHLETICS_TODAY (YYYY-MM-DD) to try the rules on another day."""
     override = os.environ.get("ATHLETICS_TODAY")
     if override:
         return datetime.datetime.strptime(override, "%Y-%m-%d").date()
-    return datetime.date.today()
+    return datetime.datetime.now(datetime.timezone.utc).date()
 
 
 def today():

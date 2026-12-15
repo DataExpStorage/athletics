@@ -2,11 +2,17 @@ name: Update data and publish dashboard
 
 on:
   schedule:
-    - cron: "0 6 * * 1"   # Mondays 06:00 UTC
+    - cron: "0 4 * * 1"   # Mondays 04:00 UTC: hours before the weekly Claude routine (09:00 UTC)
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "fetch (fetch, commit, build and deploy) or deploy (build and deploy only)"
+        default: fetch
   push:
     branches: [main]
-    paths: ["site/**", "scripts/**", "config/**", "newsletters/**", "data/entries/**", "data/reports/**", "data/team/**", "data/news/**"]
+    # any change to the data, the site or the scripts redeploys (a publish that only
+    # changes data/integrity/cases.json must strike results through on the site at once)
+    paths-ignore: ["docs/**", ".claude/**", "routine/**", "pipeline/**", "README.md"]
 
 permissions:
   contents: write
@@ -20,6 +26,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      # a push, or a deploy started after a profile batch, only builds and deploys
+      FETCH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode != 'deploy') }}
     timeout-minutes: 30
     environment:
       name: github-pages
@@ -29,38 +38,34 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch World Athletics data
-        if: github.event_name != 'push'
-        run: |
-          cd scripts
-          python fetch_calendar.py
-          python fetch_results.py
-          python fetch_toplists.py
-          python update_focus.py
-          python fetch_athletes.py
+      - name: Install pdftotext
+        # AIU decision PDFs of athletes in our data are stored as text
+        if: env.FETCH == 'true'
+        run: sudo apt-get install -y -qq poppler-utils > /dev/null || echo "::warning::poppler-utils not installed; AIU decision texts are not read"
+      - name: Fetch World Athletics, AIU and exchange-rate data
+        # scripts/fetch_all.py: a failed core fetch (calendar, results, focus lists) fails
+        # the job; a failed optional one (rates, AIU, report index) shows as a warning
+        if: env.FETCH == 'true'
+        run: python scripts/fetch_all.py
       - name: Fetch exchange rates
-        # the race-date rate of each non-USD prize currency (stored once); on a push the
-        # rate is used for the build and committed by the next scheduled run
-        run: python scripts/fetch_rates.py || echo "Exchange rates could not be fetched; stored rates are used."
-      - name: Fetch AIU decisions
-        # the Athletics Integrity Unit's decision, pending-appeal and appeal tables; decision
-        # PDFs of athletes in our data are stored as text (pdftotext, from poppler-utils)
-        if: github.event_name != 'push'
-        run: |
-          sudo apt-get install -y -qq poppler-utils > /dev/null || echo "poppler-utils not installed"
-          python scripts/fetch_integrity.py || echo "AIU decisions could not be fetched; stored data is used."
+        # on a push the rate of a newly researched prize table is used for the build and
+        # committed by the next scheduled run
+        if: env.FETCH != 'true'
+        run: python scripts/fetch_rates.py || echo "::warning::Exchange rates could not be fetched; stored rates are used."
       - name: Check fetched data
         # never commit a download that fails the project's checks (the stored data stays)
-        if: github.event_name != 'push'
+        if: env.FETCH == 'true'
         run: python scripts/validate.py
       - name: Commit data
-        if: github.event_name != 'push'
+        if: env.FETCH == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Weekly data update"
-          git push
+          # a profile batch or a weekly publish may have pushed while this job ran
+          git pull --rebase origin main
+          git push origin HEAD:main
       - name: Build site data
         run: python scripts/build_index.py
       - uses: actions/configure-pages@v5

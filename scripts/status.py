@@ -13,6 +13,7 @@ import sys
 
 import wa
 from fetch_integrity import match as aiu_match, our_athletes, tokens as name_tokens
+from fetch_rates import needed as rates_needed
 
 ENTRY_WINDOW_DAYS = 42      # entries are tracked from six weeks before a race
 RECENT_DAYS = 7
@@ -22,6 +23,11 @@ TEAM_NEW_PER_RUN = 15
 TEAM_VERIFY_PER_RUN = 5
 PRIZE_UPCOMING_PER_RUN = 8  # races of the next six weeks whose prize table may be out already
 PRIZE_RETRY_DAYS = 28       # a race whose prize table was searched for and not found waits this long
+REPORT_RETRY_DAYS = 28      # likewise a race whose World Athletics report was searched for and not found
+ENTRIES_SOON_DAYS = 14      # upcoming races this close are checked for entries every week...
+ENTRIES_RECHECK_DAYS = 14   # ...further ones only when their file was last checked this long ago
+ENTRIES_UPCOMING_PER_RUN = 8
+AIU_MAX_AGE_DAYS = 8        # the AIU tables are fetched weekly; older means the fetch is failing
 DOPING_WORDS = ("ban", "doping", "suspen", "annul", "disqualif", "aiu", "integrity", "epo", "anti-doping")
 
 
@@ -46,7 +52,9 @@ def integrity_work():
         if (m["athleteId"], row["date"]) not in known:
             out["new"].append(item)
             continue
-        case = next(c for c in cases if (str(c.get("athleteId")), c.get("decisionDate")) == (m["athleteId"], row["date"]))
+        case = next((c for c in cases if (str(c.get("athleteId")), c.get("decisionDate")) == (m["athleteId"], row["date"])), None)
+        if case is None:
+            continue  # recorded as a different person with the same name (notSame)
         if row.get("status") != case.get("status") and not (case.get("appeal") or {}).get("decided"):
             out["changed"].append(dict(item, recordedStatus=case.get("status")))
 
@@ -89,7 +97,9 @@ def race_rows():
     prize = prize_cfg.get("races") or {}
     searched = prize_cfg.get("searched") or {}
     today = wa.today()
-    retry_from = (datetime.date.today() - datetime.timedelta(days=PRIZE_RETRY_DAYS)).isoformat()
+    retry_from = (wa.today_date() - datetime.timedelta(days=PRIZE_RETRY_DAYS)).isoformat()
+    report_retry_from = (wa.today_date() - datetime.timedelta(days=REPORT_RETRY_DAYS)).isoformat()
+    report_searched = (wa.load_json(os.path.join(wa.DATA, "reports_searched.json")) or {}).get("races") or {}
     rows = []
     for r in wa.all_races():
         rid = str(r["id"])
@@ -101,6 +111,8 @@ def race_rows():
                          prize_waits=rid in searched and (searched[rid].get("checked") or "") >= retry_from,
                          prize_searched=(searched.get(rid) or {}).get("checked"),
                          has_report=os.path.exists(os.path.join(wa.DATA, "reports", rid + ".json")),
+                         report_waits=(report_searched.get(rid) or {}).get("checked", "") >= report_retry_from,
+                         entries_checked=(wa.load_json(os.path.join(wa.DATA, "entries", rid + ".json")) or {}).get("checked"),
                          has_entries=os.path.exists(os.path.join(wa.DATA, "entries", rid + ".json")),
                          has_field=field_tracked(rid)))
     return rows
@@ -114,6 +126,77 @@ def field_tracked(rid):
         h.get("type") in ("announced", "confirmed") for e in doc.get("entries", []) for h in e.get("history", [])))
 
 
+def announced_not_finished(rid):
+    """Athletes the entry file lists as running (announced or confirmed, not withdrawn)
+    who are not among the race's stored finishers: candidates for a late withdrawal,
+    a DNS or a DNF that the entries stage should look into."""
+    doc = wa.load_json(os.path.join(wa.DATA, "entries", rid + ".json")) or {}
+    res = wa.load_json(os.path.join(wa.DATA, "results", rid + ".json")) or {}
+    ids = set(str(x.get("athleteId")) for e in res.get("events", []) for x in e.get("results", []))
+    names = set(str(x.get("name", "")).lower() for e in res.get("events", []) for x in e.get("results", []))
+    out = []
+    for e in doc.get("entries", []):
+        last = (e.get("history") or [{}])[-1].get("type")
+        if last == "withdrawn":
+            continue
+        if (e.get("athleteId") is not None and str(e["athleteId"]) in ids) or str(e.get("name", "")).lower() in names:
+            continue
+        out.append({"name": e.get("name"), "gender": e.get("gender"), "athleteId": e.get("athleteId")})
+    return out
+
+
+def health(rows):
+    """How old the fetched data is, and gaps a script can see: for the run's report."""
+    today = wa.today_date()
+
+    def age(iso):
+        try:
+            return (today - datetime.date.fromisoformat(str(iso)[:10])).days
+        except ValueError:
+            return None
+    aiu = wa.load_json(os.path.join(wa.DATA, "integrity", "aiu.json")) or {}
+    out = {"aiu_fetched": aiu.get("fetched"), "aiu_age_days": age(aiu.get("fetched")),
+           "calendar_updated": dict((str(season), cal.get("updated")) for season, cal in wa.calendars()),
+           "last_profile_fetched": None, "past_races_without_results": [], "prize_without_rate": [],
+           "toplists": "frozen since the World Athletics redesign of 2026-12-14; recheck in January 2027",
+           "warnings": []}
+    fetched = [((wa.load_json(f) or {}).get("fetched") or "") for f in glob.glob(os.path.join(wa.DATA, "athletes", "*.json"))]
+    out["last_profile_fetched"] = max(fetched) if fetched else None
+    out["past_races_without_results"] = [brief(r) for r in rows
+                                         if not r["run"] and not r["upcoming"] and not r.get("notInCalendar")]
+    prize = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})
+    rates = (wa.load_json(os.path.join(wa.DATA, "exchange_rates.json")) or {}).get("rates") or {}
+    out["prize_without_rate"] = ["%s %s" % p for p in sorted(rates_needed(prize, wa.all_races(), today.isoformat()))
+                                 if p[1] not in rates.get(p[0], {})]
+    w = out["warnings"]
+    if out["aiu_age_days"] is None or out["aiu_age_days"] > AIU_MAX_AGE_DAYS:
+        w.append("AIU decision tables last fetched %s: the integrity fetch is failing" % out["aiu_fetched"])
+    for season, updated in out["calendar_updated"].items():
+        a = age(updated)
+        if a is None or a > AIU_MAX_AGE_DAYS:
+            w.append("calendar %s last updated %s" % (season, updated))
+    a = age(out["last_profile_fetched"]) if out["last_profile_fetched"] else None
+    if a is None or a > 3:
+        w.append("no athlete profile fetched since %s: the profile batches are failing" % out["last_profile_fetched"])
+    if out["past_races_without_results"]:
+        w.append("%d past race(s) without results" % len(out["past_races_without_results"]))
+    if out["prize_without_rate"]:
+        w.append("%d prize table(s) without an exchange rate: left out of USD totals" % len(out["prize_without_rate"]))
+    return out
+
+
+def report_candidates(r, articles):
+    """World Athletics articles (data/reports_index.json) published around the race: the
+    reports stage opens these first instead of searching the web."""
+    try:
+        start = datetime.date.fromisoformat(r["startDate"])
+    except ValueError:
+        return []
+    lo, hi = (start - datetime.timedelta(days=3)).isoformat(), (start + datetime.timedelta(days=10)).isoformat()
+    return [{"title": a.get("title"), "kind": a.get("kind"), "date": a.get("date"), "url": a.get("url")}
+            for a in articles if lo <= (a.get("date") or "") <= hi][:8]
+
+
 def brief(r):
     return {"id": r["id"], "name": r["name"], "date": r["startDate"], "tier": r["tier"],
             "major": bool(r.get("major")), "distance": r["distance"], "venue": r.get("venue")}
@@ -122,7 +205,7 @@ def brief(r):
 def work_list():
     """What each research stage should look at in this run: this week's items first,
     then a few from the backlog (most important and most recent first)."""
-    today = datetime.date.today()
+    today = wa.today_date()
     day = lambda n: (today + datetime.timedelta(days=n)).isoformat()  # noqa: E731
     rows = race_rows()
     recent = [r for r in rows if r["run"] and r["startDate"] >= day(-RECENT_DAYS)]
@@ -134,17 +217,24 @@ def work_list():
                                   -int(r["startDate"].replace("-", ""))))
         return [brief(r) for r in older[:BACKLOG_PER_RUN]]
 
+    articles = (wa.load_json(os.path.join(wa.DATA, "reports_index.json")) or {}).get("articles") or []
     profiles = sorted(os.path.splitext(os.path.basename(f))[0] for f in glob.glob(os.path.join(wa.DATA, "athletes", "*.json")))
-    no_team, unverified = [], []
+    no_team, unverified, to_research = [], [], []
     for aid in profiles:
         team = wa.load_json(os.path.join(wa.DATA, "team", aid + ".json"))
         prof = wa.load_json(os.path.join(wa.DATA, "athletes", aid + ".json")) or {}
         name = ("%s %s" % (prof.get("givenName") or "", prof.get("familyName") or "")).strip()
         if not team:
             no_team.append({"athleteId": aid, "name": name, "country": prof.get("country")})
-        elif any(isinstance(team.get(k), dict) and team[k].get("verified") is False for k in ("coach", "shoe", "agency", "manager")):
-            unverified.append({"athleteId": aid, "name": name, "checked": team.get("checked")})
+        else:
+            items = [team.get(k) for k in ("coach", "shoe", "agency", "manager") if isinstance(team.get(k), dict)]
+            if any(i.get("verified") is False and i.get("needsResearch") for i in items):
+                # the verifier opened the source and it did not state the fact: research again
+                to_research.append({"athleteId": aid, "name": name, "checked": team.get("checked")})
+            elif any(i.get("verified") is False for i in items):
+                unverified.append({"athleteId": aid, "name": name, "checked": team.get("checked")})
     unverified.sort(key=lambda t: t.get("checked") or "")
+    to_research.sort(key=lambda t: t.get("checked") or "")
 
     # calendar changes since the last weekly run, for the owner (the calendar grows and
     # changes during a season); fetch_calendar.py records them
@@ -166,7 +256,10 @@ def work_list():
         "seasons": [s for s, _ in wa.calendars()],
         "races_last_7_days": [brief(r) for r in recent],
         "races_next_10_days": [brief(r) for r in rows if r["upcoming"] and r["startDate"] <= day(NEXT_DAYS)],
-        "reports": {"this_week": [brief(r) for r in recent if not r["has_report"]], "backlog": backlog("has_report")},
+        "reports": {"this_week": [dict(brief(r), articles=report_candidates(r, articles)) for r in recent
+                                  if not r["has_report"] and not r["report_waits"]],
+                    "backlog": [dict(b, articles=report_candidates(dict(b, startDate=b["date"]), articles))
+                                for b in backlog("has_report", "report_waits")]},
         "prize-money": {"this_week": [brief(r) for r in recent if not r["has_prize"] and not r["prize_waits"]],
                         # organisers often publish the table before race day
                         "upcoming": [brief(r) for r in sorted(
@@ -175,16 +268,24 @@ def work_list():
                             key=lambda r: r["startDate"])][:PRIZE_UPCOMING_PER_RUN],
                         "backlog": backlog("has_prize", "prize_waits")},
         "entries": {
-            "upcoming": [dict(brief(r), has_file=r["has_entries"]) for r in rows
-                         if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS)],
-            "just_run": [brief(r) for r in recent if r["has_entries"]],
+            # races close to race day every week; the rest of the six-week window only when
+            # their file has not been checked for two weeks
+            "upcoming": [dict(brief(r), has_file=r["has_entries"]) for r in sorted(
+                (r for r in rows if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS)
+                 and (r["startDate"] <= day(ENTRIES_SOON_DAYS) or not r["has_entries"]
+                      or (r["entries_checked"] or "") < day(-ENTRIES_RECHECK_DAYS))),
+                key=lambda r: r["startDate"])][:ENTRIES_UPCOMING_PER_RUN],
+            "just_run": [dict(brief(r), announced_not_finished=announced_not_finished(r["rid"]))
+                         for r in recent if r["has_entries"]],
             # races already run whose announced field was never researched
             "backlog": backlog("has_field"),
         },
         "team": {"new_profiles": no_team[:TEAM_NEW_PER_RUN], "to_verify": unverified[:TEAM_VERIFY_PER_RUN],
+                 "to_research": to_research[:TEAM_VERIFY_PER_RUN],
                  "waiting": max(0, len(no_team) - TEAM_NEW_PER_RUN)},
         "calendar": calendar,
         "integrity": integrity_work(),
+        "health": health(rows),
     }
 
 
