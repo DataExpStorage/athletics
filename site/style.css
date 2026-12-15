@@ -162,3 +162,7 @@ tr.dq td a { color: var(--muted); }
 .dqtag { font-size: 11px; font-weight: 700; color: var(--gold); border: 1px solid var(--gold); border-radius: 4px; padding: 0 4px; margin-left: 4px; cursor: help; }
 .dqnote { font-size: 13px; color: var(--ink-2); margin: 8px 0 0; }
 .card.integrity { border-left: 3px solid var(--gold); }
+.banline { margin: 4px 0 12px; font-size: 13.5px; line-height: 1.9; }
+.ban { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 4px; padding: 1px 7px; cursor: help; }
+.ban-current { color: #fff; background: var(--gold); }
+.ban-served { color: var(--ink-2); border: 1px solid var(--axis); background: var(--wash); }

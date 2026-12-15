@@ -1,6 +1,141 @@
 {
  "cases": [
   {
+   "athleteId": "15020081",
+   "name": "Emmanuel WAFULA",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-12-10",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (Testosterone) (Articles 2.1 and 2.2) and Tampering or Attempted Tampering with Doping Control (Article 2.5)",
+   "ban": {
+    "from": "2026-07-22",
+    "years": 8
+   },
+   "dq": {
+    "from": "2026-05-29",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/:b:/r/sites/COMMS/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions%2FAIU%2026%2D254%20%2D%20Emmanuel%20WAFULA%20%2D%20Decision%2Epdf&parent=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions&p=true&share=cQp7eSeUBonoS6ilsg94mIETEgUDyxaH0jG38PHqJDmRExFBQw",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "The AIU gave four years for testosterone and a further four years for tampering during the handling of his positive test, to be served one after the other, for eight years in all. He did not ask for a hearing and was treated as accepting the charge; results since 29 May 2026 are annulled.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": []
+  },
+  {
+   "athleteId": "15259523",
+   "name": "Vincent KIPTOO",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-11-30",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (Norandrosterone) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-10-16",
+    "years": 3
+   },
+   "dq": {
+    "from": "2026-09-12",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQCaLHwdKZgBQJCDRD-Iw27YAfpaLkgjEgHDrXP8W-CQy0U?e=Rpa9Ci",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "He admitted a norandrosterone violation and accepted a three-year ban. Results on and since 12 September 2026 are annulled; that is the day of his Tallinn half marathon win, a race outside our calendar.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": []
+  },
+  {
+   "athleteId": "14593938",
+   "name": "Peres JEPCHIRCHIR",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-11-18",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (EPO) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-10-20",
+    "years": 3
+   },
+   "dq": {
+    "from": "2026-07-17",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQCZPEzRhoZRRrmv5_ZR0zzrAWUg3JcFFcpzHiY_BZv5beg?e=jyHjzi",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "The reigning world marathon champion admitted an EPO violation; the four-year ban was cut to three for her early admission. Results since 17 July 2026 are annulled, which takes away her Sydney Marathon win.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": []
+  },
+  {
+   "athleteId": "15040766",
+   "name": "Veronica LOLEO",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-11-18",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (EPO) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-10-23",
+    "years": 3
+   },
+   "dq": {
+    "from": "2026-09-06",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQANtqstNz1yRKC39fpyuediAZx9SzPDWFkK1-hXjdzWhs8?e=qthBj6",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "She admitted an EPO violation and received three years after the one-year reduction for early admission. Results since 6 September 2026 are annulled, including her half marathon silver at the Copenhagen road championships. The decision starts the ban on 23 October 2026, one day later than the AIU table states.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": []
+  },
+  {
+   "athleteId": "15198777",
+   "name": "Hunde LECHISA",
+   "nat": "ETH",
+   "body": "AIU",
+   "decisionDate": "2026-10-26",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (Testosterone) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-08-17",
+    "years": 3
+   },
+   "dq": {
+    "from": "2026-04-26",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/sites/COMMS/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions%2FAIU%2026%2D297%20%2D%20Hunde%20LECHISA%20%2D%20Decision%2Epdf&parent=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions&p=true&ga=1",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "No decision text was available, so the values come from the outcome in the AIU table: three years from 17 August 2026 for testosterone, with results since 26 April 2026 annulled. That date is the Hamburg Marathon, where he finished fourth.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": []
+  },
+  {
    "athleteId": "14534530",
    "name": "Ruti AGA",
    "nat": "ETH",
@@ -9,8 +144,14 @@
    "status": "AIU decision appealable",
    "final": false,
    "violation": "Presence/Use of a Prohibited Substance (Methylprednisolone) (Articles 2.1 and 2.2) and Tampering or Attempted Tampering with Doping Control (Article 2.5)",
-   "ban": {"from": "2026-09-10", "years": 6},
-   "dq": {"from": "2026-03-15", "until": null},
+   "ban": {
+    "from": "2026-09-10",
+    "years": 6
+   },
+   "dq": {
+    "from": "2026-03-15",
+    "until": null
+   },
    "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-114-26-252-Ruti-AGA-Decision_Final.pdf",
    "press": null,
    "appeal": null,
@@ -30,8 +171,14 @@
    "status": "AIU decision appealable",
    "final": false,
    "violation": "Presence/Use of a Prohibited Substance (Chlortalidone) (Articles 2.1 and 2.2)",
-   "ban": {"from": "2026-09-01", "years": 2},
-   "dq": {"from": "2026-07-19", "until": null},
+   "ban": {
+    "from": "2026-09-01",
+    "years": 2
+   },
+   "dq": {
+    "from": "2026-07-19",
+    "until": null
+   },
    "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-319-Kiplimo-Decision-of-the-Athletics-Integrity-Unit.pdf",
    "press": null,
    "appeal": null,
@@ -51,8 +198,14 @@
    "status": "AIU decision appealable",
    "final": false,
    "violation": "Use of a Prohibited Substance/Method (Article 2.2) - ABP case",
-   "ban": {"from": "2026-08-10", "years": 3},
-   "dq": {"from": "2025-06-25", "until": null},
+   "ban": {
+    "from": "2026-08-10",
+    "years": 3
+   },
+   "dq": {
+    "from": "2025-06-25",
+    "until": null
+   },
    "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-99-Tiruye-MESFIN-Decision.pdf",
    "press": "https://www.athleticsintegrity.org/downloads/pdfs/other/AIU-Press-Release-Ethiopian-marathon-runner-Mesfin-banned-for-three-years-for-blood-doping.pdf",
    "appeal": null,
@@ -62,8 +215,14 @@
    "updated": "2026-12-15",
    "checked": "2026-12-15",
    "restored": [
-    {"raceId": 7235569, "event": "Women's Marathon", "place": "5", "mark": "2:20:45",
-     "birthDate": "11 SEP 2002", "source": "https://rrm.com/2026/news/rrw-results-catch-up-march-15-march-21-22/"}
+    {
+     "raceId": 7235569,
+     "event": "Women's Marathon",
+     "place": "5",
+     "mark": "2:20:45",
+     "birthDate": "11 SEP 2002",
+     "source": "https://rrm.com/2026/news/rrw-results-catch-up-march-15-march-21-22/"
+    }
    ]
   },
   {
@@ -75,8 +234,14 @@
    "status": "Final AIU decision",
    "final": true,
    "violation": "Presence/Use of a Prohibited Substance (Hydrochlorothiazide) (Articles 2.1 and 2.2)",
-   "ban": {"from": "2025-04-19", "years": 3},
-   "dq": {"from": "2025-03-14", "until": null},
+   "ban": {
+    "from": "2025-04-19",
+    "years": 3
+   },
+   "dq": {
+    "from": "2025-03-14",
+    "until": null
+   },
    "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-059-Ruth-CHEPNGETICH-Decision_FINAL_secured.pdf",
    "press": "https://www.athleticsintegrity.org/downloads/pdfs/other/Press-Release_Howman-Nobody-Above-the-Rules-–-AIU-Bans-Chepngetich-for-3-Years.pdf",
    "appeal": null,
@@ -96,8 +261,14 @@
    "status": "Final AIU decision",
    "final": true,
    "violation": "Presence/Use of Prohibited Substances (EPO and CERA) (Articles 2.1 and 2.2)",
-   "ban": {"from": "2025-09-11", "years": 5},
-   "dq": {"from": "2025-07-29", "until": null},
+   "ban": {
+    "from": "2025-09-11",
+    "years": 5
+   },
+   "dq": {
+    "from": "2025-07-29",
+    "until": null
+   },
    "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-283-Cornelius-Kibet-KIPLAGAT-Decision21.pdf",
    "press": null,
    "appeal": null,
@@ -117,8 +288,14 @@
    "status": "Final AIU decision",
    "final": true,
    "violation": "Presence/Use of a Prohibited Substance (Hydrochlorothiazide) (Articles 2.1 and 2.2)",
-   "ban": {"from": "2025-08-06", "years": 2},
-   "dq": {"from": "2025-04-08", "until": null},
+   "ban": {
+    "from": "2025-08-06",
+    "years": 2
+   },
+   "dq": {
+    "from": "2025-04-08",
+    "until": null
+   },
    "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-097-Judy-Jelegat-KEMBOI-Decision.pdf",
    "press": null,
    "appeal": null,
@@ -128,6 +305,22 @@
    "updated": "2026-12-15",
    "checked": "2026-12-15",
    "restored": []
+  }
+ ],
+ "notSame": [
+  {
+   "athleteId": "15154016",
+   "name": "Faith CHEPKOECH",
+   "decisionDate": "2024-09-24",
+   "reason": "The decision concerns an athlete aged 21 in September 2024; ours was born on 8 March 1998 and raced at Singapore on 6 December 2026, during that ban.",
+   "checked": "2026-12-15"
+  },
+  {
+   "athleteId": "15081024",
+   "name": "Maria GONZALEZ",
+   "decisionDate": "2021-07-30",
+   "reason": "The decision concerns the race walker Maria Guadalupe Gonzalez Romero; ours is a road runner with one 2026 half marathon result and nothing that identifies her as the same person.",
+   "checked": "2026-12-15"
   }
  ]
 }

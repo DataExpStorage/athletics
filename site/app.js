@@ -803,6 +803,21 @@
         s.reasons.slice(0, 4).map(focusReason).join('; ') + (s.reasons.length > 4 ? '; and ' + (s.reasons.length - 4) + ' more' : '') + '</span>';
     }).join('<br>') + '</p>';
   }
+  // under the name: every doping ban, a current one marked out from those already served
+  function banLine(id) {
+    var cases = (D.integrity || []).filter(function (c) { return c.athleteId === id && !c.lifted; });
+    if (!cases.length) return '';
+    return '<p class="banline">' + cases.map(function (c) {
+      var b = c.ban || {}, current = b.from <= TODAY && (!c.banEnd || c.banEnd >= TODAY), future = b.from > TODAY;
+      var what = 'doping ban, ' + banWords(c);
+      if (current || future) {
+        return '<span class="ban ban-current" title="' + esc(decisionWords(c) + '. ' + c.violation) + '">Banned' + (c.banEnd ? ' until ' + fmtDate(c.banEnd, true) : ' for life') +
+          '</span> <span class="muted">' + esc(what) + (c.final ? '' : ' · ' + (c.appeal && !c.appeal.decided ? 'under appeal' : 'can still be appealed')) + '</span>';
+      }
+      return '<span class="ban ban-served" title="' + esc(decisionWords(c) + '. ' + c.violation) + '">Served ban</span> <span class="muted">' + esc(what) +
+        (c.banEnd ? ', ended ' + fmtDate(c.banEnd, true) : '') + '</span>';
+    }).join('<br>') + '</p>';
+  }
   // the athlete's doping and integrity decisions, with what they annulled and forfeited
   function integrityCard(id) {
     var cases = (D.integrity || []).filter(function (c) { return c.athleteId === id; });
@@ -815,7 +830,7 @@
       var usd = lost.reduce(function (t, p) { return t + (p.x.forfeitedUsd || 0); }, 0);
       return '<dl class="kv"><dt>Decision</dt><dd>' + decisionWords(c) + ' · ' + decisionLinks(c) + '</dd>' +
         '<dt>Violation</dt><dd>' + esc(c.violation) + '</dd>' +
-        '<dt>Ban</dt><dd>' + banWords(c) + '</dd>' +
+        '<dt>Ban</dt><dd>' + banWords(c) + (c.banEnd ? ' <span class="muted">(to ' + fmtDate(c.banEnd, true) + ')</span>' : '') + '</dd>' +
         '<dt>Results annulled</dt><dd>' + dqPeriod(c) + (lost.length ? ': ' + lost.map(function (p) {
           return raceLink(p.r) + ' <s>' + esc(p.x.place) + ', ' + esc(p.x.mark) + '</s>' + (p.x.forfeited ? ' <span class="muted">(prize ' + money(p.x.forfeited, p.r.prize.currency) + ' forfeited)</span>' : '');
         }).join('; ') : '') + '</dd>' +
@@ -836,7 +851,7 @@
       var name = full ? (a.givenName || '') + ' ' + (a.familyName || '') : k.name;
       var age = /^\d{4}-/.test(a.birthDate || '') ? Math.floor((Date.parse(TODAY) - Date.parse(a.birthDate)) / 31557600000) : null;
       var html = '<a class="back" href="#/" data-back>← Back</a><div class="ath-head"><h1>' + esc(name) + '</h1>' + shoeHeader(id) + '</div><p class="sub">' + esc(a.countryName || a.country || k.nat) +
-        (a.birthDate ? ' · born ' + fmtDate(a.birthDate, true) + (age !== null ? ' (age ' + age + ')' : '') : (k.born ? ' · born ' + esc(k.born) : '')) + '</p>' + focusLine(id) + integrityCard(id);
+        (a.birthDate ? ' · born ' + fmtDate(a.birthDate, true) + (age !== null ? ' (age ' + age + ')' : '') : (k.born ? ' · born ' + esc(k.born) : '')) + '</p>' + focusLine(id) + banLine(id) + integrityCard(id);
       if (!full) {
         var best = [];
         Object.keys(D.toplists).forEach(function (key) {

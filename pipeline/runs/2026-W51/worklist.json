@@ -1,5 +1,5 @@
 {
- "today": "2026-12-14",
+ "today": "2026-12-15",
  "week": "2026-W51",
  "seasons": [
   2026,
@@ -489,117 +489,115 @@
  "integrity": {
   "new": [
    {
-    "date": "2026-10-20",
-    "respondent": "Ruti Aga",
+    "date": "2026-12-10",
+    "respondent": "Emmanuel Wafula",
+    "nat": "KEN",
+    "violation": "Presence/Use of a Prohibited Substance (Testosterone) (Article 2.1 and Article 2.2) and Tampering or Attempted Tampering with any part of Doping Control (Article 2.5)",
+    "outcome": "8 years from 22 July 2026.DQ results from 29 May 2026..",
+    "links": [
+     "https://athleticsintegrity.sharepoint.com/:b:/r/sites/COMMS/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions%2FAIU%2026%2D254%20%2D%20Emmanuel%20WAFULA%20%2D%20Decision%2Epdf&parent=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions&p=true&share=cQp7eSeUBonoS6ilsg94mIETEgUDyxaH0jG38PHqJDmRExFBQw"
+    ],
+    "status": "AIU decision appealable",
+    "athleteId": "15020081",
+    "name": "Emmanuel WAFULA",
+    "decisionText": [
+     "AIU_26-254_-_Emmanuel_WAFULA_-_Decision.txt"
+    ]
+   },
+   {
+    "date": "2026-11-30",
+    "respondent": "Vincent Kiptoo",
+    "nat": "KEN",
+    "violation": "Presence/Use of a Prohibited Substance (Norandrosterone) (Article 2.1 and Article 2.2)",
+    "outcome": "3 years from 16 October 2026 DQ results since 12 September 2026.",
+    "links": [
+     "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQCaLHwdKZgBQJCDRD-Iw27YAfpaLkgjEgHDrXP8W-CQy0U?e=Rpa9Ci"
+    ],
+    "status": "AIU decision appealable",
+    "athleteId": "15259523",
+    "name": "Vincent KIPTOO",
+    "decisionText": [
+     "AIU_26-427_-_Vincent_KIPTOO_-_Decision.txt"
+    ]
+   },
+   {
+    "date": "2026-11-18",
+    "respondent": "Peres Jepchirchir",
+    "nat": "KEN",
+    "violation": "Presence/Use of a Prohibited Substance (Article 2.1 and Article 2.2) (EPO)",
+    "outcome": "3 years from 20 October 2026. DQ results from 17 July 2026.",
+    "links": [
+     "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQCZPEzRhoZRRrmv5_ZR0zzrAWUg3JcFFcpzHiY_BZv5beg?e=jyHjzi"
+    ],
+    "status": "AIU decision appealable",
+    "athleteId": "14593938",
+    "name": "Peres JEPCHIRCHIR",
+    "decisionText": [
+     "AIU_26-379_Jepchirchir_Decision.txt"
+    ]
+   },
+   {
+    "date": "2026-11-18",
+    "respondent": "Veronica Loleo",
+    "nat": "KEN",
+    "violation": "Presence/Use of a Prohibited Substance (Article 2.1 and Article 2.2) (EPO)",
+    "outcome": "3 years from 22 October 2026. DQ results from 6 September 2026.",
+    "links": [
+     "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQANtqstNz1yRKC39fpyuediAZx9SzPDWFkK1-hXjdzWhs8?e=qthBj6"
+    ],
+    "status": "AIU decision appealable",
+    "athleteId": "15040766",
+    "name": "Veronica LOLEO",
+    "decisionText": [
+     "AIU_26-430_LOLEO_Decision.txt"
+    ]
+   },
+   {
+    "date": "2026-10-26",
+    "respondent": "Hunde Lechisa",
     "nat": "ETH",
-    "violation": "Presence/Use of a Prohibited Substance (Methylprednisolone) (Article 2.1 and Article 2.2) and Tampering or Attempted Tampering with any part of Doping Control (Article 2.5)",
-    "outcome": "6 years from 10 September 2026 DQ results since 15 March 2026",
+    "violation": "Presence/Use of a Prohibited Substance (Testosterone) (Article 2.1 and Article 2.2)",
+    "outcome": "3 years from 17 August 2026. DQ results since 26 April 2026.",
     "links": [
-     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-114-26-252-Ruti-AGA-Decision_Final.pdf"
+     "https://athleticsintegrity.sharepoint.com/sites/COMMS/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions%2FAIU%2026%2D297%20%2D%20Hunde%20LECHISA%20%2D%20Decision%2Epdf&parent=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions&p=true&ga=1"
     ],
     "status": "AIU decision appealable",
-    "athleteId": "14534530",
-    "name": "Ruti AGA",
-    "decisionText": [
-     "AIU-26-114-26-252-Ruti-AGA-Decision_Final.txt"
-    ]
+    "athleteId": "15198777",
+    "name": "Hunde LECHISA",
+    "decisionText": []
    },
    {
-    "date": "2026-09-17",
-    "respondent": "Philemon Kiplimo Kimaiyo",
+    "date": "2024-09-24",
+    "respondent": "Faith Chepkoech",
     "nat": "KEN",
-    "violation": "Presence/Use of Prohibited Substance (Chlortalidone) (Article 2.1 and Article 2.2)",
-    "outcome": "2 years from 1 September 2026.DQ results from 19 July 2026.",
+    "violation": "Presence/Use of a Prohibited Substance (EPO) (Article 2.1 and Article 2.2)",
+    "outcome": "3 years from 6 September 2024; | DQ results since 26 July 2024",
     "links": [
-     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-319-Kiplimo-Decision-of-the-Athletics-Integrity-Unit.pdf"
-    ],
-    "status": "AIU decision appealable",
-    "athleteId": "14862286",
-    "name": "Philemon KIPLIMO",
-    "decisionText": [
-     "AIU-26-319-Kiplimo-Decision-of-the-Athletics-Integrity-Unit.txt"
-    ]
-   },
-   {
-    "date": "2026-09-02",
-    "respondent": "Tiruye Mesfin",
-    "nat": "ETH",
-    "violation": "Use of a Prohibited Substance/Method (Article 2.2) - ABP case",
-    "outcome": "3 years from 10 August 2026. DQ results since 25 June 2025",
-    "links": [
-     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-99-Tiruye-MESFIN-Decision.pdf"
-    ],
-    "status": "AIU decision appealable",
-    "athleteId": "15001325",
-    "name": "Tiruye MESFIN",
-    "decisionText": [
-     "AIU-26-99-Tiruye-MESFIN-Decision.txt"
-    ]
-   },
-   {
-    "date": "2025-10-21",
-    "respondent": "Ruth Chepng’etich",
-    "nat": "KEN",
-    "violation": "Presence/Use of a Prohibited Substance (Hydrochlorothiazide) (Article 2.1 and Article 2.2)",
-    "outcome": "3 years from 19 April 2025 DQ results since 14 March 2025",
-    "links": [
-     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-059-Ruth-CHEPNGETICH-Decision_FINAL_secured.pdf"
+     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-24-251-Faith-Chepkoech-Decision.pdf"
     ],
     "status": "Final AIU decision",
-    "athleteId": "14766298",
-    "name": "Ruth CHEPNGETICH",
+    "athleteId": "15154016",
+    "name": "Faith CHEPKOECH",
     "decisionText": [
-     "AIU-25-059-Ruth-CHEPNGETICH-Decision_FINAL_secured.txt"
+     "AIU-24-251-Faith-Chepkoech-Decision.txt"
     ]
    },
    {
-    "date": "2025-09-26",
-    "respondent": "Cornelius Kibet Kiplagat",
-    "nat": "KEN",
-    "violation": "Presence/Use of a Prohibited Substances (EPO and CERA) (Article 2.1 and Article 2.2)",
-    "outcome": "5 years from 11 September 2025 | DQ results since 29 July 2025",
-    "links": [
-     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-283-Cornelius-Kibet-KIPLAGAT-Decision21.pdf"
-    ],
-    "status": "Final AIU decision",
-    "athleteId": "14748391",
-    "name": "Cornelius Kibet KIPLAGAT",
-    "decisionText": [
-     "AIU-25-283-Cornelius-Kibet-KIPLAGAT-Decision21.txt"
-    ]
-   },
-   {
-    "date": "2025-08-11",
-    "respondent": "Judy Jelagat Kemboi",
-    "nat": "KEN",
-    "violation": "Presence/Use of a Prohibited Substance (Hydrochlorothiazide) (Article 2.1 and Article 2.2)",
-    "outcome": "2 years from 6 August 2025 DQ results since 8 April 2025",
-    "links": [
-     "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-097-Judy-Jelegat-KEMBOI-Decision.pdf"
-    ],
-    "status": "Final AIU decision",
-    "athleteId": "15112956",
-    "name": "Judy Jelagat KEMBOI",
-    "decisionText": [
-     "AIU-25-097-Judy-Jelegat-KEMBOI-Decision.txt"
-    ]
+    "date": "2021-07-30",
+    "respondent": "Maria Guadalupe Gonzalez Romero",
+    "nat": "MEX",
+    "violation": "Tampering with any part of Doping Control (Article 2.5)",
+    "outcome": "4 years ineligibility from 16 November 2022",
+    "links": [],
+    "status": "Under CAS Appeal",
+    "athleteId": "15081024",
+    "name": "Maria GONZALEZ",
+    "decisionText": []
    }
   ],
   "changed": [],
   "appealed": [],
   "appeal_decided": [],
-  "reported": [
-   {
-    "athleteId": "14593938",
-    "name": "Peres JEPCHIRCHIR",
-    "nat": "KEN",
-    "headline": "Jepchirchir banned three years for EPO, loses Sydney title",
-    "date": "2026-11-19",
-    "source": "https://runningmagazine.ca/the-scene/peres-jepchirchir-handed-three-year-doping-ban-over-epo/",
-    "races": [
-     7235579
-    ]
-   }
-  ]
+  "reported": []
  }
 }

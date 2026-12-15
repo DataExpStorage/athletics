@@ -31,7 +31,9 @@ decision in `data/integrity/cases.json` and the build does the rest.
 - `appeal_decided`: recorded cases that now appear in the AIU's appeal-decisions table
   (https://www.athleticsintegrity.org/disciplinary-process/appeal-decisions/).
 - Older decisions (before 2025) appear in `new` only when our data holds a result of that
-  name inside the disqualification period. These are often a different athlete of the
+  name inside the disqualification period, or the athlete is in focus (their profile shows
+  past bans too). Record an athlete in focus's served ban like any other case, even when it
+  annuls nothing we hold. These are often a different athlete of the
   same name: check carefully.
 - `reported`: bans in our weekly news (`data/news/`) for athletes in our data that no AIU
   table lists yet.

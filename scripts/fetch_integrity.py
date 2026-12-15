@@ -233,6 +233,14 @@ def result_dates():
     return out
 
 
+def in_focus():
+    """Athletes in any season's list of athletes in focus: their past bans are shown too."""
+    ids = set()
+    for f in glob.glob(os.path.join(wa.DATA, "focus", "*.json")):
+        ids |= set((wa.load_json(f) or {}).get("athletes") or {})
+    return ids
+
+
 def our_athletes():
     """(athlete id, name, nat) of everyone in our results and top lists."""
     seen = {}
@@ -367,13 +375,16 @@ def main():
         return 1
     people = our_athletes()
     dates = result_dates()
+    focus = in_focus()
     for table, fields in (("firstInstance", ("respondent",)), ("pendingAppeals", ("appellant", "respondent")),
                           ("appealDecisions", ("appellant", "respondent"))):
         for i, row in enumerate(out[table]):
             for field in fields:
                 p = match(row[field], row["nat"], people)
-                if p and table == "firstInstance" and row["date"] < SINCE:
-                    start = dq_from(row["outcome"])  # an older decision matters only if it annuls something we hold
+                if p and table == "firstInstance" and row["date"] < SINCE and p[0] not in focus:
+                    # an older decision matters if it annuls something we hold, or (any
+                    # decision) if the athlete is in focus: a served ban is shown on the profile
+                    start = dq_from(row["outcome"])
                     if not start or not any(d >= start for d in dates.get(p[0], [])):
                         p = None
                 if p:
