@@ -8,42 +8,6 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "10,000 Metres",
-   "mark": "28:35.75",
-   "venue": "Nyayo National Stadium, Nairobi (KEN)",
-   "date": "23 JUN 2023",
-   "resultScore": 1077,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Road Race",
-   "mark": "31:15",
-   "venue": "Falmouth High School, Falmouth, MA (USA)",
-   "date": "18 AUG 2024",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "42:11",
-   "venue": "Utica, NY (USA)",
-   "date": "14 JUL 2024",
-   "resultScore": 1180,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "58:50",
-   "venue": "Ras Al Khaimah (UAE)",
-   "date": "24 FEB 2024",
-   "resultScore": 1234,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:02:24",
    "venue": "Valencia (ESP)",
@@ -60,6 +24,42 @@
    "resultScore": 1263,
    "indoor": false,
    "notLegal": true
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "58:50",
+   "venue": "Ras Al Khaimah (UAE)",
+   "date": "24 FEB 2024",
+   "resultScore": 1234,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "42:11",
+   "venue": "Utica, NY (USA)",
+   "date": "14 JUL 2024",
+   "resultScore": 1180,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "28:35.75",
+   "venue": "Nyayo National Stadium, Nairobi (KEN)",
+   "date": "23 JUN 2023",
+   "resultScore": 1077,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Road Race",
+   "mark": "31:15",
+   "venue": "Falmouth High School, Falmouth, MA (USA)",
+   "date": "18 AUG 2024",
+   "resultScore": 0,
+   "indoor": false,
+   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -89,9 +89,9 @@
    "competitionId": "7235561"
   },
   {
-   "discipline": "Cross Country",
+   "discipline": "XCC",
    "date": "2026-02-14",
-   "competition": "Sirikwa Classic Continental Tour Gold, Lobo Village, Eldoret - XC 10.0km",
+   "competition": "Sirikwa Classic Continental Tour Gold, Lobo Village, Eldoret",
    "country": "KEN",
    "category": "GL",
    "race": "F",
@@ -197,6 +197,12 @@
      "mark": "2:02:24",
      "venue": "Valencia (ESP)",
      "date": "07 DEC 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:01:52",
+     "venue": "Boston, MA (USA)",
+     "date": "20 APR 2026"
     }
    ]
   }
@@ -262,11 +268,12 @@
    "rankingScore": 1387
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/john-korir-014845463",
  "representative": {
   "name": "Merhawi KEFLEZIGHI",
   "country": "United States",
   "website": "http://www.hawimanagement.com"
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/john-korir-014845463"
 }

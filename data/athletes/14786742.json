@@ -8,38 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:04.13",
-   "venue": "Mestský Stadion, Ostrava (CZE)",
-   "date": "20 JUN 2019",
-   "resultScore": 1173,
+   "discipline": "Marathon",
+   "mark": "2:13:33",
+   "venue": "Chicago, IL (USA)",
+   "date": "11 OCT 2026",
+   "resultScore": 1276,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "2000 Metres",
-   "mark": "5:38.66",
-   "venue": "Montreuil (FRA)",
-   "date": "11 JUN 2019",
-   "resultScore": 1144,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:38.48",
-   "venue": "Stade Olympique de la Pontaise, Lausanne (SUI)",
-   "date": "26 AUG 2022",
-   "resultScore": 1179,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "8:50.80",
-   "venue": "Gallur, Madrid (ESP) (i)",
-   "date": "08 FEB 2018",
-   "resultScore": 1159,
+   "discipline": "Half Marathon",
+   "mark": "1:05:41",
+   "venue": "København (DEN)",
+   "date": "19 SEP 2021",
+   "resultScore": 1220,
    "indoor": false,
    "notLegal": false
   },
@@ -62,11 +44,20 @@
    "notLegal": false
   },
   {
-   "discipline": "5 Kilometres Road",
-   "mark": "14:58",
-   "venue": "Sechseläutenplatz, Zürich (SUI)",
-   "date": "07 SEP 2022",
-   "resultScore": 1167,
+   "discipline": "3000 Metres",
+   "mark": "8:38.48",
+   "venue": "Stade Olympique de la Pontaise, Lausanne (SUI)",
+   "date": "26 AUG 2022",
+   "resultScore": 1179,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:04.13",
+   "venue": "Mestský Stadion, Ostrava (CZE)",
+   "date": "20 JUN 2019",
+   "resultScore": 1173,
    "indoor": false,
    "notLegal": false
   },
@@ -80,29 +71,38 @@
    "notLegal": false
   },
   {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:58",
+   "venue": "Sechseläutenplatz, Zürich (SUI)",
+   "date": "07 SEP 2022",
+   "resultScore": 1167,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "8:50.80",
+   "venue": "Gallur, Madrid (ESP) (i)",
+   "date": "08 FEB 2018",
+   "resultScore": 1159,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "2000 Metres",
+   "mark": "5:38.66",
+   "venue": "Montreuil (FRA)",
+   "date": "11 JUN 2019",
+   "resultScore": 1144,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "15 Kilometres Road",
    "mark": "50:09",
    "venue": "Le Puy-en-Velay (FRA)",
    "date": "01 MAY 2017",
    "resultScore": 1089,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "1:05:41",
-   "venue": "København (DEN)",
-   "date": "19 SEP 2021",
-   "resultScore": 1220,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:13:33",
-   "venue": "Chicago, IL (USA)",
-   "date": "11 OCT 2026",
-   "resultScore": 1276,
    "indoor": false,
    "notLegal": false
   }
@@ -125,7 +125,7 @@
   {
    "discipline": "Marathon",
    "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
+   "competition": "Bank of America Chicago Marathon, Chicago, IL",
    "country": "USA",
    "category": "GW",
    "race": "F",
@@ -266,7 +266,7 @@
     {
      "place": "6.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "34:36",
      "date": "18 FEB 2023"
     }
@@ -338,15 +338,16 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 34,
+   "place": 33,
    "rankingScore": 1389
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/ethiopia/hawi-feysa-14786742",
  "representative": {
   "name": "Monica PONT CHAFER",
   "country": "Spain",
   "website": null
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/hawi-feysa-14786742"
 }

@@ -8,11 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "2000 Metres Steeplechase",
-   "mark": "5:35.47",
-   "venue": "Abidjan (CIV)",
-   "date": "17 APR 2019",
-   "resultScore": 1077,
+   "discipline": "Marathon",
+   "mark": "2:02:56",
+   "venue": "Chicago, IL (USA)",
+   "date": "11 OCT 2026",
+   "resultScore": 1262,
    "indoor": false,
    "notLegal": false
   },
@@ -26,15 +26,6 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "27:20",
-   "venue": "Lille (FRA)",
-   "date": "01 OCT 2022",
-   "resultScore": 1194,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Half Marathon",
    "mark": "59:41",
    "venue": "Herzogenaurach (GER)",
@@ -44,11 +35,20 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:02:56",
-   "venue": "Chicago, IL (USA)",
-   "date": "11 OCT 2026",
-   "resultScore": 1262,
+   "discipline": "10 Kilometres Road",
+   "mark": "27:20",
+   "venue": "Lille (FRA)",
+   "date": "01 OCT 2022",
+   "resultScore": 1194,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2000 Metres Steeplechase",
+   "mark": "5:35.47",
+   "venue": "Abidjan (CIV)",
+   "date": "17 APR 2019",
+   "resultScore": 1077,
    "indoor": false,
    "notLegal": false
   }
@@ -71,7 +71,7 @@
   {
    "discipline": "Marathon",
    "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
+   "competition": "Bank of America Chicago Marathon, Chicago, IL",
    "country": "USA",
    "category": "GW",
    "race": "F",
@@ -159,7 +159,7 @@
     {
      "place": "2.",
      "discipline": "3000 Metres Steeplechase",
-     "competition": "World Athletics U20 Championships",
+     "competition": "World Athletics U20 Championships Nairobi 2021",
      "mark": "8:33.15",
      "date": "22 AUG 2021"
     }
@@ -254,11 +254,12 @@
    "rankingScore": 1360
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/ethiopia/tadese-takele-14894746",
  "representative": {
   "name": "Eric Lilot",
   "country": "United States",
   "website": null
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/tadese-takele-14894746"
 }

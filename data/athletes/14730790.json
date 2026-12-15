@@ -8,47 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "10,000 Metres",
-   "mark": "32:18.90",
-   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
-   "date": "19 JUN 2021",
-   "resultScore": 1122,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:13",
-   "venue": "Lisboa (POR)",
-   "date": "19 MAY 2019",
-   "resultScore": 1138,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "30:58",
-   "venue": "Atlanta, GA (USA)",
-   "date": "04 JUL 2022",
-   "resultScore": 1195,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "29:54",
-   "venue": "Madrid (ESP)",
-   "date": "31 DEC 2018",
-   "resultScore": 1220,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "48:54",
-   "venue": "São Paulo (BRA)",
-   "date": "31 DEC 2019",
-   "resultScore": 1128,
+   "discipline": "Marathon",
+   "mark": "2:14:04",
+   "venue": "Chicago, IL (USA)",
+   "date": "13 OCT 2019",
+   "resultScore": 1270,
    "indoor": false,
    "notLegal": false
   },
@@ -71,11 +35,47 @@
    "notLegal": true
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:14:04",
-   "venue": "Chicago, IL (USA)",
-   "date": "13 OCT 2019",
-   "resultScore": 1270,
+   "discipline": "10 Kilometres Road",
+   "mark": "29:54",
+   "venue": "Madrid (ESP)",
+   "date": "31 DEC 2018",
+   "resultScore": 1220,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:58",
+   "venue": "Atlanta, GA (USA)",
+   "date": "04 JUL 2022",
+   "resultScore": 1195,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:13",
+   "venue": "Lisboa (POR)",
+   "date": "19 MAY 2019",
+   "resultScore": 1138,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "48:54",
+   "venue": "São Paulo (BRA)",
+   "date": "31 DEC 2019",
+   "resultScore": 1128,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "32:18.90",
+   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+   "date": "19 JUN 2021",
+   "resultScore": 1122,
    "indoor": false,
    "notLegal": false
   }
@@ -97,8 +97,20 @@
  "seasonResults": [
   {
    "discipline": "Marathon",
+   "date": "2026-12-06",
+   "competition": "Shanghai Marathon, Shanghai",
+   "country": "CHN",
+   "category": "GW",
+   "race": "F",
+   "place": "",
+   "mark": "DNF",
+   "score": 0,
+   "competitionId": "7235577"
+  },
+  {
+   "discipline": "Marathon",
    "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
+   "competition": "Bank of America Chicago Marathon, Chicago, IL",
    "country": "USA",
    "category": "GW",
    "race": "F",
@@ -135,6 +147,24 @@
   {
    "discipline": "10 Kilometres Road",
    "results": [
+    {
+     "season": "2016",
+     "mark": "32:07",
+     "venue": "Madrid (ESP)",
+     "date": "31 DEC 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "29:54",
+     "venue": "Madrid (ESP)",
+     "date": "31 DEC 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "30:22",
+     "venue": "Atlanta, GA (USA)",
+     "date": "04 JUL 2019"
+    },
     {
      "season": "2022",
      "mark": "30:58",
@@ -421,15 +451,16 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 45,
+   "place": 44,
    "rankingScore": 1375
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/brigid-kosgei-14730790",
  "representative": {
   "name": "Federico ROSA",
   "country": "Italy",
   "website": "http://www.rosassociati.it"
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/brigid-kosgei-14730790"
 }

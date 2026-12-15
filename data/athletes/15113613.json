@@ -8,24 +8,6 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "28:44",
-   "venue": "Boulder, CO (USA)",
-   "date": "26 MAY 2025",
-   "resultScore": 1065,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "59:17",
-   "venue": "Houston, TX (USA)",
-   "date": "19 JAN 2025",
-   "resultScore": 1215,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:05:01",
    "venue": "Dubai (UAE)",
@@ -42,6 +24,24 @@
    "resultScore": 1217,
    "indoor": false,
    "notLegal": true
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:17",
+   "venue": "Houston, TX (USA)",
+   "date": "19 JAN 2025",
+   "resultScore": 1215,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "28:44",
+   "venue": "Boulder, CO (USA)",
+   "date": "26 MAY 2025",
+   "resultScore": 1065,
+   "indoor": false,
+   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -54,7 +54,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
-   "listPosition": "348"
+   "listPosition": "371"
   },
   {
    "discipline": "Marathon",
@@ -65,7 +65,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS London Marathon",
-   "listPosition": "61"
+   "listPosition": "63"
   },
   {
    "discipline": "Marathon",
@@ -211,12 +211,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 18,
+   "place": 19,
    "rankingScore": 1307
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 178,
+   "place": 177,
    "rankingScore": 1307
   }
  ],
@@ -225,6 +225,7 @@
   "country": "United States",
   "website": "http://www.esmintl.com"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/addisu-gobena-15113613"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/addisu-gobena-15113613"
 }

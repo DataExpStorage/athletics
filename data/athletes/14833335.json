@@ -8,74 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "3:51.01",
-   "venue": "Kampala (UGA)",
-   "date": "03 MAR 2018",
-   "resultScore": 964,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "13:42.28",
-   "venue": "Nairobi (KEN)",
-   "date": "22 JUN 2019",
-   "resultScore": 1060,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "27:09.46",
-   "venue": "Estádio José Vieira de Carvalho, Maia (POR)",
-   "date": "04 JUN 2022",
-   "resultScore": 1211,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15,000 Metres",
-   "mark": "41:51.64",
-   "venue": "Boudewijnstadion, Bruxelles (BEL)",
-   "date": "01 SEP 2022",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "20,000 Metres",
-   "mark": "56:20.55",
-   "venue": "Boudewijnstadion, Bruxelles (BEL)",
-   "date": "01 SEP 2022",
-   "resultScore": 1197,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "One Hour",
-   "mark": "21250",
-   "venue": "Boudewijnstadion, Bruxelles (BEL)",
-   "date": "02 SEP 2022",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:49",
-   "venue": "Adi-Dassler-Straße 1, Herzogenaurach (GER)",
-   "date": "29 APR 2023",
-   "resultScore": 1244,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "42:35",
-   "venue": "Heerenberg (NED)",
-   "date": "03 DEC 2023",
-   "resultScore": 1156,
+   "discipline": "Marathon",
+   "mark": "1:59:30",
+   "venue": "London (GBR)",
+   "date": "26 APR 2026",
+   "resultScore": 1328,
    "indoor": false,
    "notLegal": false
   },
@@ -98,11 +35,74 @@
    "notLegal": true
   },
   {
-   "discipline": "Marathon",
-   "mark": "1:59:30",
-   "venue": "London (GBR)",
-   "date": "26 APR 2026",
-   "resultScore": 1328,
+   "discipline": "10 Kilometres Road",
+   "mark": "26:49",
+   "venue": "Adi-Dassler-Straße 1, Herzogenaurach (GER)",
+   "date": "29 APR 2023",
+   "resultScore": 1244,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "27:09.46",
+   "venue": "Estádio José Vieira de Carvalho, Maia (POR)",
+   "date": "04 JUN 2022",
+   "resultScore": 1211,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20,000 Metres",
+   "mark": "56:20.55",
+   "venue": "Boudewijnstadion, Bruxelles (BEL)",
+   "date": "01 SEP 2022",
+   "resultScore": 1197,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "42:35",
+   "venue": "Heerenberg (NED)",
+   "date": "03 DEC 2023",
+   "resultScore": 1156,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:42.28",
+   "venue": "Nairobi (KEN)",
+   "date": "22 JUN 2019",
+   "resultScore": 1060,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:51.01",
+   "venue": "Kampala (UGA)",
+   "date": "03 MAR 2018",
+   "resultScore": 964,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "One Hour",
+   "mark": "21250",
+   "venue": "Boudewijnstadion, Bruxelles (BEL)",
+   "date": "02 SEP 2022",
+   "resultScore": 0,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15K",
+   "mark": "41:51.64",
+   "venue": "Boudewijnstadion, Bruxelles (BEL)",
+   "date": "01 SEP 2022",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -224,7 +224,7 @@
     {
      "place": "1.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Riga 2023",
      "mark": "59:10",
      "date": "01 OCT 2023"
     }
@@ -236,14 +236,14 @@
     {
      "place": "7.",
      "discipline": "Cross Country Senior Race",
-     "competition": "45th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Belgrade 2024",
      "mark": "28:31",
      "date": "30 MAR 2024"
     },
     {
      "place": "7.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "30:04",
      "date": "18 FEB 2023"
     }
@@ -300,11 +300,12 @@
    "rankingScore": 1441
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/sabastian-kimaru-sawe-14833335",
  "representative": {
   "name": "Eric Lilot",
   "country": "United States",
   "website": null
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/sabastian-kimaru-sawe-14833335"
 }

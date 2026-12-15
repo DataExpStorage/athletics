@@ -8,101 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:24.00",
-   "venue": "Lawrence, KS (USA)",
-   "date": "20 APR 2019",
-   "resultScore": 1020,
+   "discipline": "Marathon",
+   "mark": "2:14:07",
+   "venue": "Chicago, IL (USA)",
+   "date": "11 OCT 2026",
+   "resultScore": 1270,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Mile",
-   "mark": "4:45.56",
-   "venue": "Lexington, KY (USA) (i)",
-   "date": "03 FEB 2018",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile Short Track",
-   "mark": "4:45.84",
-   "venue": "Lincoln, NE (USA) (i)",
-   "date": "20 JAN 2018",
-   "resultScore": 1036,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:59.69",
-   "venue": "Ames, IA (USA) (i)",
-   "date": "09 FEB 2018",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "9:03.68",
-   "venue": "College Station, TX (USA) (i)",
-   "date": "10 MAR 2018",
-   "resultScore": 1115,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:13.04",
-   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
-   "date": "01 FEB 2020",
-   "resultScore": 1162,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres Short Track",
-   "mark": "15:13.04",
-   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
-   "date": "01 FEB 2020",
-   "resultScore": 1162,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "31:11.07",
-   "venue": "JSerra Catholic HS, San Juan Capistrano, CA (USA)",
-   "date": "05 DEC 2020",
-   "resultScore": 1183,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile Road",
-   "mark": "4:39.4h",
-   "venue": "Honolulu, HI (USA)",
-   "date": "07 DEC 2019",
-   "resultScore": 1052,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:16",
-   "venue": "Boston, MA (USA)",
-   "date": "16 APR 2022",
-   "resultScore": 1132,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "31:06",
-   "venue": "Manchester (GBR)",
-   "date": "22 MAY 2022",
-   "resultScore": 1187,
+   "discipline": "Half Marathon",
+   "mark": "1:05:00",
+   "venue": "Copenhagen (DEN)",
+   "date": "14 SEP 2025",
+   "resultScore": 1235,
    "indoor": false,
    "notLegal": false
   },
@@ -116,21 +35,102 @@
    "notLegal": true
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:05:00",
-   "venue": "Copenhagen (DEN)",
-   "date": "14 SEP 2025",
-   "resultScore": 1235,
+   "discipline": "10 Kilometres Road",
+   "mark": "31:06",
+   "venue": "Manchester (GBR)",
+   "date": "22 MAY 2022",
+   "resultScore": 1187,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:14:07",
-   "venue": "Chicago, IL (USA)",
-   "date": "11 OCT 2026",
-   "resultScore": 1270,
+   "discipline": "10,000 Metres",
+   "mark": "31:11.07",
+   "venue": "JSerra Catholic HS, San Juan Capistrano, CA (USA)",
+   "date": "05 DEC 2020",
+   "resultScore": 1183,
    "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:13.04",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "01 FEB 2020",
+   "resultScore": 1162,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Short Track",
+   "mark": "15:13.04",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "01 FEB 2020",
+   "resultScore": 1162,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:16",
+   "venue": "Boston, MA (USA)",
+   "date": "16 APR 2022",
+   "resultScore": 1132,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "9:03.68",
+   "venue": "College Station, TX (USA) (i)",
+   "date": "10 MAR 2018",
+   "resultScore": 1115,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Road",
+   "mark": "4:39.4h",
+   "venue": "Honolulu, HI (USA)",
+   "date": "07 DEC 2019",
+   "resultScore": 1052,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Short Track",
+   "mark": "4:45.84",
+   "venue": "Lincoln, NE (USA) (i)",
+   "date": "20 JAN 2018",
+   "resultScore": 1036,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:24.00",
+   "venue": "Lawrence, KS (USA)",
+   "date": "20 APR 2019",
+   "resultScore": 1020,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:59.69",
+   "venue": "Ames, IA (USA) (i)",
+   "date": "09 FEB 2018",
+   "resultScore": 0,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "4:45.56",
+   "venue": "Lexington, KY (USA) (i)",
+   "date": "03 FEB 2018",
+   "resultScore": 0,
+   "indoor": true,
    "notLegal": false
   }
  ],
@@ -144,7 +144,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "B.A.A. 10K",
-   "listPosition": "76"
+   "listPosition": "78"
   },
   {
    "discipline": "Half Marathon",
@@ -174,7 +174,7 @@
   {
    "discipline": "Marathon",
    "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
+   "competition": "Bank of America Chicago Marathon, Chicago, IL",
    "country": "USA",
    "category": "GW",
    "race": "F",
@@ -222,7 +222,7 @@
   {
    "discipline": "Half Marathon",
    "date": "2026-03-15",
-   "competition": "United Airlines NYC Half, New York, NY - Elite Event",
+   "competition": "United Airlines NYC Half, New York, NY",
    "country": "USA",
    "category": "E",
    "race": "F",
@@ -239,19 +239,19 @@
     {
      "season": "2016",
      "mark": "4:56.39",
-     "venue": "Lawrence, KS (USA) (i)",
+     "venue": "Lawrence, KS (USA)",
      "date": "15 JAN 2016"
     },
     {
      "season": "2018",
      "mark": "4:45.56",
-     "venue": "Lexington, KY (USA) (i)",
+     "venue": "Lexington, KY (USA)",
      "date": "03 FEB 2018"
     },
     {
      "season": "2019",
      "mark": "4:50.69",
-     "venue": "Ann Arbor, MI (USA) (i)",
+     "venue": "Ann Arbor, MI (USA)",
      "date": "02 FEB 2019"
     }
    ]
@@ -262,19 +262,19 @@
     {
      "season": "2016",
      "mark": "4:56.39",
-     "venue": "Lawrence, KS (USA) (i)",
+     "venue": "Lawrence, KS (USA)",
      "date": "15 JAN 2016"
     },
     {
      "season": "2018",
      "mark": "4:45.84",
-     "venue": "Lincoln, NE (USA) (i)",
+     "venue": "Lincoln, NE (USA)",
      "date": "20 JAN 2018"
     },
     {
      "season": "2019",
      "mark": "4:50.69",
-     "venue": "Ann Arbor, MI (USA) (i)",
+     "venue": "Ann Arbor, MI (USA)",
      "date": "02 FEB 2019"
     }
    ]
@@ -327,6 +327,12 @@
      "mark": "31:06",
      "venue": "Manchester (GBR)",
      "date": "22 MAY 2022"
+    },
+    {
+     "season": "2024",
+     "mark": "31:04",
+     "venue": "New York, NY (USA)",
+     "date": "08 JUN 2024"
     },
     {
      "season": "2025",
@@ -497,11 +503,12 @@
    "rankingScore": 1342
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/sharon-lokedi-14684778",
  "representative": {
   "name": "Stephen HAAS",
   "country": "United States",
   "website": null
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/sharon-lokedi-14684778"
 }
