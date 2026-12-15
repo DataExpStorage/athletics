@@ -137,8 +137,9 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 
 | Path | Contents |
 |---|---|
-| `config/disciplines/road-running.json` | Seasons followed, tiers followed, Majors, extra races, distance overrides, top list distances, limits |
+| `config/disciplines/road-running.json` | Seasons followed, tiers followed, Majors, extra races, distance overrides, top list distances, limits, the label rules' minimum prize money (`label_prize_minimums`) |
 | `config/prize_money.json` | Researched prize money per race, in the race's own currency |
+| `scripts/prize_rules.py` | World Athletics label rules on prize money (Label Road Races Regulations, C1.6): warnings for `validate.py` and the projected prize money of Platinum and Gold races for the dashboard |
 | `scripts/fetch_rates.py` | Exchange rate of each non-USD prize currency on its race date → `data/exchange_rates.json` (one source: currency-api daily rates) |
 | `scripts/fetch_integrity.py` | Athletics Integrity Unit tables (first-instance decisions, pending appeals, appeal decisions, news archive) → `data/integrity/aiu.json`; decision PDFs of athletes in our data as text → `data/integrity/decisions/` |
 | `scripts/wa.py` | The only module that knows how World Athletics pages are built: polite fetching, cache, parsing helpers |
@@ -271,6 +272,7 @@ to their page.
 |---|---|---|
 | Overview | `#/` | Key figures; season timeline (one dot per race by date, rows by distance, colour by tier, larger for Majors, outline for races not yet run, tooltip on hover); latest results (winners set apart below each race); coming up (the races of the next 7 days, with whether an elite field has been announced; if none, "No races in the next 7 days" and those of the next 14 days; if none either, "No races in the next 14 days" and the next major race, i.e. the top-priority race of the next race day; upcoming races always in date order and, within a day, by priority); latest runs (top 5); running next (next race with entries); prize money leaders; fastest of the season |
 | Races | `#/races` | All priority races with tier, distance, winners and winner's prize; filters by tier and distance |
+| Prize money | `#/prize`, `#/prize/projected` | Known prize money per athlete; projected prize money of the Platinum and Gold races (see below) |
 | Latest runs | `#/runs` | Top-20 finishes from priority races, plus season top-100 marks set at other races (from the World Athletics season lists, which hold each athlete's best only, marked "other race"), in the 30 days up to the latest of either, women and men, ordered by where the time sits in the season list for its distance |
 | Running next | `#/next` | Every upcoming race, in date order and, within a day, by priority (Major / Platinum / Championship / Gold / others, then marathon / half marathon / 10 km / others), with its announced athletes, best time, reliability, first-named and last-confirmed dates; withdrawn athletes kept, with date, reason and source |
 | Distance | `#/distance/<d>` | Season top 100 (women / men) and the priority races at that distance |
@@ -289,6 +291,15 @@ Display rules:
   and listed in the run's health warnings. Wherever a total appears, the page states how many races it
   covers and that appearance fees and sponsor bonuses are excluded. A "?" marks a race
   whose prize money is not known.
+- Projected prize money (`#/prize/projected`): places 1 to 8 of every Platinum and Gold
+  race in US dollars, each place the recorded amount, else the previous edition's (same
+  venue and distance, the season before; raised to this year's minimum for a Gold race),
+  else the Gold minimum of the label rules (rule 7.1; for Platinum the floor a new
+  Platinum race must offer), scaled down where the race's own recorded prizes are lower
+  (a Platinum race that held the label before has no minimum). A place never exceeds the
+  one above; a table marked `places_complete` (its open prizes stop there) is not
+  extended; women-only and men-only races have one table. Filled places are a floor,
+  shown in italics, with their basis on hover.
 - Athlete page rules: road personal bests are the marathon, half marathon and events
   World Athletics names "... Road" (Mile Road is road; Mile and Mile Short Track are
   not). Track bests show Olympic events only. Both lists run from longest to shortest
@@ -368,7 +379,11 @@ published newsletter cannot read the web. The stage that pushes never reads web 
      must point at races and athletes that exist; a fetched calendar may not lose more
      than a fifth of its races; dates not in the future, prize tables falling from first
      place and at most USD 500,000 a place, team values that are names, news dated within
-     the week, newsletter links that are sources in the data, its length and sections);
+     the week, newsletter links that are sources in the data, its length and sections).
+     Prize tables are also compared with the label rules (`scripts/prize_rules.py`): a
+     Gold table below the minimum or covering fewer places, a Platinum table below the
+     Gold minimum, women's and men's tables that differ. These are warnings, shown at the
+     prize-money gate and by `validate.py`; they never fail a stage;
    - *history*: compared with the last commit, no entry event, integrity case (or its
      history) or prize table may be removed or rewritten;
    - *work done*: each item of the stage's work list must be written or recorded as

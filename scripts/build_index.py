@@ -10,6 +10,7 @@ import shutil
 import sys
 import unicodedata
 
+import prize_rules
 import update_focus
 import validate
 import wa
@@ -345,6 +346,21 @@ def main():
             race["prizeSearched"] = {"checked": searched.get("checked"), "outcome": searched.get("outcome"),
                                      "note": searched.get("note"), "sources": searched.get("sources_tried", [])}
         races.append(race)
+    # projected prize money of label races: recorded places, the previous edition, or the
+    # label rules' minimums for the gaps (scripts/prize_rules.py)
+    mins = prize_rules.minimums()
+    if mins:
+        for race in races:
+            if race.get("tier") not in prize_rules.LABEL_TIERS:
+                continue
+            entry = prize_cfg["races"].get(str(race["id"]))
+            if entry and "places" not in entry:
+                continue  # a championship's per-event tables are not projected
+            prev = prize_rules.previous_edition(race, races)
+            prev_entry = prize_cfg["races"].get(str(prev["id"])) if prev else None
+            if prev_entry and "places" not in prev_entry:
+                prev_entry = None
+            race["prizeProjected"] = prize_rules.project(race, entry, prev, prev_entry, mins, rates)
 
     toplists = {}
     shown = set(season for season, _ in wa.calendars())

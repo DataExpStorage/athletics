@@ -13,7 +13,8 @@ to but never removed or rewritten.
 
 Usage: python scripts/validate.py              run every check
        python scripts/validate.py reports team run only the named checks
-Exits 1 and lists every problem if any is found.
+Exits 1 and lists every problem if any is found. Warnings (prize tables against the
+World Athletics label rules, see scripts/prize_rules.py) are listed but never fail a run.
 """
 import datetime
 import glob
@@ -22,6 +23,8 @@ import os
 import re
 import subprocess
 import sys
+
+import prize_rules
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RELIABILITY = ("official", "reported", "unconfirmed")
@@ -51,10 +54,14 @@ MARKUP = re.compile(r"<\s*[A-Za-z/!]")
 class Checker(object):
     def __init__(self):
         self.errors = []
+        self.warnings = []
         self.where = ""
 
     def fail(self, message):
         self.errors.append("%s: %s" % (self.where, message))
+
+    def warn(self, message):
+        self.warnings.append("%s: %s" % (self.where, message))
 
     def text(self, value, label, required=False, allow_none=True):
         if value is None:
@@ -203,6 +210,8 @@ def check_prize_money(c):
             if not isinstance(b, dict) or b.get("gender") not in ("W", "M") or not isinstance(b.get("place"), int) \
                     or not isinstance(b.get("amount"), (int, float)) or isinstance(b.get("amount"), bool):
                 c.fail("%s: an awarded bonus needs gender (W/M), place and amount" % label)
+        if "places_complete" in entry and not isinstance(entry["places_complete"], bool):
+            c.fail("%s: places_complete must be true or false" % label)
         c.choice(entry.get("confidence"), CONFIDENCE, "%s confidence" % label)
         c.date(entry.get("checked"), "%s checked" % label)
         sources = entry.get("sources")
@@ -210,6 +219,20 @@ def check_prize_money(c):
             c.fail("%s: at least one source is needed" % label)
         for s in sources if isinstance(sources, list) else []:
             c.url(s, "%s source" % label, required=True)
+    # the label rules (minimum prize money, equal prizes): warnings only
+    races = calendar_races()
+    try:
+        mins = prize_rules.minimums()
+    except Exception:  # noqa: BLE001 - settings missing: no rule warnings
+        mins = {}
+    for rid, entry in (data.get("races") or {}).items():
+        race = races.get(str(rid))
+        if race and isinstance(entry, dict) and isinstance(race.get("startDate"), str):
+            try:
+                for w in prize_rules.warnings(entry, race, mins, fx.get("rates") or {}):
+                    c.warn("race %s (%s, %s %s): %s" % (rid, entry.get("name"), race.get("tier"), race["startDate"][:4], w))
+            except (TypeError, ValueError, KeyError):
+                pass  # a malformed table is already an error above
     # races searched for without a usable prize table: what was tried, so the search is
     # not repeated every week (scripts/status.py waits before handing the race out again)
     searched = data.get("searched") or {}
@@ -964,11 +987,16 @@ ORDER = ("fetched", "focus", "integrity", "prize_money", "agencies", "entries", 
          "links")
 
 
+LAST_WARNINGS = []  # the warnings of the latest check() run
+
+
 def check(kinds=None):
-    """Run the named checks (all of them by default) and return the list of problems."""
+    """Run the named checks (all of them by default) and return the list of problems.
+    Warnings, which never fail a check, are left in LAST_WARNINGS."""
     c = Checker()
     for kind in (kinds or ORDER):
         CHECKS[kind](c)
+    LAST_WARNINGS[:] = c.warnings
     return c.errors
 
 
@@ -978,6 +1006,8 @@ def main():
     if unknown:
         sys.exit("Unknown check: %s (available: %s)" % (", ".join(unknown), ", ".join(ORDER)))
     errors = check(kinds or None)
+    if LAST_WARNINGS:
+        sys.stdout.buffer.write(("Warnings (%d), not errors:\n  " % len(LAST_WARNINGS) + "\n  ".join(LAST_WARNINGS) + "\n").encode("utf-8", "replace"))
     if errors:
         sys.stdout.buffer.write(("Validation failed (%d):\n  " % len(errors) + "\n  ".join(errors) + "\n").encode("utf-8", "replace"))
         sys.exit(1)

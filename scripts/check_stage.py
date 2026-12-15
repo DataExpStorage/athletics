@@ -409,6 +409,12 @@ def cmd_gate(cfg, week, stage):
         out("%s FAILED the gate (%d problem(s)); its changes were discarded:\n  %s" % (stage, len(problems), "\n  ".join(problems[:40])))
         return 1
     partial = {"rejected": rejected, "problems": rejected_problems} if rejected else {"problems": []}
+    if stage == "prize-money" and validate.LAST_WARNINGS:
+        # the label rules (scripts/prize_rules.py): a reason to re-check a source, never to
+        # change an amount to fit; they do not fail the gate
+        partial["warnings"] = len(validate.LAST_WARNINGS)
+        out("%d prize-money warning(s) against the label rules (not errors):\n  %s"
+            % (len(validate.LAST_WARNINGS), "\n  ".join(validate.LAST_WARNINGS[:30])))
     done = completeness(cfg, week, stage, inside)
     if done:
         partial["handled"] = "%d/%d" % done[:2]

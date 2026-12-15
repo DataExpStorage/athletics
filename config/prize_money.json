@@ -76,6 +76,7 @@
    "name": "Bank of America Chicago Marathon",
    "currency": "USD",
    "places": [100000, 75000, 50000, 30000, 25000],
+   "places_complete": true,
    "places_note": "Open prizes for places 1 to 5, same for women and men; lower places pay US citizens only and are excluded. The table agrees with the amounts Race Results Weekly prints for each finisher.",
    "bonus_rules": "Course record $50,000.",
    "confidence": "high",

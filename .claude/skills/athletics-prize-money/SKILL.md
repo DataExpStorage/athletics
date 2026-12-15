@@ -61,6 +61,9 @@ Arguments: `$ARGUMENTS`
   converts to US dollars itself, at the rate of the race date.
 - `places`: open-division place prizes from first place down, as many as published. If
   women and men differ: `{"W": [...], "M": [...]}`.
+- `places_complete`: optional, `true` only when a source shows the recorded places are
+  all the open prizes (for example lower places pay national citizens only). The
+  dashboard's projected prize money then adds no places after them.
 - `awarded_bonuses`: only bonuses a source reports as actually paid or earned.
 - `confidence`: `high` = official source or several agreeing sources; `medium` = one
   source; `low` = partial or conflicting.
@@ -69,6 +72,10 @@ Arguments: `$ARGUMENTS`
 - If sources conflict and no official source settles it, do not enter the race. If only
   some places are known, enter those and say so in `places_note`.
 - Never copy an earlier year's table.
+- The gate may print warnings against World Athletics' label rules (a Gold race paying
+  less than the minimum, fewer places than it covers, different tables for women and
+  men). A warning is a reason to re-read the source and, if something is missing or
+  unusual, say so in `places_note`; never change or add an amount to fit the rules.
 - A race with several events (a championship): instead of `places`, give
   `places_by_event`, keyed by the event distances as they appear in the race's results
   file `data/results/<raceId>.json` (`distance`: for example `mile`, `5km`,

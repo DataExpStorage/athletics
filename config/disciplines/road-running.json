@@ -62,6 +62,20 @@
   "half-marathon": "half-marathon",
   "10km": "10-kilometres"
  },
+ "label_prize_minimums": {
+  "_about": "Minimum gross guaranteed prize money per sex, in US dollars, places 1 down, from World Athletics' Label Road Races Regulations (Book C, C1.6), Regulation 7.1, by label year. Gold races must pay at least the Gold table; a race applying for Platinum must offer at least the Gold table (2.3.2.3, 2.3.3.4), but a race that held Platinum the year before has no minimum (7.2). A race moving up from Elite to Gold must offer the table plus 50% (2025, 2026) or 70% (2027) (2.2.2.3). Prize money, time bonuses included, must be equal for women and men (6.5.2). 'other' is every distance but the marathon. A later year without a table uses the latest one. Used by scripts/prize_rules.py: warnings in validate.py and the projected prize money on the dashboard.",
+  "sources": {
+   "2025": "https://news.germanroadraces.de/wp-content/uploads/2024/09/World-Athletics-Label-Regulations-2025.pdf",
+   "2026": "https://www.fidal.it/upload/files/Organizzazione/2026/Global%20Calendar/C1.6%20-%20Label%20Road%20Race%20Regs%202026.pdf",
+   "2027": "https://www.fidal.it/upload/files/Organizzazione/2027/Running/C1.6%20-%20Label%20Road%20Race%20Regs%2003.08.26.pdf"
+  },
+  "2025": {"gold": {"marathon": [50000, 20000, 10000, 5000, 4000, 3000, 2000, 1000], "other": [10000, 5000, 4000, 3000, 2000]},
+           "elite": {"marathon": [15000, 7500, 5000, 2500, 2000, 1500, 1000, 500], "other": [5000, 2500, 2000, 1500, 1000]}},
+  "2026": {"gold": {"marathon": [50000, 20000, 10000, 5000, 4000, 3000, 2000, 1000], "other": [10000, 5000, 4000, 3000, 2000]},
+           "elite": {"marathon": [15000, 7500, 5000, 2500, 2000, 1500, 1000, 500], "other": [5000, 2500, 2000, 1500, 1000]}},
+  "2027": {"gold": {"marathon": [60000, 25000, 10000, 5000, 4000, 3000, 2000, 1000], "other": [10000, 5000, 4000, 3000, 2000]},
+           "elite": {"marathon": [20000, 8000, 5000, 2500, 2000, 1500, 1000, 500], "other": [5000, 2500, 2000, 1500, 1000]}}
+ },
  "toplist_source": {
   "_about": "Since the World Athletics redesign of 14 Dec 2026 the season lists come from the top-lists page's server action (scripts/fetch_toplists.py). 'events' gives the profile discipline name and the site's discipline id per gender. The action returns marks from courses that are not record-eligible; the old lists left them out. They are recognised from our athlete profiles (marks flagged notLegal) and from 'not_legal' below, for courses no profile flags.",
   "page": "/en/stats/top-lists",

@@ -180,7 +180,51 @@
       })) : '<p class="muted">None yet.</p>') + '</div>';
     });
     return html + '</div><p class="muted cardnote">Appearance fees, sponsor bonuses and national-division prizes are not public and not included. Prizes forfeited after a disqualification are not counted. ' +
-      CONF_LEGEND + ' A total shows the lowest confidence among its races.</p>';
+      CONF_LEGEND + ' A total shows the lowest confidence among its races. <a href="#/prize/projected">Projected prize money of the Platinum and Gold races</a></p>';
+  }
+  // Platinum and Gold races: recorded place prizes, with the gaps filled from the previous
+  // edition or the World Athletics label minimums (built by scripts/prize_rules.py)
+  var PROJ_BASIS = {
+    recorded: ['', 'Recorded for this edition'],
+    previous: ['proj prev', 'Previous edition\'s amount (raised to this year\'s minimum for a Gold race)'],
+    minimum: ['proj', 'Gold label minimum (World Athletics Label Road Races Regulations, rule 7.1); a floor, not a reported amount'],
+    scaled: ['proj', 'Gold label minimum scaled down to what this race pays where it records less (old Platinum races have no minimum)']
+  };
+  function viewPrizeProjected() {
+    var races = D.races.filter(function (r) { return r.prizeProjected; });
+    var total = 0, recorded = 0;
+    races.forEach(function (r) {
+      var p = r.prizeProjected;
+      total += p.totalW + p.totalM; recorded += p.recordedW + p.recordedM;
+    });
+    function cells(list) {
+      var out = '';
+      for (var i = 0; i < 8; i++) {
+        var x = list[i];
+        if (!x) { out += '<td class="num muted">–</td>'; continue; }
+        var b = PROJ_BASIS[x.basis] || PROJ_BASIS.minimum;
+        out += '<td class="num' + (b[0] ? ' ' + b[0] : '') + '" title="' + esc(b[1]) + '">' + money(x.usd, 'USD') + '</td>';
+      }
+      return out;
+    }
+    var rows = [];
+    races.forEach(function (r) {
+      var p = r.prizeProjected, sx = p.sexes || ['W', 'M'], same = sx.length === 2 && JSON.stringify(p.W) === JSON.stringify(p.M);
+      var share = (p.totalW + p.totalM) ? Math.round(100 * (p.recordedW + p.recordedM) / (p.totalW + p.totalM)) : 0;
+      var head = '<td class="nowrap">' + fmtDate(r.startDate) + '</td><td>' + raceLink(r) + (p.previous ? '<div class="muted small">filled from ' + esc(p.previous.name) + ' ' + esc(p.previous.date.slice(0, 4)) + '</div>' : '') +
+        '</td><td class="nowrap">' + tierBadge(r) + '</td><td class="nowrap">' + distName(r.distance) + '</td>';
+      var groups = same ? [['W', 'W/M']] : sx.map(function (g) { return [g, g]; });
+      groups.forEach(function (g, k) {
+        rows.push('<tr>' + (k === 0 ? head.replace(/<td/g, '<td rowspan="' + groups.length + '"') : '') + '<td>' + g[1] + '</td>' + cells(p[g[0]]) +
+          '<td class="num mark">' + money(p['total' + g[0]], 'USD') + (same ? '<div class="muted small">each</div>' : '') + '</td>' + (k === 0 ? '<td class="num" rowspan="' + groups.length + '">' + share + '%</td>' : '') + '</tr>');
+      });
+    });
+    return '<h1>Projected prize money ' + D.season + '</h1><p class="sub">Place prizes of the ' + races.length + ' Platinum and Gold races, places 1 to 8, in US dollars: ' +
+      money(total, 'USD') + ' in all, of which ' + money(recorded, 'USD') + ' (' + (total ? Math.round(100 * recorded / total) : 0) + '%) recorded. <a href="#/prize">Prize money per athlete</a></p>' +
+      '<div class="card">' + simpleTable([['Date'], ['Race'], ['Label'], ['Distance'], ['Sex'], ['1st', 1], ['2nd', 1], ['3rd', 1], ['4th', 1], ['5th', 1], ['6th', 1], ['7th', 1], ['8th', 1], ['Total', 1], ['Recorded', 1]], rows) +
+      '<p class="muted cardnote">Plain amounts are recorded for this edition. <span class="proj prev">Italic</span>: the previous edition\'s amount. <span class="proj">Grey italic</span>: the gap filled with the World Athletics Gold label minimum ' +
+      '(Label Road Races Regulations, rule 7.1; for Platinum races the floor a new Platinum race must offer), scaled down where the race records less, as old Platinum races may. ' +
+      'Filled places are a floor, not a reported amount. A table the race marks as complete (open prizes stop there) is not extended. Other currencies are converted at the race-day rate. Hover a cell for its basis.</p></div>';
   }
   function viewRuns() {
     return '<h1>Latest runs</h1><p class="sub">' + runsNote() + '</p><div class="grid2"><div class="card"><h2>Women</h2>' + runsTable('W', 25) +
@@ -1052,7 +1096,7 @@
     if (!h) out = viewOverview();
     else if (parts[0] === 'races') out = viewRaces();
     else if (parts[0] === 'runs') out = viewRuns();
-    else if (parts[0] === 'prize') out = viewPrize();
+    else if (parts[0] === 'prize') out = parts[1] === 'projected' ? viewPrizeProjected() : viewPrize();
     else if (parts[0] === 'next') out = viewNext();
     else if (parts[0] === 'people') out = viewPeople();
     else if (ROLES[parts[0]]) out = viewRole(parts[0], parts[1]);
