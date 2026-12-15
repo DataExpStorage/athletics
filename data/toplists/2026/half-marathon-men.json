@@ -2,8 +2,15 @@
  "distance": "half-marathon",
  "gender": "men",
  "season": 2026,
- "updated": "2026-12-10",
- "source": "https://worldathletics.org/records/toplists/road-running/half-marathon/outdoor/men/senior/2026",
+ "updated": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/stats/top-lists",
+ "action": "40d565a0abf61db56b119bbbf951550b37c8566f44",
+ "excluded": [
+  {
+   "venue_date": "Roma (ITA) 2026-03-01",
+   "results": 6
+  }
+ ],
  "rows": [
   {
    "rank": "1",
@@ -16,7 +23,7 @@
    "pos": "1",
    "venue": "Buenos Aires (ARG)",
    "date": "2026-08-23",
-   "score": ""
+   "score": "1316"
   },
   {
    "rank": "2",
@@ -29,7 +36,7 @@
    "pos": "1",
    "venue": "Lisboa (POR)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1296"
   },
   {
    "rank": "3",
@@ -42,7 +49,7 @@
    "pos": "1",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1266"
   },
   {
    "rank": "4",
@@ -55,7 +62,7 @@
    "pos": "1",
    "venue": "Barcelona (ESP)",
    "date": "2026-02-15",
-   "score": ""
+   "score": "1265"
   },
   {
    "rank": "5",
@@ -68,7 +75,7 @@
    "pos": "1",
    "venue": "København (DEN)",
    "date": "2026-09-20",
-   "score": ""
+   "score": "1264"
   },
   {
    "rank": "6",
@@ -81,7 +88,7 @@
    "pos": "2",
    "venue": "Lisboa (POR)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1263"
   },
   {
    "rank": "7",
@@ -94,7 +101,7 @@
    "pos": "2",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1262"
   },
   {
    "rank": "8",
@@ -107,7 +114,7 @@
    "pos": "3",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1260"
   },
   {
    "rank": "9",
@@ -120,7 +127,7 @@
    "pos": "1",
    "venue": "Ras Al Khaimah (UAE)",
    "date": "2026-02-14",
-   "score": ""
+   "score": "1258"
   },
   {
    "rank": "10",
@@ -133,7 +140,7 @@
    "pos": "2",
    "venue": "Ras Al Khaimah (UAE)",
    "date": "2026-02-14",
-   "score": ""
+   "score": "1252"
   },
   {
    "rank": "11",
@@ -146,7 +153,7 @@
    "pos": "1",
    "venue": "Larne (GBR)",
    "date": "2026-08-23",
-   "score": ""
+   "score": "1250"
   },
   {
    "rank": "11",
@@ -159,7 +166,7 @@
    "pos": "3",
    "venue": "København (DEN)",
    "date": "2026-09-20",
-   "score": ""
+   "score": "1250"
   },
   {
    "rank": "13",
@@ -172,7 +179,7 @@
    "pos": "2",
    "venue": "Larne (GBR)",
    "date": "2026-08-23",
-   "score": ""
+   "score": "1247"
   },
   {
    "rank": "14",
@@ -185,7 +192,7 @@
    "pos": "4",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1246"
   },
   {
    "rank": "15",
@@ -198,7 +205,7 @@
    "pos": "3",
    "venue": "Ras Al Khaimah (UAE)",
    "date": "2026-02-14",
-   "score": ""
+   "score": "1242"
   },
   {
    "rank": "16",
@@ -211,7 +218,7 @@
    "pos": "5",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1239"
   },
   {
    "rank": "17",
@@ -224,7 +231,7 @@
    "pos": "2",
    "venue": "Praha (CZE)",
    "date": "2026-03-28",
-   "score": ""
+   "score": "1235"
   },
   {
    "rank": "18",
@@ -237,7 +244,7 @@
    "pos": "1",
    "venue": "New Delhi (IND)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1232"
   },
   {
    "rank": "19",
@@ -250,7 +257,7 @@
    "pos": "4",
    "venue": "Ras Al Khaimah (UAE)",
    "date": "2026-02-14",
-   "score": ""
+   "score": "1230"
   },
   {
    "rank": "20",
@@ -263,7 +270,7 @@
    "pos": "3",
    "venue": "Lisboa (POR)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1227"
   },
   {
    "rank": "21",
@@ -276,7 +283,7 @@
    "pos": "1",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1226"
   },
   {
    "rank": "21",
@@ -289,7 +296,7 @@
    "pos": "1",
    "venue": "Napoli (ITA)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1226"
   },
   {
    "rank": "23",
@@ -302,7 +309,7 @@
    "pos": "7",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1225"
   },
   {
    "rank": "24",
@@ -315,7 +322,7 @@
    "pos": "1",
    "venue": "Marugame (JPN)",
    "date": "2026-02-01",
-   "score": ""
+   "score": "1222"
   },
   {
    "rank": "25",
@@ -328,7 +335,7 @@
    "pos": "6",
    "venue": "København (DEN)",
    "date": "2026-09-20",
-   "score": ""
+   "score": "1221"
   },
   {
    "rank": "26",
@@ -341,7 +348,7 @@
    "pos": "1",
    "venue": "Yangzhou (CHN)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1219"
   },
   {
    "rank": "26",
@@ -354,7 +361,7 @@
    "pos": "1",
    "venue": "Berlin (GER)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1219"
   },
   {
    "rank": "26",
@@ -367,7 +374,7 @@
    "pos": "2",
    "venue": "Berlin (GER)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1219"
   },
   {
    "rank": "29",
@@ -380,7 +387,7 @@
    "pos": "8",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1219"
   },
   {
    "rank": "30",
@@ -393,7 +400,7 @@
    "pos": "2",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1217"
   },
   {
    "rank": "31",
@@ -406,7 +413,7 @@
    "pos": "9",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1213"
   },
   {
    "rank": "31",
@@ -419,7 +426,7 @@
    "pos": "10",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1213"
   },
   {
    "rank": "33",
@@ -432,7 +439,7 @@
    "pos": "3",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1213"
   },
   {
    "rank": "34",
@@ -445,7 +452,7 @@
    "pos": "3",
    "venue": "Berlin (GER)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1212"
   },
   {
    "rank": "34",
@@ -458,7 +465,7 @@
    "pos": "1",
    "venue": "Roma (ITA)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1212"
   },
   {
    "rank": "36",
@@ -471,7 +478,7 @@
    "pos": "4",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1211"
   },
   {
    "rank": "36",
@@ -484,7 +491,7 @@
    "pos": "4",
    "venue": "Berlin (GER)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1211"
   },
   {
    "rank": "36",
@@ -497,7 +504,7 @@
    "pos": "11",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1211"
   },
   {
    "rank": "39",
@@ -510,7 +517,7 @@
    "pos": "2",
    "venue": "New Delhi (IND)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1211"
   },
   {
    "rank": "40",
@@ -523,7 +530,7 @@
    "pos": "5",
    "venue": "Berlin (GER)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1208"
   },
   {
    "rank": "41",
@@ -536,7 +543,7 @@
    "pos": "3",
    "venue": "Dubai (UAE)",
    "date": "2026-02-08",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "41",
@@ -549,7 +556,7 @@
    "pos": "1",
    "venue": "Málaga (ESP)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "41",
@@ -562,7 +569,7 @@
    "pos": "1",
    "venue": "New York, NY (USA)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "44",
@@ -575,7 +582,7 @@
    "pos": "4",
    "venue": "Lisboa (POR)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "45",
@@ -588,7 +595,7 @@
    "pos": "3",
    "venue": "New Delhi (IND)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1204"
   },
   {
    "rank": "46",
@@ -601,7 +608,7 @@
    "pos": "5",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1204"
   },
   {
    "rank": "46",
@@ -614,7 +621,7 @@
    "pos": "1",
    "venue": "Cardiff (GBR)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1204"
   },
   {
    "rank": "48",
@@ -627,7 +634,7 @@
    "pos": "2",
    "venue": "Roma (ITA)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1201"
   },
   {
    "rank": "49",
@@ -640,7 +647,7 @@
    "pos": "2",
    "venue": "New York, NY (USA)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1199"
   },
   {
    "rank": "50",
@@ -653,7 +660,7 @@
    "pos": "5",
    "venue": "Barcelona (ESP)",
    "date": "2026-02-15",
-   "score": ""
+   "score": "1198"
   },
   {
    "rank": "50",
@@ -666,7 +673,7 @@
    "pos": "3",
    "venue": "New York, NY (USA)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1198"
   },
   {
    "rank": "52",
@@ -679,7 +686,7 @@
    "pos": "6",
    "venue": "Berlin (GER)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1198"
   },
   {
    "rank": "53",
@@ -692,7 +699,7 @@
    "pos": "6",
    "venue": "Praha (CZE)",
    "date": "2026-03-28",
-   "score": ""
+   "score": "1197"
   },
   {
    "rank": "53",
@@ -705,7 +712,7 @@
    "pos": "12",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1197"
   },
   {
    "rank": "55",
@@ -718,7 +725,7 @@
    "pos": "5",
    "venue": "Lisboa (POR)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1196"
   },
   {
    "rank": "56",
@@ -731,7 +738,7 @@
    "pos": "6",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "57",
@@ -744,7 +751,7 @@
    "pos": "7",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "57",
@@ -757,7 +764,7 @@
    "pos": "1",
    "venue": "Tallinn (EST)",
    "date": "2026-09-12",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "59",
@@ -770,7 +777,7 @@
    "pos": "7",
    "venue": "Berlin (GER)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1192"
   },
   {
    "rank": "59",
@@ -783,7 +790,7 @@
    "pos": "1",
    "venue": "Tokyo (JPN)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1192"
   },
   {
    "rank": "61",
@@ -796,7 +803,7 @@
    "pos": "5",
    "venue": "New York, NY (USA)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1192"
   },
   {
    "rank": "62",
@@ -809,7 +816,7 @@
    "pos": "6",
    "venue": "Barcelona (ESP)",
    "date": "2026-02-15",
-   "score": ""
+   "score": "1191"
   },
   {
    "rank": "62",
@@ -822,7 +829,7 @@
    "pos": "7",
    "venue": "Barcelona (ESP)",
    "date": "2026-02-15",
-   "score": ""
+   "score": "1191"
   },
   {
    "rank": "62",
@@ -835,7 +842,7 @@
    "pos": "10",
    "venue": "København (DEN)",
    "date": "2026-09-20",
-   "score": ""
+   "score": "1191"
   },
   {
    "rank": "65",
@@ -848,7 +855,7 @@
    "pos": "1",
    "venue": "Venlo (NED)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1190"
   },
   {
    "rank": "66",
@@ -861,7 +868,7 @@
    "pos": "6",
    "venue": "New York, NY (USA)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1189"
   },
   {
    "rank": "66",
@@ -874,7 +881,7 @@
    "pos": "2",
    "venue": "Tokyo (JPN)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1189"
   },
   {
    "rank": "68",
@@ -887,7 +894,7 @@
    "pos": "8",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1188"
   },
   {
    "rank": "68",
@@ -900,7 +907,7 @@
    "pos": "6",
    "venue": "Ras Al Khaimah (UAE)",
    "date": "2026-02-14",
-   "score": ""
+   "score": "1188"
   },
   {
    "rank": "68",
@@ -913,7 +920,7 @@
    "pos": "3",
    "venue": "Yangzhou (CHN)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1188"
   },
   {
    "rank": "71",
@@ -926,10 +933,23 @@
    "pos": "7",
    "venue": "Ras Al Khaimah (UAE)",
    "date": "2026-02-14",
-   "score": ""
+   "score": "1188"
   },
   {
    "rank": "72",
+   "mark": "59:59",
+   "seconds": 3599.0,
+   "name": "Brian KIBET",
+   "athleteId": "15299958",
+   "birthDate": "09 APR 2000",
+   "nat": "KEN",
+   "pos": "1",
+   "venue": "Sevilla (ESP)",
+   "date": "2026-12-13",
+   "score": "1187"
+  },
+  {
+   "rank": "73",
    "mark": "1:00:00",
    "seconds": 3600.0,
    "name": "Moses CHERUIYOT",
@@ -939,10 +959,23 @@
    "pos": "7",
    "venue": "Praha (CZE)",
    "date": "2026-03-28",
-   "score": ""
+   "score": "1186"
   },
   {
-   "rank": "73",
+   "rank": "74",
+   "mark": "1:00:01",
+   "seconds": 3601.0,
+   "name": "Jonathan Kipkoech KAMOSONG",
+   "athleteId": "14808790",
+   "birthDate": "12 JUN 1998",
+   "nat": "KEN",
+   "pos": "2",
+   "venue": "Sevilla (ESP)",
+   "date": "2026-12-13",
+   "score": "1186"
+  },
+  {
+   "rank": "75",
    "mark": "1:00:02",
    "seconds": 3602.0,
    "name": "Joe KLECKER",
@@ -952,10 +985,10 @@
    "pos": "9",
    "venue": "New York, NY (USA)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1185"
   },
   {
-   "rank": "74",
+   "rank": "76",
    "mark": "1:00:03",
    "seconds": 3603.0,
    "name": "Enos Kipruto SAAT",
@@ -965,10 +998,10 @@
    "pos": "4",
    "venue": "Dubai (UAE)",
    "date": "2026-02-08",
-   "score": ""
+   "score": "1184"
   },
   {
-   "rank": "75",
+   "rank": "77",
    "mark": "1:00:04",
    "seconds": 3604.0,
    "name": "Hillary BOR",
@@ -978,10 +1011,10 @@
    "pos": "9",
    "venue": "Houston, TX (USA)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1184"
   },
   {
-   "rank": "75",
+   "rank": "77",
    "mark": "1:00:04",
    "seconds": 3604.0,
    "name": "Lulu BABSA",
@@ -991,10 +1024,10 @@
    "pos": "5",
    "venue": "Dubai (UAE)",
    "date": "2026-02-08",
-   "score": ""
+   "score": "1184"
   },
   {
-   "rank": "75",
+   "rank": "77",
    "mark": "1:00:04",
    "seconds": 3604.0,
    "name": "Célestin NDIKUMANA",
@@ -1004,10 +1037,23 @@
    "pos": "11",
    "venue": "København (DEN)",
    "date": "2026-09-20",
-   "score": ""
+   "score": "1184"
   },
   {
-   "rank": "78",
+   "rank": "77",
+   "mark": "1:00:04",
+   "seconds": 3604.0,
+   "name": "Mahamed MAHAMED",
+   "athleteId": "14642902",
+   "birthDate": "18 SEP 1997",
+   "nat": "GBR",
+   "pos": "3",
+   "venue": "Sevilla (ESP)",
+   "date": "2026-12-13",
+   "score": "1184"
+  },
+  {
+   "rank": "81",
    "mark": "1:00:05",
    "seconds": 3605.0,
    "name": "Sinda Daniel SINDA",
@@ -1017,10 +1063,10 @@
    "pos": "2",
    "venue": "Den Haag (NED)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1183"
   },
   {
-   "rank": "79",
+   "rank": "82",
    "mark": "1:00:06",
    "seconds": 3606.0,
    "name": "Emmanuel Moi MARU",
@@ -1030,10 +1076,10 @@
    "pos": "2",
    "venue": "Marugame (JPN)",
    "date": "2026-02-01",
-   "score": ""
+   "score": "1182"
   },
   {
-   "rank": "79",
+   "rank": "82",
    "mark": "1:00:06",
    "seconds": 3606.0,
    "name": "Yismaw DILLU",
@@ -1043,10 +1089,10 @@
    "pos": "8",
    "venue": "Ras Al Khaimah (UAE)",
    "date": "2026-02-14",
-   "score": ""
+   "score": "1182"
   },
   {
-   "rank": "79",
+   "rank": "82",
    "mark": "1:00:06",
    "seconds": 3606.0,
    "name": "Bashir ABDI",
@@ -1056,10 +1102,23 @@
    "pos": "1",
    "venue": "Wouter Weylandtstadion, Gentbrugge (BEL)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1182"
   },
   {
-   "rank": "82",
+   "rank": "85",
+   "mark": "1:00:07",
+   "seconds": 3607.0,
+   "name": "Daniel Kosen TUMAKA",
+   "athleteId": "14989657",
+   "birthDate": "05 OCT 2003",
+   "nat": "KEN",
+   "pos": "4",
+   "venue": "Sevilla (ESP)",
+   "date": "2026-12-13",
+   "score": "1182"
+  },
+  {
+   "rank": "86",
    "mark": "1:00:08",
    "seconds": 3608.0,
    "name": "Conner MANTZ",
@@ -1069,10 +1128,10 @@
    "pos": "12",
    "venue": "København (DEN)",
    "date": "2026-09-20",
-   "score": ""
+   "score": "1181"
   },
   {
-   "rank": "82",
+   "rank": "86",
    "mark": "1:00:08",
    "seconds": 3608.0,
    "name": "James Mwanzia MUTUKU",
@@ -1082,10 +1141,10 @@
    "pos": "3",
    "venue": "Tokyo (JPN)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1181"
   },
   {
-   "rank": "82",
+   "rank": "86",
    "mark": "1:00:08",
    "seconds": 3608.0,
    "name": "Aarón LAS HERAS",
@@ -1095,10 +1154,10 @@
    "pos": "13",
    "venue": "Valencia (ESP)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1181"
   },
   {
-   "rank": "85",
+   "rank": "89",
    "mark": "1:00:09",
    "seconds": 3609.0,
    "name": "Brian Kibor AKOTIR",
@@ -1108,10 +1167,10 @@
    "pos": "9",
    "venue": "Ras Al Khaimah (UAE)",
    "date": "2026-02-14",
-   "score": ""
+   "score": "1180"
   },
   {
-   "rank": "85",
+   "rank": "89",
    "mark": "1:00:09",
    "seconds": 3609.0,
    "name": "Bastien AUGUSTO",
@@ -1121,10 +1180,10 @@
    "pos": "8",
    "venue": "Berlin (GER)",
    "date": "2026-03-29",
-   "score": ""
+   "score": "1180"
   },
   {
-   "rank": "87",
+   "rank": "91",
    "mark": "1:00:11",
    "seconds": 3611.0,
    "name": "Kennedy KIMUTAI",
@@ -1134,10 +1193,10 @@
    "pos": "1",
    "venue": "Paris (FRA)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1179"
   },
   {
-   "rank": "87",
+   "rank": "91",
    "mark": "1:00:11",
    "seconds": 3611.0,
    "name": "Amos KIPROTICH",
@@ -1147,10 +1206,10 @@
    "pos": "4",
    "venue": "Tokyo (JPN)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1179"
   },
   {
-   "rank": "89",
+   "rank": "93",
    "mark": "1:00:12",
    "seconds": 3612.0,
    "name": "Oscar CHELIMO",
@@ -1160,10 +1219,10 @@
    "pos": "6",
    "venue": "Lisboa (POR)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1178"
   },
   {
-   "rank": "89",
+   "rank": "93",
    "mark": "1:00:12",
    "seconds": 3612.0,
    "name": "Ali KAYA",
@@ -1173,10 +1232,10 @@
    "pos": "3",
    "venue": "Istanbul (TUR)",
    "date": "2026-04-19",
-   "score": ""
+   "score": "1178"
   },
   {
-   "rank": "91",
+   "rank": "95",
    "mark": "1:00:13",
    "seconds": 3613.0,
    "name": "Syunsuke KUWATA",
@@ -1186,10 +1245,10 @@
    "pos": "10",
    "venue": "New York, NY (USA)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1178"
   },
   {
-   "rank": "91",
+   "rank": "95",
    "mark": "1:00:13",
    "seconds": 3613.0,
    "name": "Itta TAMEIKE",
@@ -1199,10 +1258,10 @@
    "pos": "5",
    "venue": "Tokyo (JPN)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1178"
   },
   {
-   "rank": "91",
+   "rank": "95",
    "mark": "1:00:13",
    "seconds": 3613.0,
    "name": "Elisha KIPROP",
@@ -1212,10 +1271,10 @@
    "pos": "3",
    "venue": "Roma (ITA)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1178"
   },
   {
-   "rank": "94",
+   "rank": "98",
    "mark": "1:00:15",
    "seconds": 3615.0,
    "name": "Ahmed MUHUMED",
@@ -1225,10 +1284,10 @@
    "pos": "13",
    "venue": "København (DEN)",
    "date": "2026-09-20",
-   "score": ""
+   "score": "1176"
   },
   {
-   "rank": "95",
+   "rank": "99",
    "mark": "1:00:16",
    "seconds": 3616.0,
    "name": "Shadrack NGUMBAU",
@@ -1238,10 +1297,10 @@
    "pos": "2",
    "venue": "Málaga (ESP)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1176"
   },
   {
-   "rank": "96",
+   "rank": "100",
    "mark": "1:00:17",
    "seconds": 3617.0,
    "name": "Jack ROWE",
@@ -1251,59 +1310,7 @@
    "pos": "11",
    "venue": "New York, NY (USA)",
    "date": "2026-03-15",
-   "score": ""
-  },
-  {
-   "rank": "96",
-   "mark": "1:00:17",
-   "seconds": 3617.0,
-   "name": "Jonathan Kipkoech KAMOSONG",
-   "athleteId": "14808790",
-   "birthDate": "12 JUN 1998",
-   "nat": "KEN",
-   "pos": "3",
-   "venue": "Venlo (NED)",
-   "date": "2026-03-29",
-   "score": ""
-  },
-  {
-   "rank": "98",
-   "mark": "1:00:19",
-   "seconds": 3619.0,
-   "name": "Esau KIPKORIR",
-   "athleteId": "15222962",
-   "birthDate": "",
-   "nat": "KEN",
-   "pos": "8",
-   "venue": "Lisboa (POR)",
-   "date": "2026-03-08",
-   "score": ""
-  },
-  {
-   "rank": "99",
-   "mark": "1:00:20",
-   "seconds": 3620.0,
-   "name": "Tomoya OGIKUBO",
-   "athleteId": "14813995",
-   "birthDate": "11 DEC 1997",
-   "nat": "JPN",
-   "pos": "14",
-   "venue": "Valencia (ESP)",
-   "date": "2026-10-25",
-   "score": ""
-  },
-  {
-   "rank": "100",
-   "mark": "1:00:21",
-   "seconds": 3621.0,
-   "name": "Santiago CATROFE",
-   "athleteId": "14706109",
-   "birthDate": "13 FEB 1999",
-   "nat": "URU",
-   "pos": "3",
-   "venue": "Marugame (JPN)",
-   "date": "2026-02-01",
-   "score": ""
+   "score": "1175"
   }
  ]
 }

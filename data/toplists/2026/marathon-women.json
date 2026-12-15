@@ -2,8 +2,23 @@
  "distance": "marathon",
  "gender": "women",
  "season": 2026,
- "updated": "2026-12-10",
- "source": "https://worldathletics.org/records/toplists/road-running/marathon/outdoor/women/senior/2026",
+ "updated": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/stats/top-lists",
+ "action": "40d565a0abf61db56b119bbbf951550b37c8566f44",
+ "excluded": [
+  {
+   "venue_date": "Boston, MA (USA) 2026-04-20",
+   "results": 10
+  },
+  {
+   "venue_date": "Sacramento, CA (USA) 2026-12-06",
+   "results": 1
+  },
+  {
+   "venue_date": "Sydney (AUS) 2026-08-30",
+   "results": 4
+  }
+ ],
  "rows": [
   {
    "rank": "1",
@@ -16,7 +31,7 @@
    "pos": "1",
    "venue": "Barcelona (ESP)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1303"
   },
   {
    "rank": "2",
@@ -29,7 +44,7 @@
    "pos": "1",
    "venue": "Berlin (GER)",
    "date": "2026-09-27",
-   "score": ""
+   "score": "1300"
   },
   {
    "rank": "3",
@@ -42,7 +57,7 @@
    "pos": "1",
    "venue": "Chicago, IL (USA)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1276"
   },
   {
    "rank": "4",
@@ -55,7 +70,7 @@
    "pos": "2",
    "venue": "Chicago, IL (USA)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1270"
   },
   {
    "rank": "5",
@@ -68,7 +83,7 @@
    "pos": "1",
    "venue": "Tokyo (JPN)",
    "date": "2026-03-01",
-   "score": ""
+   "score": "1266"
   },
   {
    "rank": "6",
@@ -81,7 +96,7 @@
    "pos": "1",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1256"
   },
   {
    "rank": "7",
@@ -94,7 +109,7 @@
    "pos": "2",
    "venue": "London (GBR)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1253"
   },
   {
    "rank": "8",
@@ -107,7 +122,7 @@
    "pos": "3",
    "venue": "London (GBR)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1252"
   },
   {
    "rank": "9",
@@ -120,7 +135,7 @@
    "pos": "1",
    "venue": "Amsterdam (NED)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1249"
   },
   {
    "rank": "10",
@@ -133,7 +148,7 @@
    "pos": "2",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1249"
   },
   {
    "rank": "11",
@@ -146,7 +161,7 @@
    "pos": "3",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1247"
   },
   {
    "rank": "12",
@@ -159,7 +174,7 @@
    "pos": "2",
    "venue": "Tokyo (JPN)",
    "date": "2026-03-01",
-   "score": ""
+   "score": "1245"
   },
   {
    "rank": "13",
@@ -172,7 +187,7 @@
    "pos": "2",
    "venue": "Berlin (GER)",
    "date": "2026-09-27",
-   "score": ""
+   "score": "1243"
   },
   {
    "rank": "14",
@@ -185,7 +200,7 @@
    "pos": "3",
    "venue": "Berlin (GER)",
    "date": "2026-09-27",
-   "score": ""
+   "score": "1242"
   },
   {
    "rank": "15",
@@ -198,7 +213,7 @@
    "pos": "1",
    "venue": "Hamburg (GER)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1241"
   },
   {
    "rank": "16",
@@ -211,7 +226,7 @@
    "pos": "2",
    "venue": "Amsterdam (NED)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1241"
   },
   {
    "rank": "16",
@@ -224,7 +239,7 @@
    "pos": "4",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1241"
   },
   {
    "rank": "18",
@@ -237,7 +252,7 @@
    "pos": "4",
    "venue": "Chicago, IL (USA)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1238"
   },
   {
    "rank": "19",
@@ -250,7 +265,7 @@
    "pos": "3",
    "venue": "Amsterdam (NED)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1231"
   },
   {
    "rank": "20",
@@ -263,7 +278,7 @@
    "pos": "2",
    "venue": "Hamburg (GER)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1228"
   },
   {
    "rank": "21",
@@ -276,7 +291,7 @@
    "pos": "1",
    "venue": "Dubai (UAE)",
    "date": "2026-02-01",
-   "score": ""
+   "score": "1227"
   },
   {
    "rank": "22",
@@ -289,7 +304,7 @@
    "pos": "1",
    "venue": "Paris (FRA)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1226"
   },
   {
    "rank": "23",
@@ -302,7 +317,7 @@
    "pos": "5",
    "venue": "Chicago, IL (USA)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1225"
   },
   {
    "rank": "23",
@@ -315,7 +330,7 @@
    "pos": "6",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1225"
   },
   {
    "rank": "25",
@@ -328,7 +343,7 @@
    "pos": "2",
    "venue": "Dubai (UAE)",
    "date": "2026-02-01",
-   "score": ""
+   "score": "1225"
   },
   {
    "rank": "26",
@@ -341,7 +356,7 @@
    "pos": "3",
    "venue": "Barcelona (ESP)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1224"
   },
   {
    "rank": "27",
@@ -354,7 +369,7 @@
    "pos": "5",
    "venue": "Tokyo (JPN)",
    "date": "2026-03-01",
-   "score": ""
+   "score": "1224"
   },
   {
    "rank": "28",
@@ -367,7 +382,7 @@
    "pos": "1",
    "venue": "Rotterdam (NED)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1223"
   },
   {
    "rank": "29",
@@ -380,7 +395,7 @@
    "pos": "4",
    "venue": "Berlin (GER)",
    "date": "2026-09-27",
-   "score": ""
+   "score": "1222"
   },
   {
    "rank": "30",
@@ -393,7 +408,7 @@
    "pos": "5",
    "venue": "Berlin (GER)",
    "date": "2026-09-27",
-   "score": ""
+   "score": "1222"
   },
   {
    "rank": "31",
@@ -406,7 +421,7 @@
    "pos": "6",
    "venue": "Tokyo (JPN)",
    "date": "2026-03-01",
-   "score": ""
+   "score": "1221"
   },
   {
    "rank": "32",
@@ -419,7 +434,7 @@
    "pos": "3",
    "venue": "Dubai (UAE)",
    "date": "2026-02-01",
-   "score": ""
+   "score": "1221"
   },
   {
    "rank": "32",
@@ -432,7 +447,7 @@
    "pos": "2",
    "venue": "Paris (FRA)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1221"
   },
   {
    "rank": "34",
@@ -445,7 +460,7 @@
    "pos": "1",
    "venue": "Seoul (KOR)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1221"
   },
   {
    "rank": "35",
@@ -458,7 +473,7 @@
    "pos": "4",
    "venue": "London (GBR)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1220"
   },
   {
    "rank": "36",
@@ -471,7 +486,7 @@
    "pos": "3",
    "venue": "Paris (FRA)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1219"
   },
   {
    "rank": "36",
@@ -484,7 +499,7 @@
    "pos": "1",
    "venue": "Ljubljana (SLO)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1219"
   },
   {
    "rank": "38",
@@ -497,7 +512,7 @@
    "pos": "4",
    "venue": "Paris (FRA)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1219"
   },
   {
    "rank": "39",
@@ -510,7 +525,7 @@
    "pos": "2",
    "venue": "Ljubljana (SLO)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1218"
   },
   {
    "rank": "40",
@@ -523,7 +538,7 @@
    "pos": "1",
    "venue": "Osaka (JPN)",
    "date": "2026-01-25",
-   "score": ""
+   "score": "1217"
   },
   {
    "rank": "41",
@@ -536,7 +551,7 @@
    "pos": "3",
    "venue": "Hamburg (GER)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1216"
   },
   {
    "rank": "42",
@@ -549,7 +564,7 @@
    "pos": "3",
    "venue": "Seoul (KOR)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1214"
   },
   {
    "rank": "43",
@@ -562,7 +577,7 @@
    "pos": "4",
    "venue": "Seoul (KOR)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1214"
   },
   {
    "rank": "43",
@@ -575,7 +590,7 @@
    "pos": "7",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1214"
   },
   {
    "rank": "45",
@@ -588,7 +603,7 @@
    "pos": "3",
    "venue": "Osaka (JPN)",
    "date": "2026-01-25",
-   "score": ""
+   "score": "1213"
   },
   {
    "rank": "46",
@@ -601,7 +616,7 @@
    "pos": "4",
    "venue": "Osaka (JPN)",
    "date": "2026-01-25",
-   "score": ""
+   "score": "1213"
   },
   {
    "rank": "47",
@@ -614,7 +629,7 @@
    "pos": "7",
    "venue": "Tokyo (JPN)",
    "date": "2026-03-01",
-   "score": ""
+   "score": "1212"
   },
   {
    "rank": "48",
@@ -627,7 +642,7 @@
    "pos": "5",
    "venue": "Paris (FRA)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1212"
   },
   {
    "rank": "49",
@@ -640,7 +655,7 @@
    "pos": "3",
    "venue": "Ljubljana (SLO)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1212"
   },
   {
    "rank": "50",
@@ -653,7 +668,7 @@
    "pos": "1",
    "venue": "Milano (ITA)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1210"
   },
   {
    "rank": "51",
@@ -666,7 +681,7 @@
    "pos": "6",
    "venue": "Berlin (GER)",
    "date": "2026-09-27",
-   "score": ""
+   "score": "1209"
   },
   {
    "rank": "52",
@@ -679,7 +694,7 @@
    "pos": "8",
    "venue": "Tokyo (JPN)",
    "date": "2026-03-01",
-   "score": ""
+   "score": "1207"
   },
   {
    "rank": "53",
@@ -692,7 +707,7 @@
    "pos": "4",
    "venue": "Amsterdam (NED)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "54",
@@ -705,7 +720,7 @@
    "pos": "6",
    "venue": "Chicago, IL (USA)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "55",
@@ -718,7 +733,7 @@
    "pos": "1",
    "venue": "Sevilla (ESP)",
    "date": "2026-02-15",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "56",
@@ -731,7 +746,7 @@
    "pos": "2",
    "venue": "Frankfurt (GER)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1205"
   },
   {
    "rank": "57",
@@ -744,7 +759,7 @@
    "pos": "7",
    "venue": "Chicago, IL (USA)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1205"
   },
   {
    "rank": "58",
@@ -757,7 +772,7 @@
    "pos": "3",
    "venue": "Daegu (KOR)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1204"
   },
   {
    "rank": "58",
@@ -770,7 +785,7 @@
    "pos": "5",
    "venue": "Seoul (KOR)",
    "date": "2026-03-15",
-   "score": ""
+   "score": "1204"
   },
   {
    "rank": "60",
@@ -783,7 +798,7 @@
    "pos": "4",
    "venue": "Hamburg (GER)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1201"
   },
   {
    "rank": "61",
@@ -796,7 +811,7 @@
    "pos": "2",
    "venue": "Milano (ITA)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1200"
   },
   {
    "rank": "62",
@@ -809,7 +824,7 @@
    "pos": "10",
    "venue": "Chicago, IL (USA)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1200"
   },
   {
    "rank": "62",
@@ -822,7 +837,7 @@
    "pos": "1",
    "venue": "Toronto (CAN)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1200"
   },
   {
    "rank": "62",
@@ -835,7 +850,7 @@
    "pos": "1",
    "venue": "Málaga (ESP)",
    "date": "2026-11-08",
-   "score": ""
+   "score": "1200"
   },
   {
    "rank": "65",
@@ -848,7 +863,7 @@
    "pos": "5",
    "venue": "London (GBR)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1199"
   },
   {
    "rank": "66",
@@ -861,7 +876,7 @@
    "pos": "2",
    "venue": "Incheon (KOR)",
    "date": "2026-11-22",
-   "score": ""
+   "score": "1199"
   },
   {
    "rank": "67",
@@ -874,7 +889,7 @@
    "pos": "2",
    "venue": "Rotterdam (NED)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1199"
   },
   {
    "rank": "67",
@@ -887,7 +902,7 @@
    "pos": "8",
    "venue": "Berlin (GER)",
    "date": "2026-09-27",
-   "score": ""
+   "score": "1199"
   },
   {
    "rank": "69",
@@ -900,7 +915,7 @@
    "pos": "1",
    "venue": "Friedrichswall, Hannover (GER)",
    "date": "2026-04-12",
-   "score": ""
+   "score": "1198"
   },
   {
    "rank": "70",
@@ -913,7 +928,7 @@
    "pos": "2",
    "venue": "Toronto (CAN)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1197"
   },
   {
    "rank": "71",
@@ -926,7 +941,7 @@
    "pos": "1",
    "venue": "Köln (GER)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1197"
   },
   {
    "rank": "72",
@@ -939,7 +954,7 @@
    "pos": "9",
    "venue": "Tokyo (JPN)",
    "date": "2026-03-01",
-   "score": ""
+   "score": "1196"
   },
   {
    "rank": "73",
@@ -952,7 +967,7 @@
    "pos": "1",
    "venue": "Osaka (JPN)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1195"
   },
   {
    "rank": "74",
@@ -965,7 +980,7 @@
    "pos": "5",
    "venue": "Dubai (UAE)",
    "date": "2026-02-01",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "75",
@@ -978,7 +993,7 @@
    "pos": "1",
    "venue": "Nagoya (JPN)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "76",
@@ -991,7 +1006,7 @@
    "pos": "1",
    "venue": "Košice (SVK)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "77",
@@ -1004,7 +1019,7 @@
    "pos": "2",
    "venue": "Sevilla (ESP)",
    "date": "2026-02-15",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "77",
@@ -1017,7 +1032,7 @@
    "pos": "2",
    "venue": "Nagoya (JPN)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "79",
@@ -1030,7 +1045,7 @@
    "pos": "3",
    "venue": "Sevilla (ESP)",
    "date": "2026-02-15",
-   "score": ""
+   "score": "1192"
   },
   {
    "rank": "80",
@@ -1043,7 +1058,7 @@
    "pos": "1f1",
    "venue": "Copenhagen (DEN)",
    "date": "2026-05-10",
-   "score": ""
+   "score": "1192"
   },
   {
    "rank": "81",
@@ -1056,10 +1071,23 @@
    "pos": "9",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1191"
   },
   {
    "rank": "82",
+   "mark": "2:22:12",
+   "seconds": 8532.0,
+   "name": "Debash DESTA",
+   "athleteId": "15006149",
+   "birthDate": "11 MAY 2005",
+   "nat": "ETH",
+   "pos": "2",
+   "venue": "Abu Dhabi (UAE)",
+   "date": "2026-12-12",
+   "score": "1191"
+  },
+  {
+   "rank": "83",
    "mark": "2:22:17",
    "seconds": 8537.0,
    "name": "Fabienne SCHLUMPF",
@@ -1069,10 +1097,10 @@
    "pos": "10",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1190"
   },
   {
-   "rank": "83",
+   "rank": "84",
    "mark": "2:22:28",
    "seconds": 8548.0,
    "name": "Girmawit GEBRZIHAIR",
@@ -1082,10 +1110,10 @@
    "pos": "6",
    "venue": "Amsterdam (NED)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1188"
   },
   {
-   "rank": "84",
+   "rank": "85",
    "mark": "2:22:31",
    "seconds": 8551.0,
    "name": "Afera GODFAY",
@@ -1095,10 +1123,10 @@
    "pos": "1",
    "venue": "Lille (FRA)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1188"
   },
   {
-   "rank": "84",
+   "rank": "85",
    "mark": "2:22:31",
    "seconds": 8551.0,
    "name": "Ivyne JERUTO",
@@ -1108,10 +1136,10 @@
    "pos": "2",
    "venue": "Málaga (ESP)",
    "date": "2026-11-08",
-   "score": ""
+   "score": "1188"
   },
   {
-   "rank": "86",
+   "rank": "87",
    "mark": "2:22:33",
    "seconds": 8553.0,
    "name": "Tigist GIRMA",
@@ -1121,10 +1149,10 @@
    "pos": "2",
    "venue": "Doha (QAT)",
    "date": "2026-01-16",
-   "score": ""
+   "score": "1188"
   },
   {
-   "rank": "87",
+   "rank": "88",
    "mark": "2:22:39",
    "seconds": 8559.0,
    "name": "Irene SÁNCHEZ-ESCRIBANO",
@@ -1134,10 +1162,10 @@
    "pos": "11",
    "venue": "Valencia (ESP)",
    "date": "2026-12-06",
-   "score": ""
+   "score": "1187"
   },
   {
-   "rank": "88",
+   "rank": "89",
    "mark": "2:22:40",
    "seconds": 8560.0,
    "name": "Catherine CHEROTICH",
@@ -1147,10 +1175,10 @@
    "pos": "4",
    "venue": "Ljubljana (SLO)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1187"
   },
   {
-   "rank": "89",
+   "rank": "90",
    "mark": "2:22:45",
    "seconds": 8565.0,
    "name": "Ruti AGA",
@@ -1160,10 +1188,10 @@
    "pos": "1",
    "venue": "Xiamen (CHN)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1186"
   },
   {
-   "rank": "90",
+   "rank": "91",
    "mark": "2:22:46",
    "seconds": 8566.0,
    "name": "Beriha GEBRESLASIE",
@@ -1173,10 +1201,10 @@
    "pos": "3",
    "venue": "Frankfurt (GER)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1186"
   },
   {
-   "rank": "91",
+   "rank": "92",
    "mark": "2:22:48",
    "seconds": 8568.0,
    "name": "Rebecca CHEPKWEMOI",
@@ -1186,10 +1214,10 @@
    "pos": "7",
    "venue": "Amsterdam (NED)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1185"
   },
   {
-   "rank": "92",
+   "rank": "93",
    "mark": "2:22:49",
    "seconds": 8569.0,
    "name": "Desi Jisa MOKONIN",
@@ -1199,10 +1227,10 @@
    "pos": "8",
    "venue": "Amsterdam (NED)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1185"
   },
   {
-   "rank": "93",
+   "rank": "94",
    "mark": "2:22:52",
    "seconds": 8572.0,
    "name": "Rose CHELIMO",
@@ -1212,10 +1240,10 @@
    "pos": "3",
    "venue": "Osaka (JPN)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1185"
   },
   {
-   "rank": "94",
+   "rank": "95",
    "mark": "2:22:53",
    "seconds": 8573.0,
    "name": "Rika KASEDA",
@@ -1225,10 +1253,10 @@
    "pos": "4",
    "venue": "Nagoya (JPN)",
    "date": "2026-03-08",
-   "score": ""
+   "score": "1184"
   },
   {
-   "rank": "95",
+   "rank": "96",
    "mark": "2:22:56",
    "seconds": 8576.0,
    "name": "Askale ALEMAHEYU",
@@ -1238,10 +1266,10 @@
    "pos": "6",
    "venue": "Dubai (UAE)",
    "date": "2026-02-01",
-   "score": ""
+   "score": "1184"
   },
   {
-   "rank": "96",
+   "rank": "97",
    "mark": "2:22:58",
    "seconds": 8578.0,
    "name": "Selamawit TEFERI",
@@ -1251,10 +1279,10 @@
    "pos": "9",
    "venue": "Amsterdam (NED)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1184"
   },
   {
-   "rank": "97",
+   "rank": "98",
    "mark": "2:23:04",
    "seconds": 8584.0,
    "name": "Aberash SHILIMA",
@@ -1264,10 +1292,10 @@
    "pos": "7",
    "venue": "Dubai (UAE)",
    "date": "2026-02-01",
-   "score": ""
+   "score": "1183"
   },
   {
-   "rank": "98",
+   "rank": "99",
    "mark": "2:23:07",
    "seconds": 8587.0,
    "name": "Mao UESUGI",
@@ -1277,10 +1305,10 @@
    "pos": "5",
    "venue": "Osaka (JPN)",
    "date": "2026-01-25",
-   "score": ""
+   "score": "1182"
   },
   {
-   "rank": "98",
+   "rank": "99",
    "mark": "2:23:07",
    "seconds": 8587.0,
    "name": "Tigist GASHAW",
@@ -1290,20 +1318,7 @@
    "pos": "2f1",
    "venue": "Copenhagen (DEN)",
    "date": "2026-05-10",
-   "score": ""
-  },
-  {
-   "rank": "100",
-   "mark": "2:23:12",
-   "seconds": 8592.0,
-   "name": "Abeba AREGAWI",
-   "athleteId": "14360651",
-   "birthDate": "05 JUL 1990",
-   "nat": "SWE",
-   "pos": "1",
-   "venue": "Ottawa (CAN)",
-   "date": "2026-05-24",
-   "score": ""
+   "score": "1182"
   }
  ]
 }

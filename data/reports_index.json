@@ -1,0 +1,69 @@
+{
+ "source": "https://dapi.worldathletics.org/v2/content/en-gb/stories",
+ "updated": "2026-12-15",
+ "articles": [
+  {
+   "slug": "melak-alemayo-sharqiyah-international-race-5km-al-khobar",
+   "title": "Melak and Alemayo triumph in Al Khobar",
+   "kind": "report",
+   "date": "2026-12-12",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/melak-alemayo-sharqiyah-international-race-5km-al-khobar"
+  },
+  {
+   "slug": "valencia-marathon-2026-ngetich-deriba",
+   "title": "Ngetich wins marathon debut, Deriba takes title in Valencia",
+   "kind": "report",
+   "date": "2026-12-06",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/valencia-marathon-2026-ngetich-deriba"
+  },
+  {
+   "slug": "shanghai-marathon-2026-cheptegei-tele",
+   "title": "Cheptegei and Tele win Shanghai Marathon",
+   "kind": "report",
+   "date": "2026-12-06",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/shanghai-marathon-2026-cheptegei-tele"
+  },
+  {
+   "slug": "kosgei-cheptegei-2026-shanghai-marathon",
+   "title": "Kosgei and Cheptegei lead Shanghai Marathon fields",
+   "kind": "preview",
+   "date": "2026-12-04",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/kosgei-cheptegei-2026-shanghai-marathon"
+  },
+  {
+   "slug": "ngetich-tesfay-jepkosgei-korir-bekele-valencia-marathon-2026",
+   "title": "Ngetich, Tesfay and Jepkosgei set for Valencia Marathon clash",
+   "kind": "preview",
+   "date": "2026-12-03",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/ngetich-tesfay-jepkosgei-korir-bekele-valencia-marathon-2026"
+  },
+  {
+   "slug": "gobena-kefale-hong-kong-half-marathon-2026",
+   "title": "Gobena and Kefale lead Ethiopian double at Hong Kong half marathon",
+   "kind": "report",
+   "date": "2026-11-15",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/gobena-kefale-hong-kong-half-marathon-2026"
+  },
+  {
+   "slug": "hong-kong-zhuhai-macao-bridge-half-marathon-barega-kefale",
+   "title": "Selemon Barega and Wede Kefale head half marathon fields in Hong Kong",
+   "kind": "preview",
+   "date": "2026-11-12",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/hong-kong-zhuhai-macao-bridge-half-marathon-barega-kefale"
+  },
+  {
+   "slug": "new-york-city-marathon-2026-almgren-chepkirui",
+   "title": "Almgren wins on marathon debut, Chepkirui regains title in New York",
+   "kind": "report",
+   "date": "2026-11-02",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/new-york-city-marathon-2026-almgren-chepkirui"
+  },
+  {
+   "slug": "feysa-kipruto-2026-chicago-marathon",
+   "title": "Feysa and Kipruto triumph in swift Chicago races",
+   "kind": "report",
+   "date": "2026-10-11",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/feysa-kipruto-2026-chicago-marathon"
+  }
+ ]
+}

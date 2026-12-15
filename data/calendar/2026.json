@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races",
  "labelRaceCounts": {
   "Label": 211,
@@ -8,6 +8,7 @@
   "Gold": 41,
   "Platinum": 20
  },
+ "changes": [],
  "races": [
   {
    "id": 7235984,

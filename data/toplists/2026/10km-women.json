@@ -2,8 +2,23 @@
  "distance": "10km",
  "gender": "women",
  "season": 2026,
- "updated": "2026-12-10",
- "source": "https://worldathletics.org/records/toplists/road-running/10-kilometres/outdoor/women/senior/2026",
+ "updated": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/stats/top-lists",
+ "action": "40d565a0abf61db56b119bbbf951550b37c8566f44",
+ "excluded": [
+  {
+   "venue_date": "Atlanta, GA (USA) 2026-07-04",
+   "results": 4
+  },
+  {
+   "venue_date": "Mesa, AZ (USA) 2026-02-15",
+   "results": 1
+  },
+  {
+   "venue_date": "New York, NY (USA) 2026-06-06",
+   "results": 5
+  }
+ ],
  "rows": [
   {
    "rank": "1",
@@ -16,7 +31,7 @@
    "pos": "1",
    "venue": "Lille (FRA)",
    "date": "2026-04-04",
-   "score": ""
+   "score": "1306"
   },
   {
    "rank": "2",
@@ -29,7 +44,7 @@
    "pos": "1",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1280"
   },
   {
    "rank": "3",
@@ -42,7 +57,7 @@
    "pos": "2",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1276"
   },
   {
    "rank": "4",
@@ -55,7 +70,7 @@
    "pos": "1",
    "venue": "Castellón (ESP)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1272"
   },
   {
    "rank": "5",
@@ -68,7 +83,7 @@
    "pos": "2",
    "venue": "Castellón (ESP)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1261"
   },
   {
    "rank": "6",
@@ -81,7 +96,7 @@
    "pos": "3",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1258"
   },
   {
    "rank": "7",
@@ -94,7 +109,7 @@
    "pos": "3",
    "venue": "Castellón (ESP)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1257"
   },
   {
    "rank": "8",
@@ -107,7 +122,7 @@
    "pos": "1",
    "venue": "Laredo (ESP)",
    "date": "2026-04-18",
-   "score": ""
+   "score": "1256"
   },
   {
    "rank": "9",
@@ -120,7 +135,7 @@
    "pos": "4",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1252"
   },
   {
    "rank": "10",
@@ -133,7 +148,7 @@
    "pos": "1",
    "venue": "Berlin (GER)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1250"
   },
   {
    "rank": "11",
@@ -146,7 +161,7 @@
    "pos": "1",
    "venue": "Bilbao (ESP)",
    "date": "2026-03-07",
-   "score": ""
+   "score": "1247"
   },
   {
    "rank": "12",
@@ -159,7 +174,7 @@
    "pos": "5",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1246"
   },
   {
    "rank": "13",
@@ -172,7 +187,7 @@
    "pos": "1",
    "venue": "Abbeville (FRA)",
    "date": "2026-06-07",
-   "score": ""
+   "score": "1244"
   },
   {
    "rank": "14",
@@ -185,7 +200,7 @@
    "pos": "3",
    "venue": "Lille (FRA)",
    "date": "2026-04-04",
-   "score": ""
+   "score": "1243"
   },
   {
    "rank": "15",
@@ -198,7 +213,7 @@
    "pos": "6",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1242"
   },
   {
    "rank": "16",
@@ -211,7 +226,7 @@
    "pos": "4",
    "venue": "Castellón (ESP)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1241"
   },
   {
    "rank": "17",
@@ -224,7 +239,7 @@
    "pos": "7",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1240"
   },
   {
    "rank": "17",
@@ -237,7 +252,7 @@
    "pos": "8",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1240"
   },
   {
    "rank": "17",
@@ -250,7 +265,7 @@
    "pos": "4",
    "venue": "Lille (FRA)",
    "date": "2026-04-04",
-   "score": ""
+   "score": "1240"
   },
   {
    "rank": "20",
@@ -263,7 +278,7 @@
    "pos": "1",
    "venue": "Nice (FRA)",
    "date": "2026-01-04",
-   "score": ""
+   "score": "1238"
   },
   {
    "rank": "21",
@@ -276,7 +291,7 @@
    "pos": "2",
    "venue": "Praha (CZE)",
    "date": "2026-09-05",
-   "score": ""
+   "score": "1236"
   },
   {
    "rank": "22",
@@ -289,7 +304,7 @@
    "pos": "1",
    "venue": "Brasov (ROU)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1233"
   },
   {
    "rank": "23",
@@ -302,7 +317,7 @@
    "pos": "2",
    "venue": "Brasov (ROU)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1230"
   },
   {
    "rank": "24",
@@ -315,7 +330,7 @@
    "pos": "9",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1228"
   },
   {
    "rank": "24",
@@ -328,7 +343,7 @@
    "pos": "3",
    "venue": "Brasov (ROU)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1228"
   },
   {
    "rank": "26",
@@ -341,7 +356,7 @@
    "pos": "5",
    "venue": "Lille (FRA)",
    "date": "2026-04-04",
-   "score": ""
+   "score": "1227"
   },
   {
    "rank": "27",
@@ -354,7 +369,7 @@
    "pos": "3",
    "venue": "Praha (CZE)",
    "date": "2026-09-05",
-   "score": ""
+   "score": "1226"
   },
   {
    "rank": "28",
@@ -367,7 +382,7 @@
    "pos": "2",
    "venue": "Laredo (ESP)",
    "date": "2026-04-18",
-   "score": ""
+   "score": "1214"
   },
   {
    "rank": "28",
@@ -380,7 +395,7 @@
    "pos": "4",
    "venue": "Brasov (ROU)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1214"
   },
   {
    "rank": "30",
@@ -393,7 +408,7 @@
    "pos": "10",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1213"
   },
   {
    "rank": "31",
@@ -406,7 +421,7 @@
    "pos": "6",
    "venue": "Lille (FRA)",
    "date": "2026-04-04",
-   "score": ""
+   "score": "1212"
   },
   {
    "rank": "32",
@@ -419,7 +434,7 @@
    "pos": "1",
    "venue": "Sportzentrum am Maspernplatz, Paderborn (GER)",
    "date": "2026-04-04",
-   "score": ""
+   "score": "1210"
   },
   {
    "rank": "33",
@@ -432,7 +447,7 @@
    "pos": "1",
    "venue": "Kings Park Athletics Stadium, Durban (RSA)",
    "date": "2026-07-12",
-   "score": ""
+   "score": "1208"
   },
   {
    "rank": "34",
@@ -445,7 +460,7 @@
    "pos": "7",
    "venue": "Castellón (ESP)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "34",
@@ -458,7 +473,7 @@
    "pos": "3",
    "venue": "Laredo (ESP)",
    "date": "2026-04-18",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "34",
@@ -471,7 +486,7 @@
    "pos": "1",
    "venue": "Bengaluru (IND)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1206"
   },
   {
    "rank": "37",
@@ -484,7 +499,7 @@
    "pos": "5",
    "venue": "Brasov (ROU)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1202"
   },
   {
    "rank": "37",
@@ -497,7 +512,7 @@
    "pos": "2",
    "venue": "Berlin (GER)",
    "date": "2026-10-11",
-   "score": ""
+   "score": "1202"
   },
   {
    "rank": "39",
@@ -510,7 +525,7 @@
    "pos": "1",
    "venue": "Svendsrudmoen Stadion, Hole (NOR)",
    "date": "2026-10-17",
-   "score": ""
+   "score": "1201"
   },
   {
    "rank": "40",
@@ -523,7 +538,7 @@
    "pos": "7",
    "venue": "Lille (FRA)",
    "date": "2026-04-04",
-   "score": ""
+   "score": "1200"
   },
   {
    "rank": "40",
@@ -536,7 +551,7 @@
    "pos": "1",
    "venue": "Port Gentil (GAB)",
    "date": "2026-06-28",
-   "score": ""
+   "score": "1200"
   },
   {
    "rank": "42",
@@ -549,7 +564,7 @@
    "pos": "2",
    "venue": "Svendsrudmoen Stadion, Hole (NOR)",
    "date": "2026-10-17",
-   "score": ""
+   "score": "1197"
   },
   {
    "rank": "43",
@@ -562,7 +577,7 @@
    "pos": "2",
    "venue": "Langueux (FRA)",
    "date": "2026-06-13",
-   "score": ""
+   "score": "1196"
   },
   {
    "rank": "43",
@@ -575,7 +590,7 @@
    "pos": "3",
    "venue": "Svendsrudmoen Stadion, Hole (NOR)",
    "date": "2026-10-17",
-   "score": ""
+   "score": "1196"
   },
   {
    "rank": "45",
@@ -588,7 +603,7 @@
    "pos": "11",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1195"
   },
   {
    "rank": "46",
@@ -601,7 +616,7 @@
    "pos": "12",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1195"
   },
   {
    "rank": "47",
@@ -614,7 +629,7 @@
    "pos": "2",
    "venue": "Abbeville (FRA)",
    "date": "2026-06-07",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "47",
@@ -627,7 +642,7 @@
    "pos": "7",
    "venue": "Brasov (ROU)",
    "date": "2026-10-04",
-   "score": ""
+   "score": "1194"
   },
   {
    "rank": "49",
@@ -640,7 +655,7 @@
    "pos": "1",
    "venue": "Casablanca (MAR)",
    "date": "2026-05-17",
-   "score": ""
+   "score": "1193"
   },
   {
    "rank": "50",
@@ -653,7 +668,7 @@
    "pos": "13",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1192"
   },
   {
    "rank": "51",
@@ -666,7 +681,7 @@
    "pos": "2",
    "venue": "Casablanca (MAR)",
    "date": "2026-05-17",
-   "score": ""
+   "score": "1191"
   },
   {
    "rank": "52",
@@ -679,7 +694,7 @@
    "pos": "9",
    "venue": "Castellón (ESP)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1189"
   },
   {
    "rank": "53",
@@ -692,7 +707,7 @@
    "pos": "14",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1188"
   },
   {
    "rank": "54",
@@ -705,7 +720,7 @@
    "pos": "3",
    "venue": "Casablanca (MAR)",
    "date": "2026-05-17",
-   "score": ""
+   "score": "1187"
   },
   {
    "rank": "55",
@@ -718,7 +733,7 @@
    "pos": "4",
    "venue": "Bengaluru (IND)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1185"
   },
   {
    "rank": "56",
@@ -731,7 +746,7 @@
    "pos": "1",
    "venue": "Minneapolis, MN (USA)",
    "date": "2026-10-03",
-   "score": ""
+   "score": "1185"
   },
   {
    "rank": "57",
@@ -744,7 +759,7 @@
    "pos": "15",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1184"
   },
   {
    "rank": "58",
@@ -757,7 +772,7 @@
    "pos": "2",
    "venue": "Bilbao (ESP)",
    "date": "2026-03-07",
-   "score": ""
+   "score": "1183"
   },
   {
    "rank": "59",
@@ -770,7 +785,7 @@
    "pos": "2",
    "venue": "Nice (FRA)",
    "date": "2026-01-04",
-   "score": ""
+   "score": "1182"
   },
   {
    "rank": "59",
@@ -783,7 +798,7 @@
    "pos": "3",
    "venue": "Langueux (FRA)",
    "date": "2026-06-13",
-   "score": ""
+   "score": "1182"
   },
   {
    "rank": "61",
@@ -796,7 +811,7 @@
    "pos": "5",
    "venue": "Bengaluru (IND)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1180"
   },
   {
    "rank": "61",
@@ -809,7 +824,7 @@
    "pos": "3",
    "venue": "Abbeville (FRA)",
    "date": "2026-06-07",
-   "score": ""
+   "score": "1180"
   },
   {
    "rank": "61",
@@ -822,7 +837,7 @@
    "pos": "1",
    "venue": "Regional Park, Miramar, FL (USA)",
    "date": "2026-11-15",
-   "score": ""
+   "score": "1180"
   },
   {
    "rank": "64",
@@ -835,7 +850,7 @@
    "pos": "6",
    "venue": "Bengaluru (IND)",
    "date": "2026-04-26",
-   "score": ""
+   "score": "1179"
   },
   {
    "rank": "65",
@@ -848,7 +863,7 @@
    "pos": "4",
    "venue": "Langueux (FRA)",
    "date": "2026-06-13",
-   "score": ""
+   "score": "1178"
   },
   {
    "rank": "65",
@@ -861,7 +876,7 @@
    "pos": "1",
    "venue": "Nelson Mandela University, Gqeberha (RSA)",
    "date": "2026-09-26",
-   "score": ""
+   "score": "1178"
   },
   {
    "rank": "67",
@@ -874,7 +889,7 @@
    "pos": "16",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1177"
   },
   {
    "rank": "67",
@@ -887,7 +902,7 @@
    "pos": "4",
    "venue": "Laredo (ESP)",
    "date": "2026-04-18",
-   "score": ""
+   "score": "1177"
   },
   {
    "rank": "67",
@@ -900,7 +915,7 @@
    "pos": "2",
    "venue": "Manchester (GBR)",
    "date": "2026-05-31",
-   "score": ""
+   "score": "1177"
   },
   {
    "rank": "70",
@@ -913,7 +928,7 @@
    "pos": "17",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1176"
   },
   {
    "rank": "71",
@@ -926,7 +941,7 @@
    "pos": "1f3",
    "venue": "Rotterdam (NED)",
    "date": "2026-09-05",
-   "score": ""
+   "score": "1176"
   },
   {
    "rank": "72",
@@ -939,7 +954,7 @@
    "pos": "1",
    "venue": "Schoorl (NED)",
    "date": "2026-02-08",
-   "score": ""
+   "score": "1175"
   },
   {
    "rank": "73",
@@ -952,7 +967,7 @@
    "pos": "1",
    "venue": "Foreshore, Burnie (AUS)",
    "date": "2026-10-25",
-   "score": ""
+   "score": "1174"
   },
   {
    "rank": "73",
@@ -965,7 +980,7 @@
    "pos": "2",
    "venue": "Regional Park, Miramar, FL (USA)",
    "date": "2026-11-15",
-   "score": ""
+   "score": "1174"
   },
   {
    "rank": "75",
@@ -978,7 +993,7 @@
    "pos": "3",
    "venue": "Kings Park Athletics Stadium, Durban (RSA)",
    "date": "2026-07-12",
-   "score": ""
+   "score": "1170"
   },
   {
    "rank": "76",
@@ -991,7 +1006,7 @@
    "pos": "4",
    "venue": "Abbeville (FRA)",
    "date": "2026-06-07",
-   "score": ""
+   "score": "1168"
   },
   {
    "rank": "76",
@@ -1004,7 +1019,7 @@
    "pos": "3",
    "venue": "Port Gentil (GAB)",
    "date": "2026-06-28",
-   "score": ""
+   "score": "1168"
   },
   {
    "rank": "78",
@@ -1017,7 +1032,7 @@
    "pos": "19",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1168"
   },
   {
    "rank": "78",
@@ -1030,7 +1045,7 @@
    "pos": "1",
    "venue": "Boston, MA (USA)",
    "date": "2026-06-21",
-   "score": ""
+   "score": "1168"
   },
   {
    "rank": "80",
@@ -1043,7 +1058,7 @@
    "pos": "1",
    "venue": "Green Point Stadium, Cape Town (RSA)",
    "date": "2026-08-09",
-   "score": ""
+   "score": "1167"
   },
   {
    "rank": "81",
@@ -1056,7 +1071,7 @@
    "pos": "1",
    "venue": "Saint Gregoire (FRA)",
    "date": "2026-01-18",
-   "score": ""
+   "score": "1166"
   },
   {
    "rank": "81",
@@ -1069,7 +1084,7 @@
    "pos": "11",
    "venue": "Castellón (ESP)",
    "date": "2026-02-22",
-   "score": ""
+   "score": "1166"
   },
   {
    "rank": "83",
@@ -1082,7 +1097,7 @@
    "pos": "20",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1165"
   },
   {
    "rank": "83",
@@ -1095,7 +1110,7 @@
    "pos": "2",
    "venue": "Boston, MA (USA)",
    "date": "2026-06-21",
-   "score": ""
+   "score": "1165"
   },
   {
    "rank": "83",
@@ -1108,7 +1123,7 @@
    "pos": "4",
    "venue": "Svendsrudmoen Stadion, Hole (NOR)",
    "date": "2026-10-17",
-   "score": ""
+   "score": "1165"
   },
   {
    "rank": "86",
@@ -1121,7 +1136,7 @@
    "pos": "21",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1164"
   },
   {
    "rank": "86",
@@ -1134,7 +1149,7 @@
    "pos": "22",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1164"
   },
   {
    "rank": "86",
@@ -1147,7 +1162,7 @@
    "pos": "23",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1164"
   },
   {
    "rank": "89",
@@ -1160,7 +1175,7 @@
    "pos": "3",
    "venue": "Boston, MA (USA)",
    "date": "2026-06-21",
-   "score": ""
+   "score": "1163"
   },
   {
    "rank": "90",
@@ -1173,7 +1188,7 @@
    "pos": "4",
    "venue": "Casablanca (MAR)",
    "date": "2026-05-17",
-   "score": ""
+   "score": "1162"
   },
   {
    "rank": "91",
@@ -1186,7 +1201,7 @@
    "pos": "3",
    "venue": "Schoorl (NED)",
    "date": "2026-02-08",
-   "score": ""
+   "score": "1161"
   },
   {
    "rank": "92",
@@ -1199,7 +1214,7 @@
    "pos": "2",
    "venue": "Prievidza (SVK)",
    "date": "2026-09-12",
-   "score": ""
+   "score": "1159"
   },
   {
    "rank": "92",
@@ -1212,7 +1227,7 @@
    "pos": "1",
    "venue": "Monkton Stadium, Jarrow (GBR)",
    "date": "2026-10-18",
-   "score": ""
+   "score": "1159"
   },
   {
    "rank": "92",
@@ -1225,7 +1240,7 @@
    "pos": "1",
    "venue": "Bordeaux (FRA)",
    "date": "2026-11-08",
-   "score": ""
+   "score": "1159"
   },
   {
    "rank": "95",
@@ -1238,7 +1253,7 @@
    "pos": "24",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1159"
   },
   {
    "rank": "95",
@@ -1251,7 +1266,7 @@
    "pos": "1",
    "venue": "Turku (FIN)",
    "date": "2026-04-24",
-   "score": ""
+   "score": "1159"
   },
   {
    "rank": "95",
@@ -1264,7 +1279,7 @@
    "pos": "1",
    "venue": "Riverbend Park, Launceston (AUS)",
    "date": "2026-05-31",
-   "score": ""
+   "score": "1159"
   },
   {
    "rank": "95",
@@ -1277,7 +1292,7 @@
    "pos": "4",
    "venue": "Port Gentil (GAB)",
    "date": "2026-06-28",
-   "score": ""
+   "score": "1159"
   },
   {
    "rank": "99",
@@ -1290,7 +1305,7 @@
    "pos": "3",
    "venue": "Nice (FRA)",
    "date": "2026-01-04",
-   "score": ""
+   "score": "1158"
   },
   {
    "rank": "100",
@@ -1303,7 +1318,7 @@
    "pos": "25",
    "venue": "Valencia (ESP)",
    "date": "2026-01-11",
-   "score": ""
+   "score": "1157"
   }
  ]
 }
