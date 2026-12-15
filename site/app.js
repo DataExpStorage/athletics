@@ -167,20 +167,23 @@
   // every athlete with known prize money this season, with the races it came from
   function viewPrize() {
     var earners = Object.keys(prizeTotals).map(function (id) { return { id: id, t: prizeTotals[id] }; }).sort(function (a, b) { return b.t.usd - a.t.usd; });
-    var html = '<h1>Prize money ' + D.season + '</h1><p class="sub">Known prize money per athlete: place prizes and reported bonuses at ' + prizeCoverage() +
+    var html = '<div class="cardhead"><h1>Prize money ' + D.season + '</h1>' + projSwitch() + '</div><p class="sub">' + (showProj ? 'Projected' : 'Known') +
+      ' prize money per athlete: place prizes and reported bonuses at ' + prizeCoverage() + (showProj ? ', plus projected place prizes in Platinum and Gold races' : '') +
       ', in US dollars at the race-day rate.</p><div class="grid2">';
     [['W', 'Women'], ['M', 'Men']].forEach(function (g) {
       var list = earners.filter(function (e) { return e.t.gender === g[0]; });
       html += '<div class="card"><h2>' + g[1] + ' (' + list.length + ')</h2>' + (list.length ? simpleTable([['#', 1], ['Total', 1], ['Athlete'], ['Races']], list.map(function (e, i) {
-        var races = appearances(e.id, D.season).filter(function (p) { return p.x.usd; }).map(function (p) {
-          return raceLink(p.r) + ' <span class="muted">' + money(p.x.usd, 'USD') + '</span>';
+        var races = appearances(e.id, D.season).filter(function (p) { return rowUsd(p.x); }).map(function (p) {
+          var amount = money(rowUsd(p.x), 'USD');
+          return raceLink(p.r) + ' <span class="muted">' + (rowProjected(p.x) ? '<i title="Projected">' + amount + '</i>' : amount) + '</span>';
         });
-        return '<tr><td class="num">' + (i + 1) + '</td><td class="num mark nowrap">' + money(e.t.usd, 'USD') + confGlyph(e.t.conf, 'Total (weakest race counted)') + '</td><td>' +
+        return '<tr><td class="num">' + (i + 1) + '</td><td class="num mark nowrap">' + totalMoney(e.t) + confGlyph(e.t.conf, 'Total (weakest race counted)') + '</td><td>' +
           athleteLink(e.id, known[e.id].name) + ' <span class="muted">' + esc(known[e.id].nat) + '</span></td><td class="small">' + races.join('<br>') + '</td></tr>';
       })) : '<p class="muted">None yet.</p>') + '</div>';
     });
     return html + '</div><p class="muted cardnote">Appearance fees, sponsor bonuses and national-division prizes are not public and not included. Prizes forfeited after a disqualification are not counted. ' +
-      CONF_LEGEND + ' A total shows the lowest confidence among its races. <a href="#/prize/projected">Projected prize money of the Platinum and Gold races</a></p>';
+      CONF_LEGEND + ' A total shows the lowest confidence among its races.' + (showProj ? ' ' + PROJ_NOTE : '') +
+      '<br><br><a href="#/prize/projected">Projected prize money of the Platinum and Gold races</a></p>';
   }
   // Platinum and Gold races: recorded place prizes, with the gaps filled from the previous
   // edition or the World Athletics label minimums (built by scripts/prize_rules.py)
@@ -489,29 +492,57 @@
     ' medium (one source), ' + confDot('low') + ' low (partial or conflicting sources).';
   function prizeCell(row, race) {
     if (caseOf(row)) return row.forfeited ? '<s title="Forfeited: re-allocated after the disqualification">' + money(row.forfeited, race.prize.currency) + '</s>' : '';
+    if (rowProjected(row)) {
+      var b = PROJ_BASIS[row.projBasis] || PROJ_BASIS.minimum;
+      return '<i class="muted" title="Projected: ' + esc(b[1]) + '">' + money(row.projUsd, 'USD') + '</i>';
+    }
+    if (!race.prize) return '';
     if (!row.prize && !row.bonus) return '';
     var c = race.prize.currency;
     return (row.prize ? money(row.prize, c) + confGlyph(race.prize.confidence) : '') + (row.bonus ? '<div class="muted" title="' + esc(row.bonusNote) + '">+ ' + money(row.bonus, c) + ' bonus' + (row.prize ? '' : confGlyph(race.prize.confidence)) + '</div>' : '');
   }
-  var prizeTotals = {};    // athlete id -> {usd, races, gender}, selected season
-  var prizeBySeason = {};  // season -> the same, for the athlete page (all seasons)
+  // "Projected" switch: totals add each finisher's projected prize (Platinum and Gold races,
+  // places 1 to 8: recorded, else the previous edition or the label minimum) instead of the
+  // recorded amount only; kept for the visitor
+  var showProj = false;
+  try { showProj = localStorage.getItem('prizeProjected') === '1'; } catch (e) { /* storage unavailable */ }
+  function rowUsd(x) { return showProj && x.projUsd ? x.projUsd : x.usd; }
+  function rowProjected(x) { return showProj && x.projUsd && x.projBasis !== 'recorded'; }
+  function projSwitch() {
+    return '<div class="seg projswitch" role="group" aria-label="Prize money">' + [['0', 'Known'], ['1', 'Projected']].map(function (o) {
+      var on = (o[0] === '1') === showProj;
+      return '<button data-proj="' + o[0] + '"' + (on ? ' class="on" aria-pressed="true"' : '') + ' title="' +
+        (o[0] === '1' ? 'Add projected place prizes for Platinum and Gold races where none is recorded' : 'Recorded prize money only') + '">' + o[1] + '</button>';
+    }).join('') + '</div>';
+  }
+  var PROJ_NOTE = 'Projected: place prizes in Platinum and Gold races (places 1 to 8) where none is recorded are filled from the previous edition or the World Athletics label minimums, shown in italics; they are a floor, not reported amounts. <a href="#/prize/projected">How the projection is made</a>.';
+  var prizeTotals = {};    // athlete id -> {usd, races, gender, conf, projected}, selected season
+  var prizeBySeason = {};  // season and mode -> the same, for the athlete page (all seasons)
   function totalsFor(season) {
-    if (prizeBySeason[season]) return prizeBySeason[season];
-    var totals = prizeBySeason[season] = {};
+    var key = season + (showProj ? 'p' : '');
+    if (prizeBySeason[key]) return prizeBySeason[key];
+    var totals = prizeBySeason[key] = {};
     ALL.races.forEach(function (r) {
       if (r.season !== season) return;
       (r.events || []).forEach(function (ev) {
         ev.results.forEach(function (x) {
-          if (x.id && x.usd) {
-            var t = totals[x.id] || (totals[x.id] = { usd: 0, races: 0, gender: ev.gender, conf: 'high' });
-            t.usd += x.usd;
+          var usd = rowUsd(x);
+          if (x.id && usd) {
+            var t = totals[x.id] || (totals[x.id] = { usd: 0, races: 0, gender: ev.gender, conf: 'high', projected: 0 });
+            t.usd += usd;
             t.races += 1;
-            if (CONF_RANK[r.prize.confidence] > CONF_RANK[t.conf]) t.conf = r.prize.confidence;
+            if (rowProjected(x)) t.projected += usd - (x.usd || 0);
+            if (r.prize && CONF_RANK[r.prize.confidence] > CONF_RANK[t.conf]) t.conf = r.prize.confidence;
+            if (!r.prize) t.conf = 'low';
           }
         });
       });
     });
     return totals;
+  }
+  // a total, in italics with the projected part on hover when it includes projected prizes
+  function totalMoney(t) {
+    return t.projected ? '<i title="Includes ' + money(t.projected, 'USD') + ' projected">' + money(t.usd, 'USD') + '</i>' : money(t.usd, 'USD');
   }
   function prizeCoverage(season) {
     var run = (season ? ALL.races.filter(function (r) { return r.season === season; }) : D.races).filter(isRun);
@@ -532,7 +563,7 @@
     var seasons = [];
     apps.forEach(function (p) { if (seasons.indexOf(p.r.season) < 0) seasons.push(p.r.season); });
     seasons.sort(function (a, b) { return b - a; });
-    var html = '<div class="card"><div class="cardhead"><h2>Priority races</h2>' + (seasons.length > 1 ? '<select class="apps-season" aria-label="Season">' + seasons.map(function (season) {
+    var html = '<div class="card"><div class="cardhead"><h2>Priority races</h2>' + projSwitch() + (seasons.length > 1 ? '<select class="apps-season" aria-label="Season">' + seasons.map(function (season) {
       return '<option value="' + season + '">' + season + '</option>';
     }).join('') + '</select>' : '') + '</div>';
     if (!apps.length) return html + '<p class="muted">No top-20 finish in a priority race so far.</p>';
@@ -543,15 +574,15 @@
       var t = totalsFor(season)[id], mine = apps.filter(function (p) { return p.r.season === season; });
       var lost = mine.filter(function (p) { return caseOf(p.x) && p.x.forfeited; });
       html += '<div class="apps-block" data-season="' + season + '"' + (i ? ' hidden' : '') + '>' +
-        '<h3 class="prizehead">Known prize money ' + season + ': <b>' + (t ? money(t.usd, 'USD') : '$0') + '</b>' + (t ? confGlyph(t.conf, 'Total (weakest race counted)') : '') +
+        '<h3 class="prizehead">' + (showProj ? 'Projected' : 'Known') + ' prize money ' + season + ': <b>' + (t ? totalMoney(t) : '$0') + '</b>' + (t ? confGlyph(t.conf, 'Total (weakest race counted)') : '') +
         ' <span class="muted">from ' + (t ? t.races : 0) + ' race' + (t && t.races === 1 ? '' : 's') + '</span></h3>' +
         simpleTable([['Date'], ['Race'], ['Place', 1], ['Time'], ['Prize', 1]], mine.map(function (p) {
           return '<tr><td class="nowrap">' + fmtDate(p.r.startDate) + '</td><td>' + raceLink(p.r) + (p.r.distance === 'multi' ? '<div class="muted">' + esc(p.ev.event) + '</div>' : '') +
             '</td><td class="num">' + placeHtml(p.x) + '</td><td class="mark">' + (caseOf(p.x) ? '<s>' + esc(p.x.mark) + '</s>' + dqTag(caseOf(p.x)) : esc(p.x.mark)) + '</td><td class="num">' +
-            (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="' + esc(prizeUnknownTitle(p.r)) + '">?</span>') + '</td></tr>';
+            (p.r.prize || rowProjected(p.x) ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="' + esc(prizeUnknownTitle(p.r)) + '">?</span>') + '</td></tr>';
         })) +
         '<p class="dqnote muted">Prize money is known for ' + prizeCoverage(season) + ' (“?” = not known). Excludes appearance fees and sponsor bonuses. ' +
-        CONF_LEGEND + ' A total shows the lowest confidence among its races.</p>' +
+        CONF_LEGEND + ' A total shows the lowest confidence among its races.' + (showProj ? ' ' + PROJ_NOTE : '') + '</p>' +
         (lost.length ? '<p class="dqnote">Forfeited after a disqualification: <b>' + money(lost.reduce(function (t, p) { return t + (p.x.forfeitedUsd || 0); }, 0), 'USD') + '</b> <span class="muted">(' +
           lost.map(function (p) { return esc(p.r.name) + ' ' + money(p.x.forfeited, p.r.prize.currency); }).join(', ') + '; not counted above, re-allocated to the athletes moved up).</span></p>' : '') +
         '</div>';
@@ -706,13 +737,13 @@
       '<p class="muted cardnote"><a href="#/next">All upcoming races and announced athletes</a></p></div>';
     var earners = Object.keys(prizeTotals).map(function (id) { return { id: id, t: prizeTotals[id] }; }).sort(function (a, b) { return b.t.usd - a.t.usd; });
     if (earners.length) {
-      html += '<div class="card"><h2><a href="#/prize">Prize money leaders</a></h2><div class="grid2" style="margin-bottom:0">' + [['W', 'Women'], ['M', 'Men']].map(function (g) {
+      html += '<div class="card"><div class="cardhead"><h2><a href="#/prize">Prize money leaders</a></h2>' + projSwitch() + '</div><div class="grid2" style="margin-bottom:0">' + [['W', 'Women'], ['M', 'Men']].map(function (g) {
         return '<div><h3 style="margin-top:0">' + g[1] + '</h3><table>' + earners.filter(function (e) { return e.t.gender === g[0]; }).slice(0, 5).map(function (e) {
-          return '<tr><td class="mark nowrap">' + money(e.t.usd, 'USD') + confGlyph(e.t.conf, 'Total (weakest race counted)') + '</td><td>' + athleteLink(e.id, known[e.id].name) + ' <span class="muted">' + esc(known[e.id].nat) + '</span></td><td class="num muted">' +
+          return '<tr><td class="mark nowrap">' + totalMoney(e.t) + confGlyph(e.t.conf, 'Total (weakest race counted)') + '</td><td>' + athleteLink(e.id, known[e.id].name) + ' <span class="muted">' + esc(known[e.id].nat) + '</span></td><td class="num muted">' +
             e.t.races + ' race' + (e.t.races === 1 ? '' : 's') + '</td></tr>';
         }).join('') + '</table></div>';
-      }).join('') + '</div><p class="muted cardnote">Known prize money only: place prizes and reported bonuses at ' + prizeCoverage() +
-        ', converted to US dollars at the race-day rate. Appearance fees and sponsor bonuses are not public. ' + CONF_LEGEND + ' A total shows the lowest confidence among its races. <a href="#/prize">See all</a></p></div>';
+      }).join('') + '</div><p class="muted cardnote">' + (showProj ? 'Known and projected' : 'Known') + ' prize money only: place prizes and reported bonuses at ' + prizeCoverage() +
+        ', converted to US dollars at the race-day rate. Appearance fees and sponsor bonuses are not public. ' + CONF_LEGEND + ' A total shows the lowest confidence among its races.' + (showProj ? ' ' + PROJ_NOTE : '') + ' <a href="#/prize">See all</a></p></div>';
     }
     html += '<h2>Fastest of ' + D.season + '</h2><div class="grid3">';
     ['marathon', 'half-marathon', '10km'].forEach(function (d) {
@@ -1133,6 +1164,12 @@
     if (!b) return;
     if (b.hasAttribute('data-filter')) { raceFilter[b.getAttribute('data-filter')] = b.getAttribute('data-value'); route(); }
     if (b.hasAttribute('data-gender')) { listGender = b.getAttribute('data-gender'); route(); }
+    if (b.hasAttribute('data-proj')) {
+      showProj = b.getAttribute('data-proj') === '1';
+      try { localStorage.setItem('prizeProjected', showProj ? '1' : '0'); } catch (err) { /* storage unavailable */ }
+      prizeTotals = totalsFor(D.season);
+      route();
+    }
   });
   window.addEventListener('hashchange', function () { window.scrollTo(0, 0); route(); });
 

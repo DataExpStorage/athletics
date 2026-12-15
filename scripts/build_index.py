@@ -77,6 +77,24 @@ def add_prize_money(race, entry, rates):
                     r["usd"] = int(round((amount + bonus) * rate))
 
 
+def add_projected_to_results(race):
+    """Each finisher's projected prize in US dollars (projUsd, with its basis): the projected
+    place prize plus any recorded bonus. The dashboard's "projected" switch adds these up
+    instead of the recorded amounts. Rows beyond the projection keep their recorded amount."""
+    proj = race.get("prizeProjected") or {}
+    rate = (race.get("prize") or {}).get("usdRate")
+    for ev in race.get("events") or []:
+        table = proj.get(ev["gender"]) or []
+        for r in ev["results"]:
+            if "dq" in r or not r["place"].isdigit():
+                continue
+            n = int(r["place"])
+            if n <= len(table):
+                usd = table[n - 1]["usd"] + (int(round(r.get("bonus", 0) * rate)) if rate else 0)
+                if usd:
+                    r["projUsd"], r["projBasis"] = usd, table[n - 1]["basis"]
+
+
 def load_cases():
     """Doping and integrity decisions (data/integrity/cases.json, checked by validate.py)."""
     return (wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}).get("cases") or []
@@ -361,6 +379,7 @@ def main():
             if prev_entry and "places" not in prev_entry:
                 prev_entry = None
             race["prizeProjected"] = prize_rules.project(race, entry, prev, prev_entry, mins, rates)
+            add_projected_to_results(race)
 
     toplists = {}
     shown = set(season for season, _ in wa.calendars())

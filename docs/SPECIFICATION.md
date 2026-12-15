@@ -300,6 +300,11 @@ Display rules:
   one above; a table marked `places_complete` (its open prizes stop there) is not
   extended; women-only and men-only races have one table. Filled places are a floor,
   shown in italics, with their basis on hover.
+- A Known / Projected switch (on the prize money page, the overview's prize money leaders
+  and an athlete's priority races; remembered in the browser) adds each finisher's
+  projected place prize (the projection above, places 1 to 8, plus recorded bonuses)
+  instead of the recorded amount only. Projected amounts and totals that include them
+  are shown in italics, the projected part on hover.
 - Athlete page rules: road personal bests are the marathon, half marathon and events
   World Athletics names "... Road" (Mile Road is road; Mile and Mile Short Track are
   not). Track bests show Olympic events only. Both lists run from longest to shortest
