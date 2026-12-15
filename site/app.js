@@ -164,6 +164,24 @@
     return 'Top-20 finishes in priority races, plus top-100 marks set at other races (from the World Athletics season lists, which keep each athlete\'s best only), from ' +
       fmtDate(w.from) + ' to ' + fmtDate(w.to) + ', ordered by where the time sits among the fastest athletes of ' + D.season + ' at that distance (– = outside the top 100).';
   }
+  // every athlete with known prize money this season, with the races it came from
+  function viewPrize() {
+    var earners = Object.keys(prizeTotals).map(function (id) { return { id: id, t: prizeTotals[id] }; }).sort(function (a, b) { return b.t.usd - a.t.usd; });
+    var html = '<h1>Prize money ' + D.season + '</h1><p class="sub">Known prize money per athlete: place prizes and reported bonuses at ' + prizeCoverage() +
+      ', in US dollars at the race-day rate.</p><div class="grid2">';
+    [['W', 'Women'], ['M', 'Men']].forEach(function (g) {
+      var list = earners.filter(function (e) { return e.t.gender === g[0]; });
+      html += '<div class="card"><h2>' + g[1] + ' (' + list.length + ')</h2>' + (list.length ? simpleTable([['#', 1], ['Total', 1], ['Athlete'], ['Races']], list.map(function (e, i) {
+        var races = appearances(e.id).filter(function (p) { return p.x.usd; }).map(function (p) {
+          return raceLink(p.r) + ' <span class="muted">' + money(p.x.usd, 'USD') + '</span>';
+        });
+        return '<tr><td class="num">' + (i + 1) + '</td><td class="num mark nowrap">' + money(e.t.usd, 'USD') + confGlyph(e.t.conf, 'Total (weakest race counted)') + '</td><td>' +
+          athleteLink(e.id, known[e.id].name) + ' <span class="muted">' + esc(known[e.id].nat) + '</span></td><td class="small">' + races.join('<br>') + '</td></tr>';
+      })) : '<p class="muted">None yet.</p>') + '</div>';
+    });
+    return html + '</div><p class="muted cardnote">Appearance fees, sponsor bonuses and national-division prizes are not public and not included. Prizes forfeited after a disqualification are not counted. ' +
+      CONF_LEGEND + ' A total shows the lowest confidence among its races.</p>';
+  }
   function viewRuns() {
     return '<h1>Latest runs</h1><p class="sub">' + runsNote() + '</p><div class="grid2"><div class="card"><h2>Women</h2>' + runsTable('W', 25) +
       '</div><div class="card"><h2>Men</h2>' + runsTable('M', 25) + '</div></div>';
@@ -207,7 +225,7 @@
           return '<tr><td>' + entryName(e) + '</td><td class="mark">' + esc(e.pb || '') + '</td><td class="nowrap">' + relTag(e.reliability) + '</td>' +
             (compact ? '' : '<td class="nowrap">' + fmtDate(e.firstDate, true) + '</td><td class="nowrap">' + fmtDate(e.lastDate, true) + '</td>') + '</tr>';
         }));
-        if (compact && inn.length > show) html += '<p class="muted" style="margin:6px 0 0">and ' + (inn.length - show) + ' more</p>';
+        if (compact && inn.length > show) html += '<p class="muted cardnote" style="margin-top:6px">and ' + (inn.length - show) + ' more</p>';
       }
       html += withdrawalsHtml(out) + '</div>';
     });
@@ -231,7 +249,7 @@
     var d = raceEntries(r);
     if (!d && isRun(r)) return '';
     return '<div class="card"><h2>' + (isRun(r) ? 'Announced before the race' : 'Announced entries') + '</h2>' + entriesBody(r, false) +
-      (d ? changeLog(r) + '<p class="muted" style="margin:10px 0 0">' + (d.note ? esc(d.note) + ' ' : '') + 'Last checked ' + fmtDate(d.checked, true) +
+      (d ? changeLog(r) + '<p class="muted cardnote">' + (d.note ? esc(d.note) + ' ' : '') + 'Last checked ' + fmtDate(d.checked, true) +
         '. ● Official = organiser or athlete; ◐ Reported = news outlet; ○ Unconfirmed = single secondary source.</p>' : '') + '</div>';
   }
   // Priority of a race: Major / Platinum / Championship / Gold / others, then marathon / half / 10 km / others.
@@ -263,7 +281,7 @@
     });
     if (!rows.length) return '';
     rows.sort(function (a, b) { return a.r.startDate < b.r.startDate ? 1 : -1; });
-    return '<div class="card"><h2>Race plans and withdrawals</h2><ul class="racelist">' + rows.map(function (x) {
+    return '<div class="card"><h2>Announcements and Withdrawals</h2><ul class="racelist">' + rows.map(function (x) {
       var e = x.e, h = e.history[e.history.length - 1], out = e.status === 'withdrawn';
       return '<li><div>' + raceLink(x.r) + ' <span class="muted">' + fmtDate(x.r.startDate, true) + '</span></div><div class="meta"><span><b>' +
         (out ? 'Withdrew ' + fmtDate(e.lastDate, true) : (isRun(x.r) ? 'Was announced' : 'Announced') + ' ' + fmtDate(e.firstDate, true)) + '</b></span>' + relTag(e.reliability) + '<span>' + srcLink(h.source) + '</span></div>' +
@@ -288,7 +306,7 @@
         var ppl = people(d.performances || [], g[0]);
         return '<div><h3 style="margin-top:0">' + g[1] + '</h3>' + (d.story && d.story[g[0]] ? '<p style="margin:0 0 6px">' + esc(d.story[g[0]]) + '</p>' : '') + (ppl ? '<ul class="racelist">' + ppl + '</ul>' : '') + '</div>';
       }).join('') + '</div>' +
-      '<p class="muted" style="margin:10px 0 0">Summary of the World Athletics report: ' + (safeUrl(d.source) ? '<a href="' + esc(safeUrl(d.source)) + '" target="_blank" rel="noopener noreferrer">' + esc(d.title) + ' ↗</a>' : esc(d.title)) + '</p></div>';
+      '<p class="muted cardnote">Summary of the World Athletics report: ' + (safeUrl(d.source) ? '<a href="' + esc(safeUrl(d.source)) + '" target="_blank" rel="noopener noreferrer">' + esc(d.title) + ' ↗</a>' : esc(d.title)) + '</p></div>';
     return html;
   }
   function athleteNotesCard(id) {
@@ -301,7 +319,7 @@
     });
     if (!rows.length) return '';
     rows.sort(function (a, b) { return a.r.startDate < b.r.startDate ? 1 : -1; });
-    return '<div class="card"><h2>How the races went</h2><ul class="racelist">' + rows.map(function (x) {
+    return '<div class="card"><h2>Race Reports</h2><ul class="racelist">' + rows.map(function (x) {
       var res = null;
       (x.r.events || []).forEach(function (ev) { ev.results.forEach(function (y) { if (y.id === id) res = y; }); });
       return '<li><div>' + raceLink(x.r) + ' <span class="muted">' + fmtDate(x.r.startDate, true) + '</span></div><div class="meta"><span><b>' +
@@ -445,20 +463,21 @@
   }
   function appsCard(id) {
     var apps = appearances(id), t = prizeTotals[id];
-    var html = '<div class="card"><h2>Priority races ' + D.season + '</h2>' + (apps.length ? simpleTable([['Date'], ['Race'], ['Place', 1], ['Time'], ['Prize', 1]], apps.map(function (p) {
+    var html = '<div class="card"><h2>Priority races ' + D.season + '</h2>';
+    if (!apps.length) return html + '<p class="muted">No top-20 finish in a priority race this season.</p>';
+    var lost = apps.filter(function (p) { return caseOf(p.x) && p.x.forfeited; });
+    html += '<h3 class="prizehead">Known prize money ' + D.season + ': <b>' + (t ? money(t.usd, 'USD') : '$0') + '</b>' + (t ? confGlyph(t.conf, 'Total (weakest race counted)') : '') +
+      ' <span class="muted">from ' + (t ? t.races : 0) + ' race' + (t && t.races === 1 ? '' : 's') + '</span></h3>';
+    html += simpleTable([['Date'], ['Race'], ['Place', 1], ['Time'], ['Prize', 1]], apps.map(function (p) {
       return '<tr><td class="nowrap">' + fmtDate(p.r.startDate) + '</td><td>' + raceLink(p.r) + (p.r.distance === 'multi' ? '<div class="muted">' + esc(p.ev.event) + '</div>' : '') +
         '</td><td class="num">' + placeHtml(p.x) + '</td><td class="mark">' + (caseOf(p.x) ? '<s>' + esc(p.x.mark) + '</s>' + dqTag(caseOf(p.x)) : esc(p.x.mark)) + '</td><td class="num">' +
         (p.r.prize ? (prizeCell(p.x, p.r) || '–') : '<span class="muted" title="' + esc(prizeUnknownTitle(p.r)) + '">?</span>') + '</td></tr>';
-    })) : '<p class="muted">No top-20 finish in a priority race this season.</p>');
-    var lost = apps.filter(function (p) { return caseOf(p.x) && p.x.forfeited; });
-    if (apps.length) {
-      html += '<h3>Known prize money ' + D.season + '</h3><p style="margin:0"><b style="font-size:20px">' + (t ? money(t.usd, 'USD') : '$0') + '</b>' + (t ? confGlyph(t.conf, 'Total (weakest race counted)') : '') + ' ' +
-        '<span class="muted">from ' + (t ? t.races : 0) + ' race' + (t && t.races === 1 ? '' : 's') + '. Prize money is known for ' + prizeCoverage() +
-        ' (“?” = not known). Excludes appearance fees and sponsor bonuses. ' + CONF_LEGEND + ' A total shows the lowest confidence among its races.</span></p>';
-      if (lost.length) {
-        html += '<p class="dqnote">Forfeited after a disqualification: <b>' + money(lost.reduce(function (t, p) { return t + (p.x.forfeitedUsd || 0); }, 0), 'USD') + '</b> <span class="muted">(' +
-          lost.map(function (p) { return esc(p.r.name) + ' ' + money(p.x.forfeited, p.r.prize.currency); }).join(', ') + '; not counted above, re-allocated to the athletes moved up).</span></p>';
-      }
+    }));
+    html += '<p class="dqnote muted">Prize money is known for ' + prizeCoverage() + ' (“?” = not known). Excludes appearance fees and sponsor bonuses. ' +
+      CONF_LEGEND + ' A total shows the lowest confidence among its races.</p>';
+    if (lost.length) {
+      html += '<p class="dqnote">Forfeited after a disqualification: <b>' + money(lost.reduce(function (t, p) { return t + (p.x.forfeitedUsd || 0); }, 0), 'USD') + '</b> <span class="muted">(' +
+        lost.map(function (p) { return esc(p.r.name) + ' ' + money(p.x.forfeited, p.r.prize.currency); }).join(', ') + '; not counted above, re-allocated to the athletes moved up).</span></p>';
     }
     return html;
   }
@@ -599,24 +618,24 @@
         esc(latest.id) + ' · <a href="#/news">all issues</a></span></p>';
     }
     html += '<div class="card"><h2>Season at a glance</h2>' + timeline() + '</div>';
-    html += '<div class="grid2"><div class="card"><h2>Latest results</h2><ul class="racelist">' +
+    html += '<div class="grid2"><div class="card"><h2>Latest results</h2><ul class="racelist latest">' +
       run.slice(-6).reverse().map(raceItem).join('') + '</ul></div>' +
       '<div class="card"><h2>Coming up</h2>' + comingUpBody(next) + '</div></div>';
     html += '<div class="card"><h2><a href="#/runs">Latest runs</a></h2><div class="grid2" style="margin-bottom:0"><div><h3 style="margin-top:0">Women</h3>' + runsTable('W', 5) +
-      '</div><div><h3 style="margin-top:0">Men</h3>' + runsTable('M', 5) + '</div></div><p class="muted" style="margin:10px 0 0">' + runsNote() + ' <a href="#/runs">See all</a></p></div>';
+      '</div><div><h3 style="margin-top:0">Men</h3>' + runsTable('M', 5) + '</div></div><p class="muted cardnote">' + runsNote() + ' <a href="#/runs">See all</a></p></div>';
     var nextWith = next.filter(function (r) { return raceEntries(r); })[0];
     html += '<div class="card"><h2><a href="#/next">Running next</a>' + (nextWith ? ': ' + esc(nextWith.name) + ', ' + fmtDate(nextWith.startDate) : '') + '</h2>' +
       (nextWith ? entriesBody(nextWith, true) : '<p class="muted" style="margin:0">No announced entries recorded yet for the upcoming races.</p>') +
-      '<p class="muted" style="margin:10px 0 0"><a href="#/next">All upcoming races and announced athletes</a></p></div>';
+      '<p class="muted cardnote"><a href="#/next">All upcoming races and announced athletes</a></p></div>';
     var earners = Object.keys(prizeTotals).map(function (id) { return { id: id, t: prizeTotals[id] }; }).sort(function (a, b) { return b.t.usd - a.t.usd; });
     if (earners.length) {
-      html += '<div class="card"><h2>Prize money leaders</h2><div class="grid2" style="margin-bottom:0">' + [['W', 'Women'], ['M', 'Men']].map(function (g) {
+      html += '<div class="card"><h2><a href="#/prize">Prize money leaders</a></h2><div class="grid2" style="margin-bottom:0">' + [['W', 'Women'], ['M', 'Men']].map(function (g) {
         return '<div><h3 style="margin-top:0">' + g[1] + '</h3><table>' + earners.filter(function (e) { return e.t.gender === g[0]; }).slice(0, 5).map(function (e) {
           return '<tr><td class="mark nowrap">' + money(e.t.usd, 'USD') + confGlyph(e.t.conf, 'Total (weakest race counted)') + '</td><td>' + athleteLink(e.id, known[e.id].name) + ' <span class="muted">' + esc(known[e.id].nat) + '</span></td><td class="num muted">' +
             e.t.races + ' race' + (e.t.races === 1 ? '' : 's') + '</td></tr>';
         }).join('') + '</table></div>';
-      }).join('') + '</div><p class="muted" style="margin:10px 0 0">Known prize money only: place prizes and reported bonuses at ' + prizeCoverage() +
-        ', converted to US dollars at the race-day rate. Appearance fees and sponsor bonuses are not public. ' + CONF_LEGEND + ' A total shows the lowest confidence among its races.</p></div>';
+      }).join('') + '</div><p class="muted cardnote">Known prize money only: place prizes and reported bonuses at ' + prizeCoverage() +
+        ', converted to US dollars at the race-day rate. Appearance fees and sponsor bonuses are not public. ' + CONF_LEGEND + ' A total shows the lowest confidence among its races. <a href="#/prize">See all</a></p></div>';
     }
     html += '<h2>Fastest of ' + D.season + '</h2><div class="grid3">';
     ['marathon', 'half-marathon', '10km'].forEach(function (d) {
@@ -657,7 +676,7 @@
           tierBadge(r) + '</td><td class="nowrap">' + distName(r.distance) + '</td>' +
           (multi ? '<td colspan="2">' + (isRun(r) ? '<a href="#/race/' + esc(r.id) + '">' + r.events.length + ' events</a>' : '<span class="muted">–</span>') + '</td>'
             : '<td>' + winnerText(r, 'W') + '</td><td>' + winnerText(r, 'M') + '</td>') + '<td class="num">' + first + '</td></tr>';
-      }).join('') + '</tbody></table></div><p class="muted" style="margin:10px 0 0">1st prize: the winner\'s place prize in the race\'s currency. ' + CONF_LEGEND + '</p></div>';
+      }).join('') + '</tbody></table></div><p class="muted cardnote">1st prize: the winner\'s place prize in the race\'s currency. ' + CONF_LEGEND + '</p></div>';
   }
 
   function resultsTable(ev, race) {
@@ -709,7 +728,7 @@
       (p.reallocated ? '<dt>Disqualification</dt><dd>Prizes are shown re-allocated to the official order after a disqualification (see the results above). The annulled line shows the prize forfeited, struck through.</dd>' : '') +
       '<dt>Confidence</dt><dd>' + confTag(p.confidence) + ' <span class="muted">· checked ' + fmtDate(p.checked, true) + '</span></dd>' +
       '<dt>Sources</dt><dd>' + (p.sources || []).map(srcLink).filter(Boolean).join(', ') + '</dd></dl>' +
-      '<p class="muted" style="margin:10px 0 0">Open-division place prizes, plus bonuses reported as paid. Appearance fees, sponsor bonuses and national-division prizes are not included.</p></div>';
+      '<p class="muted cardnote">Open-division place prizes, plus bonuses reported as paid. Appearance fees, sponsor bonuses and national-division prizes are not included.</p></div>';
   }
   function viewRace(id) {
     var r = raceById[id];
@@ -722,7 +741,7 @@
     var evs = r.events.slice().sort(function (a, b) { return (a.distance < b.distance ? -1 : a.distance > b.distance ? 1 : 0) || (a.gender === 'W' ? -1 : 1); });
     html += reportCard(r) + '<div class="grid2">' + evs.map(function (ev) {
       var shown = ev.results.filter(function (x) { return /^\d+$/.test(x.place) && !caseOf(x); }).length;
-      return '<div class="card"><h2>' + esc(ev.event) + '</h2>' + resultsTable(ev, r) + '<p class="muted" style="margin:10px 0 0">Top ' + Math.min(shown, ev.finishers) +
+      return '<div class="card"><h2>' + esc(ev.event) + '</h2>' + resultsTable(ev, r) + '<p class="muted cardnote">Top ' + Math.min(shown, ev.finishers) +
         ' of ' + ev.finishers + ' listed finishers.</p></div>';
     }).join('') + '</div>' + prizeCard(r) + entriesCard(r);
     return html + '<p><a href="' + esc(r.source) + '" target="_blank" rel="noopener">Full results at World Athletics ↗</a></p>';
@@ -867,14 +886,16 @@
       }
 
       var pbs = (a.personalBests || []).filter(function (p) { return isRoad(p.discipline); }).sort(byLength);
-      var left = '<div class="card"><h2>Road personal bests</h2>' + (pbs.length ? simpleTable([['Distance'], ['Time'], ['Where'], ['Date']], pbs.map(function (p) {
-        return '<tr><td>' + esc(p.discipline) + '</td><td class="mark">' + esc(p.mark) + '</td><td>' + esc(p.venue) + '</td><td class="nowrap">' + esc(p.date) + '</td></tr>';
-      })) : '<p class="muted">None listed.</p>');
+      // road and track tables share their column widths
+      var pbTable = function (head, list) {
+        return simpleTable(head, list.map(function (p) {
+          return '<tr><td>' + esc(p.discipline) + '</td><td class="mark">' + esc(p.mark) + '</td><td>' + esc(p.venue || '') + '</td><td class="nowrap">' + esc(p.date) + '</td></tr>';
+        })).replace('<table>', '<table class="pb">');
+      };
+      var left = '<div class="card"><h2>Road personal bests</h2>' + (pbs.length ? pbTable([['Distance'], ['Time'], ['Where'], ['Date']], pbs) : '<p class="muted">None listed.</p>');
       var other = (a.personalBests || []).filter(function (p) { return !isRoad(p.discipline) && isOlympicTrack(p); }).sort(byLength);
       if (other.length) {
-        left += '<h3>Track (Olympic events)</h3>' + simpleTable([['Event'], ['Mark'], ['Date']], other.map(function (p) {
-          return '<tr><td>' + esc(p.discipline) + '</td><td class="mark">' + esc(p.mark) + '</td><td class="nowrap">' + esc(p.date) + '</td></tr>';
-        }));
+        left += '<h3>Track (Olympic events)</h3>' + pbTable([['Event'], ['Mark'], ['Where'], ['Date']], other);
       }
       left += '</div>';
       if ((D.frozenProfiles || []).indexOf(id) >= 0) {
@@ -887,12 +908,12 @@
       html += teamBlock(id);
       var right = appsCard(id);
       if ((a.worldRankings || []).length) {
-        right += '<h3>World ranking</h3><dl class="kv">' + a.worldRankings.map(function (w) {
+        right += '<h3 class="prizehead" style="margin-top:16px">World ranking</h3><dl class="kv">' + a.worldRankings.map(function (w) {
           return '<dt>' + esc(w.eventGroup) + '</dt><dd>#' + esc(w.place) + ' <span class="muted">(' + esc(w.rankingScore) + ' pts)</span></dd>';
         }).join('') + '</dl>';
       }
       right += '</div>';
-      html += '<div class="grid2">' + left + right + '</div>' + athleteNotesCard(id) + athleteEntriesCard(id);
+      html += '<div class="grid2">' + left + right + '</div>';
 
       if ((a.seasonResults || []).length) {
         html += '<div class="card"><h2>All results ' + esc(a.seasonYear || '') + '</h2>' + simpleTable([['Date'], ['Event'], ['Competition'], ['Place', 1], ['Mark']], a.seasonResults.map(function (s) {
@@ -901,6 +922,7 @@
             '</td><td class="num">' + x(esc(s.place)) + '</td><td class="mark">' + x(esc(s.mark)) + (c ? dqTag(c) : '') + '</td></tr>';
         })) + '</div>';
       }
+      html += athleteNotesCard(id) + athleteEntriesCard(id);
       var prog = (a.roadProgression || []).filter(function (p) { return FEATURED.indexOf(p.discipline) >= 0 && p.results && p.results.length; }).sort(byLength);
       if (prog.length) {
         html += '<div class="grid' + (prog.length > 2 ? 3 : 2) + '">' + prog.map(function (p) {
@@ -985,6 +1007,7 @@
     if (!h) out = viewOverview();
     else if (parts[0] === 'races') out = viewRaces();
     else if (parts[0] === 'runs') out = viewRuns();
+    else if (parts[0] === 'prize') out = viewPrize();
     else if (parts[0] === 'next') out = viewNext();
     else if (parts[0] === 'people') out = viewPeople();
     else if (ROLES[parts[0]]) out = viewRole(parts[0], parts[1]);
