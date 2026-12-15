@@ -7,11 +7,17 @@ not paginated:
   appeal decisions          https://www.athleticsintegrity.org/disciplinary-process/appeal-decisions/
   news archive              https://www.athleticsintegrity.org/knowledge-centre/news-archive/
 
+The HTML of these pages is an archived shell (frozen at 22 October 2026); the site's own
+script loads the current content from https://www.athleticsintegrity.org/api/pages?path=<page>,
+so that is read first, and the HTML only if the content service fails. Newer decision
+PDFs are on the AIU's SharePoint (athleticsintegrity.sharepoint.com, public sharing links
+that need a cookie set on the first visit).
+
 This script only reads and matches; deciding which of our results a decision annuls is the
 integrity stage's work (skill athletics-integrity, file data/integrity/cases.json).
 
 Output: data/integrity/aiu.json
-  "firstInstance":   [{date, respondent, nat, violation, outcome, links, status}], since 2025
+  "firstInstance":   [{date, respondent, nat, violation, outcome, links, status}], all years
   "pendingAppeals":  [{date, appellant, respondent, nat, summary, status}]
   "appealDecisions": [{date, appellant, respondent, nat, adrv, outcome, links}]
   "news":            [{date, title, link}], since 2025
@@ -26,6 +32,8 @@ Usage: python scripts/fetch_integrity.py
 """
 import glob
 import html
+import http.cookiejar
+import json
 import os
 import re
 import shutil
@@ -47,24 +55,41 @@ PAGES = {
     "appealDecisions": "/disciplinary-process/appeal-decisions/",
     "news": "/knowledge-centre/news-archive/",
 }
-SINCE = "2025-01-01"  # decisions before this cannot touch the seasons tracked here
+SINCE = "2025-01-01"  # news items and decisions kept from this date; older decisions only when they
+                      # name an athlete with a result inside the disqualification period
 OUT = os.path.join(wa.DATA, "integrity", "aiu.json")
 DECISIONS = os.path.join(wa.DATA, "integrity", "decisions")
 MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                        "september", "october", "november", "december"], 1)}
 
 
-def download(path):
+SHAREPOINT = "https://athleticsintegrity.sharepoint.com/"
+_opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+
+def download(path, final_url=False):
     url = path if path.startswith("http") else SITE + path
     req = urllib.request.Request(url, headers={"User-Agent": wa.USER_AGENT})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                return resp.read()
+            with _opener.open(req, timeout=60) as resp:
+                body = resp.read()
+                return (body, resp.geturl()) if final_url else body
         except Exception as e:  # noqa: BLE001 - retried, then reported by the caller
             last = e
             time.sleep(2 + attempt * 3)
     raise last
+
+
+def page_html(path):
+    """The current content of an AIU page: from the content service, else the archived HTML."""
+    try:
+        doc = json.loads(download("/api/pages?path=" + urllib.parse.quote(path.rstrip("/"), safe="")).decode("utf-8"))
+        if isinstance(doc.get("contentHtml"), str) and doc["contentHtml"].strip():
+            return doc["contentHtml"]
+    except Exception as e:  # noqa: BLE001 - fall back to the archived page
+        print("  content service failed for %s (%s); reading the archived page" % (path, e))
+    return decode(download(path))
 
 
 def decode(raw):
@@ -142,7 +167,7 @@ def first_instance(page):
     out = []
     for r in rows(page, 6):
         d = iso(r[0]["text"])
-        if d >= SINCE:
+        if d:
             out.append({"date": d, "respondent": r[1]["text"], "nat": r[2]["text"], "violation": r[3]["text"],
                         "outcome": r[4]["text"], "links": r[4]["links"] + r[3]["links"], "status": r[5]["text"]})
     return out
@@ -175,6 +200,37 @@ def news(page):
 def tokens(name):
     text = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
     return frozenset(re.findall(r"[a-z]+", text))
+
+
+def text_date(s):
+    m = re.match(r"(\d{1,2}) ([A-Za-z]+) (\d{4})", s or "")
+    month = MONTHS.get(m.group(2).lower()) if m else None
+    return "%s-%02d-%02d" % (m.group(3), month, int(m.group(1))) if month else None
+
+
+def dq_from(outcome):
+    """First day of the disqualification period in an AIU outcome text, if it says."""
+    tail = outcome.split("DQ", 1)[1] if "DQ" in outcome else outcome
+    m = re.search(r"(?:since|from)\s+(\d{1,2} [A-Za-z]+ \d{4})", tail)
+    return text_date(m.group(1)) if m else None
+
+
+def result_dates():
+    """athlete id -> dates of their results and top-list marks in our data."""
+    races = dict((str(r["id"]), r) for r in wa.all_races())
+    out = {}
+    for f in glob.glob(os.path.join(wa.DATA, "results", "*.json")):
+        res = wa.load_json(f)
+        day = (races.get(str(res["id"])) or {}).get("startDate")
+        for ev in res["events"]:
+            for r in ev["results"]:
+                if r.get("athleteId") and day:
+                    out.setdefault(r["athleteId"], []).append(day)
+    for f in glob.glob(os.path.join(wa.DATA, "toplists", "*", "*.json")):
+        for r in wa.load_json(f)["rows"]:
+            if r.get("athleteId") and r.get("date"):
+                out.setdefault(r["athleteId"], []).append(r["date"])
+    return out
 
 
 def our_athletes():
@@ -233,38 +289,67 @@ def excerpt(text, url):
 
 def save_decision_text(url):
     """Read a decision PDF on the AIU site as text, once. Returns the stored file name."""
-    if not url.lower().endswith(".pdf") or not url.startswith(SITE + "/downloads/"):
+    on_site = url.lower().endswith(".pdf") and url.startswith(SITE + "/downloads/")
+    if not on_site and not url.startswith(SHAREPOINT):
         return None
-    name = re.sub(r"[^A-Za-z0-9._-]", "_", os.path.basename(urllib.parse.urlparse(url).path))[:-4] + ".txt"
-    target = os.path.join(DECISIONS, name)
-    if os.path.exists(target):
-        return name
+    known = load_link_names()
+    if url in known and os.path.exists(os.path.join(DECISIONS, known[url])):
+        return known[url]
+    if on_site:
+        name = re.sub(r"[^A-Za-z0-9._-]", "_", os.path.basename(urllib.parse.urlparse(url).path))[:-4] + ".txt"
+        if os.path.exists(os.path.join(DECISIONS, name)):
+            return name
     tool = shutil.which("pdftotext")
     if not tool:
         print("  pdftotext is not installed: decision text not read for %s" % url)
         return None
     os.makedirs(DECISIONS, exist_ok=True)
-    fd, tmp = tempfile.mkstemp(suffix=".pdf")
+    if on_site:
+        fetch_url = url
+    else:  # a sharing link: /:b:/s/COMMS/<token>, or a folder view carrying the token as "share"
+        parts = urllib.parse.urlparse(url)
+        token = urllib.parse.parse_qs(parts.query).get("share")
+        fetch_url = (SHAREPOINT + ":b:/s/COMMS/" + token[0] if token else
+                     urllib.parse.urlunparse(parts._replace(query="", fragment=""))) + "?download=1"
+    body, final = download(fetch_url, final_url=True)
+    if not body.startswith(b"%PDF"):
+        print("  not a PDF: %s" % url)
+        return None
+    if not on_site:  # named after the file SharePoint serves, e.g. AIU 26-379_Jepchirchir_Decision.pdf
+        base = urllib.parse.unquote(os.path.basename(urllib.parse.urlparse(final).path))
+        name = re.sub(r"[^A-Za-z0-9._-]", "_", base)
+        name = (name[:-4] if name.lower().endswith(".pdf") else name) + ".txt"
+    target = os.path.join(DECISIONS, name)
+    work = tempfile.mkdtemp()
     try:
-        with os.fdopen(fd, "wb") as f:
-            f.write(download(url))
-        full = tmp[:-4] + ".txt"
-        subprocess.run([tool, "-layout", "-enc", "UTF-8", tmp, full], check=True, timeout=120)
-        with open(full, encoding="utf-8", errors="replace") as f:
+        pdf, txt = os.path.join(work, "d.pdf"), os.path.join(work, "d.txt")
+        with open(pdf, "wb") as f:
+            f.write(body)
+        subprocess.run([tool, "-layout", "-enc", "UTF-8", pdf, txt], check=True, timeout=120)
+        with open(txt, encoding="utf-8", errors="replace") as f:
             text = f.read()
-        os.remove(full)
-        with open(target, "w", encoding="utf-8", newline="\n") as f:
-            f.write(excerpt(text, url))
     finally:
-        os.remove(tmp)
+        shutil.rmtree(work, ignore_errors=True)
+    with open(target, "w", encoding="utf-8", newline="\n") as f:
+        f.write(excerpt(text, url))
+    known[url] = name
+    wa.save_json(LINK_NAMES, known)
     return name
+
+
+LINK_NAMES = os.path.join(wa.DATA, "integrity", "decision_files.json")
+
+
+def load_link_names():
+    """Decision link -> stored text file (SharePoint links do not carry the file name)."""
+    return wa.load_json(LINK_NAMES) or {}
 
 
 def main():
     found = {}
     for key, path in PAGES.items():
         try:
-            found[key] = decode(download(path))
+            found[key] = page_html(path)
         except Exception as e:  # noqa: BLE001
             print("Could not read %s%s: %s" % (SITE, path, e))
             return 1
@@ -281,11 +366,16 @@ def main():
         print("The first-instance table could not be read; stored data kept.")
         return 1
     people = our_athletes()
+    dates = result_dates()
     for table, fields in (("firstInstance", ("respondent",)), ("pendingAppeals", ("appellant", "respondent")),
                           ("appealDecisions", ("appellant", "respondent"))):
         for i, row in enumerate(out[table]):
             for field in fields:
                 p = match(row[field], row["nat"], people)
+                if p and table == "firstInstance" and row["date"] < SINCE:
+                    start = dq_from(row["outcome"])  # an older decision matters only if it annuls something we hold
+                    if not start or not any(d >= start for d in dates.get(p[0], [])):
+                        p = None
                 if p:
                     entry = {"table": table, "index": i, "athleteId": p[0], "name": p[1], "nat": p[2]}
                     texts = [t for t in (save_decision_text(u) for u in row.get("links", [])) if t]
@@ -294,8 +384,8 @@ def main():
                     out["matches"].append(entry)
                     break
     wa.save_json(OUT, out)
-    print("AIU: %d first-instance decisions since %s, %d pending appeals, %d appeal decisions, %d news items; "
-          "%d rows name athletes in our data." % (len(out["firstInstance"]), SINCE, len(out["pendingAppeals"]),
+    print("AIU: %d first-instance decisions (all years, newest %s), %d pending appeals, %d appeal decisions, %d news items; "
+          "%d rows name athletes in our data." % (len(out["firstInstance"]), out["firstInstance"][0]["date"], len(out["pendingAppeals"]),
                                                   len(out["appealDecisions"]), len(out["news"]), len(out["matches"])))
     for m in out["matches"]:
         row = out[m["table"]][m["index"]]

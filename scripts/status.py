@@ -30,8 +30,11 @@ def integrity_work():
     tables in data/integrity/aiu.json; the cases already recorded are in
     data/integrity/cases.json."""
     aiu = wa.load_json(os.path.join(wa.DATA, "integrity", "aiu.json")) or {}
-    cases = (wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}).get("cases") or []
+    doc = wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}
+    cases = doc.get("cases") or []
     known = set((str(c.get("athleteId")), c.get("decisionDate")) for c in cases)
+    # matches the stage found to be a different person (same name)
+    known |= set((str(r.get("athleteId")), r.get("decisionDate")) for r in doc.get("notSame") or [])
     tracked = set(str(c.get("athleteId")) for c in cases)
     people = our_athletes()
     out = {"new": [], "changed": [], "appealed": [], "appeal_decided": [], "reported": []}

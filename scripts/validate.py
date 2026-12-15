@@ -24,9 +24,11 @@ MAX_PLACE_USD = 2000000
 PRIZE_OUTCOMES = ("not found", "conflicting", "currency not listed")
 EVENT_TYPES = ("announced", "confirmed", "withdrawn")
 # AIU statuses: a decision is final when no appeal can still change it
-FINAL_STATUSES = ("Final AIU decision", "Final DT decision", "Case Resolution Agreement", "Final CAS decision")
-OPEN_STATUSES = ("AIU decision appealable", "DT decision appealable", "Under appeal", "Pending before CAS")
-DECISION_URL = re.compile(r"^https://(www\.)?(athleticsintegrity\.org|tas-cas\.org)/")
+FINAL_STATUSES = ("Final AIU decision", "Final DT decision", "Case Resolution Agreement", "Final CAS decision",
+                  "Final CAS Appeal Decision")
+OPEN_STATUSES = ("AIU decision appealable", "DT decision appealable", "Under appeal", "Under CAS Appeal",
+                 "Pending before CAS")
+DECISION_URL = re.compile(r"^https://((www\.)?athleticsintegrity\.org|athleticsintegrity\.sharepoint\.com|(www\.)?tas-cas\.org)/")
 MAX_TEXT = 2000
 MAX_NEWSLETTER_BYTES = 20000
 
@@ -435,6 +437,13 @@ def check_fetched(c):
                 for name in m.get("decisionText") or []:
                     if not re.match(r"^[A-Za-z0-9._-]{1,200}\.txt$", str(name)):
                         c.fail("decision text name is not a plain file name: %r" % (name,))
+    path = os.path.join(ROOT, "data", "integrity", "decision_files.json")
+    if os.path.exists(path):
+        names = load(c, path)
+        for u, n in (names or {}).items() if isinstance(names, dict) else []:
+            c.url(u, "decision link")
+            if not re.match(r"^[A-Za-z0-9._-]{1,200}\.txt$", str(n)):
+                c.fail("decision text name is not a plain file name: %r" % (n,))
     for path in sorted(glob.glob(os.path.join(ROOT, "data", "integrity", "decisions", "*"))):
         c.where = "data/integrity/decisions/" + os.path.basename(path)
         if not re.match(r"^[A-Za-z0-9._-]{1,200}\.txt$", os.path.basename(path)):
@@ -617,6 +626,15 @@ def check_integrity(c):
         c.fail("cases must be a list")
         return
     races = calendar_races()
+    for r in data.get("notSame") or []:
+        if not isinstance(r, dict):
+            c.fail("notSame: an entry is not an object")
+            continue
+        c.digits(r.get("athleteId"), "notSame athleteId")
+        c.text(r.get("name"), "notSame name", required=True)
+        c.date(r.get("decisionDate"), "notSame decisionDate")
+        c.text(r.get("reason"), "notSame reason", required=True)
+        c.date(r.get("checked"), "notSame checked")
     seen = set()
     for case in cases:
         if not isinstance(case, dict):
@@ -645,7 +663,7 @@ def check_integrity(c):
             u = case.get(f)
             c.url(u, "%s %s" % (what, f), required=(f == "decision"))
             if isinstance(u, str) and not DECISION_URL.match(u):
-                c.fail("%s %s must be on athleticsintegrity.org or tas-cas.org" % (what, f))
+                c.fail("%s %s must be on athleticsintegrity.org (or its SharePoint) or tas-cas.org" % (what, f))
         ban = case.get("ban")
         if not isinstance(ban, dict):
             c.fail("%s ban must be an object" % what)

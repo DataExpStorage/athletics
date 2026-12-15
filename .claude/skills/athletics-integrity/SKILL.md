@@ -30,6 +30,9 @@ decision in `data/integrity/cases.json` and the build does the rest.
   table (https://www.athleticsintegrity.org/disciplinary-process/pending-appeals/).
 - `appeal_decided`: recorded cases that now appear in the AIU's appeal-decisions table
   (https://www.athleticsintegrity.org/disciplinary-process/appeal-decisions/).
+- Older decisions (before 2025) appear in `new` only when our data holds a result of that
+  name inside the disqualification period. These are often a different athlete of the
+  same name: check carefully.
 - `reported`: bans in our weekly news (`data/news/`) for athletes in our data that no AIU
   table lists yet.
 
@@ -45,8 +48,11 @@ Work through `new`, then `changed`, `appealed`, `appeal_decided`, `reported`.
 Decisions are recorded as soon as they are published, **appealable ones included**.
 
 1. **Same person?** Compare the decision text (`data/integrity/decisions/<file>`) with
-   our data: name, nationality, and where the text gives them, birth date and discipline.
-   A mismatch: leave the item out and say so in your report.
+   our data: name, nationality, and where the text gives them, age or birth date and
+   discipline (the athlete's World Athletics link in the text, if any, settles it). Common
+   names often belong to several athletes. A clear mismatch: add an entry to `notSame`
+   (`athleteId`, `name`, `decisionDate`, `reason`, `checked`) so it is not offered again.
+   If you cannot tell, leave the item out and say so in your report.
 2. **Read the decision.** From the decision text (the operative part, usually headed
    "Consequences" or "the following Consequences"), take:
    - the ban: start date and length in years (or the end date);
@@ -127,6 +133,10 @@ report as "waiting for the AIU publication".
      "birthDate": "11 SEP 2002", "source": "https://rrm.com/..."}
    ]
   }
+ ],
+ "notSame": [
+  {"athleteId": "15154016", "name": "Faith CHEPKOECH", "decisionDate": "2024-09-24",
+   "reason": "The decision's athlete is 30; ours was born in 1998 and raced in Dec 2026.", "checked": "2026-12-15"}
  ]
 }
 ```
@@ -136,11 +146,14 @@ report as "waiting for the AIU publication".
   CAS award is the only decision, "national" for a national anti-doping body.
 - `status`: the AIU table's words: "AIU decision appealable", "DT decision appealable",
   "Final AIU decision", "Final DT decision", "Case Resolution Agreement"; or "Under appeal",
-  "Pending before CAS", "Final CAS decision". `final` is true only for the "Final …" ones
-  and "Case Resolution Agreement".
+  "Under CAS Appeal", "Pending before CAS", "Final CAS decision", "Final CAS Appeal
+  Decision". `final` is true only for the "Final …" ones and "Case Resolution Agreement".
 - `ban`: `from` plus `years` (99 for life) or `until`.
 - `dq.until`: null when the decision gives no end ("on and since").
-- `decision`: the decision PDF (or the AIU page that states it); `press` may be null.
+- `decision`: the decision PDF as the AIU table links it (on athleticsintegrity.org, or the
+  AIU's SharePoint, athleticsintegrity.sharepoint.com, for newer decisions); when the
+  table's link does not open (it asks for a sign-in), the AIU first-instance page itself,
+  and say in `summary` that the dates are from the table. `press` may be null.
 - `restored`: only for lines World Athletics has removed, each with its `source`. The
   `event` is the event name exactly as in `data/results/<raceId>.json`, `place` is the
   place the athlete finished in, `mark` the time.

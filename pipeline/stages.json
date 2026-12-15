@@ -22,6 +22,7 @@
     "data/athletes/*.json",
     "data/focus/*.json",
     "data/integrity/aiu.json",
+    "data/integrity/decision_files.json",
     "data/integrity/decisions/*.txt"
    ],
    "checks": [
