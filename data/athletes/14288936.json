@@ -8,78 +8,6 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:13.75",
-   "venue": "Kortrijk (BEL)",
-   "date": "12 JUL 2014",
-   "resultScore": 1097,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:48.03",
-   "venue": "Letzigrund, Zürich (SUI)",
-   "date": "03 SEP 2015",
-   "resultScore": 1146,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:43.42",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "27 MAY 2016",
-   "resultScore": 1195,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "30:44.00",
-   "venue": "National Stadium, Tokyo (JPN)",
-   "date": "07 AUG 2021",
-   "resultScore": 1207,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "14:46",
-   "venue": "Al Khobar (KSA)",
-   "date": "09 DEC 2023",
-   "resultScore": 1190,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "30:16",
-   "venue": "Praha (CZE)",
-   "date": "03 SEP 2022",
-   "resultScore": 1233,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "49:21",
-   "venue": "Le Puy-en-Velay (FRA)",
-   "date": "12 SEP 2021",
-   "resultScore": 1114,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Miles Road",
-   "mark": "50:35",
-   "venue": "Amsterdam (NED)",
-   "date": "22 SEP 2019",
-   "resultScore": 1189,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Half Marathon",
    "mark": "1:04:53",
    "venue": "Valencia (ESP)",
@@ -94,6 +22,78 @@
    "venue": "Chicago, IL (USA)",
    "date": "13 OCT 2024",
    "resultScore": 1233,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:16",
+   "venue": "Praha (CZE)",
+   "date": "03 SEP 2022",
+   "resultScore": 1233,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:44.00",
+   "venue": "National Stadium, Tokyo (JPN)",
+   "date": "07 AUG 2021",
+   "resultScore": 1207,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:43.42",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "27 MAY 2016",
+   "resultScore": 1195,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:46",
+   "venue": "Al Khobar (KSA)",
+   "date": "09 DEC 2023",
+   "resultScore": 1190,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Miles Road",
+   "mark": "50:35",
+   "venue": "Amsterdam (NED)",
+   "date": "22 SEP 2019",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:48.03",
+   "venue": "Letzigrund, Zürich (SUI)",
+   "date": "03 SEP 2015",
+   "resultScore": 1146,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "49:21",
+   "venue": "Le Puy-en-Velay (FRA)",
+   "date": "12 SEP 2021",
+   "resultScore": 1114,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:13.75",
+   "venue": "Kortrijk (BEL)",
+   "date": "12 JUL 2014",
+   "resultScore": 1097,
    "indoor": false,
    "notLegal": false
   }
@@ -131,69 +131,70 @@
    "competition": "Boston Marathon"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-18",
-   "competition": "Vedanta Delhi Half Marathon, New Delhi",
-   "country": "IND",
-   "category": "B",
-   "race": "F",
-   "place": "4",
-   "mark": "1:07:33",
-   "score": 1181,
-   "competitionId": "7236424"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:22:11",
-   "score": 1180,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-07-04",
-   "competition": "Northside Hospital Peachtree Road Race, Atlanta, GA",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "3",
-   "mark": "31:11",
-   "score": 1170,
-   "competitionId": "7240978"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-20",
-   "competition": "Boston Marathon, Boston, MA",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "6",
-   "mark": "2:20:54",
-   "score": 1185,
-   "competitionId": "7235561"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-08",
-   "competition": "Burj2Burj Half Marathon, Dubai",
-   "country": "UAE",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "1:06:57",
-   "score": 1193,
-   "competitionId": "7237869"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-18",
+    "competition": "Vedanta Delhi Half Marathon, New Delhi",
+    "country": "IND",
+    "category": "B",
+    "race": "F",
+    "place": "4",
+    "mark": "1:07:33",
+    "score": 1181,
+    "competitionId": "7236424"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:22:11",
+    "score": 1180,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-07-04",
+    "competition": "Northside Hospital Peachtree Road Race, Atlanta, GA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "3",
+    "mark": "31:11",
+    "score": 1170,
+    "competitionId": "7240978"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-20",
+    "competition": "Boston Marathon, Boston, MA",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "6",
+    "mark": "2:20:54",
+    "score": 1185,
+    "competitionId": "7235561"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-08",
+    "competition": "Burj2Burj Half Marathon, Dubai",
+    "country": "UAE",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:06:57",
+    "score": 1193,
+    "competitionId": "7237869"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -244,6 +245,12 @@
      "mark": "30:17",
      "venue": "Valencia (ESP)",
      "date": "14 JAN 2024"
+    },
+    {
+     "season": "2026",
+     "mark": "31:11",
+     "venue": "Atlanta, GA (USA)",
+     "date": "04 JUL 2026"
     }
    ]
   },
@@ -324,6 +331,12 @@
      "mark": "2:18:51",
      "venue": "Shanghai (CHN)",
      "date": "30 NOV 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:20:54",
+     "venue": "Boston, MA (USA)",
+     "date": "20 APR 2026"
     }
    ]
   }
@@ -435,17 +448,17 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 20,
+   "place": 24,
    "rankingScore": 1291
   },
   {
    "eventGroup": "Women's Road Running",
-   "place": 43,
+   "place": 42,
    "rankingScore": 1199
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 172,
+   "place": 175,
    "rankingScore": 1291
   }
  ],
@@ -454,6 +467,7 @@
   "country": "Netherlands",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/kenya/irine-chepet-cheptai-14288936"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/irine-chepet-cheptai-14288936"
 }

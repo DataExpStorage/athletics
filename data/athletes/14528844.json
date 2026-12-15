@@ -8,20 +8,29 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "800 Metres",
-   "mark": "1:51.49",
-   "venue": "Stadion Kieselhumes, Saarbrücken (GER)",
-   "date": "15 JUL 2021",
-   "resultScore": 984,
-   "indoor": false,
+   "discipline": "3000 Metres",
+   "mark": "7:29.38",
+   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
+   "date": "08 FEB 2026",
+   "resultScore": 1269,
+   "indoor": true,
    "notLegal": false
   },
   {
-   "discipline": "1000 Metres",
-   "mark": "2:38.82",
-   "venue": "Saarbrücken (GER)",
-   "date": "13 APR 2013",
-   "resultScore": 695,
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:29.38",
+   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
+   "date": "08 FEB 2026",
+   "resultScore": 1269,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:43",
+   "venue": "Castellón (ESP)",
+   "date": "22 FEB 2026",
+   "resultScore": 1254,
    "indoor": false,
    "notLegal": false
   },
@@ -35,29 +44,11 @@
    "notLegal": false
   },
   {
-   "discipline": "1500 Metres Short Track",
-   "mark": "3:48.49",
-   "venue": "Metz (FRA) (i)",
-   "date": "12 FEB 2017",
-   "resultScore": 1041,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "7:29.38",
-   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
-   "date": "08 FEB 2026",
-   "resultScore": 1269,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:29.38",
-   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
-   "date": "08 FEB 2026",
-   "resultScore": 1269,
+   "discipline": "5 Kilometres Road",
+   "mark": "12:56",
+   "venue": "Lille (FRA)",
+   "date": "04 APR 2026",
+   "resultScore": 1224,
    "indoor": false,
    "notLegal": false
   },
@@ -80,20 +71,11 @@
    "notLegal": false
   },
   {
-   "discipline": "5 Kilometres Road",
-   "mark": "12:56",
-   "venue": "Lille (FRA)",
-   "date": "04 APR 2026",
-   "resultScore": 1224,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:43",
-   "venue": "Castellón (ESP)",
-   "date": "22 FEB 2026",
-   "resultScore": 1254,
+   "discipline": "EKID",
+   "mark": "2:04:40",
+   "venue": "Paris (FRA)",
+   "date": "06 NOV 2022",
+   "resultScore": 1141,
    "indoor": false,
    "notLegal": false
   },
@@ -107,11 +89,29 @@
    "notLegal": false
   },
   {
-   "discipline": "Road Relay",
-   "mark": "2:04:40",
-   "venue": "Paris (FRA)",
-   "date": "06 NOV 2022",
-   "resultScore": 1141,
+   "discipline": "1500 Metres Short Track",
+   "mark": "3:48.49",
+   "venue": "Metz (FRA) (i)",
+   "date": "12 FEB 2017",
+   "resultScore": 1041,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "1:51.49",
+   "venue": "Stadion Kieselhumes, Saarbrücken (GER)",
+   "date": "15 JUL 2021",
+   "resultScore": 984,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres",
+   "mark": "2:38.82",
+   "venue": "Saarbrücken (GER)",
+   "date": "13 APR 2013",
+   "resultScore": 695,
    "indoor": false,
    "notLegal": false
   }
@@ -123,7 +123,7 @@
    "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
    "date": "08 FEB 2026",
    "resultScore": 1269,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false,
    "competition": "Meeting Metz Moselle Athlélor Crédit Mutuel",
    "listPosition": "19"
@@ -134,7 +134,7 @@
    "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
    "date": "08 FEB 2026",
    "resultScore": 1269,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false,
    "competition": "Meeting Metz Moselle Athlélor Crédit Mutuel",
    "listPosition": "2"
@@ -162,69 +162,82 @@
    "listPosition": "2"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "5 Kilometres Road",
-   "date": "2026-04-04",
-   "competition": "Urban Trail de Lille - 5 et 10km, Lille",
-   "country": "FRA",
-   "category": "F",
-   "race": "F",
-   "place": "3",
-   "mark": "12:56",
-   "score": 1224,
-   "competitionId": "7236174"
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "date": "2026-03-21",
-   "competition": "World Athletics Indoor Championships, Kujawsko-Pomorska Arena, Toruń (i)",
-   "country": "POL",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "7:35.71",
-   "score": 1228,
-   "competitionId": "7199326"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-02-22",
-   "competition": "10K Facsa Castellón, Castellón",
-   "country": "ESP",
-   "category": "E",
-   "race": "F",
-   "place": "2",
-   "mark": "26:43",
-   "score": 1254,
-   "competitionId": "7237361"
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "date": "2026-02-08",
-   "competition": "Meeting Metz Moselle Athlélor Crédit Mutuel, L'Anneau-Halle d'athlétisme de Metz, Metz (i)",
-   "country": "FRA",
-   "category": "B",
-   "race": "F1",
-   "place": "1",
-   "mark": "7:29.38",
-   "score": 1269,
-   "competitionId": "7229843"
-  },
-  {
-   "discipline": "Cross Country Senior Race",
-   "date": "2026-01-10",
-   "competition": "46th World Athletics Cross Country Championships, Tallahassee, FL",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "11",
-   "mark": "29:22",
-   "score": 0,
-   "competitionId": "7206650"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Cross Country Senior Race",
+    "date": "2026-12-13",
+    "competition": "32nd SPAR European Cross Country Championships, Park of Friendship, Beograd",
+    "country": "SRB",
+    "category": "GL",
+    "race": "F",
+    "place": "1",
+    "mark": "22:42",
+    "score": 0,
+    "competitionId": "7181228"
+   },
+   {
+    "discipline": "5 Kilometres Road",
+    "date": "2026-04-04",
+    "competition": "Urban Trail de Lille - 5 et 10km, Lille",
+    "country": "FRA",
+    "category": "F",
+    "race": "F",
+    "place": "3",
+    "mark": "12:56",
+    "score": 1224,
+    "competitionId": "7236174"
+   },
+   {
+    "discipline": "3000 Metres Short Track",
+    "date": "2026-03-21",
+    "competition": "World Athletics Indoor Championships Kujawy Pomorze 2026, Kujawsko-Pomorska Arena, Toruń",
+    "country": "POL",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "7:35.71",
+    "score": 1228,
+    "competitionId": "7199326"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-02-22",
+    "competition": "10K Facsa Castellón, Castellón",
+    "country": "ESP",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "26:43",
+    "score": 1254,
+    "competitionId": "7237361"
+   },
+   {
+    "discipline": "3000 Metres Short Track",
+    "date": "2026-02-08",
+    "competition": "Meeting Metz Moselle Athlélor Crédit Mutuel, L'Anneau-Halle d'athlétisme de Metz, Metz",
+    "country": "FRA",
+    "category": "B",
+    "race": "F1",
+    "place": "1",
+    "mark": "7:29.38",
+    "score": 1269,
+    "competitionId": "7229843"
+   },
+   {
+    "discipline": "Cross Country Senior Race",
+    "date": "2026-01-10",
+    "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "11",
+    "mark": "29:22",
+    "score": 0,
+    "competitionId": "7206650"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -336,17 +349,6 @@
      "date": "13 OCT 2024"
     }
    ]
-  },
-  {
-   "discipline": "Road Relay",
-   "results": [
-    {
-     "season": "2022",
-     "mark": "2:04:40",
-     "venue": "Paris (FRA)",
-     "date": "06 NOV 2022"
-    }
-   ]
   }
  ],
  "honours": [
@@ -356,7 +358,7 @@
     {
      "place": "3.",
      "discipline": "3000 Metres Short Track",
-     "competition": "World Athletics Indoor Championships",
+     "competition": "World Athletics Indoor Championships Kujawy Pomorze 2026",
      "mark": "7:35.71",
      "date": "21 MAR 2026"
     }
@@ -368,7 +370,7 @@
     {
      "place": "11.",
      "discipline": "Cross Country Senior Race",
-     "competition": "46th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Tallahasse 2026",
      "mark": "29:22",
      "date": "10 JAN 2026"
     }
@@ -396,6 +398,13 @@
   {
    "category": "European Cross Country Championships",
    "results": [
+    {
+     "place": "1.",
+     "discipline": "Cross Country Senior Race",
+     "competition": "32nd SPAR European Cross Country Championships",
+     "mark": "22:42",
+     "date": "13 DEC 2026"
+    },
     {
      "place": "1.",
      "discipline": "Cross Country Senior Race",
@@ -498,6 +507,7 @@
   }
  ],
  "representative": null,
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/athlete=14528844"
+ "representativeAsOf": null,
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/yann-schrub-14528844"
 }

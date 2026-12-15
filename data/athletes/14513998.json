@@ -8,141 +8,6 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "800 Metres",
-   "mark": "1:50.16",
-   "venue": "Trento (ITA)",
-   "date": "30 APR 2016",
-   "resultScore": 1021,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1000 Metres",
-   "mark": "2:32.88",
-   "venue": "Ancona (ITA) (i)",
-   "date": "24 FEB 2013",
-   "resultScore": 864,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1000 Metres Short Track",
-   "mark": "2:32.88",
-   "venue": "Ancona (ITA) (i)",
-   "date": "24 FEB 2013",
-   "resultScore": 864,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres",
-   "mark": "3:35.26",
-   "venue": "Stadio Quercia, Rovereto (ITA)",
-   "date": "05 AUG 2020",
-   "resultScore": 1171,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres Short Track",
-   "mark": "3:51.43",
-   "venue": "Ancona (ITA) (i)",
-   "date": "07 FEB 2015",
-   "resultScore": 1003,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile",
-   "mark": "3:52.08",
-   "venue": "Centro Enrico Mattei, San Donato Milanese (ITA)",
-   "date": "05 SEP 2020",
-   "resultScore": 1174,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "2000 Metres",
-   "mark": "5:30.80",
-   "venue": "Rovereto (ITA)",
-   "date": "14 APR 2012",
-   "resultScore": 848,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "7:37.90",
-   "venue": "International Stadium, Gateshead (GBR)",
-   "date": "13 JUL 2021",
-   "resultScore": 1189,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:57.25",
-   "venue": "Ancona (ITA) (i)",
-   "date": "06 MAR 2016",
-   "resultScore": 1095,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "13:02.26",
-   "venue": "Mestský Stadion, Ostrava (CZE)",
-   "date": "08 SEP 2020",
-   "resultScore": 1201,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres Short Track",
-   "mark": "13:23.99",
-   "venue": "Barclaycard Arena, Birmingham (GBR) (i)",
-   "date": "18 FEB 2017",
-   "resultScore": 1173,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "27:10.76",
-   "venue": "Khalifa International Stadium, Doha (QAT)",
-   "date": "06 OCT 2019",
-   "resultScore": 1209,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Road Race",
-   "mark": "34:16",
-   "venue": "Castelbuono (ITA)",
-   "date": "26 JUL 2025",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "13:14",
-   "venue": "Herzogenaurach (GER)",
-   "date": "30 APR 2022",
-   "resultScore": 1159,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "27:08",
-   "venue": "Adi-Dassler-Straße 1, Herzogenaurach (GER)",
-   "date": "27 APR 2024",
-   "resultScore": 1213,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Half Marathon",
    "mark": "59:01",
    "venue": "Napoli (ITA)",
@@ -159,6 +24,141 @@
    "resultScore": 1217,
    "indoor": false,
    "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:08",
+   "venue": "Adi-Dassler-Straße 1, Herzogenaurach (GER)",
+   "date": "27 APR 2024",
+   "resultScore": 1213,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "27:10.76",
+   "venue": "Khalifa International Stadium, Doha (QAT)",
+   "date": "06 OCT 2019",
+   "resultScore": 1209,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:02.26",
+   "venue": "Mestský Stadion, Ostrava (CZE)",
+   "date": "08 SEP 2020",
+   "resultScore": 1201,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:37.90",
+   "venue": "International Stadium, Gateshead (GBR)",
+   "date": "13 JUL 2021",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "3:52.08",
+   "venue": "Centro Enrico Mattei, San Donato Milanese (ITA)",
+   "date": "05 SEP 2020",
+   "resultScore": 1174,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Short Track",
+   "mark": "13:23.99",
+   "venue": "Barclaycard Arena, Birmingham (GBR) (i)",
+   "date": "18 FEB 2017",
+   "resultScore": 1173,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:35.26",
+   "venue": "Stadio Quercia, Rovereto (ITA)",
+   "date": "05 AUG 2020",
+   "resultScore": 1171,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "13:14",
+   "venue": "Herzogenaurach (GER)",
+   "date": "30 APR 2022",
+   "resultScore": 1159,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:57.25",
+   "venue": "Ancona (ITA) (i)",
+   "date": "06 MAR 2016",
+   "resultScore": 1095,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "1:50.16",
+   "venue": "Trento (ITA)",
+   "date": "30 APR 2016",
+   "resultScore": 1021,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "3:51.43",
+   "venue": "Ancona (ITA) (i)",
+   "date": "07 FEB 2015",
+   "resultScore": 1003,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres",
+   "mark": "2:32.88",
+   "venue": "Ancona (ITA) (i)",
+   "date": "24 FEB 2013",
+   "resultScore": 864,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres Short Track",
+   "mark": "2:32.88",
+   "venue": "Ancona (ITA) (i)",
+   "date": "24 FEB 2013",
+   "resultScore": 864,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "2000 Metres",
+   "mark": "5:30.80",
+   "venue": "Rovereto (ITA)",
+   "date": "14 APR 2012",
+   "resultScore": 848,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Road Race",
+   "mark": "34:16",
+   "venue": "Castelbuono (ITA)",
+   "date": "26 JUL 2025",
+   "resultScore": 0,
+   "indoor": false,
+   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -171,7 +171,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Meeting Internazionale Città di Pergine",
-   "listPosition": "38"
+   "listPosition": "51"
   },
   {
    "discipline": "Road Race",
@@ -214,108 +214,109 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Schneider Electric Marathon de Paris",
-   "listPosition": "54"
+   "listPosition": "56"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-11-01",
-   "competition": "TCS New York City Marathon, New York, NY",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:06:14",
-   "score": 1199,
-   "competitionId": "7235564"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
-   "country": "DEN",
-   "category": "GW",
-   "race": "F",
-   "place": "7",
-   "mark": "59:18",
-   "score": 1215,
-   "competitionId": "7204187"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-08-15",
-   "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
-   "country": "GBR",
-   "category": "GL",
-   "race": "F",
-   "place": "4",
-   "mark": "28:08.56",
-   "score": 1119,
-   "competitionId": "7192415"
-  },
-  {
-   "discipline": "Road Race",
-   "date": "2026-07-26",
-   "competition": "Giro Podistico Internazionale di Castelbuono, Castelbuono - Non-standard distance: 11,273m",
-   "country": "ITA",
-   "category": "E",
-   "race": "F",
-   "place": "2",
-   "mark": "34:36",
-   "score": 0,
-   "competitionId": "7240790"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-06-13",
-   "competition": "Meeting Internazionale Città di Pergine, Stadio Comunale, Pergine Valsugana",
-   "country": "ITA",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "27:43.23",
-   "score": 1158,
-   "competitionId": "7242063"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-06-07",
-   "competition": "Trofeo Della Legalita '' Giro pod. Int.le Città di Palermo'', Palermo - Elite Event",
-   "country": "ITA",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "28:14",
-   "score": 1110,
-   "competitionId": "7237724"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-12",
-   "competition": "Schneider Electric Marathon de Paris, Paris - Elite Event",
-   "country": "FRA",
-   "category": "A",
-   "race": "F",
-   "place": "1",
-   "mark": "2:05:18",
-   "score": 1217,
-   "competitionId": "7235597"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-22",
-   "competition": "Coelmo Napoli City Half Marathon, Napoli",
-   "country": "ITA",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "59:01",
-   "score": 1226,
-   "competitionId": "7235982"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-11-01",
+    "competition": "TCS New York City Marathon, New York, NY",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:06:14",
+    "score": 1199,
+    "competitionId": "7235564"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-09-20",
+    "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
+    "country": "DEN",
+    "category": "GW",
+    "race": "F",
+    "place": "7",
+    "mark": "59:18",
+    "score": 1215,
+    "competitionId": "7204187"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-08-15",
+    "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
+    "country": "GBR",
+    "category": "GL",
+    "race": "F",
+    "place": "4",
+    "mark": "28:08.56",
+    "score": 1119,
+    "competitionId": "7192415"
+   },
+   {
+    "discipline": "Road Race",
+    "date": "2026-07-26",
+    "competition": "Giro Podistico Internazionale di Castelbuono, Castelbuono",
+    "country": "ITA",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "34:36",
+    "score": 0,
+    "competitionId": "7240790"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-06-13",
+    "competition": "Meeting Internazionale Città di Pergine, Stadio Comunale, Pergine Valsugana",
+    "country": "ITA",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "27:43.23",
+    "score": 1158,
+    "competitionId": "7242063"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-07",
+    "competition": "Trofeo Della Legalita '' Giro pod. Int.le Città di Palermo'', Palermo",
+    "country": "ITA",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "28:14",
+    "score": 1110,
+    "competitionId": "7237724"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-12",
+    "competition": "Schneider Electric Marathon de Paris, Paris",
+    "country": "FRA",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "2:05:18",
+    "score": 1217,
+    "competitionId": "7235597"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-22",
+    "competition": "Coelmo Napoli City Half Marathon, Napoli",
+    "country": "ITA",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "59:01",
+    "score": 1226,
+    "competitionId": "7235982"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile",
@@ -523,7 +524,7 @@
     {
      "place": "7.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Copenhagen 2026",
      "mark": "59:18",
      "date": "20 SEP 2026"
     }
@@ -742,12 +743,12 @@
   },
   {
    "eventGroup": "Men's Marathon",
-   "place": 32,
+   "place": 36,
    "rankingScore": 1278
   },
   {
    "eventGroup": "Men's 10,000m",
-   "place": 53,
+   "place": 56,
    "rankingScore": 1165
   },
   {
@@ -761,6 +762,7 @@
   "country": "Italy",
   "website": "http://www.demadonna.com"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/italy/yemaneberhan-crippa-14513998"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/yemaneberhan-crippa-14513998"
 }

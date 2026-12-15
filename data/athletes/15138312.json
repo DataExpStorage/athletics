@@ -8,20 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "7:53.05",
-   "venue": "Centro Sportivo Saletti, Nembro (ITA)",
-   "date": "10 JUL 2025",
-   "resultScore": 1097,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "13:11.87",
-   "venue": "Putbosstadion, Oordegem (BEL)",
-   "date": "09 AUG 2025",
-   "resultScore": 1166,
+   "discipline": "10 Kilometres Road",
+   "mark": "26:39",
+   "venue": "Castellón (ESP)",
+   "date": "22 FEB 2026",
+   "resultScore": 1260,
    "indoor": false,
    "notLegal": false
   },
@@ -35,11 +26,20 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:39",
-   "venue": "Castellón (ESP)",
-   "date": "22 FEB 2026",
-   "resultScore": 1260,
+   "discipline": "5000 Metres",
+   "mark": "13:11.87",
+   "venue": "Putbosstadion, Oordegem (BEL)",
+   "date": "09 AUG 2025",
+   "resultScore": 1166,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:53.05",
+   "venue": "Centro Sportivo Saletti, Nembro (ITA)",
+   "date": "10 JUL 2025",
+   "resultScore": 1097,
    "indoor": false,
    "notLegal": false
   }
@@ -54,7 +54,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Wanda Diamond League Xiamen",
-   "listPosition": "688"
+   "listPosition": "710"
   },
   {
    "discipline": "10 Kilometres Road",
@@ -68,45 +68,46 @@
    "listPosition": "1"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-05-23",
-   "competition": "Wanda Diamond League Xiamen, Egret Stadium, Xiamen - Diamond Discipline",
-   "country": "CHN",
-   "category": "GW",
-   "race": "F",
-   "place": "15",
-   "mark": "13:46.45",
-   "score": 1045,
-   "competitionId": "7214017"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-04-26",
-   "competition": "TCS World 10K Bengaluru, Bengaluru",
-   "country": "IND",
-   "category": "B",
-   "race": "F",
-   "place": "2",
-   "mark": "27:39",
-   "score": 1164,
-   "competitionId": "7236016"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-02-22",
-   "competition": "10K Facsa Castellón, Castellón",
-   "country": "ESP",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "26:39",
-   "score": 1260,
-   "competitionId": "7237361"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-05-23",
+    "competition": "Wanda Diamond League Xiamen, Egret Stadium, Xiamen",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "15",
+    "mark": "13:46.45",
+    "score": 1045,
+    "competitionId": "7214017"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-04-26",
+    "competition": "TCS World 10K Bengaluru, Bengaluru",
+    "country": "IND",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "27:39",
+    "score": 1164,
+    "competitionId": "7236016"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-02-22",
+    "competition": "10K Facsa Castellón, Castellón",
+    "country": "ESP",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "26:39",
+    "score": 1260,
+    "competitionId": "7237361"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -138,7 +139,7 @@
     {
      "place": "5.",
      "discipline": "3000 Metres",
-     "competition": "World Athletics U20 Championships",
+     "competition": "World Athletics U20 Championships Lima 2024",
      "mark": "8:21.54",
      "date": "29 AUG 2024"
     }
@@ -151,6 +152,7 @@
   "country": "Great Britain & N.I.",
   "website": "http://www.mezzomanagement.com/"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/uganda/harbert-kibet-15138312"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/harbert-kibet-15138312"
 }

@@ -8,164 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "400 Metres",
-   "mark": "59.0h",
-   "venue": "Nairobi (KEN)",
-   "date": "21 MAY 2010",
-   "resultScore": 866,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "800 Metres",
-   "mark": "2:00.54",
-   "venue": "Crystal Palace, London (GBR)",
-   "date": "05 AUG 2011",
-   "resultScore": 1153,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1000 Metres",
-   "mark": "2:46.00",
-   "venue": "Moskva (RUS) (i)",
-   "date": "05 FEB 2012",
-   "resultScore": 1056,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1000 Metres Short Track",
-   "mark": "2:46.00",
-   "venue": "Moskva (RUS) (i)",
-   "date": "05 FEB 2012",
-   "resultScore": 1056,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres",
-   "mark": "3:57.05",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "31 MAY 2014",
-   "resultScore": 1229,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres Short Track",
-   "mark": "4:05.04",
-   "venue": "Arena Toruń, Toruń (POL) (i)",
-   "date": "15 FEB 2018",
-   "resultScore": 1187,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile",
-   "mark": "4:16.15",
-   "venue": "Olympic Stadium, London (GBR)",
-   "date": "22 JUL 2018",
-   "resultScore": 1221,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:20.68",
-   "venue": "Suhaim bin Hamad Stadium, Doha (QAT)",
-   "date": "09 MAY 2014",
-   "resultScore": 1241,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "8:29.41",
-   "venue": "Barclaycard Arena, Birmingham (GBR) (i)",
-   "date": "18 FEB 2017",
-   "resultScore": 1235,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "2 Miles",
-   "mark": "9:14.55",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "20 AUG 2021",
-   "resultScore": 1186,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:18.37",
-   "venue": "Stadio Olimpico, Roma (ITA)",
-   "date": "08 JUN 2017",
-   "resultScore": 1245,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "30:10.02",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "16 JUL 2022",
-   "resultScore": 1238,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Road Race",
-   "mark": "35:13",
-   "venue": "Falmouth High School, Falmouth, MA (USA)",
-   "date": "20 AUG 2023",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile Road",
-   "mark": "4:35.86",
-   "venue": "Gateshead (GBR)",
-   "date": "14 SEP 2013",
-   "resultScore": 1077,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "14:30",
-   "venue": "Sechseläutenplatz, Zürich (SUI)",
-   "date": "08 SEP 2021",
-   "resultScore": 1223,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "30:15",
-   "venue": "Manchester (GBR)",
-   "date": "22 MAY 2022",
-   "resultScore": 1234,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "29:59",
-   "venue": "Madrid (ESP)",
-   "date": "31 DEC 2018",
-   "resultScore": 1215,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "10 Miles Road",
-   "mark": "50:51",
-   "venue": "Amsterdam (NED)",
-   "date": "21 SEP 2025",
-   "resultScore": 1181,
+   "discipline": "Marathon",
+   "mark": "2:15:53",
+   "venue": "London (GBR)",
+   "date": "26 APR 2026",
+   "resultScore": 1253,
    "indoor": false,
    "notLegal": false
   },
@@ -179,13 +26,94 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:15:53",
-   "venue": "London (GBR)",
-   "date": "26 APR 2026",
-   "resultScore": 1253,
+   "discipline": "4x1500 Metres Relay",
+   "mark": "16:33.58",
+   "venue": "T. Robinson Stadium, Nassau (BAH)",
+   "date": "24 MAY 2014",
+   "resultScore": 1247,
    "indoor": false,
    "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:18.37",
+   "venue": "Stadio Olimpico, Roma (ITA)",
+   "date": "08 JUN 2017",
+   "resultScore": 1245,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:20.68",
+   "venue": "Suhaim bin Hamad Stadium, Doha (QAT)",
+   "date": "09 MAY 2014",
+   "resultScore": 1241,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:10.02",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "16 JUL 2022",
+   "resultScore": 1238,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "8:29.41",
+   "venue": "Barclaycard Arena, Birmingham (GBR) (i)",
+   "date": "18 FEB 2017",
+   "resultScore": 1235,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:15",
+   "venue": "Manchester (GBR)",
+   "date": "22 MAY 2022",
+   "resultScore": 1234,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:57.05",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "31 MAY 2014",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:30",
+   "venue": "Sechseläutenplatz, Zürich (SUI)",
+   "date": "08 SEP 2021",
+   "resultScore": 1223,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "4:16.15",
+   "venue": "Olympic Stadium, London (GBR)",
+   "date": "22 JUL 2018",
+   "resultScore": 1221,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "29:59",
+   "venue": "Madrid (ESP)",
+   "date": "31 DEC 2018",
+   "resultScore": 1215,
+   "indoor": false,
+   "notLegal": true
   },
   {
    "discipline": "4x800 Metres Relay",
@@ -197,11 +125,83 @@
    "notLegal": false
   },
   {
-   "discipline": "4x1500 Metres Relay",
-   "mark": "16:33.58",
-   "venue": "T. Robinson Stadium, Nassau (BAH)",
-   "date": "24 MAY 2014",
-   "resultScore": 1247,
+   "discipline": "1500 Metres Short Track",
+   "mark": "4:05.04",
+   "venue": "Arena Toruń, Toruń (POL) (i)",
+   "date": "15 FEB 2018",
+   "resultScore": 1187,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "9:14.55",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "20 AUG 2021",
+   "resultScore": 1186,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Miles Road",
+   "mark": "50:51",
+   "venue": "Amsterdam (NED)",
+   "date": "21 SEP 2025",
+   "resultScore": 1181,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "2:00.54",
+   "venue": "Crystal Palace, London (GBR)",
+   "date": "05 AUG 2011",
+   "resultScore": 1153,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Road",
+   "mark": "4:35.86",
+   "venue": "Gateshead (GBR)",
+   "date": "14 SEP 2013",
+   "resultScore": 1077,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres",
+   "mark": "2:46.00",
+   "venue": "Moskva (RUS) (i)",
+   "date": "05 FEB 2012",
+   "resultScore": 1056,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres Short Track",
+   "mark": "2:46.00",
+   "venue": "Moskva (RUS) (i)",
+   "date": "05 FEB 2012",
+   "resultScore": 1056,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "400 Metres",
+   "mark": "59.0h",
+   "venue": "Nairobi (KEN)",
+   "date": "21 MAY 2010",
+   "resultScore": 866,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "Road Race",
+   "mark": "35:13",
+   "venue": "Falmouth High School, Falmouth, MA (USA)",
+   "date": "20 AUG 2023",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -237,60 +237,61 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS London Marathon",
-   "listPosition": "6"
+   "listPosition": "7"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-11-01",
-   "competition": "TCS New York City Marathon, New York, NY",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:24:43",
-   "score": 1167,
-   "competitionId": "7235564"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-06-06",
-   "competition": "Mastercard New York Mini 10K - Women's Race, New York, NY",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "3",
-   "mark": "31:10",
-   "score": 1175,
-   "competitionId": "7241746"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-26",
-   "competition": "TCS London Marathon, London",
-   "country": "GBR",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:15:53",
-   "score": 1253,
-   "competitionId": "7235562"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-15",
-   "competition": "United Airlines NYC Half, New York, NY - Elite Event",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "1:06:33",
-   "score": 1202,
-   "competitionId": "7237506"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-11-01",
+    "competition": "TCS New York City Marathon, New York, NY",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:24:43",
+    "score": 1167,
+    "competitionId": "7235564"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-06",
+    "competition": "Mastercard New York Mini 10K - Women's Race, New York, NY",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "3",
+    "mark": "31:10",
+    "score": 1175,
+    "competitionId": "7241746"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-26",
+    "competition": "TCS London Marathon, London",
+    "country": "GBR",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:15:53",
+    "score": 1253,
+    "competitionId": "7235562"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-15",
+    "competition": "United Airlines NYC Half, New York, NY",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "1:06:33",
+    "score": 1202,
+    "competitionId": "7237506"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile",
@@ -363,6 +364,12 @@
    "discipline": "10 Kilometres Road",
    "results": [
     {
+     "season": "2018",
+     "mark": "29:59",
+     "venue": "Madrid (ESP)",
+     "date": "31 DEC 2018"
+    },
+    {
      "season": "2019",
      "mark": "31:23",
      "venue": "Manchester (GBR)",
@@ -391,6 +398,12 @@
      "mark": "31:16",
      "venue": "Manchester (GBR)",
      "date": "18 MAY 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "31:10",
+     "venue": "New York, NY (USA)",
+     "date": "06 JUN 2026"
     }
    ]
   },
@@ -537,7 +550,7 @@
     {
      "place": "2.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Oregon 2022",
+     "competition": "World Athletics Championships Oregon 2022",
      "mark": "30:10.02",
      "date": "16 JUL 2022"
     },
@@ -912,13 +925,13 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 8,
+   "place": 9,
    "rankingScore": 1338
   },
   {
    "eventGroup": "Women's Road Running",
-   "place": 44,
-   "rankingScore": 1199
+   "place": 52,
+   "rankingScore": 1191
   },
   {
    "eventGroup": "Women's Overall Ranking",
@@ -931,6 +944,7 @@
   "country": "Ireland",
   "website": "http://www.pacesportsmanagement.com"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/kenya/hellen-obiri-14424921"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-15",
+ "source": "https://www.worldathletics.org/en/athletes/hellen-obiri-14424921"
 }
