@@ -8,29 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:15.41",
-   "venue": "Montbéliard (FRA)",
-   "date": "05 JUN 2015",
-   "resultScore": 1085,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:48.31",
-   "venue": "Stade Louis II, Monaco (MON)",
-   "date": "15 JUL 2016",
-   "resultScore": 1145,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:42.84",
-   "venue": "Stadio Olimpico, Roma (ITA)",
-   "date": "02 JUN 2016",
-   "resultScore": 1197,
+   "discipline": "Marathon",
+   "mark": "2:16:55",
+   "venue": "Berlin (GER)",
+   "date": "27 SEP 2026",
+   "resultScore": 1242,
    "indoor": false,
    "notLegal": false
   },
@@ -44,38 +26,11 @@
    "notLegal": false
   },
   {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:24",
-   "venue": "Rennes (FRA)",
-   "date": "11 OCT 2015",
-   "resultScore": 1117,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "31:40",
-   "venue": "Port Gentil (GAB)",
-   "date": "23 JUN 2024",
-   "resultScore": 1157,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "50:09",
-   "venue": "Istanbul (TUR)",
-   "date": "16 NOV 2014",
-   "resultScore": 1070,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "20 Kilometres Road",
-   "mark": "1:06:24",
-   "venue": "Paris (FRA)",
-   "date": "09 OCT 2016",
-   "resultScore": 1125,
+   "discipline": "5000 Metres",
+   "mark": "14:42.84",
+   "venue": "Stadio Olimpico, Roma (ITA)",
+   "date": "02 JUN 2016",
+   "resultScore": 1197,
    "indoor": false,
    "notLegal": false
   },
@@ -89,13 +44,58 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:16:55",
-   "venue": "Berlin (GER)",
-   "date": "27 SEP 2026",
-   "resultScore": 1242,
+   "discipline": "10 Kilometres Road",
+   "mark": "31:40",
+   "venue": "Port Gentil (GAB)",
+   "date": "23 JUN 2024",
+   "resultScore": 1157,
    "indoor": false,
    "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:48.31",
+   "venue": "Stade Louis II, Monaco (MON)",
+   "date": "15 JUL 2016",
+   "resultScore": 1145,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Road",
+   "mark": "1:06:24",
+   "venue": "Paris (FRA)",
+   "date": "09 OCT 2016",
+   "resultScore": 1125,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:24",
+   "venue": "Rennes (FRA)",
+   "date": "11 OCT 2015",
+   "resultScore": 1117,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:15.41",
+   "venue": "Montbéliard (FRA)",
+   "date": "05 JUN 2015",
+   "resultScore": 1085,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "50:09",
+   "venue": "Istanbul (TUR)",
+   "date": "16 NOV 2014",
+   "resultScore": 1070,
+   "indoor": false,
+   "notLegal": true
   }
  ],
  "seasonBests": [
@@ -108,48 +108,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "BMW Berlin Marathon",
-   "listPosition": "11"
+   "listPosition": "14"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-27",
-   "competition": "BMW Berlin Marathon, Berlin",
-   "country": "GER",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:16:55",
-   "score": 1242,
-   "competitionId": "7235580"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-05-24",
-   "competition": "Cape Town City Marathon, Green Point Stadium, Cape Town",
-   "country": "RSA",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "2:23:18",
-   "score": 1180,
-   "competitionId": "7237458"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-02-22",
-   "competition": "Daegu Marathon, Daegu",
-   "country": "KOR",
-   "category": "A",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235573"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-27",
+    "competition": "BMW Berlin Marathon, Berlin",
+    "country": "GER",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:16:55",
+    "score": 1242,
+    "competitionId": "7235580"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-05-24",
+    "competition": "Cape Town City Marathon, Green Point Stadium, Cape Town",
+    "country": "RSA",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "2:23:18",
+    "score": 1180,
+    "competitionId": "7237458"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-02-22",
+    "competition": "Daegu Marathon, Daegu",
+    "country": "KOR",
+    "category": "A",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235573"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -194,6 +195,17 @@
      "mark": "31:40",
      "venue": "Port Gentil (GAB)",
      "date": "23 JUN 2024"
+    }
+   ]
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "50:09",
+     "venue": "Istanbul (TUR)",
+     "date": "16 NOV 2014"
     }
    ]
   },
@@ -384,12 +396,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 13,
+   "place": 17,
    "rankingScore": 1306
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 132,
+   "place": 135,
    "rankingScore": 1306
   }
  ],
@@ -398,6 +410,7 @@
   "country": "United States",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/dera-dida-14672196"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/dera-dida-14672196"
 }

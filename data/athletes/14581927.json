@@ -8,38 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "10,000 Metres",
-   "mark": "32:14.25",
-   "venue": "Durban (RSA)",
-   "date": "25 JUN 2016",
-   "resultScore": 1127,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "32:52",
-   "venue": "Addis Ababa (ETH)",
-   "date": "17 NOV 2024",
-   "resultScore": 1094,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "51:56",
-   "venue": "Le Puy-en-Velay (FRA)",
-   "date": "01 MAY 2014",
-   "resultScore": 1036,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "1:11:03",
-   "venue": "Rabat (MAR)",
-   "date": "07 APR 2013",
-   "resultScore": 1108,
+   "discipline": "Marathon",
+   "mark": "2:18:34",
+   "venue": "Paris (FRA)",
+   "date": "12 APR 2026",
+   "resultScore": 1226,
    "indoor": false,
    "notLegal": false
   },
@@ -62,11 +35,38 @@
    "notLegal": true
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:18:34",
-   "venue": "Paris (FRA)",
-   "date": "12 APR 2026",
-   "resultScore": 1226,
+   "discipline": "10,000 Metres",
+   "mark": "32:14.25",
+   "venue": "Durban (RSA)",
+   "date": "25 JUN 2016",
+   "resultScore": 1127,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:11:03",
+   "venue": "Rabat (MAR)",
+   "date": "07 APR 2013",
+   "resultScore": 1108,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "32:52",
+   "venue": "Addis Ababa (ETH)",
+   "date": "17 NOV 2024",
+   "resultScore": 1094,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "51:56",
+   "venue": "Le Puy-en-Velay (FRA)",
+   "date": "01 MAY 2014",
+   "resultScore": 1036,
    "indoor": false,
    "notLegal": false
   }
@@ -81,48 +81,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Schneider Electric Marathon de Paris",
-   "listPosition": "19"
+   "listPosition": "22"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:22:33",
-   "score": 1177,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-12",
-   "competition": "Schneider Electric Marathon de Paris, Paris - Elite Event",
-   "country": "FRA",
-   "category": "A",
-   "race": "F",
-   "place": "1",
-   "mark": "2:18:34",
-   "score": 1226,
-   "competitionId": "7235597"
-  },
-  {
-   "discipline": "Cross Country Senior Race",
-   "date": "2026-01-10",
-   "competition": "46th World Athletics Cross Country Championships, Tallahassee, FL",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "12",
-   "mark": "33:33",
-   "score": 0,
-   "competitionId": "7206650"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:22:33",
+    "score": 1177,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-12",
+    "competition": "Schneider Electric Marathon de Paris, Paris",
+    "country": "FRA",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "2:18:34",
+    "score": 1226,
+    "competitionId": "7235597"
+   },
+   {
+    "discipline": "Cross Country Senior Race",
+    "date": "2026-01-10",
+    "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "12",
+    "mark": "33:33",
+    "score": 0,
+    "competitionId": "7206650"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -178,6 +179,12 @@
      "mark": "1:13:01",
      "venue": "Göteborg (SWE)",
      "date": "19 MAY 2018"
+    },
+    {
+     "season": "2022",
+     "mark": "1:08:17",
+     "venue": "Roma (ITA)",
+     "date": "06 MAR 2022"
     }
    ]
   },
@@ -266,7 +273,7 @@
     {
      "place": "12.",
      "discipline": "Cross Country Senior Race",
-     "competition": "46th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Tallahasse 2026",
      "mark": "33:33",
      "date": "10 JAN 2026"
     }
@@ -340,12 +347,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 30,
+   "place": 36,
    "rankingScore": 1266
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 237,
+   "place": 242,
    "rankingScore": 1266
   }
  ],
@@ -354,6 +361,7 @@
   "country": "Spain",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/shure-demise-14581927"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/shure-demise-14581927"
 }

@@ -8,29 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "5000 Metres",
-   "mark": "15:19.1h",
-   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
-   "date": "03 JUL 2019",
-   "resultScore": 1126,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "31:28.28",
-   "venue": "Durban (RSA)",
-   "date": "25 JUN 2016",
-   "resultScore": 1167,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "14:32",
-   "venue": "Praha (CZE)",
-   "date": "09 SEP 2017",
-   "resultScore": 1218,
+   "discipline": "Marathon",
+   "mark": "2:14:00",
+   "venue": "Valencia (ESP)",
+   "date": "07 DEC 2025",
+   "resultScore": 1271,
    "indoor": false,
    "notLegal": false
   },
@@ -44,11 +26,11 @@
    "notLegal": false
   },
   {
-   "discipline": "15 Kilometres Road",
-   "mark": "45:37",
-   "venue": "Praha (CZE)",
-   "date": "01 APR 2017",
-   "resultScore": 1232,
+   "discipline": "Half Marathon",
+   "mark": "1:04:13",
+   "venue": "Barcelona (ESP)",
+   "date": "16 FEB 2025",
+   "resultScore": 1252,
    "indoor": false,
    "notLegal": false
   },
@@ -62,20 +44,38 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:04:13",
-   "venue": "Barcelona (ESP)",
-   "date": "16 FEB 2025",
-   "resultScore": 1252,
+   "discipline": "15 Kilometres Road",
+   "mark": "45:37",
+   "venue": "Praha (CZE)",
+   "date": "01 APR 2017",
+   "resultScore": 1232,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:14:00",
-   "venue": "Valencia (ESP)",
-   "date": "07 DEC 2025",
-   "resultScore": 1271,
+   "discipline": "5 Kilometres Road",
+   "mark": "14:32",
+   "venue": "Praha (CZE)",
+   "date": "09 SEP 2017",
+   "resultScore": 1218,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "31:28.28",
+   "venue": "Durban (RSA)",
+   "date": "25 JUN 2016",
+   "resultScore": 1167,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:19.1h",
+   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+   "date": "03 JUL 2019",
+   "resultScore": 1126,
    "indoor": false,
    "notLegal": false
   }
@@ -90,7 +90,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Kenya Defence Forces Track and Field Championships",
-   "listPosition": "568"
+   "listPosition": "613"
   },
   {
    "discipline": "10,000 Metres",
@@ -101,7 +101,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Kenya Defence Forces Track and Field Championships",
-   "listPosition": "217"
+   "listPosition": "228"
   },
   {
    "discipline": "Half Marathon",
@@ -123,60 +123,73 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS London Marathon",
-   "listPosition": "7"
+   "listPosition": "8"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-04",
-   "competition": "Cardiff Half Marathon, Cardiff",
-   "country": "GBR",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "1:05:40",
-   "score": 1220,
-   "competitionId": "7240793"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-06-12",
-   "competition": "Kenya Defence Forces Track and Field Championships, Ulinzi Sports Complex, Langata, Nairobi",
-   "country": "KEN",
-   "category": "F",
-   "race": "F1",
-   "place": "4",
-   "mark": "33:09.38",
-   "score": 1079,
-   "competitionId": "7241946"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-06-10",
-   "competition": "Kenya Defence Forces Track and Field Championships, Ulinzi Sports Complex, Langata, Nairobi",
-   "country": "KEN",
-   "category": "F",
-   "race": "F1",
-   "place": "4",
-   "mark": "15:58.76",
-   "score": 1052,
-   "competitionId": "7241946"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-26",
-   "competition": "TCS London Marathon, London",
-   "country": "GBR",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:15:55",
-   "score": 1252,
-   "competitionId": "7235562"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-06",
+    "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+    "country": "ESP",
+    "category": "GW",
+    "race": "F",
+    "place": "12",
+    "mark": "2:23:02",
+    "score": 1183,
+    "competitionId": "7235578"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-04",
+    "competition": "Cardiff Half Marathon, Cardiff",
+    "country": "GBR",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "1:05:40",
+    "score": 1220,
+    "competitionId": "7240793"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-06-12",
+    "competition": "Kenya Defence Forces Track and Field Championships, Ulinzi Sports Complex, Langata, Nairobi",
+    "country": "KEN",
+    "category": "F",
+    "race": "F1",
+    "place": "4",
+    "mark": "33:09.38",
+    "score": 1079,
+    "competitionId": "7241946"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-06-10",
+    "competition": "Kenya Defence Forces Track and Field Championships, Ulinzi Sports Complex, Langata, Nairobi",
+    "country": "KEN",
+    "category": "F",
+    "race": "F1",
+    "place": "4",
+    "mark": "15:58.76",
+    "score": 1052,
+    "competitionId": "7241946"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-26",
+    "competition": "TCS London Marathon, London",
+    "country": "GBR",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:15:55",
+    "score": 1252,
+    "competitionId": "7235562"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -391,7 +404,7 @@
     {
      "place": "6.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Half Marathon Championships",
+     "competition": "World Athletics Half Marathon Championships Gdynia 2020",
      "mark": "1:05:58",
      "date": "17 OCT 2020"
     }
@@ -496,7 +509,7 @@
   },
   {
    "eventGroup": "Women's 10,000m",
-   "place": 101,
+   "place": 90,
    "rankingScore": 1144
   }
  ],
@@ -505,6 +518,7 @@
   "country": "Great Britain & N.I.",
   "website": "http://www.mezzomanagement.com/"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/kenya/joyciline-jepkosgei-14704913"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/joyciline-jepkosgei-14704913"
 }

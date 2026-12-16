@@ -8,20 +8,20 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "7:56.86",
-   "venue": "Donetsk (UKR)",
-   "date": "14 JUL 2013",
-   "resultScore": 1074,
+   "discipline": "Half Marathon",
+   "mark": "57:59",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2020",
+   "resultScore": 1269,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "5000 Metres",
-   "mark": "13:21.90",
-   "venue": "Kumamoto (JPN)",
-   "date": "02 APR 2016",
-   "resultScore": 1131,
+   "discipline": "Marathon",
+   "mark": "2:03:11",
+   "venue": "Valencia (ESP)",
+   "date": "03 DEC 2023",
+   "resultScore": 1257,
    "indoor": false,
    "notLegal": false
   },
@@ -44,20 +44,20 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "57:59",
-   "venue": "Valencia (ESP)",
-   "date": "06 DEC 2020",
-   "resultScore": 1269,
+   "discipline": "5000 Metres",
+   "mark": "13:21.90",
+   "venue": "Kumamoto (JPN)",
+   "date": "02 APR 2016",
+   "resultScore": 1131,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:03:11",
-   "venue": "Valencia (ESP)",
-   "date": "03 DEC 2023",
-   "resultScore": 1257,
+   "discipline": "3000 Metres",
+   "mark": "7:56.86",
+   "venue": "Donetsk (UKR)",
+   "date": "14 JUL 2013",
+   "resultScore": 1074,
    "indoor": false,
    "notLegal": false
   }
@@ -94,48 +94,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Tokyo Marathon",
-   "listPosition": "12"
+   "listPosition": "14"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-18",
-   "competition": "Tokyo Legacy Half Marathon 2026, Tokyo",
-   "country": "JPN",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "59:51",
-   "score": 1192,
-   "competitionId": "7242303"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-06-21",
-   "competition": "B.A.A. 10K, Boston, MA",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "6",
-   "mark": "28:24",
-   "score": 1095,
-   "competitionId": "7240976"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-01",
-   "competition": "Tokyo Marathon, Tokyo",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:03:38",
-   "score": 1248,
-   "competitionId": "7236397"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-18",
+    "competition": "Tokyo Legacy Half Marathon 2026, Tokyo",
+    "country": "JPN",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "59:51",
+    "score": 1192,
+    "competitionId": "7242303"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-21",
+    "competition": "B.A.A. 10K, Boston, MA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "6",
+    "mark": "28:24",
+    "score": 1095,
+    "competitionId": "7240976"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-01",
+    "competition": "Tokyo Marathon, Tokyo",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:03:38",
+    "score": 1248,
+    "competitionId": "7236397"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -317,17 +318,17 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 24,
+   "place": 26,
    "rankingScore": 1291
   },
   {
    "eventGroup": "Men's Road Running",
-   "place": 92,
+   "place": 97,
    "rankingScore": 1152
   },
   {
    "eventGroup": "Men's 10,000m",
-   "place": 180,
+   "place": 182,
    "rankingScore": 1115
   },
   {
@@ -341,6 +342,7 @@
   "country": "Serbia",
   "website": "www.ikaikasports.com"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/kenya/alexander-munyao-14590685"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/alexander-munyao-14590685"
 }
