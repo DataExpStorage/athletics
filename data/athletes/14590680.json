@@ -8,56 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:06.3h",
-   "venue": "Nairobi (KEN)",
-   "date": "10 JUN 2017",
-   "resultScore": 1155,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:40.08",
-   "venue": "Khalifa International Stadium, Doha (QAT)",
-   "date": "03 MAY 2019",
-   "resultScore": 1173,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:43.65",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "20 AUG 2021",
-   "resultScore": 1195,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "30:44.86",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "25 MAY 2024",
-   "resultScore": 1206,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile Road",
-   "mark": "4:48.0h",
-   "venue": "Madrid (ESP)",
-   "date": "03 OCT 2021",
-   "resultScore": 993,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:06",
-   "venue": "Lille (FRA)",
-   "date": "06 NOV 2021",
-   "resultScore": 1151,
+   "discipline": "Half Marathon",
+   "mark": "1:04:01",
+   "venue": "Barcelona (ESP)",
+   "date": "15 FEB 2026",
+   "resultScore": 1256,
    "indoor": false,
    "notLegal": false
   },
@@ -71,20 +26,65 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:04:01",
-   "venue": "Barcelona (ESP)",
-   "date": "15 FEB 2026",
-   "resultScore": 1256,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:18:24",
    "venue": "Chicago, IL (USA)",
    "date": "12 OCT 2025",
    "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:44.86",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "25 MAY 2024",
+   "resultScore": 1206,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:43.65",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "20 AUG 2021",
+   "resultScore": 1195,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:40.08",
+   "venue": "Khalifa International Stadium, Doha (QAT)",
+   "date": "03 MAY 2019",
+   "resultScore": 1173,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:06.3h",
+   "venue": "Nairobi (KEN)",
+   "date": "10 JUN 2017",
+   "resultScore": 1155,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:06",
+   "venue": "Lille (FRA)",
+   "date": "06 NOV 2021",
+   "resultScore": 1151,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Road",
+   "mark": "4:48.0h",
+   "venue": "Madrid (ESP)",
+   "date": "03 OCT 2021",
+   "resultScore": 993,
    "indoor": false,
    "notLegal": false
   }
@@ -99,7 +99,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Kenyan Championships Cum Trials for Commonwealth Games",
-   "listPosition": "33"
+   "listPosition": "35"
   },
   {
    "discipline": "10 Kilometres Road",
@@ -125,17 +125,6 @@
   },
   {
    "discipline": "Marathon",
-   "mark": "2:21:18",
-   "venue": "Chicago, IL (USA)",
-   "date": "11 OCT 2026",
-   "resultScore": 1200,
-   "indoor": false,
-   "notLegal": false,
-   "competition": "Bank of America Chicago Marathon",
-   "listPosition": "58"
-  },
-  {
-   "discipline": "Marathon",
    "mark": "2:19:35",
    "venue": "Boston, MA (USA)",
    "date": "20 APR 2026",
@@ -143,83 +132,95 @@
    "indoor": false,
    "notLegal": true,
    "competition": "Boston Marathon"
-  }
- ],
- "seasonYear": 2026,
- "seasonResults": [
+  },
   {
    "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "10",
    "mark": "2:21:18",
-   "score": 1200,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-06-28",
-   "competition": "10KM Port Gentil, Port Gentil",
-   "country": "GAB",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "30:52",
-   "score": 1200,
-   "competitionId": "7239719"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-06-19",
-   "competition": "Kenyan Championships Cum Trials for Commonwealth Games, Nyayo National Stadium, Nairobi",
-   "country": "KEN",
-   "category": "B",
-   "race": "F1",
-   "place": "1",
-   "mark": "31:46.90",
-   "score": 1151,
-   "competitionId": "7241942"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-20",
-   "competition": "Boston Marathon, Boston, MA",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:19:35",
-   "score": 1197,
-   "competitionId": "7235561"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-15",
-   "competition": "Hyundai Mitja Marató de Barcelona by Brooks, Barcelona",
-   "country": "ESP",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "1:04:01",
-   "score": 1256,
-   "competitionId": "7237513"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-25",
-   "competition": "Osaka Women's Marathon, Osaka",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235936"
+   "venue": "Chicago, IL (USA)",
+   "date": "11 OCT 2026",
+   "resultScore": 1200,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Bank of America Chicago Marathon",
+   "listPosition": "62"
   }
  ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "10",
+    "mark": "2:21:18",
+    "score": 1200,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-28",
+    "competition": "10KM Port Gentil, Port Gentil",
+    "country": "GAB",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "30:52",
+    "score": 1200,
+    "competitionId": "7239719"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-06-19",
+    "competition": "Kenyan Championships Cum Trials for Commonwealth Games, Nyayo National Stadium, Nairobi",
+    "country": "KEN",
+    "category": "B",
+    "race": "F1",
+    "place": "1",
+    "mark": "31:46.90",
+    "score": 1151,
+    "competitionId": "7241942"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-20",
+    "competition": "Boston Marathon, Boston, MA",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:19:35",
+    "score": 1197,
+    "competitionId": "7235561"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-15",
+    "competition": "Hyundai Mitja Marató de Barcelona by Brooks, Barcelona",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:04:01",
+    "score": 1256,
+    "competitionId": "7237513"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-25",
+    "competition": "Osaka Women's Marathon, Osaka",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235936"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile Road",
@@ -403,17 +404,17 @@
   },
   {
    "eventGroup": "Women's Marathon",
-   "place": 19,
+   "place": 23,
    "rankingScore": 1292
   },
   {
    "eventGroup": "Women's 10,000m",
-   "place": 26,
+   "place": 28,
    "rankingScore": 1207
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 171,
+   "place": 174,
    "rankingScore": 1292
   }
  ],
@@ -422,6 +423,7 @@
   "country": "Great Britain & N.I.",
   "website": "http://www.mezzomanagement.com/"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/kenya/loice-chemnung-14590680"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/loice-chemnung-14590680"
 }

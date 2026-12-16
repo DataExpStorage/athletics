@@ -8,20 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "5000 Metres",
-   "mark": "13:59.9h",
-   "venue": "Hawassa (ETH)",
-   "date": "02 APR 2022",
-   "resultScore": 1000,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "27:46.38",
-   "venue": "FBK Stadium, Hengelo (NED)",
-   "date": "05 JUN 2022",
-   "resultScore": 1153,
+   "discipline": "Marathon",
+   "mark": "2:04:44",
+   "venue": "Valencia (ESP)",
+   "date": "01 DEC 2024",
+   "resultScore": 1227,
    "indoor": false,
    "notLegal": false
   },
@@ -44,11 +35,20 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:04:44",
-   "venue": "Valencia (ESP)",
-   "date": "01 DEC 2024",
-   "resultScore": 1227,
+   "discipline": "10,000 Metres",
+   "mark": "27:46.38",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "05 JUN 2022",
+   "resultScore": 1153,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:59.9h",
+   "venue": "Hawassa (ETH)",
+   "date": "02 APR 2022",
+   "resultScore": 1000,
    "indoor": false,
    "notLegal": false
   }
@@ -63,7 +63,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Daegu Marathon",
-   "listPosition": "237"
+   "listPosition": "251"
   },
   {
    "discipline": "Marathon",
@@ -76,33 +76,34 @@
    "competition": "TCS Sydney Marathon Presented by ASICS"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:04:46",
-   "score": 1216,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-02-22",
-   "competition": "Daegu Marathon, Daegu",
-   "country": "KOR",
-   "category": "A",
-   "race": "F",
-   "place": "2",
-   "mark": "2:08:12",
-   "score": 1163,
-   "competitionId": "7235573"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:04:46",
+    "score": 1216,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-02-22",
+    "competition": "Daegu Marathon, Daegu",
+    "country": "KOR",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "2:08:12",
+    "score": 1163,
+    "competitionId": "7235573"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -205,7 +206,7 @@
     {
      "place": "11.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "30:13",
      "date": "18 FEB 2023"
     }
@@ -239,12 +240,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 26,
+   "place": 29,
    "rankingScore": 1286
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 245,
+   "place": 247,
    "rankingScore": 1286
   }
  ],
@@ -253,6 +254,7 @@
   "country": "Spain",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/chimdessa-debele-14923869"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/chimdessa-debele-14923869"
 }

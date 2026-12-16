@@ -8,56 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "3:42.73",
-   "venue": "Estádio José Vieira de Carvalho, Maia (POR)",
-   "date": "23 JUN 2021",
-   "resultScore": 1070,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile",
-   "mark": "4:03.12",
-   "venue": "AIT International Arena, Athlone (IRL) (i)",
-   "date": "12 FEB 2020",
-   "resultScore": 1090,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile Short Track",
-   "mark": "4:03.12",
-   "venue": "AIT International Arena, Athlone (IRL) (i)",
-   "date": "12 FEB 2020",
-   "resultScore": 1090,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "7:42.14",
-   "venue": "Emirates Arena, Glasgow (GBR) (i)",
-   "date": "25 FEB 2018",
-   "resultScore": 1188,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:42.14",
-   "venue": "Emirates Arena, Glasgow (GBR) (i)",
-   "date": "25 FEB 2018",
-   "resultScore": 1188,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "13:03.50",
-   "venue": "Stade Olympique de la Pontaise, Lausanne (SUI)",
-   "date": "30 JUN 2023",
-   "resultScore": 1197,
+   "discipline": "Marathon",
+   "mark": "2:03:19",
+   "venue": "Berlin (GER)",
+   "date": "27 SEP 2026",
+   "resultScore": 1254,
    "indoor": false,
    "notLegal": false
   },
@@ -71,15 +26,6 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:54",
-   "venue": "Herzogenaurach (GER)",
-   "date": "26 APR 2025",
-   "resultScore": 1236,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Half Marathon",
    "mark": "58:39",
    "venue": "Valencia (ESP)",
@@ -89,11 +35,65 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:03:19",
-   "venue": "Berlin (GER)",
-   "date": "27 SEP 2026",
-   "resultScore": 1254,
+   "discipline": "10 Kilometres Road",
+   "mark": "26:54",
+   "venue": "Herzogenaurach (GER)",
+   "date": "26 APR 2025",
+   "resultScore": 1236,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:03.50",
+   "venue": "Stade Olympique de la Pontaise, Lausanne (SUI)",
+   "date": "30 JUN 2023",
+   "resultScore": 1197,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:42.14",
+   "venue": "Emirates Arena, Glasgow (GBR) (i)",
+   "date": "25 FEB 2018",
+   "resultScore": 1188,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:42.14",
+   "venue": "Emirates Arena, Glasgow (GBR) (i)",
+   "date": "25 FEB 2018",
+   "resultScore": 1188,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "4:03.12",
+   "venue": "AIT International Arena, Athlone (IRL) (i)",
+   "date": "12 FEB 2020",
+   "resultScore": 1090,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Short Track",
+   "mark": "4:03.12",
+   "venue": "AIT International Arena, Athlone (IRL) (i)",
+   "date": "12 FEB 2020",
+   "resultScore": 1090,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:42.73",
+   "venue": "Estádio José Vieira de Carvalho, Maia (POR)",
+   "date": "23 JUN 2021",
+   "resultScore": 1070,
    "indoor": false,
    "notLegal": false
   }
@@ -108,7 +108,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Addis Ababa Grand Prix",
-   "listPosition": "682"
+   "listPosition": "703"
   },
   {
    "discipline": "10,000 Metres",
@@ -119,7 +119,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Ethiopian Championships",
-   "listPosition": "330"
+   "listPosition": "400"
   },
   {
    "discipline": "Half Marathon",
@@ -130,7 +130,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Meishan Renshou Half Marathon",
-   "listPosition": "156"
+   "listPosition": "166"
   },
   {
    "discipline": "Marathon",
@@ -141,96 +141,97 @@
    "indoor": false,
    "notLegal": false,
    "competition": "BMW Berlin Marathon",
-   "listPosition": "8"
+   "listPosition": "9"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-27",
-   "competition": "BMW Berlin Marathon, Berlin",
-   "country": "GER",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:03:19",
-   "score": 1254,
-   "competitionId": "7235580"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-09-13",
-   "competition": "Scenic Half Marathon Krabi, Krabi",
-   "country": "THA",
-   "category": "E",
-   "race": "F",
-   "place": "3",
-   "mark": "1:09:15",
-   "score": 833,
-   "competitionId": "7240167"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-05-13",
-   "competition": "African Athletics Championships, University of Ghana Sports Stadium, Accra",
-   "country": "GHA",
-   "category": "GL",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7238651"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-04-18",
-   "competition": "Addis Ababa Grand Prix, Addis Ababa Stadium, Addis Ababa",
-   "country": "ETH",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "13:46.09",
-   "score": 1046,
-   "competitionId": "7239468"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-03-25",
-   "competition": "Ethiopian Championships, Ethiopian Sport Academy, Addis Ababa",
-   "country": "ETH",
-   "category": "B",
-   "race": "F",
-   "place": "3",
-   "mark": "28:42.23",
-   "score": 1068,
-   "competitionId": "7234052"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-15",
-   "competition": "Meishan Renshou Half Marathon, Meishan",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "2",
-   "mark": "1:00:47",
-   "score": 1155,
-   "competitionId": "7235697"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-22",
-   "competition": "XL Medio Maratón Internacional Guadalajara Electrolit, Guadalajara",
-   "country": "MEX",
-   "category": "GL",
-   "race": "F",
-   "place": "1",
-   "mark": "1:03:38",
-   "score": 1045,
-   "competitionId": "7237360"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-27",
+    "competition": "BMW Berlin Marathon, Berlin",
+    "country": "GER",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:03:19",
+    "score": 1254,
+    "competitionId": "7235580"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-09-13",
+    "competition": "Scenic Half Marathon Krabi, Krabi",
+    "country": "THA",
+    "category": "E",
+    "race": "F",
+    "place": "3",
+    "mark": "1:09:15",
+    "score": 833,
+    "competitionId": "7240167"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-05-13",
+    "competition": "African Athletics Championships, University of Ghana Sports Stadium, Accra",
+    "country": "GHA",
+    "category": "GL",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7238651"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-04-18",
+    "competition": "Addis Ababa Grand Prix, Addis Ababa Stadium, Addis Ababa",
+    "country": "ETH",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "13:46.09",
+    "score": 1046,
+    "competitionId": "7239468"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-03-25",
+    "competition": "Ethiopian Championships, Ethiopian Sport Academy, Addis Ababa",
+    "country": "ETH",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "28:42.23",
+    "score": 1068,
+    "competitionId": "7234052"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-15",
+    "competition": "Meishan Renshou Half Marathon, Meishan",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "2",
+    "mark": "1:00:47",
+    "score": 1155,
+    "competitionId": "7235697"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-22",
+    "competition": "XL Medio Maratón Internacional Guadalajara Electrolit, Guadalajara",
+    "country": "MEX",
+    "category": "GL",
+    "race": "F",
+    "place": "1",
+    "mark": "1:03:38",
+    "score": 1045,
+    "competitionId": "7237360"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile",
@@ -238,7 +239,7 @@
     {
      "season": "2020",
      "mark": "4:03.12",
-     "venue": "AIT International Arena, Athlone (IRL) (i)",
+     "venue": "AIT International Arena, Athlone (IRL)",
      "date": "12 FEB 2020"
     }
    ]
@@ -249,7 +250,7 @@
     {
      "season": "2020",
      "mark": "4:03.12",
-     "venue": "AIT International Arena, Athlone (IRL) (i)",
+     "venue": "AIT International Arena, Athlone (IRL)",
      "date": "12 FEB 2020"
     }
    ]
@@ -389,7 +390,7 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 31,
+   "place": 35,
    "rankingScore": 1279
   },
   {
@@ -399,12 +400,12 @@
   },
   {
    "eventGroup": "Men's 10,000m",
-   "place": 173,
+   "place": 179,
    "rankingScore": 1117
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 268,
+   "place": 269,
    "rankingScore": 1279
   }
  ],
@@ -413,6 +414,7 @@
   "country": "Spain",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/gemechu-dida-14825107"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/gemechu-dida-14825107"
 }

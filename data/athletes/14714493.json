@@ -8,6 +8,15 @@
  "male": false,
  "personalBests": [
   {
+   "discipline": "Marathon",
+   "mark": "2:16:53",
+   "venue": "Berlin (GER)",
+   "date": "27 SEP 2026",
+   "resultScore": 1243,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "1500 Metres",
    "mark": "4:12.92",
    "venue": "Pascual Guerrero Stadium, Cali (COL)",
@@ -24,15 +33,6 @@
    "resultScore": 1085,
    "indoor": false,
    "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:16:53",
-   "venue": "Berlin (GER)",
-   "date": "27 SEP 2026",
-   "resultScore": 1243,
-   "indoor": false,
-   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -45,48 +45,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "BMW Berlin Marathon",
-   "listPosition": "10"
+   "listPosition": "13"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-27",
-   "competition": "BMW Berlin Marathon, Berlin",
-   "country": "GER",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:16:53",
-   "score": 1243,
-   "competitionId": "7235580"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-20",
-   "competition": "Boston Marathon, Boston, MA",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "11",
-   "mark": "2:23:58",
-   "score": 1155,
-   "competitionId": "7235561"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-25",
-   "competition": "Osaka Women's Marathon, Osaka",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:19:54",
-   "score": 1213,
-   "competitionId": "7235936"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-27",
+    "competition": "BMW Berlin Marathon, Berlin",
+    "country": "GER",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:16:53",
+    "score": 1243,
+    "competitionId": "7235580"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-20",
+    "competition": "Boston Marathon, Boston, MA",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "11",
+    "mark": "2:23:58",
+    "score": 1155,
+    "competitionId": "7235561"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-25",
+    "competition": "Osaka Women's Marathon, Osaka",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:19:54",
+    "score": 1213,
+    "competitionId": "7235936"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Half Marathon",
@@ -195,12 +196,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 10,
+   "place": 12,
    "rankingScore": 1318
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 115,
+   "place": 116,
    "rankingScore": 1318
   }
  ],
@@ -209,6 +210,7 @@
   "country": "Netherlands",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/bedatu-hirpa-14714493"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/bedatu-hirpa-14714493"
 }

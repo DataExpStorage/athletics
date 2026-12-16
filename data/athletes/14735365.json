@@ -8,38 +8,20 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "3:50.24",
-   "venue": "Arezzo (ITA)",
-   "date": "07 MAY 2016",
-   "resultScore": 973,
+   "discipline": "Half Marathon",
+   "mark": "56:42",
+   "venue": "Barcelona (ESP)",
+   "date": "16 FEB 2025",
+   "resultScore": 1323,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "3000 Metres",
-   "mark": "7:26.64",
-   "venue": "Stadio Olimpico, Roma (ITA)",
-   "date": "17 SEP 2020",
-   "resultScore": 1261,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "8:12.93",
-   "venue": "Padova (ITA) (i)",
-   "date": "20 FEB 2016",
-   "resultScore": 1002,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "2 Miles",
-   "mark": "8:10.16",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "21 AUG 2021",
-   "resultScore": 1208,
+   "discipline": "Marathon",
+   "mark": "2:00:28",
+   "venue": "London (GBR)",
+   "date": "26 APR 2026",
+   "resultScore": 1309,
    "indoor": false,
    "notLegal": false
   },
@@ -53,11 +35,29 @@
    "notLegal": false
   },
   {
+   "discipline": "15 Kilometres Road",
+   "mark": "40:42",
+   "venue": "Nijmegen (NED)",
+   "date": "17 NOV 2024",
+   "resultScore": 1272,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "10,000 Metres",
    "mark": "26:33.93",
    "venue": "Mestský Stadion, Ostrava (CZE)",
    "date": "19 MAY 2021",
    "resultScore": 1268,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:26.64",
+   "venue": "Stadio Olimpico, Roma (ITA)",
+   "date": "17 SEP 2020",
+   "resultScore": 1261,
    "indoor": false,
    "notLegal": false
   },
@@ -80,29 +80,29 @@
    "notLegal": true
   },
   {
-   "discipline": "15 Kilometres Road",
-   "mark": "40:42",
-   "venue": "Nijmegen (NED)",
-   "date": "17 NOV 2024",
-   "resultScore": 1272,
+   "discipline": "2 Miles",
+   "mark": "8:10.16",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "21 AUG 2021",
+   "resultScore": 1208,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "56:42",
-   "venue": "Barcelona (ESP)",
-   "date": "16 FEB 2025",
-   "resultScore": 1323,
-   "indoor": false,
+   "discipline": "3000 Metres Short Track",
+   "mark": "8:12.93",
+   "venue": "Padova (ITA) (i)",
+   "date": "20 FEB 2016",
+   "resultScore": 1002,
+   "indoor": true,
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:00:28",
-   "venue": "London (GBR)",
-   "date": "26 APR 2026",
-   "resultScore": 1309,
+   "discipline": "1500 Metres",
+   "mark": "3:50.24",
+   "venue": "Arezzo (ITA)",
+   "date": "07 MAY 2016",
+   "resultScore": 973,
    "indoor": false,
    "notLegal": false
   }
@@ -131,57 +131,58 @@
    "listPosition": "3"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "4",
-   "mark": "2:04:18",
-   "score": 1236,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-26",
-   "competition": "TCS London Marathon, London",
-   "country": "GBR",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:00:28",
-   "score": 1309,
-   "competitionId": "7235562"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-08",
-   "competition": "EDP Lisbon Half Marathon, Lisboa",
-   "country": "POR",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "57:20",
-   "score": 1296,
-   "competitionId": "7236103"
-  },
-  {
-   "discipline": "Cross Country Senior Race",
-   "date": "2026-01-10",
-   "competition": "46th World Athletics Cross Country Championships, Tallahassee, FL",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "1",
-   "mark": "28:18",
-   "score": 0,
-   "competitionId": "7206650"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "4",
+    "mark": "2:04:18",
+    "score": 1236,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-26",
+    "competition": "TCS London Marathon, London",
+    "country": "GBR",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:00:28",
+    "score": 1309,
+    "competitionId": "7235562"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-08",
+    "competition": "EDP Lisbon Half Marathon, Lisboa",
+    "country": "POR",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "57:20",
+    "score": 1296,
+    "competitionId": "7236103"
+   },
+   {
+    "discipline": "Cross Country Senior Race",
+    "date": "2026-01-10",
+    "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "28:18",
+    "score": 0,
+    "competitionId": "7206650"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "2 Miles",
@@ -356,7 +357,7 @@
     {
      "place": "3.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Oregon 2022",
+     "competition": "World Athletics Championships Oregon 2022",
      "mark": "27:27.97",
      "date": "17 JUL 2022"
     }
@@ -368,7 +369,7 @@
     {
      "place": "1.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Half Marathon Championships",
+     "competition": "World Athletics Half Marathon Championships Gdynia 2020",
      "mark": "58:49",
      "date": "17 OCT 2020"
     }
@@ -380,21 +381,21 @@
     {
      "place": "1.",
      "discipline": "Cross Country Senior Race",
-     "competition": "46th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Tallahasse 2026",
      "mark": "28:18",
      "date": "10 JAN 2026"
     },
     {
      "place": "1.",
      "discipline": "Cross Country Senior Race",
-     "competition": "45th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Belgrade 2024",
      "mark": "28:09",
      "date": "30 MAR 2024"
     },
     {
      "place": "1.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "29:17",
      "date": "18 FEB 2023"
     },
@@ -509,7 +510,7 @@
    "results": [
     {
      "place": "1.",
-     "discipline": "Cross Country",
+     "discipline": "XCC",
      "competition": "Uganda Cross Country Championships",
      "mark": "29:04",
      "date": "10 FEB 2024"
@@ -534,6 +535,7 @@
   "country": "Italy",
   "website": "http://www.rosassociati.it"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/uganda/jacob-kiplimo-14735365"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-16",
+ "source": "https://www.worldathletics.org/en/athletes/jacob-kiplimo-14735365"
 }
