@@ -8,20 +8,20 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "Half Marathon",
-   "mark": "1:01:37",
-   "venue": "Valencia (ESP)",
-   "date": "18 OCT 2015",
-   "resultScore": 1122,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:03:33",
    "venue": "Amsterdam (NED)",
    "date": "18 OCT 2026",
    "resultScore": 1250,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:01:37",
+   "venue": "Valencia (ESP)",
+   "date": "18 OCT 2015",
+   "resultScore": 1122,
    "indoor": false,
    "notLegal": false
   }
@@ -36,48 +36,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS Amsterdam Marathon",
-   "listPosition": "10"
+   "listPosition": "12"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-18",
-   "competition": "TCS Amsterdam Marathon, Amsterdam",
-   "country": "NED",
-   "category": "GW",
-   "race": "F",
-   "place": "1",
-   "mark": "2:03:33",
-   "score": 1250,
-   "competitionId": "7235581"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-20",
-   "competition": "Boston Marathon, Boston, MA",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235561"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-09",
-   "competition": "Tiberias Marathon, Tiberias",
-   "country": "ISR",
-   "category": "F",
-   "race": "F",
-   "place": "3",
-   "mark": "2:27:11",
-   "score": 841,
-   "competitionId": "7233651"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-18",
+    "competition": "TCS Amsterdam Marathon, Amsterdam",
+    "country": "NED",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "2:03:33",
+    "score": 1250,
+    "competitionId": "7235581"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-20",
+    "competition": "Boston Marathon, Boston, MA",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235561"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-09",
+    "competition": "Tiberias Marathon, Tiberias",
+    "country": "ISR",
+    "category": "F",
+    "race": "F",
+    "place": "3",
+    "mark": "2:27:11",
+    "score": 841,
+    "competitionId": "7233651"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Half Marathon",
@@ -128,6 +129,18 @@
      "mark": "2:05:09",
      "venue": "Toronto (CAN)",
      "date": "20 OCT 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "2:10:37",
+     "venue": "Boston, MA (USA)",
+     "date": "11 OCT 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:09:43",
+     "venue": "Boston, MA (USA)",
+     "date": "18 APR 2022"
     },
     {
      "season": "2023",
@@ -199,7 +212,7 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 23,
+   "place": 25,
    "rankingScore": 1292
   },
   {
@@ -213,6 +226,7 @@
   "country": "United States",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/lemi-berhanu-14639731"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/lemi-berhanu-14639731"
 }

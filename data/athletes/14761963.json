@@ -8,20 +8,29 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "8:45.32",
-   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
-   "date": "08 FEB 2025",
-   "resultScore": 1178,
+   "discipline": "10 Kilometres Road",
+   "mark": "29:34",
+   "venue": "Castellón (ESP)",
+   "date": "22 FEB 2026",
+   "resultScore": 1272,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "3000 Metres Short Track",
-   "mark": "8:45.32",
-   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
-   "date": "08 FEB 2025",
-   "resultScore": 1178,
+   "discipline": "Half Marathon",
+   "mark": "1:04:59",
+   "venue": "Valencia (ESP)",
+   "date": "25 OCT 2026",
+   "resultScore": 1235,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:26",
+   "venue": "Utrecht (NED)",
+   "date": "13 JUN 2026",
+   "resultScore": 1230,
    "indoor": false,
    "notLegal": false
   },
@@ -35,30 +44,21 @@
    "notLegal": false
   },
   {
-   "discipline": "Road Race",
-   "mark": "24:10",
-   "venue": "Genève (SUI)",
-   "date": "04 DEC 2022",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "14:26",
-   "venue": "Utrecht (NED)",
-   "date": "13 JUN 2026",
-   "resultScore": 1230,
-   "indoor": false,
+   "discipline": "3000 Metres",
+   "mark": "8:45.32",
+   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
+   "date": "08 FEB 2025",
+   "resultScore": 1178,
+   "indoor": true,
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "29:34",
-   "venue": "Castellón (ESP)",
-   "date": "22 FEB 2026",
-   "resultScore": 1272,
-   "indoor": false,
+   "discipline": "3000 Metres Short Track",
+   "mark": "8:45.32",
+   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
+   "date": "08 FEB 2025",
+   "resultScore": 1178,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -71,13 +71,13 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:04:59",
-   "venue": "Valencia (ESP)",
-   "date": "25 OCT 2026",
-   "resultScore": 1235,
+   "discipline": "Road Race",
+   "mark": "24:10",
+   "venue": "Genève (SUI)",
+   "date": "04 DEC 2022",
+   "resultScore": 0,
    "indoor": false,
-   "notLegal": false
+   "notLegal": true
   }
  ],
  "seasonBests": [
@@ -126,82 +126,94 @@
    "listPosition": "12"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-25",
-   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
-   "country": "ESP",
-   "category": "B",
-   "race": "F",
-   "place": "6",
-   "mark": "1:04:59",
-   "score": 1235,
-   "competitionId": "7236005"
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "date": "2026-09-19",
-   "competition": "World Athletics Road Running Championships, København",
-   "country": "DEN",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "14:48",
-   "score": 1186,
-   "competitionId": "7204187"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-06-20",
-   "competition": "Track Night Vienna, LAZ Wien, Wien",
-   "country": "AUT",
-   "category": "D",
-   "race": "F",
-   "place": "2",
-   "mark": "14:53.92",
-   "score": 1175,
-   "competitionId": "7234760"
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "date": "2026-06-13",
-   "competition": "BIG5, Utrecht",
-   "country": "NED",
-   "category": "F",
-   "race": "F4",
-   "place": "1",
-   "mark": "14:26",
-   "score": 1230,
-   "competitionId": "7240529"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-28",
-   "competition": "Generali Prague Half Marathon, Praha",
-   "country": "CZE",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "1:06:16",
-   "score": 1208,
-   "competitionId": "7236038"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-02-22",
-   "competition": "10K Facsa Castellón, Castellón",
-   "country": "ESP",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "29:34",
-   "score": 1272,
-   "competitionId": "7237361"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-25",
+    "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "6",
+    "mark": "1:04:59",
+    "score": 1235,
+    "competitionId": "7236005"
+   },
+   {
+    "discipline": "5 Kilometres Road",
+    "date": "2026-09-19",
+    "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
+    "country": "DEN",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "14:48",
+    "score": 1186,
+    "competitionId": "7204187"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-06-20",
+    "competition": "Track Night Vienna, LAZ Wien, Wien",
+    "country": "AUT",
+    "category": "D",
+    "race": "F",
+    "place": "2",
+    "mark": "14:53.92",
+    "score": 1175,
+    "competitionId": "7234760"
+   },
+   {
+    "discipline": "5 Kilometres Road",
+    "date": "2026-06-13",
+    "competition": "BIG5, Utrecht",
+    "country": "NED",
+    "category": "F",
+    "race": "F4",
+    "place": "1",
+    "mark": "14:26",
+    "score": 1230,
+    "competitionId": "7240529"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-28",
+    "competition": "Generali Prague Half Marathon, Praha",
+    "country": "CZE",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "1:06:16",
+    "score": 1208,
+    "competitionId": "7236038"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-02-22",
+    "competition": "10K Facsa Castellón, Castellón",
+    "country": "ESP",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "29:34",
+    "score": 1272,
+    "competitionId": "7237361"
+   }
+  ]
+ },
  "roadProgression": [
+  {
+   "discipline": "Road Race",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "24:10",
+     "venue": "Genève (SUI)",
+     "date": "04 DEC 2022"
+    }
+   ]
+  },
   {
    "discipline": "5 Kilometres Road",
    "results": [
@@ -338,7 +350,7 @@
     {
      "place": "2.",
      "discipline": "5 Kilometres Road",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Copenhagen 2026",
      "mark": "14:48",
      "date": "19 SEP 2026"
     }
@@ -353,7 +365,7 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 222,
+   "place": 228,
    "rankingScore": 1271
   }
  ],
@@ -362,6 +374,7 @@
   "country": "Austria",
   "website": "http://www.run2gether.com"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/kenya/caroline-makandi-gitonga-14761963"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/caroline-makandi-gitonga-14761963"
 }

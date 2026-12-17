@@ -8,56 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "10,000 Metres",
-   "mark": "31:03.32",
-   "venue": "Hengelo (NED)",
-   "date": "17 JUL 2019",
-   "resultScore": 1190,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:54",
-   "venue": "Addis Ababa (ETH)",
-   "date": "12 MAR 2017",
-   "resultScore": 1061,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "33:11",
-   "venue": "Addis Ababa (ETH)",
-   "date": "26 NOV 2017",
-   "resultScore": 1077,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "30:26",
-   "venue": "Madrid (ESP)",
-   "date": "31 DEC 2021",
-   "resultScore": 1189,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "12 Kilometres Road",
-   "mark": "38:11",
-   "venue": "Cape Town (RSA)",
-   "date": "19 MAY 2019",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "1:06:07",
-   "venue": "Ras Al Khaimah (UAE)",
-   "date": "08 FEB 2019",
-   "resultScore": 1211,
+   "discipline": "Marathon",
+   "mark": "2:17:58",
+   "venue": "London (GBR)",
+   "date": "03 OCT 2021",
+   "resultScore": 1232,
    "indoor": false,
    "notLegal": false
   },
@@ -71,11 +26,56 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:17:58",
-   "venue": "London (GBR)",
-   "date": "03 OCT 2021",
-   "resultScore": 1232,
+   "discipline": "Half Marathon",
+   "mark": "1:06:07",
+   "venue": "Ras Al Khaimah (UAE)",
+   "date": "08 FEB 2019",
+   "resultScore": 1211,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "31:03.32",
+   "venue": "Hengelo (NED)",
+   "date": "17 JUL 2019",
+   "resultScore": 1190,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:26",
+   "venue": "Madrid (ESP)",
+   "date": "31 DEC 2021",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "33:11",
+   "venue": "Addis Ababa (ETH)",
+   "date": "26 NOV 2017",
+   "resultScore": 1077,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:54",
+   "venue": "Addis Ababa (ETH)",
+   "date": "12 MAR 2017",
+   "resultScore": 1061,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "12 Kilometres Road",
+   "mark": "38:11",
+   "venue": "Cape Town (RSA)",
+   "date": "19 MAY 2019",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -90,7 +90,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Antrim Coast Half Marathon",
-   "listPosition": "121"
+   "listPosition": "129"
   },
   {
    "discipline": "Marathon",
@@ -101,48 +101,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS London Marathon",
-   "listPosition": "31"
+   "listPosition": "35"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "8",
-   "mark": "2:20:59",
-   "score": 1203,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-08-23",
-   "competition": "Antrim Coast Half Marathon, Larne",
-   "country": "GBR",
-   "category": "C",
-   "race": "F",
-   "place": "4",
-   "mark": "1:08:44",
-   "score": 1156,
-   "competitionId": "7238724"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-26",
-   "competition": "TCS London Marathon, London",
-   "country": "GBR",
-   "category": "GW",
-   "race": "F",
-   "place": "4",
-   "mark": "2:19:13",
-   "score": 1220,
-   "competitionId": "7235562"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "8",
+    "mark": "2:20:59",
+    "score": 1203,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-08-23",
+    "competition": "Antrim Coast Half Marathon, Larne",
+    "country": "GBR",
+    "category": "C",
+    "race": "F",
+    "place": "4",
+    "mark": "1:08:44",
+    "score": 1156,
+    "competitionId": "7238724"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-26",
+    "competition": "TCS London Marathon, London",
+    "country": "GBR",
+    "category": "GW",
+    "race": "F",
+    "place": "4",
+    "mark": "2:19:13",
+    "score": 1220,
+    "competitionId": "7235562"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -163,6 +164,12 @@
      "mark": "33:11",
      "venue": "Addis Ababa (ETH)",
      "date": "26 NOV 2017"
+    },
+    {
+     "season": "2021",
+     "mark": "30:26",
+     "venue": "Madrid (ESP)",
+     "date": "31 DEC 2021"
     }
    ]
   },
@@ -263,6 +270,12 @@
      "date": "03 OCT 2021"
     },
     {
+     "season": "2022",
+     "mark": "2:25:23",
+     "venue": "Boston, MA (USA)",
+     "date": "18 APR 2022"
+    },
+    {
      "season": "2024",
      "mark": "2:19:52",
      "venue": "Barcelona (ESP)",
@@ -347,12 +360,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 29,
+   "place": 35,
    "rankingScore": 1266
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 234,
+   "place": 239,
    "rankingScore": 1266
   }
  ],
@@ -361,6 +374,7 @@
   "country": "Netherlands",
   "website": "https://www.globalsportscommunication.nl"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/degitu-azimeraw-14785042"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/degitu-azimeraw-14785042"
 }

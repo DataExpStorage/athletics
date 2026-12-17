@@ -8,29 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "3:44.91",
-   "venue": "Luanda (ANG)",
-   "date": "02 JAN 2016",
-   "resultScore": 1042,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "7:46.06",
-   "venue": "Cobb Track and Angell Field, Palo Alto, CA (USA)",
-   "date": "30 JUN 2019",
-   "resultScore": 1139,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "2 Miles",
-   "mark": "8:18.88",
-   "venue": "Cobb Track and Angell Field, Palo Alto, CA (USA)",
-   "date": "30 JUN 2019",
-   "resultScore": 1158,
+   "discipline": "Marathon",
+   "mark": "2:03:34",
+   "venue": "Dubai (UAE)",
+   "date": "25 JAN 2019",
+   "resultScore": 1249,
    "indoor": false,
    "notLegal": false
   },
@@ -44,6 +26,24 @@
    "notLegal": false
   },
   {
+   "discipline": "Half Marathon",
+   "mark": "59:52",
+   "venue": "København (DEN)",
+   "date": "18 SEP 2022",
+   "resultScore": 1192,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "8:18.88",
+   "venue": "Cobb Track and Angell Field, Palo Alto, CA (USA)",
+   "date": "30 JUN 2019",
+   "resultScore": 1158,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "10,000 Metres",
    "mark": "27:44.61",
    "venue": "FBK Stadium, Hengelo (NED)",
@@ -53,20 +53,11 @@
    "notLegal": false
   },
   {
-   "discipline": "3000 Metres Steeplechase",
-   "mark": "8:41.50",
-   "venue": "Addis Ababa (ETH)",
-   "date": "24 APR 2016",
-   "resultScore": 1072,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "8 Kilometres Road",
-   "mark": "22:50",
-   "venue": "Trier (GER)",
-   "date": "31 DEC 2016",
-   "resultScore": 0,
+   "discipline": "3000 Metres",
+   "mark": "7:46.06",
+   "venue": "Cobb Track and Angell Field, Palo Alto, CA (USA)",
+   "date": "30 JUN 2019",
+   "resultScore": 1139,
    "indoor": false,
    "notLegal": false
   },
@@ -80,20 +71,29 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "59:52",
-   "venue": "København (DEN)",
-   "date": "18 SEP 2022",
-   "resultScore": 1192,
+   "discipline": "3000 Metres Steeplechase",
+   "mark": "8:41.50",
+   "venue": "Addis Ababa (ETH)",
+   "date": "24 APR 2016",
+   "resultScore": 1072,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:03:34",
-   "venue": "Dubai (UAE)",
-   "date": "25 JAN 2019",
-   "resultScore": 1249,
+   "discipline": "1500 Metres",
+   "mark": "3:44.91",
+   "venue": "Luanda (ANG)",
+   "date": "02 JAN 2016",
+   "resultScore": 1042,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "8 Kilometres Road",
+   "mark": "22:50",
+   "venue": "Trier (GER)",
+   "date": "31 DEC 2016",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -108,36 +108,37 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Seoul Marathon",
-   "listPosition": "29"
+   "listPosition": "30"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-27",
-   "competition": "BMW Berlin Marathon, Berlin",
-   "country": "GER",
-   "category": "GW",
-   "race": "F",
-   "place": "4",
-   "mark": "2:04:55",
-   "score": 1224,
-   "competitionId": "7235580"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-15",
-   "competition": "Seoul Marathon, Seoul",
-   "country": "KOR",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:04:23",
-   "score": 1234,
-   "competitionId": "7235569"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-27",
+    "competition": "BMW Berlin Marathon, Berlin",
+    "country": "GER",
+    "category": "GW",
+    "race": "F",
+    "place": "4",
+    "mark": "2:04:55",
+    "score": 1224,
+    "competitionId": "7235580"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-15",
+    "competition": "Seoul Marathon, Seoul",
+    "country": "KOR",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:04:23",
+    "score": 1234,
+    "competitionId": "7235569"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "2 Miles",
@@ -358,12 +359,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 11,
+   "place": 12,
    "rankingScore": 1319
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 144,
+   "place": 143,
    "rankingScore": 1319
   }
  ],
@@ -372,6 +373,7 @@
   "country": "Switzerland",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/getaneh-molla-14635616"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/getaneh-molla-14635616"
 }

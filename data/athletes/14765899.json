@@ -8,29 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "31:10",
-   "venue": "Herzogenaurach (GER)",
-   "date": "30 APR 2022",
-   "resultScore": 1184,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "49:19",
-   "venue": "Heerenberg (NED)",
-   "date": "02 DEC 2018",
-   "resultScore": 1115,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "20 Kilometres Road",
-   "mark": "1:06:40",
-   "venue": "Paris (FRA)",
-   "date": "08 OCT 2017",
-   "resultScore": 1119,
+   "discipline": "Marathon",
+   "mark": "2:18:58",
+   "venue": "Berlin (GER)",
+   "date": "27 SEP 2026",
+   "resultScore": 1222,
    "indoor": false,
    "notLegal": false
   },
@@ -44,11 +26,29 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:18:58",
-   "venue": "Berlin (GER)",
-   "date": "27 SEP 2026",
-   "resultScore": 1222,
+   "discipline": "10 Kilometres Road",
+   "mark": "31:10",
+   "venue": "Herzogenaurach (GER)",
+   "date": "30 APR 2022",
+   "resultScore": 1184,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Road",
+   "mark": "1:06:40",
+   "venue": "Paris (FRA)",
+   "date": "08 OCT 2017",
+   "resultScore": 1119,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "49:19",
+   "venue": "Heerenberg (NED)",
+   "date": "02 DEC 2018",
+   "resultScore": 1115,
    "indoor": false,
    "notLegal": false
   }
@@ -73,60 +73,73 @@
    "indoor": false,
    "notLegal": false,
    "competition": "BMW Berlin Marathon",
-   "listPosition": "25"
+   "listPosition": "29"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-27",
-   "competition": "BMW Berlin Marathon, Berlin",
-   "country": "GER",
-   "category": "GW",
-   "race": "F",
-   "place": "4",
-   "mark": "2:18:58",
-   "score": 1222,
-   "competitionId": "7235580"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-07-04",
-   "competition": "Northside Hospital Peachtree Road Race, Atlanta, GA",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "14",
-   "mark": "32:42",
-   "score": 1089,
-   "competitionId": "7240978"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-15",
-   "competition": "Seoul Marathon, Seoul",
-   "country": "KOR",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:19:39",
-   "score": 1216,
-   "competitionId": "7235569"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-25",
-   "competition": "Osaka Women's Marathon, Osaka",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235936"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-06",
+    "competition": "Shanghai Marathon, Shanghai",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235577"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-27",
+    "competition": "BMW Berlin Marathon, Berlin",
+    "country": "GER",
+    "category": "GW",
+    "race": "F",
+    "place": "4",
+    "mark": "2:18:58",
+    "score": 1222,
+    "competitionId": "7235580"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-07-04",
+    "competition": "Northside Hospital Peachtree Road Race, Atlanta, GA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "14",
+    "mark": "32:42",
+    "score": 1089,
+    "competitionId": "7240978"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-15",
+    "competition": "Seoul Marathon, Seoul",
+    "country": "KOR",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:19:39",
+    "score": 1216,
+    "competitionId": "7235569"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-25",
+    "competition": "Osaka Women's Marathon, Osaka",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235936"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -142,6 +155,12 @@
      "mark": "31:10",
      "venue": "Herzogenaurach (GER)",
      "date": "30 APR 2022"
+    },
+    {
+     "season": "2026",
+     "mark": "32:42",
+     "venue": "Atlanta, GA (USA)",
+     "date": "04 JUL 2026"
     }
    ]
   },
@@ -309,12 +328,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 15,
+   "place": 19,
    "rankingScore": 1299
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 151,
+   "place": 154,
    "rankingScore": 1299
   }
  ],
@@ -323,6 +342,7 @@
   "country": "Netherlands",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/bekelech-gudeta-14765899"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/bekelech-gudeta-14765899"
 }

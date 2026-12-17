@@ -8,24 +8,6 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "7:30.36",
-   "venue": "Suhaim bin Hamad Stadium, Doha (QAT)",
-   "date": "10 MAY 2013",
-   "resultScore": 1237,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:32.87",
-   "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
-   "date": "02 FEB 2013",
-   "resultScore": 1247,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "5000 Metres",
    "mark": "12:36.73",
    "venue": "Bislett Stadion, Oslo (NOR)",
@@ -35,11 +17,38 @@
    "notLegal": false
   },
   {
+   "discipline": "Half Marathon",
+   "mark": "57:41",
+   "venue": "Valencia (ESP)",
+   "date": "22 OCT 2023",
+   "resultScore": 1281,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:32.87",
+   "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
+   "date": "02 FEB 2013",
+   "resultScore": 1247,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
    "discipline": "10,000 Metres",
    "mark": "26:48.95",
    "venue": "Hengelo (NED)",
    "date": "17 JUL 2019",
    "resultScore": 1244,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:30.36",
+   "venue": "Suhaim bin Hamad Stadium, Doha (QAT)",
+   "date": "10 MAY 2013",
+   "resultScore": 1237,
    "indoor": false,
    "notLegal": false
   },
@@ -62,29 +71,20 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "27:57",
-   "venue": "Madrid (ESP)",
-   "date": "31 DEC 2011",
-   "resultScore": 1091,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "57:41",
-   "venue": "Valencia (ESP)",
-   "date": "22 OCT 2023",
-   "resultScore": 1281,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:10:56",
    "venue": "Sydney (AUS)",
    "date": "30 AUG 2026",
    "resultScore": 1102,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:57",
+   "venue": "Madrid (ESP)",
+   "date": "31 DEC 2011",
+   "resultScore": 1091,
    "indoor": false,
    "notLegal": true
   }
@@ -123,57 +123,70 @@
    "competition": "TCS Sydney Marathon Presented by ASICS"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "17",
-   "mark": "2:10:56",
-   "score": 1102,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-07-04",
-   "competition": "Northside Hospital Peachtree Road Race, Atlanta, GA",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "22",
-   "mark": "41:33",
-   "score": 213,
-   "competitionId": "7240978"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-06-21",
-   "competition": "B.A.A. 10K, Boston, MA",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "4",
-   "mark": "28:15",
-   "score": 1109,
-   "competitionId": "7240976"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-15",
-   "competition": "Hyundai Mitja Marató de Barcelona by Brooks, Barcelona",
-   "country": "ESP",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "58:05",
-   "score": 1265,
-   "competitionId": "7237513"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-12-12",
+    "competition": "Sharqiyah International Race - Half Marathon, Al Khobar",
+    "country": "KSA",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "1:02:19",
+    "score": 1095,
+    "competitionId": "7243579"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "17",
+    "mark": "2:10:56",
+    "score": 1102,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-07-04",
+    "competition": "Northside Hospital Peachtree Road Race, Atlanta, GA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "22",
+    "mark": "41:33",
+    "score": 213,
+    "competitionId": "7240978"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-21",
+    "competition": "B.A.A. 10K, Boston, MA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "4",
+    "mark": "28:15",
+    "score": 1109,
+    "competitionId": "7240976"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-15",
+    "competition": "Hyundai Mitja Marató de Barcelona by Brooks, Barcelona",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "58:05",
+    "score": 1265,
+    "competitionId": "7237513"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -219,6 +232,12 @@
   {
    "discipline": "10 Kilometres Road",
    "results": [
+    {
+     "season": "2011",
+     "mark": "27:57",
+     "venue": "Madrid (ESP)",
+     "date": "31 DEC 2011"
+    },
     {
      "season": "2012",
      "mark": "28:37",
@@ -267,6 +286,17 @@
      "date": "15 FEB 2026"
     }
    ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:10:56",
+     "venue": "Sydney (AUS)",
+     "date": "30 AUG 2026"
+    }
+   ]
   }
  ],
  "honours": [
@@ -309,7 +339,7 @@
     {
      "place": "6.",
      "discipline": "5000 Metres",
-     "competition": "World Athletics Championships, Budapest 2023",
+     "competition": "World Athletics Championships Budapest 2023",
      "mark": "13:12.65",
      "date": "27 AUG 2023"
     },
@@ -359,7 +389,7 @@
     {
      "place": "1.",
      "discipline": "5 Kilometres Road",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Riga 2023",
      "mark": "12:59",
      "date": "01 OCT 2023"
     }
@@ -488,14 +518,19 @@
  ],
  "worldRankings": [
   {
+   "eventGroup": "Men's Road Running",
+   "place": 61,
+   "rankingScore": 1175
+  },
+  {
    "eventGroup": "Men's Marathon",
-   "place": 141,
+   "place": 155,
    "rankingScore": 1187
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 1031,
-   "rankingScore": 1193
+   "place": 900,
+   "rankingScore": 1201
   }
  ],
  "representative": {
@@ -503,6 +538,7 @@
   "country": "Spain",
   "website": "https://www.pinedasport.com/"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/hagos-gebrhiwet-14477352"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/hagos-gebrhiwet-14477352"
 }

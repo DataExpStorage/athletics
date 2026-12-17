@@ -8,74 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "8:56.73",
-   "venue": "Nijmegen (NED)",
-   "date": "12 JUN 2013",
-   "resultScore": 1116,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:13.48",
-   "venue": "Shanghai Stadium, Shanghai (CHN)",
-   "date": "18 MAY 2013",
-   "resultScore": 1137,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "33:38.39",
-   "venue": "Addis Ababa (ETH)",
-   "date": "30 JUN 2013",
-   "resultScore": 1054,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:46",
-   "venue": "Rennes (FRA)",
-   "date": "12 OCT 2014",
-   "resultScore": 1076,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "31:35",
-   "venue": "Tilburg (NED)",
-   "date": "02 SEP 2012",
-   "resultScore": 1161,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "12 Kilometres Road",
-   "mark": "39:28",
-   "venue": "Spokane, WA (USA)",
-   "date": "03 MAY 2015",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "49:20",
-   "venue": "Utica, NY (USA)",
-   "date": "09 JUL 2017",
-   "resultScore": 1115,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "1:06:39",
-   "venue": "Houston, TX (USA)",
-   "date": "14 JAN 2018",
-   "resultScore": 1200,
+   "discipline": "Marathon",
+   "mark": "2:18:09",
+   "venue": "Dubai (UAE)",
+   "date": "07 JAN 2024",
+   "resultScore": 1230,
    "indoor": false,
    "notLegal": false
   },
@@ -89,11 +26,74 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:18:09=",
-   "venue": "Dubai (UAE)",
-   "date": "07 JAN 2024",
-   "resultScore": 1230,
+   "discipline": "Half Marathon",
+   "mark": "1:06:39",
+   "venue": "Houston, TX (USA)",
+   "date": "14 JAN 2018",
+   "resultScore": 1200,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "31:35",
+   "venue": "Tilburg (NED)",
+   "date": "02 SEP 2012",
+   "resultScore": 1161,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:13.48",
+   "venue": "Shanghai Stadium, Shanghai (CHN)",
+   "date": "18 MAY 2013",
+   "resultScore": 1137,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:56.73",
+   "venue": "Nijmegen (NED)",
+   "date": "12 JUN 2013",
+   "resultScore": 1116,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "49:20",
+   "venue": "Utica, NY (USA)",
+   "date": "09 JUL 2017",
+   "resultScore": 1115,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:46",
+   "venue": "Rennes (FRA)",
+   "date": "12 OCT 2014",
+   "resultScore": 1076,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "33:38.39",
+   "venue": "Addis Ababa (ETH)",
+   "date": "30 JUN 2013",
+   "resultScore": 1054,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "12 Kilometres Road",
+   "mark": "39:28",
+   "venue": "Spokane, WA (USA)",
+   "date": "03 MAY 2015",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -108,7 +108,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Meishan Renshou Half Marathon",
-   "listPosition": "92"
+   "listPosition": "95"
   },
   {
    "discipline": "Marathon",
@@ -119,48 +119,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "C&D Xiamen Marathon",
-   "listPosition": "81"
+   "listPosition": "90"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-29",
-   "competition": "Yangzhou Half Marathon, Yangzhou",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "11",
-   "mark": "1:14:30",
-   "score": 1039,
-   "competitionId": "7235575"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-15",
-   "competition": "Meishan Renshou Half Marathon, Meishan",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "1",
-   "mark": "1:08:04",
-   "score": 1170,
-   "competitionId": "7235697"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-11",
-   "competition": "C&D Xiamen Marathon, Xiamen",
-   "country": "CHN",
-   "category": "GW",
-   "race": "F",
-   "place": "1",
-   "mark": "2:22:45",
-   "score": 1186,
-   "competitionId": "7235565"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-29",
+    "competition": "Yangzhou Half Marathon, Yangzhou",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "11",
+    "mark": "1:14:30",
+    "score": 1039,
+    "competitionId": "7235575"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-15",
+    "competition": "Meishan Renshou Half Marathon, Meishan",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "1",
+    "mark": "1:08:04",
+    "score": 1170,
+    "competitionId": "7235697"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-11",
+    "competition": "C&D Xiamen Marathon, Xiamen",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "2:22:45",
+    "score": 1186,
+    "competitionId": "7235565"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -461,16 +462,17 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 31,
+   "place": 38,
    "rankingScore": 1262
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 246,
+   "place": 252,
    "rankingScore": 1262
   }
  ],
  "representative": null,
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/ruti-aga-14534530"
+ "representativeAsOf": null,
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/ruti-aga-14534530"
 }

@@ -8,65 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "3:37.43",
-   "venue": "FBK Stadium, Hengelo (NED)",
-   "date": "10 JUN 2017",
-   "resultScore": 1141,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres Short Track",
-   "mark": "3:39.47",
-   "venue": "Pista Coberta de Catalunya, Sabadell (ESP) (i)",
-   "date": "08 FEB 2022",
-   "resultScore": 1164,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "7:39.62",
-   "venue": "Stadion Śląski, Chorzów (POL)",
-   "date": "05 SEP 2021",
-   "resultScore": 1179,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:52.10",
-   "venue": "Arena Toruń, Toruń (POL) (i)",
-   "date": "22 FEB 2022",
-   "resultScore": 1126,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "13:15.61",
-   "venue": "FBK Stadium, Hengelo (NED)",
-   "date": "09 JUN 2019",
-   "resultScore": 1153,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "27:30.88",
-   "venue": "Nijmegen (NED)",
-   "date": "15 JUN 2019",
-   "resultScore": 1177,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "27:43",
-   "venue": "Houilles (FRA)",
-   "date": "29 DEC 2019",
-   "resultScore": 1158,
+   "discipline": "Marathon",
+   "mark": "2:04:22",
+   "venue": "Seoul (KOR)",
+   "date": "15 MAR 2026",
+   "resultScore": 1234,
    "indoor": false,
    "notLegal": false
   },
@@ -80,12 +26,66 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:04:22",
-   "venue": "Seoul (KOR)",
-   "date": "15 MAR 2026",
-   "resultScore": 1234,
+   "discipline": "3000 Metres",
+   "mark": "7:39.62",
+   "venue": "Stadion Śląski, Chorzów (POL)",
+   "date": "05 SEP 2021",
+   "resultScore": 1179,
    "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "27:30.88",
+   "venue": "Nijmegen (NED)",
+   "date": "15 JUN 2019",
+   "resultScore": 1177,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "3:39.47",
+   "venue": "Pista Coberta de Catalunya, Sabadell (ESP) (i)",
+   "date": "08 FEB 2022",
+   "resultScore": 1164,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:43",
+   "venue": "Houilles (FRA)",
+   "date": "29 DEC 2019",
+   "resultScore": 1158,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:15.61",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "09 JUN 2019",
+   "resultScore": 1153,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:37.43",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "10 JUN 2017",
+   "resultScore": 1141,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:52.10",
+   "venue": "Arena Toruń, Toruń (POL) (i)",
+   "date": "22 FEB 2022",
+   "resultScore": 1126,
+   "indoor": true,
    "notLegal": false
   }
  ],
@@ -99,7 +99,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Burj2Burj Half Marathon",
-   "listPosition": "582"
+   "listPosition": "642"
   },
   {
    "discipline": "Marathon",
@@ -110,60 +110,73 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Seoul Marathon",
-   "listPosition": "28"
+   "listPosition": "29"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-13",
-   "competition": "Harbin Marathon, Harbin",
-   "country": "CHN",
-   "category": "B",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7240795"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-05-24",
-   "competition": "Lanzhou Marathon, Lanzhou",
-   "country": "CHN",
-   "category": "A",
-   "race": "F",
-   "place": "2",
-   "mark": "2:12:51",
-   "score": 1079,
-   "competitionId": "7235588"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-15",
-   "competition": "Seoul Marathon, Seoul",
-   "country": "KOR",
-   "category": "GW",
-   "race": "F",
-   "place": "1",
-   "mark": "2:04:22",
-   "score": 1234,
-   "competitionId": "7235569"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-08",
-   "competition": "Burj2Burj Half Marathon, Dubai",
-   "country": "UAE",
-   "category": "B",
-   "race": "F",
-   "place": "9",
-   "mark": "1:02:25",
-   "score": 1091,
-   "competitionId": "7237869"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-06",
+    "competition": "Shanghai Marathon, Shanghai",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235577"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-13",
+    "competition": "Harbin Marathon, Harbin",
+    "country": "CHN",
+    "category": "B",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7240795"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-05-24",
+    "competition": "Lanzhou Marathon, Lanzhou",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "2:12:51",
+    "score": 1079,
+    "competitionId": "7235588"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-15",
+    "competition": "Seoul Marathon, Seoul",
+    "country": "KOR",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "2:04:22",
+    "score": 1234,
+    "competitionId": "7235569"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-08",
+    "competition": "Burj2Burj Half Marathon, Dubai",
+    "country": "UAE",
+    "category": "B",
+    "race": "F",
+    "place": "9",
+    "mark": "1:02:25",
+    "score": 1091,
+    "competitionId": "7237869"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -264,12 +277,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 19,
+   "place": 20,
    "rankingScore": 1305
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 186,
+   "place": 185,
    "rankingScore": 1305
   }
  ],
@@ -278,6 +291,7 @@
   "country": "Netherlands",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/haftu-teklu-14757121"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/haftu-teklu-14757121"
 }
