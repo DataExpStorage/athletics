@@ -8,11 +8,38 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:10.96",
-   "venue": "Dubai (UAE)",
-   "date": "27 APR 2012",
-   "resultScore": 1119,
+   "discipline": "Marathon",
+   "mark": "2:16:12",
+   "venue": "Amsterdam (NED)",
+   "date": "18 OCT 2026",
+   "resultScore": 1249,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:05:57",
+   "venue": "Houston, TX (USA)",
+   "date": "11 JAN 2026",
+   "resultScore": 1214,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:50.02",
+   "venue": "Bislett Stadion, Oslo (NOR)",
+   "date": "13 JUN 2013",
+   "resultScore": 1182,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:54",
+   "venue": "Boston, MA (USA)",
+   "date": "15 APR 2017",
+   "resultScore": 1175,
    "indoor": false,
    "notLegal": false
   },
@@ -31,7 +58,7 @@
    "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
    "date": "07 FEB 2015",
    "resultScore": 1164,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -40,16 +67,7 @@
    "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
    "date": "07 FEB 2015",
    "resultScore": 1164,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:50.02",
-   "venue": "Bislett Stadion, Oslo (NOR)",
-   "date": "13 JUN 2013",
-   "resultScore": 1182,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -58,6 +76,42 @@
    "venue": "Palo Alto, CA (USA)",
    "date": "02 MAY 2015",
    "resultScore": 1163,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "31:37",
+   "venue": "Boston, MA (USA)",
+   "date": "25 JUN 2017",
+   "resultScore": 1159,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Miles Road",
+   "mark": "51:38",
+   "venue": "Pittsburgh, PA (USA)",
+   "date": "06 NOV 2016",
+   "resultScore": 1158,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:10.96",
+   "venue": "Dubai (UAE)",
+   "date": "27 APR 2012",
+   "resultScore": 1119,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "49:41",
+   "venue": "Utica, NY (USA)",
+   "date": "09 JUL 2017",
+   "resultScore": 1104,
    "indoor": false,
    "notLegal": false
   },
@@ -71,11 +125,11 @@
    "notLegal": false
   },
   {
-   "discipline": "5 Kilometres Road",
-   "mark": "14:54",
-   "venue": "Boston, MA (USA)",
-   "date": "15 APR 2017",
-   "resultScore": 1175,
+   "discipline": "12 Kilometres Road",
+   "mark": "39:27",
+   "venue": "Spokane, WA (USA)",
+   "date": "06 MAY 2018",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   },
@@ -96,60 +150,6 @@
    "resultScore": 0,
    "indoor": false,
    "notLegal": true
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "31:37",
-   "venue": "Boston, MA (USA)",
-   "date": "25 JUN 2017",
-   "resultScore": 1159,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "12 Kilometres Road",
-   "mark": "39:27",
-   "venue": "Spokane, WA (USA)",
-   "date": "06 MAY 2018",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "49:41",
-   "venue": "Utica, NY (USA)",
-   "date": "09 JUL 2017",
-   "resultScore": 1104,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Miles Road",
-   "mark": "51:38",
-   "venue": "Pittsburgh, PA (USA)",
-   "date": "06 NOV 2016",
-   "resultScore": 1158,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "1:05:57",
-   "venue": "Houston, TX (USA)",
-   "date": "11 JAN 2026",
-   "resultScore": 1214,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:16:12",
-   "venue": "Amsterdam (NED)",
-   "date": "18 OCT 2026",
-   "resultScore": 1249,
-   "indoor": false,
-   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -162,7 +162,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "BOLDERBoulder",
-   "listPosition": "422"
+   "listPosition": "429"
   },
   {
    "discipline": "Half Marathon",
@@ -184,72 +184,73 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS Amsterdam Marathon",
-   "listPosition": "8"
+   "listPosition": "9"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-18",
-   "competition": "TCS Amsterdam Marathon, Amsterdam",
-   "country": "NED",
-   "category": "GW",
-   "race": "F",
-   "place": "1",
-   "mark": "2:16:12",
-   "score": 1249,
-   "competitionId": "7235581"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-05-25",
-   "competition": "BOLDERBoulder, Boulder, CO - Elite Event",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "7",
-   "mark": "33:27",
-   "score": 1064,
-   "competitionId": "7238420"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-05-03",
-   "competition": "UPMC Health Plan Pittsburgh Half Marathon, Pittsburgh, PA",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "1:08:39",
-   "score": 1158,
-   "competitionId": "7240794"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-02-22",
-   "competition": "Daegu Marathon, Daegu",
-   "country": "KOR",
-   "category": "A",
-   "race": "F",
-   "place": "2",
-   "mark": "2:19:54",
-   "score": 1213,
-   "competitionId": "7235573"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-01-11",
-   "competition": "Aramco Houston Half Marathon, Houston, TX",
-   "country": "USA",
-   "category": "B",
-   "race": "F",
-   "place": "3",
-   "mark": "1:05:57",
-   "score": 1214,
-   "competitionId": "7236794"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-18",
+    "competition": "TCS Amsterdam Marathon, Amsterdam",
+    "country": "NED",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "2:16:12",
+    "score": 1249,
+    "competitionId": "7235581"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-05-25",
+    "competition": "BOLDERBoulder, Boulder, CO",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "7",
+    "mark": "33:27",
+    "score": 1064,
+    "competitionId": "7238420"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-05-03",
+    "competition": "UPMC Health Plan Pittsburgh Half Marathon, Pittsburgh, PA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "1:08:39",
+    "score": 1158,
+    "competitionId": "7240794"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-02-22",
+    "competition": "Daegu Marathon, Daegu",
+    "country": "KOR",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "2:19:54",
+    "score": 1213,
+    "competitionId": "7235573"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-01-11",
+    "competition": "Aramco Houston Half Marathon, Houston, TX",
+    "country": "USA",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "1:05:57",
+    "score": 1214,
+    "competitionId": "7236794"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "2 Miles",
@@ -263,7 +264,7 @@
     {
      "season": "2015",
      "mark": "9:29.03",
-     "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
+     "venue": "Reggie Lewis Center, Boston, MA (USA)",
      "date": "07 FEB 2015"
     }
    ]
@@ -274,7 +275,7 @@
     {
      "season": "2015",
      "mark": "9:29.03",
-     "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
+     "venue": "Reggie Lewis Center, Boston, MA (USA)",
      "date": "07 FEB 2015"
     }
    ]
@@ -307,9 +308,9 @@
     },
     {
      "season": "2014",
-     "mark": "15:33",
-     "venue": "San José (USA)",
-     "date": "27 NOV 2014"
+     "mark": "15:14",
+     "venue": "Westfield, MA (USA)",
+     "date": "24 MAY 2014"
     },
     {
      "season": "2015",
@@ -340,6 +341,12 @@
   {
    "discipline": "8 Kilometres Road",
    "results": [
+    {
+     "season": "2015",
+     "mark": "24:58",
+     "venue": "New Orleans, LA (USA)",
+     "date": "15 MAR 2015"
+    },
     {
      "season": "2016",
      "mark": "25:56",
@@ -650,7 +657,7 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 11,
+   "place": 14,
    "rankingScore": 1312
   },
   {
@@ -660,7 +667,7 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 121,
+   "place": 123,
    "rankingScore": 1312
   }
  ],
@@ -669,6 +676,7 @@
   "country": "United States",
   "website": null
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/buze-diriba-14464196"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/buze-diriba-14464196"
 }

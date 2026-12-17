@@ -8,65 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:25.20",
-   "venue": "Dortmund (GER) (i)",
-   "date": "21 DEC 1997",
-   "resultScore": 1030,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres Short Track",
-   "mark": "4:25.20",
-   "venue": "Dortmund (GER) (i)",
-   "date": "21 DEC 1997",
-   "resultScore": 1030,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:53.06",
-   "venue": "SIAC Homebush, Sydney (AUS)",
-   "date": "22 AUG 1996",
-   "resultScore": 1129,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:57.3h",
-   "venue": "Nairobi (KEN)",
-   "date": "01 JUL 2006",
-   "resultScore": 1055,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "33:27.0h",
-   "venue": "Nairobi (KEN)",
-   "date": "15 JUN 2007",
-   "resultScore": 1064,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Road Race",
-   "mark": "26:38",
-   "venue": "Manchester, CT (USA)",
-   "date": "28 NOV 2024",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:20",
-   "venue": "Albany, NY (USA)",
-   "date": "05 JUN 2010",
-   "resultScore": 1125,
+   "discipline": "Marathon",
+   "mark": "2:19:50",
+   "venue": "London (GBR)",
+   "date": "22 APR 2012",
+   "resultScore": 1214,
    "indoor": false,
    "notLegal": false
   },
@@ -76,24 +22,6 @@
    "venue": "Boston, MA (USA)",
    "date": "26 JUN 2016",
    "resultScore": 1187,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "47:57",
-   "venue": "Utica, NY (USA)",
-   "date": "11 JUL 2010",
-   "resultScore": 1158,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Miles Road",
-   "mark": "54:56",
-   "venue": "Flint, MI (USA)",
-   "date": "22 AUG 2009",
-   "resultScore": 1065,
    "indoor": false,
    "notLegal": false
   },
@@ -116,11 +44,83 @@
    "notLegal": true
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:19:50",
-   "venue": "London (GBR)",
-   "date": "22 APR 2012",
-   "resultScore": 1214,
+   "discipline": "15 Kilometres Road",
+   "mark": "47:57",
+   "venue": "Utica, NY (USA)",
+   "date": "11 JUL 2010",
+   "resultScore": 1158,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:53.06",
+   "venue": "SIAC Homebush, Sydney (AUS)",
+   "date": "22 AUG 1996",
+   "resultScore": 1129,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:20",
+   "venue": "Albany, NY (USA)",
+   "date": "05 JUN 2010",
+   "resultScore": 1125,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Miles Road",
+   "mark": "54:56",
+   "venue": "Flint, MI (USA)",
+   "date": "22 AUG 2009",
+   "resultScore": 1065,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "33:27.0h",
+   "venue": "Nairobi (KEN)",
+   "date": "15 JUN 2007",
+   "resultScore": 1064,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:57.3h",
+   "venue": "Nairobi (KEN)",
+   "date": "01 JUL 2006",
+   "resultScore": 1055,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:25.20",
+   "venue": "Dortmund (GER) (i)",
+   "date": "21 DEC 1997",
+   "resultScore": 1030,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "4:25.20",
+   "venue": "Dortmund (GER) (i)",
+   "date": "21 DEC 1997",
+   "resultScore": 1030,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Road Race",
+   "mark": "26:38",
+   "venue": "Manchester, CT (USA)",
+   "date": "28 NOV 2024",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -135,36 +135,37 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS New York City Marathon",
-   "listPosition": "171"
+   "listPosition": "192"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-11-01",
-   "competition": "TCS New York City Marathon, New York, NY",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "4",
-   "mark": "2:25:42",
-   "score": 1158,
-   "competitionId": "7235564"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-05-24",
-   "competition": "Cape Town City Marathon, Green Point Stadium, Cape Town",
-   "country": "RSA",
-   "category": "B",
-   "race": "F",
-   "place": "5",
-   "mark": "2:25:44",
-   "score": 1157,
-   "competitionId": "7237458"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-11-01",
+    "competition": "TCS New York City Marathon, New York, NY",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "4",
+    "mark": "2:25:42",
+    "score": 1158,
+    "competitionId": "7235564"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-05-24",
+    "competition": "Cape Town City Marathon, Green Point Stadium, Cape Town",
+    "country": "RSA",
+    "category": "B",
+    "race": "F",
+    "place": "5",
+    "mark": "2:25:44",
+    "score": 1157,
+    "competitionId": "7237458"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Road Race",
@@ -223,9 +224,9 @@
     },
     {
      "season": "2002",
-     "mark": "35:03",
-     "venue": "Clarksburg, WV (USA)",
-     "date": "27 JUL 2002"
+     "mark": "32:28",
+     "venue": "Pittsburgh, PA (USA)",
+     "date": "29 SEP 2002"
     },
     {
      "season": "2003",
@@ -240,10 +241,28 @@
      "date": "18 JUN 2005"
     },
     {
+     "season": "2006",
+     "mark": "32:02",
+     "venue": "New Orleans, LA (USA)",
+     "date": "15 APR 2006"
+    },
+    {
      "season": "2007",
      "mark": "32:28",
      "venue": "Green Bay, WI (USA)",
      "date": "09 JUN 2007"
+    },
+    {
+     "season": "2009",
+     "mark": "32:18",
+     "venue": "Atlanta, GA (USA)",
+     "date": "04 JUL 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "31:18",
+     "venue": "Atlanta, GA (USA)",
+     "date": "04 JUL 2010"
     },
     {
      "season": "2011",
@@ -387,6 +406,18 @@
      "date": "14 JUN 2009"
     },
     {
+     "season": "2011",
+     "mark": "1:09:00",
+     "venue": "New York, NY (USA)",
+     "date": "20 MAR 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "1:07:41",
+     "venue": "South Shields (GBR)",
+     "date": "16 SEP 2012"
+    },
+    {
      "season": "2013",
      "mark": "1:08:48",
      "venue": "Lisboa (POR)",
@@ -504,6 +535,12 @@
      "mark": "2:35:36",
      "venue": "Corniche, Doha (QAT)",
      "date": "27 SEP 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "2:25:09",
+     "venue": "Boston, MA (USA)",
+     "date": "11 OCT 2021"
     },
     {
      "season": "2022",
@@ -738,25 +775,26 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 89,
+   "place": 93,
    "rankingScore": 1208
   },
   {
    "eventGroup": "Women's Road Running",
-   "place": 264,
+   "place": 268,
    "rankingScore": 1108
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 632,
+   "place": 633,
    "rankingScore": 1208
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/edna-ngeringwony-kiplagat-014289137",
  "representative": {
   "name": "Merhawi KEFLEZIGHI",
   "country": "United States",
   "website": "http://www.hawimanagement.com"
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/edna-ngeringwony-kiplagat-014289137"
 }

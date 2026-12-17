@@ -8,47 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "800 Metres",
-   "mark": "2:08.04",
-   "venue": "Kampala (UGA)",
-   "date": "20 JUL 2017",
-   "resultScore": 1023,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres",
-   "mark": "4:18.80",
-   "venue": "Nijmegen (NED)",
-   "date": "27 MAY 2015",
-   "resultScore": 1059,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:52.39",
-   "venue": "FBK Stadium, Hengelo (NED)",
-   "date": "24 MAY 2015",
-   "resultScore": 1131,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:00.72",
-   "venue": "FBK Stadium, Hengelo (NED)",
-   "date": "09 JUN 2019",
-   "resultScore": 1162,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "31:01.04",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "16 JUL 2022",
-   "resultScore": 1192,
+   "discipline": "Marathon",
+   "mark": "2:18:26",
+   "venue": "Valencia (ESP)",
+   "date": "01 DEC 2024",
+   "resultScore": 1227,
    "indoor": false,
    "notLegal": false
   },
@@ -62,11 +26,11 @@
    "notLegal": false
   },
   {
-   "discipline": "12 Kilometres Road",
-   "mark": "38:09",
-   "venue": "Cape Town (RSA)",
-   "date": "19 MAY 2019",
-   "resultScore": 0,
+   "discipline": "10,000 Metres",
+   "mark": "31:01.04",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "16 JUL 2022",
+   "resultScore": 1192,
    "indoor": false,
    "notLegal": false
   },
@@ -89,11 +53,47 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:18:26",
-   "venue": "Valencia (ESP)",
-   "date": "01 DEC 2024",
-   "resultScore": 1227,
+   "discipline": "5000 Metres",
+   "mark": "15:00.72",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "09 JUN 2019",
+   "resultScore": 1162,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:52.39",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "24 MAY 2015",
+   "resultScore": 1131,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:18.80",
+   "venue": "Nijmegen (NED)",
+   "date": "27 MAY 2015",
+   "resultScore": 1059,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "2:08.04",
+   "venue": "Kampala (UGA)",
+   "date": "20 JUL 2017",
+   "resultScore": 1023,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "12 Kilometres Road",
+   "mark": "38:09",
+   "venue": "Cape Town (RSA)",
+   "date": "19 MAY 2019",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -108,7 +108,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Rimi Riga Half Marathon",
-   "listPosition": "100"
+   "listPosition": "105"
   },
   {
    "discipline": "Marathon",
@@ -119,72 +119,73 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Osaka Women's Marathon",
-   "listPosition": "36"
+   "listPosition": "40"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-24",
-   "competition": "Jakarta Running Festival - Half Marathon, Jakarta",
-   "country": "INA",
-   "category": "B",
-   "race": "F",
-   "place": "2",
-   "mark": "1:10:29",
-   "score": 1120,
-   "competitionId": "7236427"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "7",
-   "mark": "2:23:52",
-   "score": 1164,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-05-17",
-   "competition": "Rimi Riga Half Marathon, Riga - Elite Event",
-   "country": "LAT",
-   "category": "E",
-   "race": "F",
-   "place": "3",
-   "mark": "1:08:15",
-   "score": 1166,
-   "competitionId": "7238050"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-29",
-   "competition": "Yangzhou Half Marathon, Yangzhou",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "6",
-   "mark": "1:09:45",
-   "score": 1135,
-   "competitionId": "7235575"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-25",
-   "competition": "Osaka Women's Marathon, Osaka",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "1",
-   "mark": "2:19:31",
-   "score": 1217,
-   "competitionId": "7235936"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-24",
+    "competition": "Jakarta Running Festival - Half Marathon, Jakarta",
+    "country": "INA",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "1:10:29",
+    "score": 1120,
+    "competitionId": "7236427"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "7",
+    "mark": "2:23:52",
+    "score": 1164,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-05-17",
+    "competition": "Rimi Riga Half Marathon, Riga",
+    "country": "LAT",
+    "category": "E",
+    "race": "F",
+    "place": "3",
+    "mark": "1:08:15",
+    "score": 1166,
+    "competitionId": "7238050"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-29",
+    "competition": "Yangzhou Half Marathon, Yangzhou",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "6",
+    "mark": "1:09:45",
+    "score": 1135,
+    "competitionId": "7235575"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-25",
+    "competition": "Osaka Women's Marathon, Osaka",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "2:19:31",
+    "score": 1217,
+    "competitionId": "7235936"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -363,7 +364,7 @@
     {
      "place": "10.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "34:58",
      "date": "18 FEB 2023"
     },
@@ -447,17 +448,17 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 25,
+   "place": 29,
    "rankingScore": 1273
   },
   {
    "eventGroup": "Women's Road Running",
-   "place": 102,
+   "place": 101,
    "rankingScore": 1159
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 216,
+   "place": 220,
    "rankingScore": 1273
   }
  ],
@@ -466,6 +467,7 @@
   "country": "Great Britain & N.I.",
   "website": "http://www.mezzomanagement.com/"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/uganda/stella-chesang-14464203"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/stella-chesang-14464203"
 }

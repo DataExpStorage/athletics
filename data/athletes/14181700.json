@@ -8,22 +8,49 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "800 Metres",
-   "mark": "1:48.92",
-   "venue": "Liège (BEL)",
-   "date": "15 JUL 2015",
-   "resultScore": 1057,
+   "discipline": "Marathon",
+   "mark": "2:03:48",
+   "venue": "Valencia (ESP)",
+   "date": "03 DEC 2023",
+   "resultScore": 1245,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "800 Metres",
-   "mark": "1:47.4h",
-   "venue": "Addis Ababa (ETH)",
-   "date": "10 MAY 2012",
-   "resultScore": 1101,
-   "indoor": false,
-   "notLegal": true
+   "discipline": "Mile",
+   "mark": "3:54.02",
+   "venue": "Athlone (IRL) (i)",
+   "date": "17 FEB 2016",
+   "resultScore": 1208,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Short Track",
+   "mark": "3:54.02",
+   "venue": "Athlone (IRL) (i)",
+   "date": "17 FEB 2016",
+   "resultScore": 1208,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:41.69",
+   "venue": "Emirates Arena, Glasgow (GBR) (i)",
+   "date": "20 FEB 2016",
+   "resultScore": 1191,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:41.69",
+   "venue": "Emirates Arena, Glasgow (GBR) (i)",
+   "date": "20 FEB 2016",
+   "resultScore": 1191,
+   "indoor": true,
+   "notLegal": false
   },
   {
    "discipline": "1500 Metres",
@@ -35,48 +62,21 @@
    "notLegal": false
   },
   {
+   "discipline": "Half Marathon",
+   "mark": "59:58",
+   "venue": "Den Haag (NED)",
+   "date": "08 MAR 2020",
+   "resultScore": 1188,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "1500 Metres Short Track",
    "mark": "3:37.95",
    "venue": "Düsseldorf (GER) (i)",
    "date": "10 FEB 2012",
    "resultScore": 1186,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile",
-   "mark": "3:54.02",
-   "venue": "Athlone (IRL) (i)",
-   "date": "17 FEB 2016",
-   "resultScore": 1208,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile Short Track",
-   "mark": "3:54.02",
-   "venue": "Athlone (IRL) (i)",
-   "date": "17 FEB 2016",
-   "resultScore": 1208,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "7:41.69",
-   "venue": "Emirates Arena, Glasgow (GBR) (i)",
-   "date": "20 FEB 2016",
-   "resultScore": 1191,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:41.69",
-   "venue": "Emirates Arena, Glasgow (GBR) (i)",
-   "date": "20 FEB 2016",
-   "resultScore": 1191,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -87,6 +87,15 @@
    "resultScore": 1173,
    "indoor": false,
    "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:55",
+   "venue": "Madrid (ESP)",
+   "date": "02 JUN 2024",
+   "resultScore": 1154,
+   "indoor": false,
+   "notLegal": true
   },
   {
    "discipline": "10,000 Metres",
@@ -107,11 +116,11 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:55",
-   "venue": "Madrid (ESP)",
-   "date": "02 JUN 2024",
-   "resultScore": 1154,
+   "discipline": "800 Metres",
+   "mark": "1:47.4h",
+   "venue": "Addis Ababa (ETH)",
+   "date": "10 MAY 2012",
+   "resultScore": 1101,
    "indoor": false,
    "notLegal": true
   },
@@ -134,20 +143,11 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "59:58",
-   "venue": "Den Haag (NED)",
-   "date": "08 MAR 2020",
-   "resultScore": 1188,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:03:48",
-   "venue": "Valencia (ESP)",
-   "date": "03 DEC 2023",
-   "resultScore": 1245,
+   "discipline": "800 Metres",
+   "mark": "1:48.92",
+   "venue": "Liège (BEL)",
+   "date": "15 JUL 2015",
+   "resultScore": 1057,
    "indoor": false,
    "notLegal": false
   }
@@ -162,7 +162,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Tokyo Marathon",
-   "listPosition": "225"
+   "listPosition": "237"
   },
   {
    "discipline": "Marathon",
@@ -175,69 +175,70 @@
    "competition": "TCS Sydney Marathon Presented by ASICS"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-06",
-   "competition": "Shenyang Marathon, Shenyang",
-   "country": "CHN",
-   "category": "B",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7238739"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "8",
-   "mark": "2:06:41",
-   "score": 1180,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-26",
-   "competition": "The 36th Dalian Marathon, Dalian",
-   "country": "CHN",
-   "category": "B",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7236080"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-01",
-   "competition": "Tokyo Marathon, Tokyo",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "22",
-   "mark": "2:07:58",
-   "score": 1167,
-   "competitionId": "7236397"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-11",
-   "competition": "C&D Xiamen Marathon, Xiamen",
-   "country": "CHN",
-   "category": "GW",
-   "race": "F",
-   "place": "1",
-   "mark": "2:09:18",
-   "score": 1143,
-   "competitionId": "7235565"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-06",
+    "competition": "Shenyang Marathon, Shenyang",
+    "country": "CHN",
+    "category": "B",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7238739"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "8",
+    "mark": "2:06:41",
+    "score": 1180,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-26",
+    "competition": "The 36th Dalian Marathon, Dalian",
+    "country": "CHN",
+    "category": "B",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7236080"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-01",
+    "competition": "Tokyo Marathon, Tokyo",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "22",
+    "mark": "2:07:58",
+    "score": 1167,
+    "competitionId": "7236397"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-11",
+    "competition": "C&D Xiamen Marathon, Xiamen",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "2:09:18",
+    "score": 1143,
+    "competitionId": "7235565"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile",
@@ -257,7 +258,7 @@
     {
      "season": "2016",
      "mark": "3:54.02",
-     "venue": "Athlone (IRL) (i)",
+     "venue": "Athlone (IRL)",
      "date": "17 FEB 2016"
     }
    ]
@@ -268,7 +269,7 @@
     {
      "season": "2016",
      "mark": "3:54.02",
-     "venue": "Athlone (IRL) (i)",
+     "venue": "Athlone (IRL)",
      "date": "17 FEB 2016"
     }
    ]
@@ -293,6 +294,12 @@
      "mark": "28:54",
      "venue": "Des Moines, IA (USA)",
      "date": "26 APR 2015"
+    },
+    {
+     "season": "2024",
+     "mark": "26:55",
+     "venue": "Madrid (ESP)",
+     "date": "02 JUN 2024"
     }
    ]
   },
@@ -479,12 +486,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 36,
+   "place": 39,
    "rankingScore": 1274
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 293,
+   "place": 294,
    "rankingScore": 1274
   }
  ],
@@ -493,6 +500,7 @@
   "country": "Belgium",
   "website": "https://www.sport.be/personae/"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/dawit-wolde-14181700"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/dawit-wolde-14181700"
 }

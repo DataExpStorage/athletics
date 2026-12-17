@@ -8,47 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "7:49.23",
-   "venue": "Bislett Stadion, Oslo (NOR)",
-   "date": "13 JUN 2019",
-   "resultScore": 1120,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "12:58.28",
-   "venue": "FBK Stadium, Hengelo (NED)",
-   "date": "08 JUN 2021",
-   "resultScore": 1216,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "27:00.24",
-   "venue": "FBK Stadium, Hengelo (NED)",
-   "date": "05 JUN 2022",
-   "resultScore": 1226,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "13:40",
-   "venue": "Lille (FRA)",
-   "date": "09 NOV 2019",
-   "resultScore": 1067,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "27:47",
-   "venue": "Dongio (SUI)",
-   "date": "22 APR 2019",
-   "resultScore": 1152,
+   "discipline": "Marathon",
+   "mark": "2:03:17",
+   "venue": "Berlin (GER)",
+   "date": "29 SEP 2024",
+   "resultScore": 1255,
    "indoor": false,
    "notLegal": false
   },
@@ -62,11 +26,47 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:03:17",
-   "venue": "Berlin (GER)",
-   "date": "29 SEP 2024",
-   "resultScore": 1255,
+   "discipline": "10,000 Metres",
+   "mark": "27:00.24",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "05 JUN 2022",
+   "resultScore": 1226,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "12:58.28",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "08 JUN 2021",
+   "resultScore": 1216,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:47",
+   "venue": "Dongio (SUI)",
+   "date": "22 APR 2019",
+   "resultScore": 1152,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:49.23",
+   "venue": "Bislett Stadion, Oslo (NOR)",
+   "date": "13 JUN 2019",
+   "resultScore": 1120,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "13:40",
+   "venue": "Lille (FRA)",
+   "date": "09 NOV 2019",
+   "resultScore": 1067,
    "indoor": false,
    "notLegal": false
   }
@@ -81,7 +81,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Meishan Renshou Half Marathon",
-   "listPosition": "343"
+   "listPosition": "365"
   },
   {
    "discipline": "Marathon",
@@ -92,48 +92,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Bank of America Chicago Marathon",
-   "listPosition": "15"
+   "listPosition": "18"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:03:46",
-   "score": 1246,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-20",
-   "competition": "Boston Marathon, Boston, MA",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "10",
-   "mark": "2:05:35",
-   "score": 1192,
-   "competitionId": "7235561"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-15",
-   "competition": "Meishan Renshou Half Marathon, Meishan",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "5",
-   "mark": "1:01:34",
-   "score": 1124,
-   "competitionId": "7235697"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:03:46",
+    "score": 1246,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-20",
+    "competition": "Boston Marathon, Boston, MA",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "10",
+    "mark": "2:05:35",
+    "score": 1192,
+    "competitionId": "7235561"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-15",
+    "competition": "Meishan Renshou Half Marathon, Meishan",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "5",
+    "mark": "1:01:34",
+    "score": 1124,
+    "competitionId": "7235697"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -259,7 +260,7 @@
     {
      "place": "6.",
      "discipline": "Marathon",
-     "competition": "World Athletics Championships, Budapest 2023",
+     "competition": "World Athletics Championships Budapest 2023",
      "mark": "2:10:43",
      "date": "27 AUG 2023"
     }
@@ -293,12 +294,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 10,
+   "place": 11,
    "rankingScore": 1321
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 142,
+   "place": 141,
    "rankingScore": 1321
   }
  ],
@@ -307,6 +308,7 @@
   "country": "United States",
   "website": "http://www.esmintl.com"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/milkesa-mengesha-14805798"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-17",
+ "source": "https://www.worldathletics.org/en/athletes/milkesa-mengesha-14805798"
 }
