@@ -8,11 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "32:38",
-   "venue": "Addis Ababa (ETH)",
-   "date": "23 JAN 2022",
-   "resultScore": 1106,
+   "discipline": "Marathon",
+   "mark": "2:19:09",
+   "venue": "Seoul (KOR)",
+   "date": "15 MAR 2026",
+   "resultScore": 1221,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:09:57",
+   "venue": "Zwolle (NED)",
+   "date": "15 JUN 2019",
+   "resultScore": 1131,
    "indoor": false,
    "notLegal": false
   },
@@ -26,20 +35,11 @@
    "notLegal": true
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:09:57",
-   "venue": "Zwolle (NED)",
-   "date": "15 JUN 2019",
-   "resultScore": 1131,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:19:09",
-   "venue": "Seoul (KOR)",
-   "date": "15 MAR 2026",
-   "resultScore": 1221,
+   "discipline": "10 Kilometres Road",
+   "mark": "32:38",
+   "venue": "Addis Ababa (ETH)",
+   "date": "23 JAN 2022",
+   "resultScore": 1106,
    "indoor": false,
    "notLegal": false
   }
@@ -54,48 +54,61 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Seoul Marathon",
-   "listPosition": "30"
+   "listPosition": "34"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "4",
-   "mark": "2:22:57",
-   "score": 1173,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-05-24",
-   "competition": "Lanzhou Marathon, Lanzhou",
-   "country": "CHN",
-   "category": "A",
-   "race": "F",
-   "place": "1",
-   "mark": "2:29:54",
-   "score": 1118,
-   "competitionId": "7235588"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-15",
-   "competition": "Seoul Marathon, Seoul",
-   "country": "KOR",
-   "category": "GW",
-   "race": "F",
-   "place": "1",
-   "mark": "2:19:09",
-   "score": 1221,
-   "competitionId": "7235569"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-06",
+    "competition": "Shanghai Marathon, Shanghai",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235577"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "4",
+    "mark": "2:22:57",
+    "score": 1173,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-05-24",
+    "competition": "Lanzhou Marathon, Lanzhou",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "2:29:54",
+    "score": 1118,
+    "competitionId": "7235588"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-15",
+    "competition": "Seoul Marathon, Seoul",
+    "country": "KOR",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "2:19:09",
+    "score": 1221,
+    "competitionId": "7235569"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -105,6 +118,12 @@
      "mark": "35:47",
      "venue": "Dubai (UAE)",
      "date": "03 JUN 2017"
+    },
+    {
+     "season": "2021",
+     "mark": "31:42",
+     "venue": "Madrid (ESP)",
+     "date": "31 DEC 2021"
     },
     {
      "season": "2022",
@@ -196,12 +215,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 18,
+   "place": 22,
    "rankingScore": 1292
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 169,
+   "place": 172,
    "rankingScore": 1292
   }
  ],
@@ -210,6 +229,7 @@
   "country": "Netherlands",
   "website": "https://www.globalsportscommunication.nl"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/haven-hailu-desse-14816253"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-18",
+ "source": "https://www.worldathletics.org/en/athletes/haven-hailu-desse-14816253"
 }

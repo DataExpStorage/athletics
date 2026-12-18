@@ -8,11 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "9:35.47",
-   "venue": "Assela (ETH)",
-   "date": "26 MAY 2018",
-   "resultScore": 990,
+   "discipline": "10 Kilometres Road",
+   "mark": "29:55",
+   "venue": "Valencia (ESP)",
+   "date": "11 JAN 2026",
+   "resultScore": 1252,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:05:21",
+   "venue": "Copenhagen (DEN)",
+   "date": "14 SEP 2025",
+   "resultScore": 1227,
    "indoor": false,
    "notLegal": false
   },
@@ -35,15 +44,6 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "29:55",
-   "venue": "Valencia (ESP)",
-   "date": "11 JAN 2026",
-   "resultScore": 1252,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "20 Kilometres Road",
    "mark": "1:11:26",
    "venue": "Cassis (FRA)",
@@ -53,11 +53,11 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:05:21",
-   "venue": "Copenhagen (DEN)",
-   "date": "14 SEP 2025",
-   "resultScore": 1227,
+   "discipline": "3000 Metres",
+   "mark": "9:35.47",
+   "venue": "Assela (ETH)",
+   "date": "26 MAY 2018",
+   "resultScore": 990,
    "indoor": false,
    "notLegal": false
   }
@@ -86,93 +86,94 @@
    "listPosition": "23"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-11-15",
-   "competition": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon, Hong Kong",
-   "country": "HKG",
-   "category": "GL",
-   "race": "F",
-   "place": "1",
-   "mark": "1:09:04",
-   "score": 1149,
-   "competitionId": "7241749"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-04",
-   "competition": "Cardiff Half Marathon, Cardiff",
-   "country": "GBR",
-   "category": "C",
-   "race": "F",
-   "place": "2",
-   "mark": "1:05:54",
-   "score": 1215,
-   "competitionId": "7240793"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-08-23",
-   "competition": "Antrim Coast Half Marathon, Larne",
-   "country": "GBR",
-   "category": "C",
-   "race": "F",
-   "place": "3",
-   "mark": "1:07:12",
-   "score": 1188,
-   "competitionId": "7238724"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-04-26",
-   "competition": "TCS World 10K Bengaluru, Bengaluru",
-   "country": "IND",
-   "category": "B",
-   "race": "F",
-   "place": "8",
-   "mark": "31:43",
-   "score": 1154,
-   "competitionId": "7236016"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-29",
-   "competition": "Yangzhou Half Marathon, Yangzhou",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "4",
-   "mark": "1:07:38",
-   "score": 1179,
-   "competitionId": "7235575"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-14",
-   "competition": "Ras Al Khaimah Half Marathon, Ras Al Khaimah",
-   "country": "UAE",
-   "category": "B",
-   "race": "F",
-   "place": "14",
-   "mark": "1:10:18",
-   "score": 1123,
-   "competitionId": "7237781"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-01-11",
-   "competition": "10K Valencia Ibercaja by Kiprun, Valencia",
-   "country": "ESP",
-   "category": "E",
-   "race": "F",
-   "place": "4",
-   "mark": "29:55",
-   "score": 1252,
-   "competitionId": "7235984"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-11-15",
+    "competition": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon, Hong Kong",
+    "country": "HKG",
+    "category": "GL",
+    "race": "F",
+    "place": "1",
+    "mark": "1:09:04",
+    "score": 1149,
+    "competitionId": "7241749"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-04",
+    "competition": "Cardiff Half Marathon, Cardiff",
+    "country": "GBR",
+    "category": "C",
+    "race": "F",
+    "place": "2",
+    "mark": "1:05:54",
+    "score": 1215,
+    "competitionId": "7240793"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-08-23",
+    "competition": "Antrim Coast Half Marathon, Larne",
+    "country": "GBR",
+    "category": "C",
+    "race": "F",
+    "place": "3",
+    "mark": "1:07:12",
+    "score": 1188,
+    "competitionId": "7238724"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-04-26",
+    "competition": "TCS World 10K Bengaluru, Bengaluru",
+    "country": "IND",
+    "category": "B",
+    "race": "F",
+    "place": "8",
+    "mark": "31:43",
+    "score": 1154,
+    "competitionId": "7236016"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-29",
+    "competition": "Yangzhou Half Marathon, Yangzhou",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "4",
+    "mark": "1:07:38",
+    "score": 1179,
+    "competitionId": "7235575"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-14",
+    "competition": "Ras Al Khaimah Half Marathon, Ras Al Khaimah",
+    "country": "UAE",
+    "category": "B",
+    "race": "F",
+    "place": "14",
+    "mark": "1:10:18",
+    "score": 1123,
+    "competitionId": "7237781"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-01-11",
+    "competition": "10K Valencia Ibercaja by Kiprun, Valencia",
+    "country": "ESP",
+    "category": "E",
+    "race": "F",
+    "place": "4",
+    "mark": "29:55",
+    "score": 1252,
+    "competitionId": "7235984"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -282,14 +283,9 @@
    "rankingScore": 1245
   },
   {
-   "eventGroup": "Women's 10,000m",
-   "place": 17,
-   "rankingScore": 1220
-  },
-  {
    "eventGroup": "Women's Overall Ranking",
-   "place": 332,
-   "rankingScore": 1245
+   "place": 290,
+   "rankingScore": 1253
   }
  ],
  "representative": {
@@ -297,6 +293,7 @@
   "country": "Great Britain & N.I.",
   "website": "https://www.moyo-sports.com"
  },
- "fetched": "2026-11-17",
- "source": "https://worldathletics.org/athletes/ethiopia/wede-kefale-14786747"
+ "representativeAsOf": "2026-11-17",
+ "fetched": "2026-12-18",
+ "source": "https://www.worldathletics.org/en/athletes/wede-kefale-14786747"
 }

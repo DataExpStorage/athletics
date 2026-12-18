@@ -8,20 +8,47 @@
  "male": true,
  "personalBests": [
   {
+   "discipline": "Marathon",
+   "mark": "2:03:40",
+   "venue": "Valencia (ESP)",
+   "date": "06 DEC 2026",
+   "resultScore": 1248,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "12:54.22",
+   "venue": "FBK Stadium, Hengelo (NED)",
+   "date": "08 JUN 2021",
+   "resultScore": 1231,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:06",
+   "venue": "Lisboa (POR)",
+   "date": "12 MAR 2023",
+   "resultScore": 1223,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:26",
+   "venue": "Laredo (ESP)",
+   "date": "17 MAR 2019",
+   "resultScore": 1185,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "3000 Metres",
    "mark": "7:39.77",
    "venue": "Sports Park Mladost, Zagreb (CRO)",
    "date": "11 SEP 2022",
    "resultScore": 1178,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:50.39",
-   "venue": "Helmut-Körnig-Halle, Dortmund (GER) (i)",
-   "date": "12 FEB 2022",
-   "resultScore": 1136,
    "indoor": false,
    "notLegal": false
   },
@@ -40,34 +67,7 @@
    "venue": "Helmut-Körnig-Halle, Dortmund (GER) (i)",
    "date": "12 FEB 2022",
    "resultScore": 1152,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "12:54.22",
-   "venue": "FBK Stadium, Hengelo (NED)",
-   "date": "08 JUN 2021",
-   "resultScore": 1231,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "28:52.27",
-   "venue": "Stade Omnisport de JAPOMA, Douala (CMR)",
-   "date": "22 JUN 2024",
-   "resultScore": 1053,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "27:26",
-   "venue": "Laredo (ESP)",
-   "date": "17 MAR 2019",
-   "resultScore": 1185,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -80,20 +80,20 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "59:06",
-   "venue": "Lisboa (POR)",
-   "date": "12 MAR 2023",
-   "resultScore": 1223,
-   "indoor": false,
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:50.39",
+   "venue": "Helmut-Körnig-Halle, Dortmund (GER) (i)",
+   "date": "12 FEB 2022",
+   "resultScore": 1136,
+   "indoor": true,
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:03:40",
-   "venue": "Valencia (ESP)",
-   "date": "06 DEC 2026",
-   "resultScore": 1248,
+   "discipline": "10,000 Metres",
+   "mark": "28:52.27",
+   "venue": "Stade Omnisport de JAPOMA, Douala (CMR)",
+   "date": "22 JUN 2024",
+   "resultScore": 1053,
    "indoor": false,
    "notLegal": false
   }
@@ -111,33 +111,34 @@
    "listPosition": "16"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-12-06",
-   "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
-   "country": "ESP",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:03:40",
-   "score": 1248,
-   "competitionId": "7235578"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-02-01",
-   "competition": "Dubai Marathon, Dubai",
-   "country": "UAE",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "2:04:00",
-   "score": 1241,
-   "competitionId": "7237510"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-06",
+    "competition": "Maratón Valencia Trinidad Alfonso Zurich, Valencia",
+    "country": "ESP",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:03:40",
+    "score": 1248,
+    "competitionId": "7235578"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-02-01",
+    "competition": "Dubai Marathon, Dubai",
+    "country": "UAE",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "2:04:00",
+    "score": 1241,
+    "competitionId": "7237510"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "2 Miles",
@@ -151,7 +152,7 @@
     {
      "season": "2022",
      "mark": "8:27.18",
-     "venue": "Helmut-Körnig-Halle, Dortmund (GER) (i)",
+     "venue": "Helmut-Körnig-Halle, Dortmund (GER)",
      "date": "12 FEB 2022"
     }
    ]
@@ -162,7 +163,7 @@
     {
      "season": "2022",
      "mark": "8:27.18",
-     "venue": "Helmut-Körnig-Halle, Dortmund (GER) (i)",
+     "venue": "Helmut-Körnig-Halle, Dortmund (GER)",
      "date": "12 FEB 2022"
     }
    ]
@@ -287,12 +288,24 @@
    ]
   }
  ],
- "worldRankings": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 28,
+   "rankingScore": 1288
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 235,
+   "rankingScore": 1288
+  }
+ ],
  "representative": {
   "name": "Monica PONT CHAFER",
   "country": "Spain",
   "website": null
  },
- "fetched": "2026-12-07",
- "source": "https://worldathletics.org/athletes/ethiopia/nibret-melak-14840778"
+ "representativeAsOf": "2026-12-07",
+ "fetched": "2026-12-18",
+ "source": "https://www.worldathletics.org/en/athletes/nibret-melak-14840778"
 }
