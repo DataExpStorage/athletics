@@ -8,6 +8,15 @@
  "male": true,
  "personalBests": [
   {
+   "discipline": "Marathon",
+   "mark": "2:02:59",
+   "venue": "London (GBR)",
+   "date": "26 APR 2026",
+   "resultScore": 1261,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "10,000 Metres",
    "mark": "26:57.33",
    "venue": "Hayward Field, Eugene, OR (USA)",
@@ -17,11 +26,20 @@
    "notLegal": false
   },
   {
-   "discipline": "Road Race",
-   "mark": "34:26",
-   "venue": "Castelbuono (ITA)",
-   "date": "26 JUL 2026",
-   "resultScore": 0,
+   "discipline": "Half Marathon",
+   "mark": "59:13",
+   "venue": "South Shields (GBR)",
+   "date": "08 SEP 2019",
+   "resultScore": 1210,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:37",
+   "venue": "Praha (CZE)",
+   "date": "01 APR 2017",
+   "resultScore": 1202,
    "indoor": false,
    "notLegal": false
   },
@@ -44,29 +62,11 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "59:37",
-   "venue": "Praha (CZE)",
-   "date": "01 APR 2017",
-   "resultScore": 1202,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "59:13",
-   "venue": "South Shields (GBR)",
-   "date": "08 SEP 2019",
-   "resultScore": 1210,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:02:59",
-   "venue": "London (GBR)",
-   "date": "26 APR 2026",
-   "resultScore": 1261,
+   "discipline": "Road Race",
+   "mark": "34:26",
+   "venue": "Castelbuono (ITA)",
+   "date": "26 JUL 2026",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -94,57 +94,58 @@
    "listPosition": "7"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-18",
-   "competition": "Bank of China Beijing Marathon, Beijing",
-   "country": "CHN",
-   "category": "A",
-   "race": "F",
-   "place": "1",
-   "mark": "2:03:10",
-   "score": 1257,
-   "competitionId": "7235591"
-  },
-  {
-   "discipline": "Road Race",
-   "date": "2026-07-26",
-   "competition": "Giro Podistico Internazionale di Castelbuono, Castelbuono - Non-standard distance: 11,273m",
-   "country": "ITA",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "34:26",
-   "score": 0,
-   "competitionId": "7240790"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-26",
-   "competition": "TCS London Marathon, London",
-   "country": "GBR",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:02:59",
-   "score": 1261,
-   "competitionId": "7235562"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-16",
-   "competition": "Doha Marathon by Ooredoo, Doha - Elite Event",
-   "country": "QAT",
-   "category": "A",
-   "race": "F",
-   "place": "1",
-   "mark": "2:05:40",
-   "score": 1210,
-   "competitionId": "7235566"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-18",
+    "competition": "Bank of China Beijing Marathon, Beijing",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "2:03:10",
+    "score": 1257,
+    "competitionId": "7235591"
+   },
+   {
+    "discipline": "Road Race",
+    "date": "2026-07-26",
+    "competition": "Giro Podistico Internazionale di Castelbuono, Castelbuono",
+    "country": "ITA",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "34:26",
+    "score": 0,
+    "competitionId": "7240790"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-26",
+    "competition": "TCS London Marathon, London",
+    "country": "GBR",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:02:59",
+    "score": 1261,
+    "competitionId": "7235562"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-16",
+    "competition": "Doha Marathon by Ooredoo, Doha",
+    "country": "QAT",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "2:05:40",
+    "score": 1210,
+    "competitionId": "7235566"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Road Race",
@@ -348,7 +349,7 @@
     {
      "place": "1.",
      "discipline": "Marathon",
-     "competition": "World Athletics Championships, Oregon 2022",
+     "competition": "World Athletics Championships Oregon 2022",
      "mark": "2:05:36",
      "date": "17 JUL 2022"
     },
@@ -476,12 +477,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 12,
+   "place": 13,
    "rankingScore": 1314
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 160,
+   "place": 158,
    "rankingScore": 1314
   }
  ],
@@ -490,6 +491,7 @@
   "country": "Italy",
   "website": "http://www.demadonna.com"
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/tamirat-tola-14589459"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-18",
+ "source": "https://www.worldathletics.org/en/athletes/tamirat-tola-14589459"
 }

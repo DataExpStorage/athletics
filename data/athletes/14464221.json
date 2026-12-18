@@ -8,29 +8,29 @@
  "male": true,
  "personalBests": [
   {
+   "discipline": "Half Marathon",
+   "mark": "58:40",
+   "venue": "Valencia (ESP)",
+   "date": "24 OCT 2021",
+   "resultScore": 1240,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:04:07",
+   "venue": "Tokyo (JPN)",
+   "date": "01 MAR 2026",
+   "resultScore": 1239,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "3000 Metres",
    "mark": "7:30.96",
    "venue": "Bregyó Athletic Center, Székesfehérvár (HUN)",
    "date": "06 JUL 2021",
    "resultScore": 1233,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "7:40.69",
-   "venue": "Liévin (FRA) (i)",
-   "date": "13 FEB 2018",
-   "resultScore": 1197,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "2 Miles",
-   "mark": "8:26.11",
-   "venue": "Hayward Field, Eugene, OR (USA)",
-   "date": "25 MAY 2018",
-   "resultScore": 1117,
    "indoor": false,
    "notLegal": false
   },
@@ -44,6 +44,15 @@
    "notLegal": false
   },
   {
+   "discipline": "10 Miles Road",
+   "mark": "44:51",
+   "venue": "Amsterdam (NED)",
+   "date": "22 SEP 2024",
+   "resultScore": 1212,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "10,000 Metres",
    "mark": "27:17.18",
    "venue": "Hengelo (NED)",
@@ -53,12 +62,12 @@
    "notLegal": false
   },
   {
-   "discipline": "Road Race",
-   "mark": "33:56",
-   "venue": "Castelbuono (ITA)",
-   "date": "26 JUL 2023",
-   "resultScore": 0,
-   "indoor": false,
+   "discipline": "3000 Metres Short Track",
+   "mark": "7:40.69",
+   "venue": "Liévin (FRA) (i)",
+   "date": "13 FEB 2018",
+   "resultScore": 1197,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -89,29 +98,20 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Miles Road",
-   "mark": "44:51",
-   "venue": "Amsterdam (NED)",
-   "date": "22 SEP 2024",
-   "resultScore": 1212,
+   "discipline": "2 Miles",
+   "mark": "8:26.11",
+   "venue": "Hayward Field, Eugene, OR (USA)",
+   "date": "25 MAY 2018",
+   "resultScore": 1117,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "58:40",
-   "venue": "Valencia (ESP)",
-   "date": "24 OCT 2021",
-   "resultScore": 1240,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:04:07",
-   "venue": "Tokyo (JPN)",
-   "date": "01 MAR 2026",
-   "resultScore": 1239,
+   "discipline": "Road Race",
+   "mark": "33:56",
+   "venue": "Castelbuono (ITA)",
+   "date": "26 JUL 2023",
+   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -126,7 +126,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Scalata Al Castello",
-   "listPosition": "631"
+   "listPosition": "645"
   },
   {
    "discipline": "Marathon",
@@ -137,60 +137,61 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Tokyo Marathon",
-   "listPosition": "21"
+   "listPosition": "23"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-18",
-   "competition": "Bank of China Beijing Marathon, Beijing",
-   "country": "CHN",
-   "category": "A",
-   "race": "F",
-   "place": "2",
-   "mark": "2:04:34",
-   "score": 1231,
-   "competitionId": "7235591"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-05-31",
-   "competition": "Scalata Al Castello, Arezzo",
-   "country": "ITA",
-   "category": "F",
-   "race": "F",
-   "place": "7",
-   "mark": "29:11",
-   "score": 1025,
-   "competitionId": "7242463"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-04-26",
-   "competition": "TCS World 10K Bengaluru, Bengaluru",
-   "country": "IND",
-   "category": "B",
-   "race": "F",
-   "place": "18",
-   "mark": "29:15",
-   "score": 1019,
-   "competitionId": "7236016"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-01",
-   "competition": "Tokyo Marathon, Tokyo",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:04:07",
-   "score": 1239,
-   "competitionId": "7236397"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-18",
+    "competition": "Bank of China Beijing Marathon, Beijing",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "2:04:34",
+    "score": 1231,
+    "competitionId": "7235591"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-05-31",
+    "competition": "Scalata Al Castello, Arezzo",
+    "country": "ITA",
+    "category": "F",
+    "race": "F",
+    "place": "7",
+    "mark": "29:11",
+    "score": 1025,
+    "competitionId": "7242463"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-04-26",
+    "competition": "TCS World 10K Bengaluru, Bengaluru",
+    "country": "IND",
+    "category": "B",
+    "race": "F",
+    "place": "18",
+    "mark": "29:15",
+    "score": 1019,
+    "competitionId": "7236016"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-01",
+    "competition": "Tokyo Marathon, Tokyo",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:04:07",
+    "score": 1239,
+    "competitionId": "7236397"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "2 Miles",
@@ -405,6 +406,12 @@
    "discipline": "Marathon",
    "results": [
     {
+     "season": "2025",
+     "mark": "2:05:59",
+     "venue": "Boston, MA (USA)",
+     "date": "21 APR 2025"
+    },
+    {
      "season": "2026",
      "mark": "2:04:07",
      "venue": "Tokyo (JPN)",
@@ -548,17 +555,17 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 27,
+   "place": 30,
    "rankingScore": 1286
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 246,
+   "place": 248,
    "rankingScore": 1286
   },
   {
    "eventGroup": "Men's Road Running",
-   "place": 275,
+   "place": 290,
    "rankingScore": 1098
   }
  ],
@@ -567,6 +574,7 @@
   "country": "Spain",
   "website": null
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/muktar-edris-14464221"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-18",
+ "source": "https://www.worldathletics.org/en/athletes/muktar-edris-14464221"
 }

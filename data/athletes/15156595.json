@@ -8,6 +8,24 @@
  "male": true,
  "personalBests": [
   {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:51",
+   "venue": "Lille (FRA)",
+   "date": "04 APR 2026",
+   "resultScore": 1241,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:51",
+   "venue": "Valencia (ESP)",
+   "date": "11 JAN 2026",
+   "resultScore": 1241,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "5000 Metres",
    "mark": "13:03.27",
    "venue": "Stade Olympique de la Pontaise, Lausanne (SUI)",
@@ -22,24 +40,6 @@
    "venue": "Al Khobar (KSA)",
    "date": "13 DEC 2025",
    "resultScore": 1159,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:51",
-   "venue": "Valencia (ESP)",
-   "date": "11 JAN 2026",
-   "resultScore": 1241,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "26:51=",
-   "venue": "Lille (FRA)",
-   "date": "04 APR 2026",
-   "resultScore": 1241,
    "indoor": false,
    "notLegal": false
   },
@@ -78,7 +78,7 @@
   },
   {
    "discipline": "10 Kilometres Road",
-   "mark": "26:51=",
+   "mark": "26:51",
    "venue": "Lille (FRA)",
    "date": "04 APR 2026",
    "resultScore": 1241,
@@ -95,108 +95,109 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich",
-   "listPosition": "335"
+   "listPosition": "356"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-25",
-   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
-   "country": "ESP",
-   "category": "B",
-   "race": "F",
-   "place": "24",
-   "mark": "1:01:32",
-   "score": 1125,
-   "competitionId": "7236005"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-10-04",
-   "competition": "tRUNsylvania International 10K Brasov, Brasov",
-   "country": "ROU",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "27:01",
-   "score": 1225,
-   "competitionId": "7237512"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-08-21",
-   "competition": "Athletissima Lausanne, Stade Olympique de la Pontaise, Lausanne - Diamond Discipline",
-   "country": "SUI",
-   "category": "GW",
-   "race": "F",
-   "place": "9",
-   "mark": "13:03.27",
-   "score": 1198,
-   "competitionId": "7214027"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-07-10",
-   "competition": "Meeting International d’Athlétisme Herculis EBS, Stade Louis II, Monaco - Diamond Discipline",
-   "country": "MON",
-   "category": "GW",
-   "race": "F",
-   "place": "8",
-   "mark": "13:07.06",
-   "score": 1184,
-   "competitionId": "7214023"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-06-28",
-   "competition": "Meeting de Paris, Stade Charléty, Paris - Diamond Discipline",
-   "country": "FRA",
-   "category": "GW",
-   "race": "F",
-   "place": "15",
-   "mark": "13:15.41",
-   "score": 1154,
-   "competitionId": "7214022"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-05-23",
-   "competition": "Wanda Diamond League Xiamen, Egret Stadium, Xiamen - Diamond Discipline",
-   "country": "CHN",
-   "category": "GW",
-   "race": "F",
-   "place": "6",
-   "mark": "13:06.45",
-   "score": 1186,
-   "competitionId": "7214017"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-04-04",
-   "competition": "Urban Trail de Lille - 5 et 10km, Lille",
-   "country": "FRA",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "26:51",
-   "score": 1241,
-   "competitionId": "7236174"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-01-11",
-   "competition": "10K Valencia Ibercaja by Kiprun, Valencia",
-   "country": "ESP",
-   "category": "E",
-   "race": "F",
-   "place": "2",
-   "mark": "26:51",
-   "score": 1241,
-   "competitionId": "7235984"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-25",
+    "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "24",
+    "mark": "1:01:32",
+    "score": 1125,
+    "competitionId": "7236005"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-10-04",
+    "competition": "tRUNsylvania International 10K Brasov, Brasov",
+    "country": "ROU",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "27:01",
+    "score": 1225,
+    "competitionId": "7237512"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-08-21",
+    "competition": "Athletissima Lausanne, Stade Olympique de la Pontaise, Lausanne",
+    "country": "SUI",
+    "category": "GW",
+    "race": "F",
+    "place": "9",
+    "mark": "13:03.27",
+    "score": 1198,
+    "competitionId": "7214027"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-07-10",
+    "competition": "Meeting International d’Athlétisme Herculis EBS, Stade Louis II, Monaco",
+    "country": "MON",
+    "category": "GW",
+    "race": "F",
+    "place": "8",
+    "mark": "13:07.06",
+    "score": 1184,
+    "competitionId": "7214023"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-06-28",
+    "competition": "Meeting de Paris, Stade Charléty, Paris",
+    "country": "FRA",
+    "category": "GW",
+    "race": "F",
+    "place": "15",
+    "mark": "13:15.41",
+    "score": 1154,
+    "competitionId": "7214022"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-05-23",
+    "competition": "Wanda Diamond League Xiamen, Egret Stadium, Xiamen",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "6",
+    "mark": "13:06.45",
+    "score": 1186,
+    "competitionId": "7214017"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-04-04",
+    "competition": "Urban Trail de Lille - 5 et 10km, Lille",
+    "country": "FRA",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "26:51",
+    "score": 1241,
+    "competitionId": "7236174"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-01-11",
+    "competition": "10K Valencia Ibercaja by Kiprun, Valencia",
+    "country": "ESP",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "26:51",
+    "score": 1241,
+    "competitionId": "7235984"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -223,12 +224,6 @@
      "mark": "26:54",
      "venue": "Brasov (ROU)",
      "date": "05 OCT 2025"
-    },
-    {
-     "season": "2026",
-     "mark": "26:51",
-     "venue": "Lille (FRA)",
-     "date": "04 APR 2026"
     },
     {
      "season": "2026",
@@ -273,6 +268,7 @@
   "country": "Netherlands",
   "website": null
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/khairi-bejiga-15156595"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-18",
+ "source": "https://www.worldathletics.org/en/athletes/khairi-bejiga-15156595"
 }

@@ -8,29 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:31.44",
-   "venue": "ND Soft Stadium, Tendo (JPN)",
-   "date": "14 MAY 2022",
-   "resultScore": 966,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:52.43",
-   "venue": "Athletic Track, Abashiri (JPN)",
-   "date": "10 JUL 2021",
-   "resultScore": 1131,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:08.72",
-   "venue": "Yanmar Stadium Nagai, Osaka (JPN)",
-   "date": "26 SEP 2021",
-   "resultScore": 1146,
+   "discipline": "Marathon",
+   "mark": "2:20:59",
+   "venue": "Nagoya (JPN)",
+   "date": "09 MAR 2025",
+   "resultScore": 1203,
    "indoor": false,
    "notLegal": false
   },
@@ -53,11 +35,29 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:20:59",
-   "venue": "Nagoya (JPN)",
-   "date": "09 MAR 2025",
-   "resultScore": 1203,
+   "discipline": "5000 Metres",
+   "mark": "15:08.72",
+   "venue": "Yanmar Stadium Nagai, Osaka (JPN)",
+   "date": "26 SEP 2021",
+   "resultScore": 1146,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:52.43",
+   "venue": "Athletic Track, Abashiri (JPN)",
+   "date": "10 JUL 2021",
+   "resultScore": 1131,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:31.44",
+   "venue": "ND Soft Stadium, Tendo (JPN)",
+   "date": "14 MAY 2022",
+   "resultScore": 966,
    "indoor": false,
    "notLegal": false
   }
@@ -72,7 +72,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "68th East Japan Corporate Athletics Championships",
-   "listPosition": "542"
+   "listPosition": "590"
   },
   {
    "discipline": "Half Marathon",
@@ -83,7 +83,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Gold Coast Half Marathon",
-   "listPosition": "145"
+   "listPosition": "155"
   },
   {
    "discipline": "Marathon",
@@ -94,60 +94,61 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Nagoya Women's Marathon",
-   "listPosition": "72"
+   "listPosition": "77"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-26",
-   "competition": "20th Asian Games, Municipal Mizuho Stadium, Nagoya",
-   "country": "JPN",
-   "category": "A",
-   "race": "F",
-   "place": "4",
-   "mark": "2:28:14",
-   "score": 1134,
-   "competitionId": "7176091"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-07-04",
-   "competition": "Gold Coast Half Marathon, Gold Coast",
-   "country": "AUS",
-   "category": "E",
-   "race": "F",
-   "place": "4",
-   "mark": "1:09:14",
-   "score": 1145,
-   "competitionId": "7237755"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-05-17",
-   "competition": "68th East Japan Corporate Athletics Championships, ND Soft Stadium, Tendo",
-   "country": "JPN",
-   "category": "E",
-   "race": "F2",
-   "place": "10",
-   "mark": "15:57.50",
-   "score": 1054,
-   "competitionId": "7239747"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-08",
-   "competition": "Nagoya Women's Marathon, Nagoya",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:21:56",
-   "score": 1194,
-   "competitionId": "7236072"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-26",
+    "competition": "20th Asian Games, Municipal Mizuho Stadium, Nagoya",
+    "country": "JPN",
+    "category": "A",
+    "race": "F",
+    "place": "4",
+    "mark": "2:28:14",
+    "score": 1134,
+    "competitionId": "7176091"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-07-04",
+    "competition": "Gold Coast Half Marathon, Gold Coast",
+    "country": "AUS",
+    "category": "E",
+    "race": "F",
+    "place": "4",
+    "mark": "1:09:14",
+    "score": 1145,
+    "competitionId": "7237755"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-05-17",
+    "competition": "68th East Japan Corporate Athletics Championships, ND Soft Stadium, Tendo",
+    "country": "JPN",
+    "category": "E",
+    "race": "F2",
+    "place": "10",
+    "mark": "15:57.50",
+    "score": 1054,
+    "competitionId": "7239747"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-08",
+    "competition": "Nagoya Women's Marathon, Nagoya",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:21:56",
+    "score": 1194,
+    "competitionId": "7236072"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Half Marathon",
@@ -243,16 +244,17 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 69,
+   "place": 75,
    "rankingScore": 1223
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 471,
+   "place": 476,
    "rankingScore": 1223
   }
  ],
  "representative": null,
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/japan/sayaka-sato-14594119"
+ "representativeAsOf": null,
+ "fetched": "2026-12-18",
+ "source": "https://www.worldathletics.org/en/athletes/sayaka-sato-14594119"
 }
