@@ -8,33 +8,6 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "9:11.20",
-   "venue": "Kenan Onuk Atletizm Pisti, Istanbul (TUR)",
-   "date": "29 JUL 2026",
-   "resultScore": 1068,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:50.00",
-   "venue": "Sportcomplex De Leidse Hout, Leiden (NED)",
-   "date": "25 MAY 2024",
-   "resultScore": 1182,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "14:48",
-   "venue": "Lille (FRA)",
-   "date": "16 NOV 2024",
-   "resultScore": 1186,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "10 Kilometres Road",
    "mark": "29:45",
    "venue": "Castellón (ESP)",
@@ -51,6 +24,33 @@
    "resultScore": 1233,
    "indoor": false,
    "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:48",
+   "venue": "Lille (FRA)",
+   "date": "16 NOV 2024",
+   "resultScore": 1186,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:50.00",
+   "venue": "Sportcomplex De Leidse Hout, Leiden (NED)",
+   "date": "25 MAY 2024",
+   "resultScore": 1182,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "9:11.20",
+   "venue": "Kenan Onuk Atletizm Pisti, Istanbul (TUR)",
+   "date": "29 JUL 2026",
+   "resultScore": 1068,
+   "indoor": false,
+   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -63,7 +63,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Nuri Turan 1. Lig Kulüpler Final Yarışması",
-   "listPosition": "346"
+   "listPosition": "373"
   },
   {
    "discipline": "5000 Metres",
@@ -74,7 +74,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Doha Meeting",
-   "listPosition": "64"
+   "listPosition": "65"
   },
   {
    "discipline": "10 Kilometres Road",
@@ -99,81 +99,82 @@
    "listPosition": "14"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-10-04",
-   "competition": "tRUNsylvania International 10K Brasov, Brasov",
-   "country": "ROU",
-   "category": "C",
-   "race": "F",
-   "place": "6",
-   "mark": "30:57",
-   "score": 1195,
-   "competitionId": "7237512"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-08-23",
-   "competition": "Media Maratón Ciudad de Buenos Aires, Buenos Aires",
-   "country": "ARG",
-   "category": "E",
-   "race": "F",
-   "place": "2",
-   "mark": "1:05:06",
-   "score": 1233,
-   "competitionId": "7243530"
-  },
-  {
-   "discipline": "3000 Metres",
-   "date": "2026-07-29",
-   "competition": "Nuri Turan 1. Lig Kulüpler Final Yarışması, Kenan Onuk Atletizm Pisti, Istanbul",
-   "country": "TUR",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "9:11.20",
-   "score": 1068,
-   "competitionId": "7244775"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-07-28",
-   "competition": "Nuri Turan 1. Lig Kulüpler Final Yarışması, Kenan Onuk Atletizm Pisti, Istanbul",
-   "country": "TUR",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "15:21.05",
-   "score": 1123,
-   "competitionId": "7244775"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-06-19",
-   "competition": "Doha Meeting, Suhaim bin Hamad Stadium, Doha - Diamond Discipline",
-   "country": "QAT",
-   "category": "GW",
-   "race": "F",
-   "place": "6",
-   "mark": "14:59.68",
-   "score": 1164,
-   "competitionId": "7214015"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-02-22",
-   "competition": "10K Facsa Castellón, Castellón",
-   "country": "ESP",
-   "category": "E",
-   "race": "F",
-   "place": "2",
-   "mark": "29:45",
-   "score": 1261,
-   "competitionId": "7237361"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-10-04",
+    "competition": "tRUNsylvania International 10K Brasov, Brasov",
+    "country": "ROU",
+    "category": "C",
+    "race": "F",
+    "place": "6",
+    "mark": "30:57",
+    "score": 1195,
+    "competitionId": "7237512"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-08-23",
+    "competition": "Media Maratón Ciudad de Buenos Aires, Buenos Aires",
+    "country": "ARG",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "1:05:06",
+    "score": 1233,
+    "competitionId": "7243530"
+   },
+   {
+    "discipline": "3000 Metres",
+    "date": "2026-07-29",
+    "competition": "Nuri Turan 1. Lig Kulüpler Final Yarışması, Kenan Onuk Atletizm Pisti, Istanbul",
+    "country": "TUR",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "9:11.20",
+    "score": 1068,
+    "competitionId": "7244775"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-07-28",
+    "competition": "Nuri Turan 1. Lig Kulüpler Final Yarışması, Kenan Onuk Atletizm Pisti, Istanbul",
+    "country": "TUR",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "15:21.05",
+    "score": 1123,
+    "competitionId": "7244775"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-06-19",
+    "competition": "Doha Meeting, Suhaim bin Hamad Stadium, Doha",
+    "country": "QAT",
+    "category": "GW",
+    "race": "F",
+    "place": "6",
+    "mark": "14:59.68",
+    "score": 1164,
+    "competitionId": "7214015"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-02-22",
+    "competition": "10K Facsa Castellón, Castellón",
+    "country": "ESP",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "29:45",
+    "score": 1261,
+    "competitionId": "7237361"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -236,12 +237,12 @@
   },
   {
    "eventGroup": "Women's 5000m",
-   "place": 100,
+   "place": 101,
    "rankingScore": 1144
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 385,
+   "place": 389,
    "rankingScore": 1235
   }
  ],
@@ -250,6 +251,7 @@
   "country": "Italy",
   "website": "http://www.rosassociati.it"
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/kenya/nelvin-jepkemboi-15117582"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/nelvin-jepkemboi-15117582"
 }

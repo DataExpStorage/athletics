@@ -8,38 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:25.55",
-   "venue": "Sichuan Xipu Training Base, Chengdu (CHN) (i)",
-   "date": "24 FEB 2023",
-   "resultScore": 1028,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres Short Track",
-   "mark": "4:25.55",
-   "venue": "Sichuan Xipu Training Base, Chengdu (CHN) (i)",
-   "date": "24 FEB 2023",
-   "resultScore": 1028,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:57.65",
-   "venue": "National Stadium, Beijing (CHN)",
-   "date": "07 SEP 2025",
-   "resultScore": 1113,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "9:14.96",
-   "venue": "Sichuan Xipu Training Base, Chengdu (CHN) (i)",
-   "date": "25 FEB 2023",
-   "resultScore": 1077,
+   "discipline": "Half Marathon",
+   "mark": "1:08:33",
+   "venue": "Meishan (CHN)",
+   "date": "15 MAR 2026",
+   "resultScore": 1160,
    "indoor": false,
    "notLegal": false
   },
@@ -62,12 +35,48 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:08:33",
-   "venue": "Meishan (CHN)",
-   "date": "15 MAR 2026",
-   "resultScore": 1160,
+   "discipline": "3000 Metres",
+   "mark": "8:57.65",
+   "venue": "National Stadium, Beijing (CHN)",
+   "date": "07 SEP 2025",
+   "resultScore": 1113,
    "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "9:14.96",
+   "venue": "Sichuan Xipu Training Base, Chengdu (CHN) (i)",
+   "date": "25 FEB 2023",
+   "resultScore": 1077,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "34:09",
+   "venue": "Xiamen (CHN)",
+   "date": "14 NOV 2026",
+   "resultScore": 1028,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:25.55",
+   "venue": "Sichuan Xipu Training Base, Chengdu (CHN) (i)",
+   "date": "24 FEB 2023",
+   "resultScore": 1028,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "4:25.55",
+   "venue": "Sichuan Xipu Training Base, Chengdu (CHN) (i)",
+   "date": "24 FEB 2023",
+   "resultScore": 1028,
+   "indoor": true,
    "notLegal": false
   }
  ],
@@ -81,7 +90,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Chinese Athletics Meet",
-   "listPosition": "217"
+   "listPosition": "233"
   },
   {
    "discipline": "10,000 Metres",
@@ -92,7 +101,18 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Regional Athletics Invitational Meeting 5",
-   "listPosition": "204"
+   "listPosition": "213"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "34:09",
+   "venue": "Xiamen (CHN)",
+   "date": "14 NOV 2026",
+   "resultScore": 1028,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Chinese Athletics Association 10Km Elite Series Xiamen Xiang'an",
+   "listPosition": "668"
   },
   {
    "discipline": "Half Marathon",
@@ -103,121 +123,145 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Meishan Renshou Half Marathon",
-   "listPosition": "113"
+   "listPosition": "118"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
-   "country": "DEN",
-   "category": "GW",
-   "race": "F",
-   "place": "24",
-   "mark": "1:09:30",
-   "score": 1140,
-   "competitionId": "7204187"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-06-28",
-   "competition": "Chinese Athletics Meet, Kuishan Sports Center, Rizhao",
-   "country": "CHN",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "33:52.28",
-   "score": 1042,
-   "competitionId": "7244577"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-06-26",
-   "competition": "Chinese Athletics Meet, Kuishan Sports Center, Rizhao",
-   "country": "CHN",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "15:27.54",
-   "score": 1110,
-   "competitionId": "7244577"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-05-09",
-   "competition": "National Athletics Grand Prix 2, Sports Center, Jiaxing",
-   "country": "CHN",
-   "category": "D",
-   "race": "F",
-   "place": "1",
-   "mark": "33:21.81",
-   "score": 1068,
-   "competitionId": "7239310"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-04-29",
-   "competition": "Regional Athletics Invitational Meeting 5, Hebei Olympic Sports Center, Qinhuangdao",
-   "country": "CHN",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "33:06.12",
-   "score": 1081,
-   "competitionId": "7237982"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-04-28",
-   "competition": "Regional Athletics Invitational Meeting 5, Hebei Olympic Sports Center, Qinhuangdao",
-   "country": "CHN",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "16:25.02",
-   "score": 1004,
-   "competitionId": "7237982"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-04-18",
-   "competition": "National Middle and Long Distance Running Meeting, Henan Provincial Stadium, Zhengzhou",
-   "country": "CHN",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "15:59.74",
-   "score": 1050,
-   "competitionId": "7240947"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-29",
-   "competition": "East Asian Half Marathon Championships, Yangzhou",
-   "country": "CHN",
-   "category": "D",
-   "race": "F",
-   "place": "1",
-   "mark": "1:10:03",
-   "score": 1129,
-   "competitionId": "7241126"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-15",
-   "competition": "Meishan Renshou Half Marathon, Meishan",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "2",
-   "mark": "1:08:33",
-   "score": 1160,
-   "competitionId": "7235697"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-11-14",
+    "competition": "Chinese Athletics Association 10Km Elite Series Xiamen Xiang'an, Xiamen",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "34:09",
+    "score": 1028,
+    "competitionId": "7248930"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-09-20",
+    "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
+    "country": "DEN",
+    "category": "GW",
+    "race": "F",
+    "place": "24",
+    "mark": "1:09:30",
+    "score": 1140,
+    "competitionId": "7204187"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-06-28",
+    "competition": "Chinese Athletics Meet, Kuishan Sports Center, Rizhao",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "33:52.28",
+    "score": 1042,
+    "competitionId": "7244577"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-06-26",
+    "competition": "Chinese Athletics Meet, Kuishan Sports Center, Rizhao",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "15:27.54",
+    "score": 1110,
+    "competitionId": "7244577"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-05-09",
+    "competition": "National Athletics Grand Prix 2, Sports Center, Jiaxing",
+    "country": "CHN",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "33:21.81",
+    "score": 1068,
+    "competitionId": "7239310"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-04-29",
+    "competition": "Regional Athletics Invitational Meeting 5, Hebei Olympic Sports Center, Qinhuangdao",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "33:06.12",
+    "score": 1081,
+    "competitionId": "7237982"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-04-28",
+    "competition": "Regional Athletics Invitational Meeting 5, Hebei Olympic Sports Center, Qinhuangdao",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "16:25.02",
+    "score": 1004,
+    "competitionId": "7237982"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-04-18",
+    "competition": "National Middle and Long Distance Running Meeting, Henan Provincial Stadium, Zhengzhou",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "15:59.74",
+    "score": 1050,
+    "competitionId": "7240947"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-29",
+    "competition": "East Asian Half Marathon Championships, Yangzhou",
+    "country": "CHN",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "1:10:03",
+    "score": 1129,
+    "competitionId": "7241126"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-15",
+    "competition": "Meishan Renshou Half Marathon, Meishan",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "1",
+    "mark": "1:08:33",
+    "score": 1160,
+    "competitionId": "7235697"
+   }
+  ]
+ },
  "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "34:09",
+     "venue": "Xiamen (CHN)",
+     "date": "14 NOV 2026"
+    }
+   ]
+  },
   {
    "discipline": "Half Marathon",
    "results": [
@@ -278,26 +322,27 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Road Running",
-   "place": 88,
+   "place": 87,
    "rankingScore": 1164
   },
   {
    "eventGroup": "Women's 10,000m",
-   "place": 123,
+   "place": 114,
    "rankingScore": 1132
   },
   {
    "eventGroup": "Women's 5000m",
-   "place": 166,
-   "rankingScore": 1109
+   "place": 314,
+   "rankingScore": 1062
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 1189,
-   "rankingScore": 1169
+   "place": 1307,
+   "rankingScore": 1164
   }
  ],
  "representative": null,
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/pr-of-china/tiantian-liang-14950779"
+ "representativeAsOf": null,
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/tiantian-liang-14950779"
 }

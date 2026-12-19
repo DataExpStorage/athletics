@@ -8,11 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "5000 Metres",
-   "mark": "13:21.50",
-   "venue": "Stadio Olimpico, Roma (ITA)",
-   "date": "30 AUG 2024",
-   "resultScore": 1132,
+   "discipline": "Marathon",
+   "mark": "2:05:01",
+   "venue": "Chicago, IL (USA)",
+   "date": "11 OCT 2026",
+   "resultScore": 1222,
    "indoor": false,
    "notLegal": false
   },
@@ -26,15 +26,6 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "28:25",
-   "venue": "Addis Ababa (ETH)",
-   "date": "23 JAN 2022",
-   "resultScore": 1094,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Half Marathon",
    "mark": "1:00:10",
    "venue": "Ras Al Khaimah (UAE)",
@@ -44,11 +35,20 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:05:01",
-   "venue": "Chicago, IL (USA)",
-   "date": "11 OCT 2026",
-   "resultScore": 1222,
+   "discipline": "5000 Metres",
+   "mark": "13:21.50",
+   "venue": "Stadio Olimpico, Roma (ITA)",
+   "date": "30 AUG 2024",
+   "resultScore": 1132,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "28:25",
+   "venue": "Addis Ababa (ETH)",
+   "date": "23 JAN 2022",
+   "resultScore": 1094,
    "indoor": false,
    "notLegal": false
   }
@@ -63,48 +63,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Bank of America Chicago Marathon",
-   "listPosition": "47"
+   "listPosition": "49"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:05:01",
-   "score": 1222,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-05-10",
-   "competition": "Marathon International de Rabat, Rabat",
-   "country": "MAR",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "2:07:52",
-   "score": 1169,
-   "competitionId": "7232567"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-16",
-   "competition": "Doha Marathon by Ooredoo, Doha - Elite Event",
-   "country": "QAT",
-   "category": "A",
-   "race": "F",
-   "place": "3",
-   "mark": "2:06:26",
-   "score": 1196,
-   "competitionId": "7235566"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:05:01",
+    "score": 1222,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-05-10",
+    "competition": "Marathon International de Rabat, Rabat",
+    "country": "MAR",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "2:07:52",
+    "score": 1169,
+    "competitionId": "7232567"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-16",
+    "competition": "Doha Marathon by Ooredoo, Doha",
+    "country": "QAT",
+    "category": "A",
+    "race": "F",
+    "place": "3",
+    "mark": "2:06:26",
+    "score": 1196,
+    "competitionId": "7235566"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -171,14 +172,14 @@
     {
      "place": "3.",
      "discipline": "Cross Country U20 Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "24:31",
      "date": "18 FEB 2023"
     },
     {
      "place": "10.",
      "discipline": "Cross Country Senior Race",
-     "competition": "45th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Belgrade 2024",
      "mark": "28:38",
      "date": "30 MAR 2024"
     }
@@ -188,12 +189,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 49,
+   "place": 52,
    "rankingScore": 1256
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 383,
+   "place": 382,
    "rankingScore": 1256
   }
  ],
@@ -202,6 +203,7 @@
   "country": "United States",
   "website": "http://www.esmintl.com"
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/boki-diriba-15008615"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/boki-diriba-15008615"
 }

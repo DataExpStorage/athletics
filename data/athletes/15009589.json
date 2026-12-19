@@ -8,20 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "5000 Metres",
-   "mark": "16:04.7h",
-   "venue": "Hawassa (ETH)",
-   "date": "02 APR 2022",
-   "resultScore": 1041,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Steeplechase",
-   "mark": "9:48.79",
-   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
-   "date": "13 MAY 2023",
-   "resultScore": 1122,
+   "discipline": "Marathon",
+   "mark": "2:17:06",
+   "venue": "Amsterdam (NED)",
+   "date": "18 OCT 2026",
+   "resultScore": 1241,
    "indoor": false,
    "notLegal": false
   },
@@ -35,6 +26,15 @@
    "notLegal": false
   },
   {
+   "discipline": "3000 Metres Steeplechase",
+   "mark": "9:48.79",
+   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+   "date": "13 MAY 2023",
+   "resultScore": 1122,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "Half Marathon",
    "mark": "1:12:19",
    "venue": "Bogotá (COL)",
@@ -44,11 +44,11 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:17:06",
-   "venue": "Amsterdam (NED)",
-   "date": "18 OCT 2026",
-   "resultScore": 1241,
+   "discipline": "5000 Metres",
+   "mark": "16:04.7h",
+   "venue": "Hawassa (ETH)",
+   "date": "02 APR 2022",
+   "resultScore": 1041,
    "indoor": false,
    "notLegal": false
   }
@@ -74,7 +74,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Media Maraton de Bogota",
-   "listPosition": "457"
+   "listPosition": "477"
   },
   {
    "discipline": "Marathon",
@@ -85,60 +85,73 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS Amsterdam Marathon",
-   "listPosition": "13"
+   "listPosition": "16"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-18",
-   "competition": "TCS Amsterdam Marathon, Amsterdam",
-   "country": "NED",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:17:06",
-   "score": 1241,
-   "competitionId": "7235581"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-07-26",
-   "competition": "Media Maraton de Bogota, Bogotá",
-   "country": "COL",
-   "category": "C",
-   "race": "F",
-   "place": "3",
-   "mark": "1:12:32",
-   "score": 1078,
-   "competitionId": "7238738"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-06-28",
-   "competition": "10KM Port Gentil, Port Gentil",
-   "country": "GAB",
-   "category": "B",
-   "race": "F",
-   "place": "3",
-   "mark": "31:27",
-   "score": 1168,
-   "competitionId": "7239719"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-08",
-   "competition": "Nagoya Women's Marathon, Nagoya",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:22:37",
-   "score": 1187,
-   "competitionId": "7236072"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-06",
+    "competition": "BYD Singapore International Marathon presented by Adidas, Singapore",
+    "country": "SGP",
+    "category": "A",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235595"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-18",
+    "competition": "TCS Amsterdam Marathon, Amsterdam",
+    "country": "NED",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:17:06",
+    "score": 1241,
+    "competitionId": "7235581"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-07-26",
+    "competition": "Media Maraton de Bogota, Bogotá",
+    "country": "COL",
+    "category": "C",
+    "race": "F",
+    "place": "3",
+    "mark": "1:12:32",
+    "score": 1078,
+    "competitionId": "7238738"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-28",
+    "competition": "10KM Port Gentil, Port Gentil",
+    "country": "GAB",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "31:27",
+    "score": 1168,
+    "competitionId": "7239719"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-08",
+    "competition": "Nagoya Women's Marathon, Nagoya",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:22:37",
+    "score": 1187,
+    "competitionId": "7236072"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -215,6 +228,7 @@
   "country": "Switzerland",
   "website": null
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/aynalem-desta-15009589"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/aynalem-desta-15009589"
 }

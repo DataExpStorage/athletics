@@ -8,38 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:17.59",
-   "venue": "Assela (ETH)",
-   "date": "26 MAY 2018",
-   "resultScore": 1068,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "9:00.7h",
-   "venue": "Assela (ETH)",
-   "date": "09 DEC 2018",
-   "resultScore": 1103,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:37.15",
-   "venue": "Complexe Sportif Prince Moulay Abdellah, Rabat (MAR)",
-   "date": "26 AUG 2019",
-   "resultScore": 1092,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:15",
-   "venue": "Herzogenaurach (GER)",
-   "date": "12 SEP 2021",
-   "resultScore": 1134,
+   "discipline": "Marathon",
+   "mark": "2:19:01",
+   "venue": "Berlin (GER)",
+   "date": "27 SEP 2026",
+   "resultScore": 1222,
    "indoor": false,
    "notLegal": false
   },
@@ -62,11 +35,38 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:19:01",
-   "venue": "Berlin (GER)",
-   "date": "27 SEP 2026",
-   "resultScore": 1222,
+   "discipline": "5 Kilometres Road",
+   "mark": "15:15",
+   "venue": "Herzogenaurach (GER)",
+   "date": "12 SEP 2021",
+   "resultScore": 1134,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "9:00.7h",
+   "venue": "Assela (ETH)",
+   "date": "09 DEC 2018",
+   "resultScore": 1103,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:37.15",
+   "venue": "Complexe Sportif Prince Moulay Abdellah, Rabat (MAR)",
+   "date": "26 AUG 2019",
+   "resultScore": 1092,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:17.59",
+   "venue": "Assela (ETH)",
+   "date": "26 MAY 2018",
+   "resultScore": 1068,
    "indoor": false,
    "notLegal": false
   }
@@ -81,24 +81,25 @@
    "indoor": false,
    "notLegal": false,
    "competition": "BMW Berlin Marathon",
-   "listPosition": "26"
+   "listPosition": "30"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-27",
-   "competition": "BMW Berlin Marathon, Berlin",
-   "country": "GER",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:19:01",
-   "score": 1222,
-   "competitionId": "7235580"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-27",
+    "competition": "BMW Berlin Marathon, Berlin",
+    "country": "GER",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:19:01",
+    "score": 1222,
+    "competitionId": "7235580"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -234,12 +235,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 96,
+   "place": 100,
    "rankingScore": 1206
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 651,
+   "place": 652,
    "rankingScore": 1206
   }
  ],
@@ -248,6 +249,7 @@
   "country": "United States",
   "website": null
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/alemitu-tariku-014848725"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/alemitu-tariku-014848725"
 }
