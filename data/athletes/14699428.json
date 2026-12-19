@@ -8,11 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "10,000 Metres",
-   "mark": "32:22.3h",
-   "venue": "Hawassa (ETH)",
-   "date": "29 MAR 2022",
-   "resultScore": 1119,
+   "discipline": "Marathon",
+   "mark": "2:19:50",
+   "venue": "Amsterdam (NED)",
+   "date": "15 OCT 2023",
+   "resultScore": 1214,
    "indoor": false,
    "notLegal": false
   },
@@ -26,11 +26,11 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:19:50",
-   "venue": "Amsterdam (NED)",
-   "date": "15 OCT 2023",
-   "resultScore": 1214,
+   "discipline": "10,000 Metres",
+   "mark": "32:22.3h",
+   "venue": "Hawassa (ETH)",
+   "date": "29 MAR 2022",
+   "resultScore": 1119,
    "indoor": false,
    "notLegal": false
   }
@@ -45,7 +45,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Meishan Renshou Half Marathon",
-   "listPosition": "173"
+   "listPosition": "183"
   },
   {
    "discipline": "Marathon",
@@ -56,7 +56,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "C&D Xiamen Marathon",
-   "listPosition": "157"
+   "listPosition": "175"
   },
   {
    "discipline": "Marathon",
@@ -69,69 +69,70 @@
    "competition": "TCS Sydney Marathon Presented by ASICS"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-11-01",
-   "competition": "Hangzhou Marathon, Hangzhou",
-   "country": "CHN",
-   "category": "A",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235594"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:23:40",
-   "score": 1166,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-05-10",
-   "competition": "Marathon International de Rabat, Rabat",
-   "country": "MAR",
-   "category": "B",
-   "race": "F",
-   "place": "2",
-   "mark": "2:25:42",
-   "score": 1158,
-   "competitionId": "7232567"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-15",
-   "competition": "Meishan Renshou Half Marathon, Meishan",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "4",
-   "mark": "1:09:33",
-   "score": 1139,
-   "competitionId": "7235697"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-11",
-   "competition": "C&D Xiamen Marathon, Xiamen",
-   "country": "CHN",
-   "category": "GW",
-   "race": "F",
-   "place": "2",
-   "mark": "2:25:15",
-   "score": 1162,
-   "competitionId": "7235565"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-11-01",
+    "competition": "Hangzhou Marathon, Hangzhou",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235594"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:23:40",
+    "score": 1166,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-05-10",
+    "competition": "Marathon International de Rabat, Rabat",
+    "country": "MAR",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "2:25:42",
+    "score": 1158,
+    "competitionId": "7232567"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-15",
+    "competition": "Meishan Renshou Half Marathon, Meishan",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "3",
+    "mark": "1:09:33",
+    "score": 1139,
+    "competitionId": "7235697"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-11",
+    "competition": "C&D Xiamen Marathon, Xiamen",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "2",
+    "mark": "2:25:15",
+    "score": 1162,
+    "competitionId": "7235565"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Half Marathon",
@@ -257,12 +258,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 54,
+   "place": 57,
    "rankingScore": 1239
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 369,
+   "place": 372,
    "rankingScore": 1239
   }
  ],
@@ -271,6 +272,7 @@
   "country": "United States",
   "website": "http://www.esmintl.com"
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/meseret-abebayahau-14699428"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/meseret-abebayahau-14699428"
 }

@@ -8,20 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "Half Marathon",
-   "mark": "1:06:43",
-   "venue": "København (DEN)",
-   "date": "15 SEP 2019",
-   "resultScore": 1198,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:16:34",
    "venue": "London (GBR)",
    "date": "21 APR 2024",
    "resultScore": 1246,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:06:43",
+   "venue": "København (DEN)",
+   "date": "15 SEP 2019",
+   "resultScore": 1198,
    "indoor": false,
    "notLegal": false
   }
@@ -36,7 +36,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Yangzhou Half Marathon",
-   "listPosition": "184"
+   "listPosition": "194"
   },
   {
    "discipline": "Marathon",
@@ -47,60 +47,73 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Tokyo Marathon",
-   "listPosition": "23"
+   "listPosition": "27"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-29",
-   "competition": "Yangzhou Half Marathon, Yangzhou",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "5",
-   "mark": "1:09:42",
-   "score": 1136,
-   "competitionId": "7235575"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-01",
-   "competition": "Tokyo Marathon, Tokyo",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:18:50",
-   "score": 1224,
-   "competitionId": "7236397"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-11",
-   "competition": "C&D Xiamen Marathon, Xiamen",
-   "country": "CHN",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235565"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-06",
+    "competition": "Shanghai Marathon, Shanghai",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235577"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-29",
+    "competition": "Yangzhou Half Marathon, Yangzhou",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "5",
+    "mark": "1:09:42",
+    "score": 1136,
+    "competitionId": "7235575"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-01",
+    "competition": "Tokyo Marathon, Tokyo",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:18:50",
+    "score": 1224,
+    "competitionId": "7236397"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-11",
+    "competition": "C&D Xiamen Marathon, Xiamen",
+    "country": "CHN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235565"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Half Marathon",
@@ -256,12 +269,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 12,
+   "place": 16,
    "rankingScore": 1306
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 131,
+   "place": 134,
    "rankingScore": 1306
   }
  ],
@@ -270,6 +283,7 @@
   "country": "United States",
   "website": "http://www.esmintl.com"
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/megertu-alemu-14815683"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/megertu-alemu-14815683"
 }

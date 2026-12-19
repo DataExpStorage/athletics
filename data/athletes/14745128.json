@@ -8,29 +8,29 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "3:50.04",
-   "venue": "Temple Sports Complex, Philadelphia, PA (USA)",
-   "date": "09 APR 2021",
-   "resultScore": 976,
+   "discipline": "Marathon",
+   "mark": "2:06:20",
+   "venue": "Gold Coast (AUS)",
+   "date": "05 JUL 2026",
+   "resultScore": 1197,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Mile",
-   "mark": "4:08.65",
-   "venue": "Ocean Breeze Athl. Complex, New York, NY (USA) (i)",
-   "date": "15 JAN 2022",
-   "resultScore": 1021,
+   "discipline": "Half Marathon",
+   "mark": "1:00:36",
+   "venue": "Marugame (JPN)",
+   "date": "02 FEB 2025",
+   "resultScore": 1162,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Mile Short Track",
-   "mark": "4:08.65",
-   "venue": "Ocean Breeze Athl. Complex, New York, NY (USA) (i)",
-   "date": "15 JAN 2022",
-   "resultScore": 1021,
+   "discipline": "10 Kilometres Road",
+   "mark": "28:09",
+   "venue": "Albert Park, Melbourne (AUS)",
+   "date": "22 SEP 2024",
+   "resultScore": 1118,
    "indoor": false,
    "notLegal": false
   },
@@ -40,7 +40,7 @@
    "venue": "Gately Indoor TF Center, Chicago, IL (USA) (i)",
    "date": "26 FEB 2022",
    "resultScore": 1102,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -49,7 +49,7 @@
    "venue": "Gately Indoor TF Center, Chicago, IL (USA) (i)",
    "date": "26 FEB 2022",
    "resultScore": 1102,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -67,7 +67,7 @@
    "venue": "Gately Indoor TF Center, Chicago, IL (USA) (i)",
    "date": "25 FEB 2022",
    "resultScore": 1083,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -80,29 +80,29 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "28:09",
-   "venue": "Albert Park, Melbourne (AUS)",
-   "date": "22 SEP 2024",
-   "resultScore": 1118,
-   "indoor": false,
+   "discipline": "Mile",
+   "mark": "4:08.65",
+   "venue": "Ocean Breeze Athl. Complex, New York, NY (USA) (i)",
+   "date": "15 JAN 2022",
+   "resultScore": 1021,
+   "indoor": true,
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:00:36",
-   "venue": "Marugame (JPN)",
-   "date": "02 FEB 2025",
-   "resultScore": 1162,
-   "indoor": false,
+   "discipline": "Mile Short Track",
+   "mark": "4:08.65",
+   "venue": "Ocean Breeze Athl. Complex, New York, NY (USA) (i)",
+   "date": "15 JAN 2022",
+   "resultScore": 1021,
+   "indoor": true,
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:06:20",
-   "venue": "Gold Coast (AUS)",
-   "date": "05 JUL 2026",
-   "resultScore": 1197,
+   "discipline": "1500 Metres",
+   "mark": "3:50.04",
+   "venue": "Temple Sports Complex, Philadelphia, PA (USA)",
+   "date": "09 APR 2021",
+   "resultScore": 976,
    "indoor": false,
    "notLegal": false
   }
@@ -117,7 +117,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Bluff 2 Boat Ramp 5km & 10km",
-   "listPosition": "412"
+   "listPosition": "420"
   },
   {
    "discipline": "Half Marathon",
@@ -128,7 +128,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "McGrath Launceston Running Festival - Peppers Silo Half Marathon",
-   "listPosition": "140"
+   "listPosition": "150"
   },
   {
    "discipline": "Marathon",
@@ -139,96 +139,97 @@
    "indoor": false,
    "notLegal": false,
    "competition": "ASICS Gold Coast Marathon",
-   "listPosition": "108"
+   "listPosition": "113"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-11-01",
-   "competition": "TCS New York City Marathon, New York, NY",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:06:34",
-   "score": 1193,
-   "competitionId": "7235564"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
-   "country": "DEN",
-   "category": "GW",
-   "race": "F",
-   "place": "51",
-   "mark": "1:02:22",
-   "score": 1093,
-   "competitionId": "7204187"
-  },
-  {
-   "discipline": "Cross Country",
-   "date": "2026-08-22",
-   "competition": "Australian Cross Country Championships, Victoria Park, Ballarat - XC 10.0km",
-   "country": "AUS",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "32:14",
-   "score": 0,
-   "competitionId": "7236647"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-07-05",
-   "competition": "ASICS Gold Coast Marathon, Gold Coast",
-   "country": "AUS",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "2:06:20",
-   "score": 1197,
-   "competitionId": "7239889"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-05-31",
-   "competition": "McGrath Launceston Running Festival - Peppers Silo Half Marathon, Riverbend Park, Launceston",
-   "country": "AUS",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "1:00:41",
-   "score": 1159,
-   "competitionId": "7236082"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-03-15",
-   "competition": "Bluff 2 Boat Ramp 5km & 10km, Devonport Tasmania",
-   "country": "AUS",
-   "category": "F",
-   "race": "F",
-   "place": "2",
-   "mark": "28:48",
-   "score": 1059,
-   "competitionId": "7233551"
-  },
-  {
-   "discipline": "Cross Country Senior Race",
-   "date": "2026-01-10",
-   "competition": "46th World Athletics Cross Country Championships, Tallahassee, FL",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "54",
-   "mark": "31:19",
-   "score": 0,
-   "competitionId": "7206650"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-11-01",
+    "competition": "TCS New York City Marathon, New York, NY",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:06:34",
+    "score": 1193,
+    "competitionId": "7235564"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-09-20",
+    "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
+    "country": "DEN",
+    "category": "GW",
+    "race": "F",
+    "place": "51",
+    "mark": "1:02:22",
+    "score": 1093,
+    "competitionId": "7204187"
+   },
+   {
+    "discipline": "XCC",
+    "date": "2026-08-22",
+    "competition": "Australian Cross Country Championships, Victoria Park, Ballarat",
+    "country": "AUS",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "32:14",
+    "score": 0,
+    "competitionId": "7236647"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-07-05",
+    "competition": "ASICS Gold Coast Marathon, Gold Coast",
+    "country": "AUS",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "2:06:20",
+    "score": 1197,
+    "competitionId": "7239889"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-05-31",
+    "competition": "McGrath Launceston Running Festival - Peppers Silo Half Marathon, Riverbend Park, Launceston",
+    "country": "AUS",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "1:00:41",
+    "score": 1159,
+    "competitionId": "7236082"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-03-15",
+    "competition": "Bluff 2 Boat Ramp 5km & 10km, Devonport Tasmania",
+    "country": "AUS",
+    "category": "F",
+    "race": "F",
+    "place": "2",
+    "mark": "28:48",
+    "score": 1059,
+    "competitionId": "7233551"
+   },
+   {
+    "discipline": "Cross Country Senior Race",
+    "date": "2026-01-10",
+    "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "54",
+    "mark": "31:19",
+    "score": 0,
+    "competitionId": "7206650"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile",
@@ -236,7 +237,7 @@
     {
      "season": "2022",
      "mark": "4:08.65",
-     "venue": "Ocean Breeze Athl. Complex, New York, NY (USA) (i)",
+     "venue": "Ocean Breeze Athl. Complex, New York, NY (USA)",
      "date": "15 JAN 2022"
     },
     {
@@ -253,7 +254,7 @@
     {
      "season": "2022",
      "mark": "4:08.65",
-     "venue": "Ocean Breeze Athl. Complex, New York, NY (USA) (i)",
+     "venue": "Ocean Breeze Athl. Complex, New York, NY (USA)",
      "date": "15 JAN 2022"
     }
    ]
@@ -272,12 +273,6 @@
      "mark": "29:19",
      "venue": "Devonport Tasmania (AUS)",
      "date": "16 MAR 2025"
-    },
-    {
-     "season": "2025",
-     "mark": "29:19",
-     "venue": "Albert Park, Melbourne (AUS)",
-     "date": "27 JUL 2025"
     },
     {
      "season": "2026",
@@ -315,9 +310,9 @@
    "results": [
     {
      "season": "2025",
-     "mark": "2:26:20",
-     "venue": "Valencia (ESP)",
-     "date": "07 DEC 2025"
+     "mark": "2:11:27",
+     "venue": "Sydney (AUS)",
+     "date": "31 AUG 2025"
     },
     {
      "season": "2026",
@@ -369,17 +364,17 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 72,
+   "place": 78,
    "rankingScore": 1228
   },
   {
    "eventGroup": "Men's Road Running",
-   "place": 159,
+   "place": 163,
    "rankingScore": 1125
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 582,
+   "place": 585,
    "rankingScore": 1228
   }
  ],
@@ -388,6 +383,7 @@
   "country": "Canada",
   "website": "https://japanrunningnews.blogspot.com"
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/australia/haftu-strintzos-14745128"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/haftu-strintzos-14745128"
 }

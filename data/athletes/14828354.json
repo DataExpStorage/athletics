@@ -8,15 +8,6 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "31:55",
-   "venue": "Boston, MA (USA)",
-   "date": "25 JUN 2023",
-   "resultScore": 1143,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Half Marathon",
    "mark": "1:05:12",
    "venue": "Paris (FRA)",
@@ -26,11 +17,11 @@
    "notLegal": false
   },
   {
-   "discipline": "25 Kilometres Road",
-   "mark": "1:27:38",
-   "venue": "Kolkata (IND)",
-   "date": "16 DEC 2018",
-   "resultScore": 1073,
+   "discipline": "10 Kilometres Road",
+   "mark": "31:55",
+   "venue": "Boston, MA (USA)",
+   "date": "25 JUN 2023",
+   "resultScore": 1143,
    "indoor": false,
    "notLegal": false
   },
@@ -40,6 +31,15 @@
    "venue": "Hefei (CHN)",
    "date": "10 NOV 2019",
    "resultScore": 1124,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "25 Kilometres Road",
+   "mark": "1:27:38",
+   "venue": "Kolkata (IND)",
+   "date": "16 DEC 2018",
+   "resultScore": 1073,
    "indoor": false,
    "notLegal": false
   }
@@ -57,81 +57,82 @@
    "listPosition": "17"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-25",
-   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
-   "country": "ESP",
-   "category": "B",
-   "race": "F",
-   "place": "14",
-   "mark": "1:06:41",
-   "score": 1199,
-   "competitionId": "7236005"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
-   "country": "DEN",
-   "category": "GW",
-   "race": "F",
-   "place": "8",
-   "mark": "1:07:07",
-   "score": 1190,
-   "competitionId": "7204187"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-04-19",
-   "competition": "Istanbul Half Marathon, Istanbul",
-   "country": "TUR",
-   "category": "B",
-   "race": "F",
-   "place": "2",
-   "mark": "1:06:57",
-   "score": 1193,
-   "competitionId": "7236079"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-29",
-   "competition": "Yangzhou Half Marathon, Yangzhou",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "2",
-   "mark": "1:07:02",
-   "score": 1191,
-   "competitionId": "7235575"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-08",
-   "competition": "HOKA Semi de Paris, Paris - Elite Event",
-   "country": "FRA",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "1:05:12",
-   "score": 1230,
-   "competitionId": "7236007"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-08",
-   "competition": "Burj2Burj Half Marathon, Dubai",
-   "country": "UAE",
-   "category": "B",
-   "race": "F",
-   "place": "3",
-   "mark": "1:07:01",
-   "score": 1192,
-   "competitionId": "7237869"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-25",
+    "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "14",
+    "mark": "1:06:41",
+    "score": 1199,
+    "competitionId": "7236005"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-09-20",
+    "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
+    "country": "DEN",
+    "category": "GW",
+    "race": "F",
+    "place": "8",
+    "mark": "1:07:07",
+    "score": 1190,
+    "competitionId": "7204187"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-04-19",
+    "competition": "Istanbul Half Marathon, Istanbul",
+    "country": "TUR",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "1:06:57",
+    "score": 1193,
+    "competitionId": "7236079"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-29",
+    "competition": "Yangzhou Half Marathon, Yangzhou",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "2",
+    "mark": "1:07:02",
+    "score": 1191,
+    "competitionId": "7235575"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-08",
+    "competition": "HOKA Semi de Paris, Paris",
+    "country": "FRA",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "1:05:12",
+    "score": 1230,
+    "competitionId": "7236007"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-08",
+    "competition": "Burj2Burj Half Marathon, Dubai",
+    "country": "UAE",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "1:07:01",
+    "score": 1192,
+    "competitionId": "7237869"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -251,14 +252,14 @@
     {
      "place": "6.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Riga 2023",
      "mark": "1:08:31",
      "date": "01 OCT 2023"
     },
     {
      "place": "8.",
      "discipline": "Half Marathon",
-     "competition": "World Athletics Road Running Championships",
+     "competition": "World Athletics Road Running Championships Copenhagen 2026",
      "mark": "1:07:07",
      "date": "20 SEP 2026"
     }
@@ -273,7 +274,7 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 262,
+   "place": 267,
    "rankingScore": 1258
   }
  ],
@@ -282,6 +283,7 @@
   "country": "Netherlands",
   "website": null
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/ftaw-zeray-14828354"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/ftaw-zeray-14828354"
 }

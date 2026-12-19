@@ -8,20 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:35.4h",
-   "venue": "Nakuru (KEN)",
-   "date": "03 JUN 2017",
-   "resultScore": 938,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:18:39",
    "venue": "Chicago, IL (USA)",
    "date": "11 OCT 2026",
    "resultScore": 1225,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:35.4h",
+   "venue": "Nakuru (KEN)",
+   "date": "03 JUN 2017",
+   "resultScore": 938,
    "indoor": false,
    "notLegal": false
   }
@@ -36,48 +36,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Bank of America Chicago Marathon",
-   "listPosition": "20"
+   "listPosition": "23"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:18:39",
-   "score": 1225,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-15",
-   "competition": "Zurich Marató de Barcelona, Barcelona",
-   "country": "ESP",
-   "category": "B",
-   "race": "F",
-   "place": "2",
-   "mark": "2:18:40",
-   "score": 1225,
-   "competitionId": "7236009"
-  },
-  {
-   "discipline": "Cross Country",
-   "date": "2026-02-14",
-   "competition": "Sirikwa Classic Continental Tour Gold, Lobo Village, Eldoret - XC 10.0km",
-   "country": "KEN",
-   "category": "GL",
-   "race": "F",
-   "place": "23",
-   "mark": "35:40",
-   "score": 0,
-   "competitionId": "7231759"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:18:39",
+    "score": 1225,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-15",
+    "competition": "Zurich Marató de Barcelona, Barcelona",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "2:18:40",
+    "score": 1225,
+    "competitionId": "7236009"
+   },
+   {
+    "discipline": "Cross Country",
+    "date": "2026-02-14",
+    "competition": "Sirikwa Classic Continental Tour Gold, Lobo Village, Eldoret",
+    "country": "KEN",
+    "category": "GL",
+    "race": "F",
+    "place": "23",
+    "mark": "35:40",
+    "score": 0,
+    "competitionId": "7231759"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Marathon",
@@ -107,12 +108,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 28,
+   "place": 34,
    "rankingScore": 1267
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 231,
+   "place": 236,
    "rankingScore": 1267
   }
  ],
@@ -121,6 +122,7 @@
   "country": "Italy",
   "website": "http://www.rosassociati.it"
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/kenya/joan-kilimo-14808803"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/joan-kilimo-14808803"
 }

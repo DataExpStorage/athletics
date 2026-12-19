@@ -8,30 +8,12 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "3:32.93",
-   "venue": "Olympic Stadium, London (GBR)",
-   "date": "19 JUL 2025",
-   "resultScore": 1203,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres Short Track",
-   "mark": "3:32.97",
-   "venue": "Arena Toruń, Toruń (POL) (i)",
-   "date": "17 FEB 2021",
-   "resultScore": 1257,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "3000 Metres",
    "mark": "7:25.82",
    "venue": "Arena Toruń, Toruń (POL) (i)",
    "date": "06 FEB 2024",
    "resultScore": 1293,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -40,15 +22,15 @@
    "venue": "Arena Toruń, Toruń (POL) (i)",
    "date": "06 FEB 2024",
    "resultScore": 1293,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
-   "discipline": "2 Miles",
-   "mark": "8:08.69",
-   "venue": "Cobb Track and Angell Field, Palo Alto, CA (USA)",
-   "date": "30 JUN 2019",
-   "resultScore": 1217,
+   "discipline": "Half Marathon",
+   "mark": "57:50",
+   "venue": "Valencia (ESP)",
+   "date": "22 OCT 2023",
+   "resultScore": 1275,
    "indoor": false,
    "notLegal": false
   },
@@ -71,11 +53,38 @@
    "notLegal": false
   },
   {
-   "discipline": "5 Kilometres Road",
-   "mark": "13:14",
-   "venue": "Sechseläutenplatz, Zürich (SUI)",
-   "date": "07 SEP 2022",
-   "resultScore": 1159,
+   "discipline": "1500 Metres Short Track",
+   "mark": "3:32.97",
+   "venue": "Arena Toruń, Toruń (POL) (i)",
+   "date": "17 FEB 2021",
+   "resultScore": 1257,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:04:58",
+   "venue": "Berlin (GER)",
+   "date": "27 SEP 2026",
+   "resultScore": 1223,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2 Miles",
+   "mark": "8:08.69",
+   "venue": "Cobb Track and Angell Field, Palo Alto, CA (USA)",
+   "date": "30 JUN 2019",
+   "resultScore": 1217,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:32.93",
+   "venue": "Olympic Stadium, London (GBR)",
+   "date": "19 JUL 2025",
+   "resultScore": 1203,
    "indoor": false,
    "notLegal": false
   },
@@ -89,20 +98,11 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "57:50",
-   "venue": "Valencia (ESP)",
-   "date": "22 OCT 2023",
-   "resultScore": 1275,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:04:58",
-   "venue": "Berlin (GER)",
-   "date": "27 SEP 2026",
-   "resultScore": 1223,
+   "discipline": "5 Kilometres Road",
+   "mark": "13:14",
+   "venue": "Sechseläutenplatz, Zürich (SUI)",
+   "date": "07 SEP 2022",
+   "resultScore": 1159,
    "indoor": false,
    "notLegal": false
   }
@@ -128,48 +128,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "BMW Berlin Marathon",
-   "listPosition": "45"
+   "listPosition": "47"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-09-27",
-   "competition": "BMW Berlin Marathon, Berlin",
-   "country": "GER",
-   "category": "GW",
-   "race": "F",
-   "place": "5",
-   "mark": "2:04:58",
-   "score": 1223,
-   "competitionId": "7235580"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-05-31",
-   "competition": "Great Manchester Run, Manchester - Elite Event",
-   "country": "GBR",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "27:37",
-   "score": 1168,
-   "competitionId": "7243517"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-01",
-   "competition": "Tokyo Marathon, Tokyo",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "7",
-   "mark": "2:05:00",
-   "score": 1222,
-   "competitionId": "7236397"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-27",
+    "competition": "BMW Berlin Marathon, Berlin",
+    "country": "GER",
+    "category": "GW",
+    "race": "F",
+    "place": "5",
+    "mark": "2:04:58",
+    "score": 1223,
+    "competitionId": "7235580"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-05-31",
+    "competition": "Great Manchester Run, Manchester",
+    "country": "GBR",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "27:37",
+    "score": 1168,
+    "competitionId": "7243517"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-01",
+    "competition": "Tokyo Marathon, Tokyo",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "7",
+    "mark": "2:05:00",
+    "score": 1222,
+    "competitionId": "7236397"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "2 Miles",
@@ -302,14 +303,14 @@
     {
      "place": "3.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Budapest 2023",
+     "competition": "World Athletics Championships Budapest 2023",
      "mark": "27:52.72",
      "date": "20 AUG 2023"
     },
     {
      "place": "5.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Oregon 2022",
+     "competition": "World Athletics Championships Oregon 2022",
      "mark": "27:28.39",
      "date": "17 JUL 2022"
     },
@@ -323,7 +324,7 @@
     {
      "place": "6.",
      "discipline": "10,000 Metres",
-     "competition": "World Athletics Championships, Tokyo 2025",
+     "competition": "World Athletics Championships Tokyo 2025",
      "mark": "28:57.21",
      "date": "14 SEP 2025"
     }
@@ -347,7 +348,7 @@
     {
      "place": "1.",
      "discipline": "3000 Metres Short Track",
-     "competition": "World Athletics Indoor Championships",
+     "competition": "World Athletics Indoor Championships Belgrade 2022",
      "mark": "7:41.38",
      "date": "20 MAR 2022"
     },
@@ -361,7 +362,7 @@
     {
      "place": "3.",
      "discipline": "3000 Metres Short Track",
-     "competition": "World Athletics Indoor Championships",
+     "competition": "World Athletics Indoor Championships Glasgow 2024",
      "mark": "7:43.64",
      "date": "02 MAR 2024"
     }
@@ -387,7 +388,7 @@
     {
      "place": "12.",
      "discipline": "Cross Country Senior Race",
-     "competition": "44th World Athletics Cross Country Championships",
+     "competition": "World Athletics Cross Country Championships Bathurst 2023",
      "mark": "30:16",
      "date": "18 FEB 2023"
     }
@@ -523,17 +524,12 @@
   },
   {
    "eventGroup": "Men's Marathon",
-   "place": 35,
+   "place": 38,
    "rankingScore": 1275
   },
   {
-   "eventGroup": "Men's Road Running",
-   "place": 73,
-   "rankingScore": 1166
-  },
-  {
    "eventGroup": "Men's Overall Ranking",
-   "place": 286,
+   "place": 287,
    "rankingScore": 1275
   }
  ],
@@ -542,6 +538,7 @@
   "country": "United States",
   "website": "http://www.esmintl.com"
  },
- "fetched": "2026-11-18",
- "source": "https://worldathletics.org/athletes/ethiopia/selemon-barega-14751317"
+ "representativeAsOf": "2026-11-18",
+ "fetched": "2026-12-19",
+ "source": "https://www.worldathletics.org/en/athletes/selemon-barega-14751317"
 }
