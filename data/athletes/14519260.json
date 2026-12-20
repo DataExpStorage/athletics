@@ -8,146 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "800 Metres",
-   "mark": "2:18.80",
-   "venue": "Adelaide (AUS)",
-   "date": "30 NOV 2013",
-   "resultScore": 850,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres",
-   "mark": "4:08.48",
-   "venue": "Stadio G. Teghil, Lignano Sabbiadoro (ITA)",
-   "date": "14 JUL 2024",
-   "resultScore": 1138,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile",
-   "mark": "4:55.83",
-   "venue": "New York, NY (USA) (i)",
-   "date": "06 FEB 2015",
-   "resultScore": 968,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile Short Track",
-   "mark": "4:55.83",
-   "venue": "New York, NY (USA) (i)",
-   "date": "06 FEB 2015",
-   "resultScore": 968,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:47.99",
-   "venue": "ES Marks Athletics Field, Sydney (AUS)",
-   "date": "23 MAR 2024",
-   "resultScore": 1146,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "9:45.55",
-   "venue": "New York, NY (USA) (i)",
-   "date": "31 JAN 2015",
-   "resultScore": 977,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:49.75",
-   "venue": "Stade Naimette-Xhovémont, Liège (BEL)",
-   "date": "19 JUN 2024",
-   "resultScore": 1183,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres Short Track",
-   "mark": "16:06.38",
-   "venue": "Birmingham, AL (USA) (i)",
-   "date": "08 MAR 2019",
-   "resultScore": 1060,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "30:51.27",
-   "venue": "Bislett Stadion, Oslo (NOR)",
-   "date": "11 JUN 2025",
-   "resultScore": 1201,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Steeplechase",
-   "mark": "10:02.00",
-   "venue": "Eugene, OR (USA)",
-   "date": "09 APR 2016",
-   "resultScore": 1090,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "15:25",
-   "venue": "Ballarat (AUS)",
-   "date": "26 APR 2025",
-   "resultScore": 1115,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "10 Kilometres Road",
    "mark": "30:44",
    "venue": "Meijijingu Gaien area, Tokyo (JPN)",
    "date": "03 MAY 2025",
    "resultScore": 1207,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "30:23",
-   "venue": "Madrid (ESP)",
-   "date": "02 JUN 2024",
-   "resultScore": 1146,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "12 Kilometres Road",
-   "mark": "39:10",
-   "venue": "Adelaide (AUS)",
-   "date": "16 SEP 2018",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "48:22",
-   "venue": "Nijmegen (NED)",
-   "date": "19 NOV 2023",
-   "resultScore": 1145,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "1:07:17",
-   "venue": "Marugame (JPN)",
-   "date": "02 FEB 2025",
-   "resultScore": 1186,
    "indoor": false,
    "notLegal": false
   },
@@ -161,6 +26,96 @@
    "notLegal": false
   },
   {
+   "discipline": "10,000 Metres",
+   "mark": "30:51.27",
+   "venue": "Bislett Stadion, Oslo (NOR)",
+   "date": "11 JUN 2025",
+   "resultScore": 1201,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:07:17",
+   "venue": "Marugame (JPN)",
+   "date": "02 FEB 2025",
+   "resultScore": 1186,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:49.75",
+   "venue": "Stade Naimette-Xhovémont, Liège (BEL)",
+   "date": "19 JUN 2024",
+   "resultScore": 1183,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "30:23",
+   "venue": "Madrid (ESP)",
+   "date": "02 JUN 2024",
+   "resultScore": 1146,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:47.99",
+   "venue": "ES Marks Athletics Field, Sydney (AUS)",
+   "date": "23 MAR 2024",
+   "resultScore": 1146,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "48:22",
+   "venue": "Nijmegen (NED)",
+   "date": "19 NOV 2023",
+   "resultScore": 1145,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:08.48",
+   "venue": "Stadio G. Teghil, Lignano Sabbiadoro (ITA)",
+   "date": "14 JUL 2024",
+   "resultScore": 1138,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "15:25",
+   "venue": "Ballarat (AUS)",
+   "date": "26 APR 2025",
+   "resultScore": 1115,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Steeplechase",
+   "mark": "10:02.00",
+   "venue": "Eugene, OR (USA)",
+   "date": "09 APR 2016",
+   "resultScore": 1090,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Short Track",
+   "mark": "16:06.38",
+   "venue": "Birmingham, AL (USA) (i)",
+   "date": "08 MAR 2019",
+   "resultScore": 1060,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
    "discipline": "4x800 Metres Relay",
    "mark": "8:54.56",
    "venue": "Philadelphia, PA (USA)",
@@ -170,12 +125,57 @@
    "notLegal": false
   },
   {
-   "discipline": "Distance Medley Short Track",
+   "discipline": "3000 Metres Short Track",
+   "mark": "9:45.55",
+   "venue": "New York, NY (USA) (i)",
+   "date": "31 JAN 2015",
+   "resultScore": 977,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "4:55.83",
+   "venue": "New York, NY (USA) (i)",
+   "date": "06 FEB 2015",
+   "resultScore": 968,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Short Track",
+   "mark": "4:55.83",
+   "venue": "New York, NY (USA) (i)",
+   "date": "06 FEB 2015",
+   "resultScore": 968,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "2:18.80",
+   "venue": "Adelaide (AUS)",
+   "date": "30 NOV 2013",
+   "resultScore": 850,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "12 Kilometres Road",
+   "mark": "39:10",
+   "venue": "Adelaide (AUS)",
+   "date": "16 SEP 2018",
+   "resultScore": 0,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Distance Medley Relay Short Track",
    "mark": "11:43.14",
    "venue": "New York, NY (USA) (i)",
    "date": "28 FEB 2015",
    "resultScore": 0,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   }
  ],
@@ -200,108 +200,109 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Bank of America Chicago Marathon",
-   "listPosition": "50"
+   "listPosition": "54"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "6",
-   "mark": "2:20:38",
-   "score": 1206,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-08-02",
-   "competition": "Sunshine Coast Marathon Festival, Sunshine Coast",
-   "country": "AUS",
-   "category": "E",
-   "race": "F",
-   "place": "1",
-   "mark": "1:08:49",
-   "score": 1154,
-   "competitionId": "7236084"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-07-04",
-   "competition": "Gold Coast Half Marathon, Gold Coast - Australian Half Marathon Ch.",
-   "country": "AUS",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "1:07:29",
-   "score": 1182,
-   "competitionId": "7237755"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-05-31",
-   "competition": "McGrath Launceston Running Festival - Peppers Silo Half Marathon, Riverbend Park, Launceston",
-   "country": "AUS",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "1:08:46",
-   "score": 1155,
-   "competitionId": "7236082"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-20",
-   "competition": "Boston Marathon, Boston, MA",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "16",
-   "mark": "2:25:06",
-   "score": 1144,
-   "competitionId": "7235561"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-08",
-   "competition": "Nagoya Women's Marathon, Nagoya",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7236072"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-01",
-   "competition": "78th Kagawa Marugame International Half Marathon, Marugame",
-   "country": "JPN",
-   "category": "C",
-   "race": "F",
-   "place": "4",
-   "mark": "1:08:51",
-   "score": 1153,
-   "competitionId": "7236069"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "6",
+    "mark": "2:20:38",
+    "score": 1206,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-08-02",
+    "competition": "Sunshine Coast Marathon Festival, Sunshine Coast",
+    "country": "AUS",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "1:08:49",
+    "score": 1154,
+    "competitionId": "7236084"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-07-04",
+    "competition": "Gold Coast Half Marathon, Gold Coast",
+    "country": "AUS",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:07:29",
+    "score": 1182,
+    "competitionId": "7237755"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-05-31",
+    "competition": "McGrath Launceston Running Festival - Peppers Silo Half Marathon, Riverbend Park, Launceston",
+    "country": "AUS",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "1:08:46",
+    "score": 1155,
+    "competitionId": "7236082"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-20",
+    "competition": "Boston Marathon, Boston, MA",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "16",
+    "mark": "2:25:06",
+    "score": 1144,
+    "competitionId": "7235561"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-08",
+    "competition": "Nagoya Women's Marathon, Nagoya",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7236072"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-01",
+    "competition": "78th Kagawa Marugame International Half Marathon, Marugame",
+    "country": "JPN",
+    "category": "C",
+    "race": "F",
+    "place": "4",
+    "mark": "1:08:51",
+    "score": 1153,
+    "competitionId": "7236069"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile",
@@ -309,13 +310,13 @@
     {
      "season": "2014",
      "mark": "5:02.67",
-     "venue": "South Huntington, NY (USA) (i)",
+     "venue": "South Huntington, NY (USA)",
      "date": "08 DEC 2014"
     },
     {
      "season": "2015",
      "mark": "4:55.83",
-     "venue": "New York, NY (USA) (i)",
+     "venue": "New York, NY (USA)",
      "date": "06 FEB 2015"
     }
    ]
@@ -326,13 +327,13 @@
     {
      "season": "2014",
      "mark": "5:02.67",
-     "venue": "South Huntington, NY (USA) (i)",
+     "venue": "South Huntington, NY (USA)",
      "date": "08 DEC 2014"
     },
     {
      "season": "2015",
      "mark": "4:55.83",
-     "venue": "New York, NY (USA) (i)",
+     "venue": "New York, NY (USA)",
      "date": "06 FEB 2015"
     }
    ]
@@ -517,23 +518,23 @@
  ],
  "worldRankings": [
   {
-   "eventGroup": "Women's 10,000m",
-   "place": 31,
-   "rankingScore": 1201
-  },
-  {
-   "eventGroup": "Women's Marathon",
-   "place": 50,
-   "rankingScore": 1241
-  },
-  {
    "eventGroup": "Women's Road Running",
-   "place": 53,
+   "place": 50,
    "rankingScore": 1193
   },
   {
+   "eventGroup": "Women's Marathon",
+   "place": 52,
+   "rankingScore": 1241
+  },
+  {
+   "eventGroup": "Women's 10,000m",
+   "place": 71,
+   "rankingScore": 1161
+  },
+  {
    "eventGroup": "Women's Overall Ranking",
-   "place": 358,
+   "place": 360,
    "rankingScore": 1241
   }
  ],
@@ -542,6 +543,7 @@
   "country": "Australia",
   "website": null
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/australia/isobel-batt-doyle-14519260"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/isobel-batt-doyle-14519260"
 }

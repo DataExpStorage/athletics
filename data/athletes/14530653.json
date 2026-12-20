@@ -8,20 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "9:28.72",
-   "venue": "Nairobi (KEN)",
-   "date": "09 JUN 2012",
-   "resultScore": 1011,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "14:50",
-   "venue": "Wien (AUT)",
-   "date": "03 OCT 2021",
-   "resultScore": 1182,
+   "discipline": "Half Marathon",
+   "mark": "1:05:46",
+   "venue": "Barcelona (ESP)",
+   "date": "19 FEB 2023",
+   "resultScore": 1218,
    "indoor": false,
    "notLegal": false
   },
@@ -31,6 +22,15 @@
    "venue": "Valencia (ESP)",
    "date": "09 JAN 2022",
    "resultScore": 1204,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "14:50",
+   "venue": "Wien (AUT)",
+   "date": "03 OCT 2021",
+   "resultScore": 1182,
    "indoor": false,
    "notLegal": false
   },
@@ -53,6 +53,15 @@
    "notLegal": false
   },
   {
+   "discipline": "Marathon",
+   "mark": "2:26:21",
+   "venue": "San Sebastián (ESP)",
+   "date": "27 NOV 2022",
+   "resultScore": 1151,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "20 Kilometres Road",
    "mark": "1:11:27",
    "venue": "Alphen aan den Rijn (NED)",
@@ -62,20 +71,11 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:05:46",
-   "venue": "Barcelona (ESP)",
-   "date": "19 FEB 2023",
-   "resultScore": 1218,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:26:21",
-   "venue": "San Sebastián (ESP)",
-   "date": "27 NOV 2022",
-   "resultScore": 1151,
+   "discipline": "3000 Metres",
+   "mark": "9:28.72",
+   "venue": "Nairobi (KEN)",
+   "date": "09 JUN 2012",
+   "resultScore": 1011,
    "indoor": false,
    "notLegal": false
   }
@@ -93,45 +93,46 @@
    "listPosition": "59"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-04-26",
-   "competition": "Gifu Half Marathon, Gifu",
-   "country": "JPN",
-   "category": "B",
-   "race": "F",
-   "place": "6",
-   "mark": "1:09:07",
-   "score": 1148,
-   "competitionId": "7236081"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-29",
-   "competition": "Yangzhou Half Marathon, Yangzhou",
-   "country": "CHN",
-   "category": "GL",
-   "race": "F",
-   "place": "3",
-   "mark": "1:07:15",
-   "score": 1187,
-   "competitionId": "7235575"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-14",
-   "competition": "Ras Al Khaimah Half Marathon, Ras Al Khaimah",
-   "country": "UAE",
-   "category": "B",
-   "race": "F",
-   "place": "15",
-   "mark": "1:10:25",
-   "score": 1121,
-   "competitionId": "7237781"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-04-26",
+    "competition": "Gifu Half Marathon, Gifu",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "6",
+    "mark": "1:09:07",
+    "score": 1148,
+    "competitionId": "7236081"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-29",
+    "competition": "Yangzhou Half Marathon, Yangzhou",
+    "country": "CHN",
+    "category": "GL",
+    "race": "F",
+    "place": "3",
+    "mark": "1:07:15",
+    "score": 1187,
+    "competitionId": "7235575"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-14",
+    "competition": "Ras Al Khaimah Half Marathon, Ras Al Khaimah",
+    "country": "UAE",
+    "category": "B",
+    "race": "F",
+    "place": "15",
+    "mark": "1:10:25",
+    "score": 1121,
+    "competitionId": "7237781"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -286,7 +287,7 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 517,
+   "place": 520,
    "rankingScore": 1219
   }
  ],
@@ -295,6 +296,7 @@
   "country": "Great Britain & N.I.",
   "website": "http://www.mezzomanagement.com/"
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/kenya/gladys-chepkurui-14530653"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/gladys-chepkurui-14530653"
 }

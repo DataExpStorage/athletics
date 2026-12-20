@@ -8,56 +8,29 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:25.46",
-   "venue": "Palo Alto, CA (USA)",
-   "date": "28 APR 2013",
-   "resultScore": 1009,
+   "discipline": "Marathon",
+   "mark": "2:22:53",
+   "venue": "Boston, MA (USA)",
+   "date": "20 APR 2026",
+   "resultScore": 1165,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "25 Kilometres Road",
+   "mark": "1:22:27",
+   "venue": "Grand Rapids, MI (USA)",
+   "date": "10 MAY 2025",
+   "resultScore": 1161,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Mile",
-   "mark": "4:53.58",
-   "venue": "Azusa, CA (USA)",
-   "date": "24 MAR 2012",
-   "resultScore": 955,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "9:18.11",
-   "venue": "Seattle, WA (USA) (i)",
-   "date": "15 FEB 2014",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "10:16.62",
-   "venue": "Boulder, CO (USA) (i)",
-   "date": "04 FEB 2017",
-   "resultScore": 881,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:18.56",
-   "venue": "Irvine, CA (USA)",
-   "date": "15 MAY 2021",
-   "resultScore": 1127,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres Short Track",
-   "mark": "15:29.54",
-   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
-   "date": "10 FEB 2023",
-   "resultScore": 1130,
+   "discipline": "Half Marathon",
+   "mark": "1:08:34",
+   "venue": "Indianapolis, IN (USA)",
+   "date": "08 NOV 2025",
+   "resultScore": 1159,
    "indoor": false,
    "notLegal": false
   },
@@ -71,38 +44,11 @@
    "notLegal": false
   },
   {
-   "discipline": "Road Race",
-   "mark": "35:56",
-   "venue": "Falmouth High School, Falmouth, MA (USA)",
-   "date": "16 AUG 2026",
-   "resultScore": 0,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "33:06",
-   "venue": "Northport, NY (USA)",
-   "date": "17 SEP 2022",
-   "resultScore": 1082,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "32:28",
-   "venue": "Atlanta, GA (USA)",
-   "date": "04 JUL 2026",
-   "resultScore": 1101,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "49:37",
-   "venue": "Utica, NY (USA)",
-   "date": "10 JUL 2022",
-   "resultScore": 1106,
+   "discipline": "Marathon",
+   "mark": "2:26:28",
+   "venue": "New York, NY (USA)",
+   "date": "01 NOV 2026",
+   "resultScore": 1150,
    "indoor": false,
    "notLegal": false
   },
@@ -125,40 +71,94 @@
    "notLegal": false
   },
   {
-   "discipline": "Half Marathon",
-   "mark": "1:08:34",
-   "venue": "Indianapolis, IN (USA)",
-   "date": "08 NOV 2025",
-   "resultScore": 1159,
+   "discipline": "5000 Metres Short Track",
+   "mark": "15:29.54",
+   "venue": "Boston Univ. Track & Tennis Center, Boston, MA (USA) (i)",
+   "date": "10 FEB 2023",
+   "resultScore": 1130,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:18.56",
+   "venue": "Irvine, CA (USA)",
+   "date": "15 MAY 2021",
+   "resultScore": 1127,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "25 Kilometres Road",
-   "mark": "1:22:27",
-   "venue": "Grand Rapids, MI (USA)",
-   "date": "10 MAY 2025",
-   "resultScore": 1161,
+   "discipline": "15 Kilometres Road",
+   "mark": "49:37",
+   "venue": "Utica, NY (USA)",
+   "date": "10 JUL 2022",
+   "resultScore": 1106,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:26:28",
-   "venue": "New York, NY (USA)",
-   "date": "01 NOV 2026",
-   "resultScore": 1150,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:22:53",
-   "venue": "Boston, MA (USA)",
-   "date": "20 APR 2026",
-   "resultScore": 1165,
+   "discipline": "10 Kilometres Road",
+   "mark": "32:28",
+   "venue": "Atlanta, GA (USA)",
+   "date": "04 JUL 2026",
+   "resultScore": 1101,
    "indoor": false,
    "notLegal": true
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "33:06",
+   "venue": "Northport, NY (USA)",
+   "date": "17 SEP 2022",
+   "resultScore": 1082,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:25.46",
+   "venue": "Palo Alto, CA (USA)",
+   "date": "28 APR 2013",
+   "resultScore": 1009,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "4:53.58",
+   "venue": "Azusa, CA (USA)",
+   "date": "24 MAR 2012",
+   "resultScore": 955,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "10:16.62",
+   "venue": "Boulder, CO (USA) (i)",
+   "date": "04 FEB 2017",
+   "resultScore": 881,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Road Race",
+   "mark": "35:56",
+   "venue": "Falmouth High School, Falmouth, MA (USA)",
+   "date": "16 AUG 2026",
+   "resultScore": 0,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "9:18.11",
+   "venue": "Seattle, WA (USA) (i)",
+   "date": "15 FEB 2014",
+   "resultScore": 0,
+   "indoor": true,
+   "notLegal": false
   }
  ],
  "seasonBests": [
@@ -190,19 +190,8 @@
    "resultScore": 1146,
    "indoor": false,
    "notLegal": false,
-   "competition": "World Athletics Road Running Championships",
-   "listPosition": "142"
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:26:28",
-   "venue": "New York, NY (USA)",
-   "date": "01 NOV 2026",
-   "resultScore": 1150,
-   "indoor": false,
-   "notLegal": false,
-   "competition": "TCS New York City Marathon",
-   "listPosition": "206"
+   "competition": "World Athletics Road Running Championships Copenhagen 2026",
+   "listPosition": "152"
   },
   {
    "discipline": "Marathon",
@@ -213,83 +202,95 @@
    "indoor": false,
    "notLegal": true,
    "competition": "Boston Marathon"
-  }
- ],
- "seasonYear": 2026,
- "seasonResults": [
+  },
   {
    "discipline": "Marathon",
-   "date": "2026-11-01",
-   "competition": "TCS New York City Marathon, New York, NY",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "6",
    "mark": "2:26:28",
-   "score": 1150,
-   "competitionId": "7235564"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-09-20",
-   "competition": "World Athletics Road Running Championships, København",
-   "country": "DEN",
-   "category": "GW",
-   "race": "F",
-   "place": "20",
-   "mark": "1:09:12",
-   "score": 1146,
-   "competitionId": "7204187"
-  },
-  {
-   "discipline": "Road Race",
-   "date": "2026-08-16",
-   "competition": "ASICS Falmouth Road Race, Falmouth High School, Falmouth, MA - Non-standard distance: 11,265m - 7 Miles",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "6",
-   "mark": "35:56",
-   "score": 0,
-   "competitionId": "7242300"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-07-04",
-   "competition": "Northside Hospital Peachtree Road Race, Atlanta, GA",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "11",
-   "mark": "32:28",
-   "score": 1101,
-   "competitionId": "7240978"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-20",
-   "competition": "Boston Marathon, Boston, MA",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "10",
-   "mark": "2:22:53",
-   "score": 1165,
-   "competitionId": "7235561"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-03-01",
-   "competition": "Publix Atlanta Half Marathon, Home Depot Backyard, Atlanta, GA - USA Half Marathon Championships",
-   "country": "USA",
-   "category": "B",
-   "race": "F",
-   "place": "2",
-   "mark": "1:09:47",
-   "score": 1134,
-   "competitionId": "7237355"
+   "venue": "New York, NY (USA)",
+   "date": "01 NOV 2026",
+   "resultScore": 1150,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "TCS New York City Marathon",
+   "listPosition": "227"
   }
  ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-11-01",
+    "competition": "TCS New York City Marathon, New York, NY",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "6",
+    "mark": "2:26:28",
+    "score": 1150,
+    "competitionId": "7235564"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-09-20",
+    "competition": "World Athletics Road Running Championships Copenhagen 2026, København",
+    "country": "DEN",
+    "category": "GW",
+    "race": "F",
+    "place": "20",
+    "mark": "1:09:12",
+    "score": 1146,
+    "competitionId": "7204187"
+   },
+   {
+    "discipline": "Road Race",
+    "date": "2026-08-16",
+    "competition": "ASICS Falmouth Road Race, Falmouth High School, Falmouth, MA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "6",
+    "mark": "35:56",
+    "score": 0,
+    "competitionId": "7242300"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-07-04",
+    "competition": "Northside Hospital Peachtree Road Race, Atlanta, GA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "11",
+    "mark": "32:28",
+    "score": 1101,
+    "competitionId": "7240978"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-20",
+    "competition": "Boston Marathon, Boston, MA",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "10",
+    "mark": "2:22:53",
+    "score": 1165,
+    "competitionId": "7235561"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-01",
+    "competition": "Publix Atlanta Half Marathon, Home Depot Backyard, Atlanta, GA",
+    "country": "USA",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "1:09:47",
+    "score": 1134,
+    "competitionId": "7237355"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile",
@@ -309,7 +310,7 @@
     {
      "season": "2014",
      "mark": "5:07.12",
-     "venue": "Air Force Academy (USA) (i)",
+     "venue": "Air Force Academy (USA)",
      "date": "25 JAN 2014"
     },
     {
@@ -363,6 +364,12 @@
      "mark": "34:31",
      "venue": "Boulder, CO (USA)",
      "date": "26 MAY 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "32:28",
+     "venue": "Atlanta, GA (USA)",
+     "date": "04 JUL 2026"
     }
    ]
   },
@@ -535,17 +542,17 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Road Running",
-   "place": 112,
+   "place": 108,
    "rankingScore": 1156
   },
   {
    "eventGroup": "Women's Marathon",
-   "place": 115,
+   "place": 117,
    "rankingScore": 1196
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 771,
+   "place": 765,
    "rankingScore": 1196
   }
  ],
@@ -554,6 +561,7 @@
   "country": "United States",
   "website": null
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/united-states/carrie-ellwood-14485673"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/carrie-ellwood-14485673"
 }

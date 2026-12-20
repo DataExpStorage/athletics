@@ -8,65 +8,11 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "9:38.86",
-   "venue": "Pliezhausen (GER)",
-   "date": "22 MAY 2011",
-   "resultScore": 979,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:51.7h",
-   "venue": "Nairobi (KEN)",
-   "date": "08 JUN 2012",
-   "resultScore": 1065,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "32:11.12",
-   "venue": "Jakarta (INA)",
-   "date": "25 AUG 2018",
-   "resultScore": 1129,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5 Kilometres Road",
-   "mark": "16:34",
-   "venue": "Rennes (FRA)",
-   "date": "09 OCT 2011",
-   "resultScore": 988,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "32:47",
-   "venue": "Würzburg (GER)",
-   "date": "17 APR 2011",
-   "resultScore": 1098,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "32:34",
-   "venue": "Ziwa (KEN)",
-   "date": "10 DEC 2016",
-   "resultScore": 1067,
-   "indoor": false,
-   "notLegal": true
-  },
-  {
-   "discipline": "15 Kilometres Road",
-   "mark": "50:26",
-   "venue": "São Paulo (BRA)",
-   "date": "31 DEC 2016",
-   "resultScore": 1081,
+   "discipline": "Marathon",
+   "mark": "2:20:02",
+   "venue": "Seoul (KOR)",
+   "date": "17 APR 2022",
+   "resultScore": 1212,
    "indoor": false,
    "notLegal": false
   },
@@ -80,11 +26,65 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:20:02",
-   "venue": "Seoul (KOR)",
-   "date": "17 APR 2022",
-   "resultScore": 1212,
+   "discipline": "10,000 Metres",
+   "mark": "32:11.12",
+   "venue": "Jakarta (INA)",
+   "date": "25 AUG 2018",
+   "resultScore": 1129,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "32:47",
+   "venue": "Würzburg (GER)",
+   "date": "17 APR 2011",
+   "resultScore": 1098,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "50:26",
+   "venue": "São Paulo (BRA)",
+   "date": "31 DEC 2016",
+   "resultScore": 1081,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "32:34",
+   "venue": "Ziwa (KEN)",
+   "date": "10 DEC 2016",
+   "resultScore": 1067,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:51.7h",
+   "venue": "Nairobi (KEN)",
+   "date": "08 JUN 2012",
+   "resultScore": 1065,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "16:34",
+   "venue": "Rennes (FRA)",
+   "date": "09 OCT 2011",
+   "resultScore": 988,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "9:38.86",
+   "venue": "Pliezhausen (GER)",
+   "date": "22 MAY 2011",
+   "resultScore": 979,
    "indoor": false,
    "notLegal": false
   }
@@ -99,36 +99,37 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS London Marathon",
-   "listPosition": "103"
+   "listPosition": "114"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-26",
-   "competition": "TCS London Marathon, London",
-   "country": "GBR",
-   "category": "GW",
-   "race": "F",
-   "place": "6",
-   "mark": "2:23:44",
-   "score": 1176,
-   "competitionId": "7235562"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-08",
-   "competition": "Nagoya Women's Marathon, Nagoya",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7236072"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-26",
+    "competition": "TCS London Marathon, London",
+    "country": "GBR",
+    "category": "GW",
+    "race": "F",
+    "place": "6",
+    "mark": "2:23:44",
+    "score": 1176,
+    "competitionId": "7235562"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-08",
+    "competition": "Nagoya Women's Marathon, Nagoya",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7236072"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -161,6 +162,12 @@
      "mark": "33:44",
      "venue": "Luanda (ANG)",
      "date": "31 DEC 2013"
+    },
+    {
+     "season": "2016",
+     "mark": "32:34",
+     "venue": "Ziwa (KEN)",
+     "date": "10 DEC 2016"
     }
    ]
   },
@@ -428,12 +435,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 163,
+   "place": 173,
    "rankingScore": 1174
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 1104,
+   "place": 1105,
    "rankingScore": 1174
   }
  ],
@@ -442,6 +449,7 @@
   "country": "Italy",
   "website": "http://www.rosassociati.it"
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/bahrain/eunice-chebichii-chumba-14423913"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/eunice-chebichii-chumba-14423913"
 }

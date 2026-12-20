@@ -8,101 +8,29 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "800 Metres",
-   "mark": "2:02.05",
-   "venue": "Stade Raymond Petit, Tomblaine (FRA)",
-   "date": "01 JUL 2015",
-   "resultScore": 1126,
+   "discipline": "Marathon",
+   "mark": "2:19:05",
+   "venue": "Tokyo (JPN)",
+   "date": "01 MAR 2026",
+   "resultScore": 1221,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "800 Metres Short Track",
-   "mark": "2:08.41",
-   "venue": "Fayetteville, AR (USA) (i)",
-   "date": "28 JAN 2012",
-   "resultScore": 1051,
+   "discipline": "Half Marathon",
+   "mark": "1:06:47",
+   "venue": "Napoli (ITA)",
+   "date": "23 FEB 2020",
+   "resultScore": 1197,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "1000 Metres",
-   "mark": "2:40.72",
-   "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
-   "date": "08 FEB 2014",
-   "resultScore": 1121,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1000 Metres Short Track",
-   "mark": "2:40.72",
-   "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
-   "date": "08 FEB 2014",
-   "resultScore": 1121,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres",
-   "mark": "4:04.10",
-   "venue": "Lignano Sabbiadoro (ITA)",
-   "date": "07 JUL 2015",
-   "resultScore": 1173,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "1500 Metres Short Track",
-   "mark": "4:10.45",
-   "venue": "Oregon Convention Center, Portland, OR (USA) (i)",
-   "date": "19 MAR 2016",
-   "resultScore": 1144,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile",
-   "mark": "4:28.82",
-   "venue": "Rovereto (ITA)",
-   "date": "06 SEP 2016",
-   "resultScore": 1128,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Mile Short Track",
-   "mark": "4:29.87",
-   "venue": "New York, NY (USA) (i)",
-   "date": "06 FEB 2016",
-   "resultScore": 1149,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres",
-   "mark": "8:52.34",
-   "venue": "Stadio Guidobaldi, Rieti (ITA)",
-   "date": "08 SEP 2013",
-   "resultScore": 1131,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "3000 Metres Short Track",
-   "mark": "8:55.83",
-   "venue": "New York, NY (USA) (i)",
-   "date": "11 FEB 2017",
-   "resultScore": 1142,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "15:14.20",
-   "venue": "Griswold Stadium, Portland, OR (USA)",
-   "date": "29 MAY 2021",
-   "resultScore": 1136,
+   "discipline": "10 Kilometres Road",
+   "mark": "30:55",
+   "venue": "Phoenix, AZ (USA)",
+   "date": "03 NOV 2019",
+   "resultScore": 1197,
    "indoor": false,
    "notLegal": false
   },
@@ -116,21 +44,93 @@
    "notLegal": false
   },
   {
-   "discipline": "3000 Metres Steeplechase",
-   "mark": "11:10.10",
-   "venue": "Hutchinson, KS (USA)",
-   "date": "21 MAY 2010",
-   "resultScore": 933,
+   "discipline": "1500 Metres",
+   "mark": "4:04.10",
+   "venue": "Lignano Sabbiadoro (ITA)",
+   "date": "07 JUL 2015",
+   "resultScore": 1173,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "Mile Road",
-   "mark": "4:32.56",
-   "venue": "Boston, MA (USA)",
-   "date": "16 JUN 2019",
-   "resultScore": 1101,
+   "discipline": "Mile Short Track",
+   "mark": "4:29.87",
+   "venue": "New York, NY (USA) (i)",
+   "date": "06 FEB 2016",
+   "resultScore": 1149,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "4:10.45",
+   "venue": "Oregon Convention Center, Portland, OR (USA) (i)",
+   "date": "19 MAR 2016",
+   "resultScore": 1144,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "8:55.83",
+   "venue": "New York, NY (USA) (i)",
+   "date": "11 FEB 2017",
+   "resultScore": 1142,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:14.20",
+   "venue": "Griswold Stadium, Portland, OR (USA)",
+   "date": "29 MAY 2021",
+   "resultScore": 1136,
    "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "8:52.34",
+   "venue": "Stadio Guidobaldi, Rieti (ITA)",
+   "date": "08 SEP 2013",
+   "resultScore": 1131,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "4:28.82",
+   "venue": "Rovereto (ITA)",
+   "date": "06 SEP 2016",
+   "resultScore": 1128,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "2:02.05",
+   "venue": "Stade Raymond Petit, Tomblaine (FRA)",
+   "date": "01 JUL 2015",
+   "resultScore": 1126,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres",
+   "mark": "2:40.72",
+   "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
+   "date": "08 FEB 2014",
+   "resultScore": 1121,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres Short Track",
+   "mark": "2:40.72",
+   "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
+   "date": "08 FEB 2014",
+   "resultScore": 1121,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -152,29 +152,11 @@
    "notLegal": false
   },
   {
-   "discipline": "10 Kilometres Road",
-   "mark": "30:55",
-   "venue": "Phoenix, AZ (USA)",
-   "date": "03 NOV 2019",
-   "resultScore": 1197,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "1:06:47",
-   "venue": "Napoli (ITA)",
-   "date": "23 FEB 2020",
-   "resultScore": 1197,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:19:05",
-   "venue": "Tokyo (JPN)",
-   "date": "01 MAR 2026",
-   "resultScore": 1221,
+   "discipline": "Mile Road",
+   "mark": "4:32.56",
+   "venue": "Boston, MA (USA)",
+   "date": "16 JUN 2019",
+   "resultScore": 1101,
    "indoor": false,
    "notLegal": false
   },
@@ -188,12 +170,30 @@
    "notLegal": false
   },
   {
-   "discipline": "Distance Medley Short Track",
+   "discipline": "800 Metres Short Track",
+   "mark": "2:08.41",
+   "venue": "Fayetteville, AR (USA) (i)",
+   "date": "28 JAN 2012",
+   "resultScore": 1051,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Steeplechase",
+   "mark": "11:10.10",
+   "venue": "Hutchinson, KS (USA)",
+   "date": "21 MAY 2010",
+   "resultScore": 933,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Distance Medley Relay Short Track",
    "mark": "11:31.63",
    "venue": "Blacksburg, VA (USA) (i)",
    "date": "25 FEB 2011",
    "resultScore": 0,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   }
  ],
@@ -207,7 +207,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "B.A.A. 10K",
-   "listPosition": "283"
+   "listPosition": "298"
   },
   {
    "discipline": "Marathon",
@@ -218,60 +218,61 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Tokyo Marathon",
-   "listPosition": "27"
+   "listPosition": "31"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-11-01",
-   "competition": "TCS New York City Marathon, New York, NY",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "9",
-   "mark": "2:28:34",
-   "score": 1131,
-   "competitionId": "7235564"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-06-21",
-   "competition": "B.A.A. 10K, Boston, MA",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "9",
-   "mark": "32:51",
-   "score": 1094,
-   "competitionId": "7240976"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-06-06",
-   "competition": "Mastercard New York Mini 10K - Women's Race, New York, NY",
-   "country": "USA",
-   "category": "E",
-   "race": "F",
-   "place": "19",
-   "mark": "33:24",
-   "score": 1057,
-   "competitionId": "7241746"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-01",
-   "competition": "Tokyo Marathon, Tokyo",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "6",
-   "mark": "2:19:05",
-   "score": 1221,
-   "competitionId": "7236397"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-11-01",
+    "competition": "TCS New York City Marathon, New York, NY",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "9",
+    "mark": "2:28:34",
+    "score": 1131,
+    "competitionId": "7235564"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-21",
+    "competition": "B.A.A. 10K, Boston, MA",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "9",
+    "mark": "32:51",
+    "score": 1094,
+    "competitionId": "7240976"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-06",
+    "competition": "Mastercard New York Mini 10K - Women's Race, New York, NY",
+    "country": "USA",
+    "category": "E",
+    "race": "F",
+    "place": "19",
+    "mark": "33:24",
+    "score": 1057,
+    "competitionId": "7241746"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-01",
+    "competition": "Tokyo Marathon, Tokyo",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "6",
+    "mark": "2:19:05",
+    "score": 1221,
+    "competitionId": "7236397"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Mile",
@@ -279,13 +280,13 @@
     {
      "season": "2012",
      "mark": "4:43.33",
-     "venue": "Birmingham, AL (USA) (i)",
+     "venue": "Birmingham, AL (USA)",
      "date": "03 MAR 2012"
     },
     {
      "season": "2013",
      "mark": "4:39.42",
-     "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
+     "venue": "Reggie Lewis Center, Boston, MA (USA)",
      "date": "02 FEB 2013"
     },
     {
@@ -314,19 +315,19 @@
     {
      "season": "2012",
      "mark": "4:43.33",
-     "venue": "Birmingham, AL (USA) (i)",
+     "venue": "Birmingham, AL (USA)",
      "date": "03 MAR 2012"
     },
     {
      "season": "2013",
      "mark": "4:39.42",
-     "venue": "Reggie Lewis Center, Boston, MA (USA) (i)",
+     "venue": "Reggie Lewis Center, Boston, MA (USA)",
      "date": "02 FEB 2013"
     },
     {
      "season": "2016",
      "mark": "4:29.87",
-     "venue": "New York, NY (USA) (i)",
+     "venue": "New York, NY (USA)",
      "date": "06 FEB 2016"
     }
    ]
@@ -336,15 +337,15 @@
    "results": [
     {
      "season": "2013",
-     "mark": "4:55.5h",
-     "venue": "Boston, MA (USA)",
-     "date": "14 APR 2013"
+     "mark": "4:25.1h",
+     "venue": "New York, NY (USA)",
+     "date": "22 SEP 2013"
     },
     {
      "season": "2014",
-     "mark": "4:48.0h",
-     "venue": "Boston, MA (USA)",
-     "date": "19 APR 2014"
+     "mark": "4:29.3h",
+     "venue": "New York, NY (USA)",
+     "date": "13 SEP 2014"
     },
     {
      "season": "2015",
@@ -421,6 +422,12 @@
      "mark": "32:13",
      "venue": "Atlanta, GA (USA)",
      "date": "04 JUL 2022"
+    },
+    {
+     "season": "2025",
+     "mark": "32:46",
+     "venue": "New York, NY (USA)",
+     "date": "07 JUN 2025"
     },
     {
      "season": "2026",
@@ -553,25 +560,21 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 27,
+   "place": 33,
    "rankingScore": 1270
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 224,
+   "place": 230,
    "rankingScore": 1270
-  },
-  {
-   "eventGroup": "Women's Road Running",
-   "place": 381,
-   "rankingScore": 1080
   }
  ],
- "fetched": "2026-11-16",
- "source": "https://worldathletics.org/athletes/kenya/violah-cheptoo-014372181",
  "representative": {
   "name": "Davor SAVIJA",
   "country": "Serbia",
   "website": "www.ikaikasports.com"
- }
+ },
+ "representativeAsOf": "2026-11-16",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/violah-cheptoo-014372181"
 }
