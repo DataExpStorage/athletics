@@ -8,20 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "Half Marathon",
-   "mark": "1:12:00",
-   "venue": "Lisboa (POR)",
-   "date": "22 MAR 2015",
-   "resultScore": 1089,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:17:55",
    "venue": "Hamburg (GER)",
    "date": "27 APR 2025",
    "resultScore": 1233,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:12:00",
+   "venue": "Lisboa (POR)",
+   "date": "22 MAR 2015",
+   "resultScore": 1089,
    "indoor": false,
    "notLegal": false
   }
@@ -36,36 +36,37 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Osaka Women's Marathon",
-   "listPosition": "41"
+   "listPosition": "45"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-04-20",
-   "competition": "Boston Marathon, Boston, MA",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "7",
-   "mark": "2:21:52",
-   "score": 1175,
-   "competitionId": "7235561"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-01-25",
-   "competition": "Osaka Women's Marathon, Osaka",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:19:56",
-   "score": 1213,
-   "competitionId": "7235936"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-04-20",
+    "competition": "Boston Marathon, Boston, MA",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "7",
+    "mark": "2:21:52",
+    "score": 1175,
+    "competitionId": "7235561"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-25",
+    "competition": "Osaka Women's Marathon, Osaka",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:19:56",
+    "score": 1213,
+    "competitionId": "7235936"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Half Marathon",
@@ -116,6 +117,12 @@
      "mark": "2:20:24",
      "venue": "Valencia (ESP)",
      "date": "01 DEC 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "2:27:38",
+     "venue": "Boston, MA (USA)",
+     "date": "11 OCT 2021"
     },
     {
      "season": "2022",
@@ -202,12 +209,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 24,
+   "place": 28,
    "rankingScore": 1276
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 209,
+   "place": 212,
    "rankingScore": 1276
   }
  ],
@@ -216,6 +223,7 @@
   "country": "United States",
   "website": null
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/ethiopia/workenesh-edesa-14675188"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/workenesh-edesa-14675188"
 }

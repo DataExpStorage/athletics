@@ -8,11 +8,20 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "5000 Metres",
-   "mark": "13:47.0h",
-   "venue": "Nairobi (KEN)",
-   "date": "22 JUN 2016",
-   "resultScore": 1043,
+   "discipline": "Marathon",
+   "mark": "2:05:20",
+   "venue": "Amsterdam (NED)",
+   "date": "17 OCT 2021",
+   "resultScore": 1216,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:42",
+   "venue": "Paris (FRA)",
+   "date": "05 SEP 2021",
+   "resultScore": 1198,
    "indoor": false,
    "notLegal": false
   },
@@ -35,29 +44,20 @@
    "notLegal": false
   },
   {
+   "discipline": "5000 Metres",
+   "mark": "13:47.0h",
+   "venue": "Nairobi (KEN)",
+   "date": "22 JUN 2016",
+   "resultScore": 1043,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "20 Kilometres Road",
    "mark": "1:00:40",
    "venue": "Cassis (FRA)",
    "date": "28 OCT 2018",
    "resultScore": 1017,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "59:42",
-   "venue": "Paris (FRA)",
-   "date": "05 SEP 2021",
-   "resultScore": 1198,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Marathon",
-   "mark": "2:05:20",
-   "venue": "Amsterdam (NED)",
-   "date": "17 OCT 2021",
-   "resultScore": 1216,
    "indoor": false,
    "notLegal": false
   }
@@ -82,48 +82,61 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Gyeongju International Marathon",
-   "listPosition": "434"
+   "listPosition": "471"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-17",
-   "competition": "Gyeongju International Marathon, Gyeongju",
-   "country": "KOR",
-   "category": "B",
-   "race": "F",
-   "place": "12",
-   "mark": "2:10:09",
-   "score": 1127,
-   "competitionId": "7236603"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-05-30",
-   "competition": "adidas Stockholm Marathon, Stockholm",
-   "country": "SWE",
-   "category": "E",
-   "race": "F1",
-   "place": "6",
-   "mark": "2:16:55",
-   "score": 1008,
-   "competitionId": "7238741"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-22",
-   "competition": "XL Medio Maratón Internacional Guadalajara Electrolit, Guadalajara",
-   "country": "MEX",
-   "category": "GL",
-   "race": "F",
-   "place": "3",
-   "mark": "1:03:43",
-   "score": 1041,
-   "competitionId": "7237360"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-06",
+    "competition": "BYD Singapore International Marathon presented by Adidas, Singapore",
+    "country": "SGP",
+    "category": "A",
+    "race": "F",
+    "place": "10",
+    "mark": "2:29:14",
+    "score": 809,
+    "competitionId": "7235595"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-17",
+    "competition": "Gyeongju International Marathon, Gyeongju",
+    "country": "KOR",
+    "category": "B",
+    "race": "F",
+    "place": "12",
+    "mark": "2:10:09",
+    "score": 1127,
+    "competitionId": "7236603"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-05-30",
+    "competition": "adidas Stockholm Marathon, Stockholm",
+    "country": "SWE",
+    "category": "E",
+    "race": "F1",
+    "place": "6",
+    "mark": "2:16:55",
+    "score": 1008,
+    "competitionId": "7238741"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-22",
+    "competition": "XL Medio Maratón Internacional Guadalajara Electrolit, Guadalajara",
+    "country": "MEX",
+    "category": "GL",
+    "race": "F",
+    "place": "3",
+    "mark": "1:03:43",
+    "score": 1041,
+    "competitionId": "7237360"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -264,12 +277,12 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 639,
+   "place": 682,
    "rankingScore": 1090
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 4843,
+   "place": 4878,
    "rankingScore": 1090
   }
  ],
@@ -278,6 +291,7 @@
   "country": "Spain",
   "website": null
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/kenya/moses-kibet-14746654"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/moses-kibet-14746654"
 }

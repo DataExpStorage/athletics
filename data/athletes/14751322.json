@@ -8,20 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "1500 Metres",
-   "mark": "4:05.81",
-   "venue": "Olympic Stadium, London (GBR)",
-   "date": "04 AUG 2017",
-   "resultScore": 1159,
+   "discipline": "5000 Metres",
+   "mark": "14:26.80",
+   "venue": "Bislett Stadion, Oslo (NOR)",
+   "date": "01 JUL 2021",
+   "resultScore": 1228,
    "indoor": false,
    "notLegal": false
   },
   {
-   "discipline": "1500 Metres Short Track",
-   "mark": "4:06.39",
-   "venue": "Leichtathletikhalle im Arena-Sportpark, Düsseldorf (GER) (i)",
-   "date": "04 FEB 2020",
-   "resultScore": 1176,
+   "discipline": "Marathon",
+   "mark": "2:19:08",
+   "venue": "Dubai (UAE)",
+   "date": "01 FEB 2026",
+   "resultScore": 1221,
    "indoor": false,
    "notLegal": false
   },
@@ -40,16 +40,7 @@
    "venue": "Messehalle, Karlsruhe (GER) (i)",
    "date": "31 JAN 2020",
    "resultScore": 1206,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "5000 Metres",
-   "mark": "14:26.80",
-   "venue": "Bislett Stadion, Oslo (NOR)",
-   "date": "01 JUL 2021",
-   "resultScore": 1228,
-   "indoor": false,
+   "indoor": true,
    "notLegal": false
   },
   {
@@ -71,11 +62,20 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:19:08",
-   "venue": "Dubai (UAE)",
-   "date": "01 FEB 2026",
-   "resultScore": 1221,
+   "discipline": "1500 Metres Short Track",
+   "mark": "4:06.39",
+   "venue": "Leichtathletikhalle im Arena-Sportpark, Düsseldorf (GER) (i)",
+   "date": "04 FEB 2020",
+   "resultScore": 1176,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:05.81",
+   "venue": "Olympic Stadium, London (GBR)",
+   "date": "04 AUG 2017",
+   "resultScore": 1159,
    "indoor": false,
    "notLegal": false
   }
@@ -90,7 +90,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
-   "listPosition": "148"
+   "listPosition": "159"
   },
   {
    "discipline": "Marathon",
@@ -101,48 +101,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Dubai Marathon",
-   "listPosition": "28"
+   "listPosition": "32"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-11-15",
-   "competition": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon, Hong Kong",
-   "country": "HKG",
-   "category": "GL",
-   "race": "F",
-   "place": "3",
-   "mark": "1:09:16",
-   "score": 1145,
-   "competitionId": "7241749"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-11",
-   "competition": "Bank of America Chicago Marathon, Chicago, IL - Elite Event",
-   "country": "USA",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7235563"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-02-01",
-   "competition": "Dubai Marathon, Dubai",
-   "country": "UAE",
-   "category": "E",
-   "race": "F",
-   "place": "3",
-   "mark": "2:19:08",
-   "score": 1221,
-   "competitionId": "7237510"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-11-15",
+    "competition": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon, Hong Kong",
+    "country": "HKG",
+    "category": "GL",
+    "race": "F",
+    "place": "3",
+    "mark": "1:09:16",
+    "score": 1145,
+    "competitionId": "7241749"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-11",
+    "competition": "Bank of America Chicago Marathon, Chicago, IL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235563"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-02-01",
+    "competition": "Dubai Marathon, Dubai",
+    "country": "UAE",
+    "category": "E",
+    "race": "F",
+    "place": "3",
+    "mark": "2:19:08",
+    "score": 1221,
+    "competitionId": "7237510"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -310,12 +311,12 @@
  "worldRankings": [
   {
    "eventGroup": "Women's Marathon",
-   "place": 53,
+   "place": 56,
    "rankingScore": 1239
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 368,
+   "place": 371,
    "rankingScore": 1239
   }
  ],
@@ -324,6 +325,7 @@
   "country": "United States",
   "website": "http://www.esmintl.com"
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/ethiopia/fantu-worku-14751322"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/fantu-worku-14751322"
 }

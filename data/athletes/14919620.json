@@ -8,29 +8,11 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "5000 Metres",
-   "mark": "13:51.60",
-   "venue": "Nyayo National Stadium, Nairobi (KEN)",
-   "date": "28 MAY 2021",
-   "resultScore": 1028,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10,000 Metres",
-   "mark": "28:07.09",
-   "venue": "Nyayo National Stadium, Nairobi (KEN)",
-   "date": "23 JUN 2023",
-   "resultScore": 1121,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "mark": "27:20",
-   "venue": "Brasov (ROU)",
-   "date": "22 SEP 2024",
-   "resultScore": 1194,
+   "discipline": "Marathon",
+   "mark": "2:03:58",
+   "venue": "Amsterdam (NED)",
+   "date": "18 OCT 2026",
+   "resultScore": 1242,
    "indoor": false,
    "notLegal": false
   },
@@ -44,11 +26,29 @@
    "notLegal": false
   },
   {
-   "discipline": "Marathon",
-   "mark": "2:03:58",
-   "venue": "Amsterdam (NED)",
-   "date": "18 OCT 2026",
-   "resultScore": 1242,
+   "discipline": "10 Kilometres Road",
+   "mark": "27:20",
+   "venue": "Brasov (ROU)",
+   "date": "22 SEP 2024",
+   "resultScore": 1194,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "28:07.09",
+   "venue": "Nyayo National Stadium, Nairobi (KEN)",
+   "date": "23 JUN 2023",
+   "resultScore": 1121,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:51.60",
+   "venue": "Nyayo National Stadium, Nairobi (KEN)",
+   "date": "28 MAY 2021",
+   "resultScore": 1028,
    "indoor": false,
    "notLegal": false
   }
@@ -63,7 +63,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Gifu Half Marathon",
-   "listPosition": "125"
+   "listPosition": "134"
   },
   {
    "discipline": "Marathon",
@@ -74,48 +74,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "TCS Amsterdam Marathon",
-   "listPosition": "16"
+   "listPosition": "19"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-10-18",
-   "competition": "TCS Amsterdam Marathon, Amsterdam",
-   "country": "NED",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:03:58",
-   "score": 1242,
-   "competitionId": "7235581"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-04-26",
-   "competition": "Gifu Half Marathon, Gifu",
-   "country": "JPN",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "1:00:35",
-   "score": 1163,
-   "competitionId": "7236081"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-15",
-   "competition": "Zurich Marató de Barcelona, Barcelona",
-   "country": "ESP",
-   "category": "B",
-   "race": "F",
-   "place": "2",
-   "mark": "2:04:59",
-   "score": 1223,
-   "competitionId": "7236009"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-18",
+    "competition": "TCS Amsterdam Marathon, Amsterdam",
+    "country": "NED",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:03:58",
+    "score": 1242,
+    "competitionId": "7235581"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-04-26",
+    "competition": "Gifu Half Marathon, Gifu",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:00:35",
+    "score": 1163,
+    "competitionId": "7236081"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-15",
+    "competition": "Zurich Marató de Barcelona, Barcelona",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "2:04:59",
+    "score": 1223,
+    "competitionId": "7236009"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -137,6 +138,12 @@
      "mark": "27:20",
      "venue": "Brasov (ROU)",
      "date": "22 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "27:39",
+     "venue": "Atlanta Track Club Indoor Facility, Atlanta, GA (USA)",
+     "date": "04 JUL 2025"
     }
    ]
   },
@@ -191,7 +198,7 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 28,
+   "place": 31,
    "rankingScore": 1285
   },
   {
@@ -201,7 +208,7 @@
   },
   {
    "eventGroup": "Men's Overall Ranking",
-   "place": 250,
+   "place": 251,
    "rankingScore": 1285
   }
  ],
@@ -210,6 +217,7 @@
   "country": "Great Britain & N.I.",
   "website": "http://www.mezzomanagement.com/"
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/kenya/patrick-mosin-14919620"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-20",
+ "source": "https://www.worldathletics.org/en/athletes/patrick-mosin-14919620"
 }
