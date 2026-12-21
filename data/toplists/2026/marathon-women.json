@@ -2,9 +2,9 @@
  "distance": "marathon",
  "gender": "women",
  "season": 2026,
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "source": "https://www.worldathletics.org/en/stats/top-lists",
- "action": "40d565a0abf61db56b119bbbf951550b37c8566f44",
+ "action": "40f6bb979f63572060652850073494dd2fe33c5e03",
  "excluded": [
   {
    "venue_date": "Boston, MA (USA) 2026-04-20",
@@ -1179,6 +1179,19 @@
   },
   {
    "rank": "90",
+   "mark": "2:22:43",
+   "seconds": 8563.0,
+   "name": "Tigist GASHAW",
+   "athleteId": "14477333",
+   "birthDate": "25 DEC 1996",
+   "nat": "BRN",
+   "pos": "1",
+   "venue": "Taipei City (TPE)",
+   "date": "2026-12-20",
+   "score": "1186"
+  },
+  {
+   "rank": "91",
    "mark": "2:22:45",
    "seconds": 8565.0,
    "name": "Ruti AGA",
@@ -1191,7 +1204,7 @@
    "score": "1186"
   },
   {
-   "rank": "91",
+   "rank": "92",
    "mark": "2:22:46",
    "seconds": 8566.0,
    "name": "Beriha GEBRESLASIE",
@@ -1204,7 +1217,7 @@
    "score": "1186"
   },
   {
-   "rank": "92",
+   "rank": "93",
    "mark": "2:22:48",
    "seconds": 8568.0,
    "name": "Rebecca CHEPKWEMOI",
@@ -1217,7 +1230,7 @@
    "score": "1185"
   },
   {
-   "rank": "93",
+   "rank": "94",
    "mark": "2:22:49",
    "seconds": 8569.0,
    "name": "Desi Jisa MOKONIN",
@@ -1230,7 +1243,7 @@
    "score": "1185"
   },
   {
-   "rank": "94",
+   "rank": "95",
    "mark": "2:22:52",
    "seconds": 8572.0,
    "name": "Rose CHELIMO",
@@ -1243,7 +1256,7 @@
    "score": "1185"
   },
   {
-   "rank": "95",
+   "rank": "96",
    "mark": "2:22:53",
    "seconds": 8573.0,
    "name": "Rika KASEDA",
@@ -1256,7 +1269,7 @@
    "score": "1184"
   },
   {
-   "rank": "96",
+   "rank": "97",
    "mark": "2:22:56",
    "seconds": 8576.0,
    "name": "Askale ALEMAHEYU",
@@ -1269,7 +1282,7 @@
    "score": "1184"
   },
   {
-   "rank": "97",
+   "rank": "98",
    "mark": "2:22:58",
    "seconds": 8578.0,
    "name": "Selamawit TEFERI",
@@ -1282,7 +1295,7 @@
    "score": "1184"
   },
   {
-   "rank": "98",
+   "rank": "99",
    "mark": "2:23:04",
    "seconds": 8584.0,
    "name": "Aberash SHILIMA",
@@ -1295,7 +1308,7 @@
    "score": "1183"
   },
   {
-   "rank": "99",
+   "rank": "100",
    "mark": "2:23:07",
    "seconds": 8587.0,
    "name": "Mao UESUGI",
@@ -1305,19 +1318,6 @@
    "pos": "5",
    "venue": "Osaka (JPN)",
    "date": "2026-01-25",
-   "score": "1182"
-  },
-  {
-   "rank": "99",
-   "mark": "2:23:07",
-   "seconds": 8587.0,
-   "name": "Tigist GASHAW",
-   "athleteId": "14477333",
-   "birthDate": "25 DEC 1996",
-   "nat": "BRN",
-   "pos": "2f1",
-   "venue": "Copenhagen (DEN)",
-   "date": "2026-05-10",
    "score": "1182"
   }
  ]

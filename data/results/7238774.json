@@ -1,0 +1,432 @@
+{
+ "id": 7238774,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7238774",
+ "events": [
+  {
+   "event": "Men's 25 Kilometres Road",
+   "eventId": 10229635,
+   "gender": "M",
+   "distance": "25km",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:12:02",
+     "name": "Gabriel Gerald GEAY",
+     "nat": "TAN",
+     "athleteId": "14677692",
+     "slug": "gabriel-gerald-geay-14677692",
+     "birthDate": "10 SEP 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:12:04",
+     "name": "Isaia Kipkoech LASOI",
+     "nat": "KEN",
+     "athleteId": "15068854",
+     "slug": "isaia-kipkoech-lasoi-15068854",
+     "birthDate": "12 OCT 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:12:05",
+     "name": "Emmanuel KIBET",
+     "nat": "UGA",
+     "athleteId": "15040957",
+     "slug": "emmanuel-kibet-15040957",
+     "birthDate": "02 OCT 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:12:17",
+     "name": "Ataklti KIDANU",
+     "nat": "ETH",
+     "athleteId": "15186298",
+     "slug": "ataklti-kidanu-15186298",
+     "birthDate": "08 DEC 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:12:19",
+     "name": "Halefom TESFAY",
+     "nat": "ETH",
+     "athleteId": "15024085",
+     "slug": "halefom-tesfay-15024085",
+     "birthDate": "11 SEP 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:12:24",
+     "name": "James KIPKOGEI",
+     "nat": "KEN",
+     "athleteId": "15150911",
+     "slug": "james-kipkogei-15150911",
+     "birthDate": "20 OCT 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:12:34",
+     "name": "Erick KIPLANGAT",
+     "nat": "KEN",
+     "athleteId": "15129525",
+     "slug": "erick-kiplangat-15129525",
+     "birthDate": "08 APR 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:13:08",
+     "name": "Alemayehu MULATE",
+     "nat": "ETH",
+     "athleteId": "15263248",
+     "slug": "alemayehu-mulate-15263248",
+     "birthDate": "08 JUN 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:13:29",
+     "name": "Kevin KEMOI",
+     "nat": "KEN",
+     "athleteId": "15323111",
+     "slug": "kevin-kemoi-15323111",
+     "birthDate": "2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:13:40",
+     "name": "Maxon KIPNGETICH",
+     "nat": "KEN",
+     "athleteId": "14749956",
+     "slug": "maxon-kipngetich-14749956",
+     "birthDate": "28 OCT 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:14:41",
+     "name": "Loodhi DINESH",
+     "nat": "IND",
+     "athleteId": "15363998",
+     "slug": "loodhi-dinesh-15363998",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:14:42",
+     "name": "Shailesh KUSHWAHA",
+     "nat": "IND",
+     "athleteId": "15178932",
+     "slug": "shailesh-kushwaha-15178932",
+     "birthDate": "05 FEB 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:15:15",
+     "name": "Uttam CHAND",
+     "nat": "IND",
+     "athleteId": "15022137",
+     "slug": "uttam-chand-15022137",
+     "birthDate": "07 JUN 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:15:57",
+     "name": "Modesti KALISTI",
+     "nat": "TAN",
+     "athleteId": "15107540",
+     "slug": "modesti-kalisti-15107540",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:15:58",
+     "name": "Gaurav MATHUR",
+     "nat": "IND",
+     "athleteId": "15094157",
+     "slug": "gaurav-mathur-15094157",
+     "birthDate": "19 SEP 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:17:03",
+     "name": "Patil AMIT",
+     "nat": "IND",
+     "athleteId": "15137182",
+     "slug": "patil-amit-15137182",
+     "birthDate": "03 FEB 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:17:18",
+     "name": "Lovepreet SINGH",
+     "nat": "IND",
+     "athleteId": "15035361",
+     "slug": "lovepreet-singh-15035361",
+     "birthDate": "13 JAN 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "1:18:28",
+     "name": "Shivaji PARASHURAM",
+     "nat": "IND",
+     "athleteId": "14971101",
+     "slug": "shivaji-parashuram-14971101",
+     "birthDate": "02 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "1:18:49",
+     "name": "Kartik KARKERA",
+     "nat": "IND",
+     "athleteId": "14867759",
+     "slug": "kartik-karkera-14867759",
+     "birthDate": "17 MAR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "1:18:55",
+     "name": "Krestarjune PATHAW",
+     "nat": "IND",
+     "athleteId": "14933328",
+     "slug": "krestarjune-pathaw-14933328",
+     "birthDate": "24 NOV 1997",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 20
+  },
+  {
+   "event": "Women's 25 Kilometres Road",
+   "eventId": 10229542,
+   "gender": "W",
+   "distance": "25km",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:18:58",
+     "name": "Meselech ALEMAYEHU",
+     "nat": "ETH",
+     "athleteId": "15024108",
+     "slug": "meselech-alemayehu-15024108",
+     "birthDate": "09 MAY 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:19:14",
+     "name": "Agnes Mwikali MUTUKU",
+     "nat": "KEN",
+     "athleteId": "14915503",
+     "slug": "agnes-mwikali-mutuku-14915503",
+     "birthDate": "15 DEC 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:19:58",
+     "name": "Jackline CHERONO",
+     "nat": "KEN",
+     "athleteId": "14679819",
+     "slug": "jackline-cherono-14679819",
+     "birthDate": "25 JUN 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:20:42",
+     "name": "Tigist TESEMA",
+     "nat": "ETH",
+     "athleteId": "15253734",
+     "slug": "tigist-tesema-15253734",
+     "birthDate": "15 OCT 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:20:58",
+     "name": "Pascaline Jelagat KIBIWOT",
+     "nat": "KEN",
+     "athleteId": "15207175",
+     "slug": "pascaline-jelagat-kibiwot-15207175",
+     "birthDate": "26 APR 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:22:58",
+     "name": "Glenrose XABA",
+     "nat": "RSA",
+     "athleteId": "14515907",
+     "slug": "glenrose-xaba-14515907",
+     "birthDate": "31 DEC 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:23:18",
+     "name": "Beatrice Jepchirchir CHESEREK",
+     "nat": "KEN",
+     "athleteId": "14916364",
+     "slug": "beatrice-jepchirchir-cheserek-14916364",
+     "birthDate": "01 NOV 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:24:03",
+     "name": "Regina Wambui NDUNGU",
+     "nat": "KEN",
+     "athleteId": "15158160",
+     "slug": "regina-wambui-ndungu-15158160",
+     "birthDate": "12 NOV 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:26:09",
+     "name": "Meskerem MAMO",
+     "nat": "ETH",
+     "athleteId": "14751324",
+     "slug": "meskerem-mamo-14751324",
+     "birthDate": "13 APR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:26:49",
+     "name": "ANKITA",
+     "nat": "IND",
+     "athleteId": "14818406",
+     "slug": "ankita-14818406",
+     "birthDate": "05 FEB 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:29:36",
+     "name": ". SONIYA",
+     "nat": "IND",
+     "athleteId": "15022252",
+     "slug": "soniya-15022252",
+     "birthDate": "25 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:30:22",
+     "name": "Lili DAS",
+     "nat": "IND",
+     "athleteId": "14643501",
+     "slug": "lili-das-14643501",
+     "birthDate": "18 MAR 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:33:01",
+     "name": "Sampa GAIN",
+     "nat": "IND",
+     "athleteId": "15034035",
+     "slug": "sampa-gain-15034035",
+     "birthDate": "06 JUN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:33:32",
+     "name": "Parmar SONIKA",
+     "nat": "IND",
+     "athleteId": "15195971",
+     "slug": "parmar-sonika-15195971",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:34:11",
+     "name": "Aarti Arun PAWARA",
+     "nat": "IND",
+     "athleteId": "15246033",
+     "slug": "aarti-arun-pawara-15246033",
+     "birthDate": "05 MAR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:37:43",
+     "name": "Reenu Ch. Ranbir SINGH",
+     "nat": "IND",
+     "athleteId": "14925462",
+     "slug": "reenu-ch-ranbir-singh-14925462",
+     "birthDate": "03 DEC 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:38:21",
+     "name": "Mahata SANGHAMITRA",
+     "nat": "IND",
+     "athleteId": "15116775",
+     "slug": "mahata-sanghamitra-15116775",
+     "birthDate": "25 DEC 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 17
+  }
+ ]
+}

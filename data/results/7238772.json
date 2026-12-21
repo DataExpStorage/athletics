@@ -1,0 +1,234 @@
+{
+ "id": 7238772,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7238772",
+ "events": [
+  {
+   "event": "Men's Half Marathon",
+   "eventId": 10229633,
+   "gender": "M",
+   "distance": "half-marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:02:46",
+     "name": "Canton KIPLIMO",
+     "nat": "KEN",
+     "athleteId": "15271142",
+     "slug": "canton-kiplimo-15271142",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:04:04",
+     "name": "Aklilu Gebremariam ASFAW",
+     "nat": "ETH",
+     "athleteId": "15223700",
+     "slug": "aklilu-gebremariam-asfaw-15223700",
+     "birthDate": "26 OCT 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:04:22",
+     "name": "Weldon LANGAT",
+     "nat": "KEN",
+     "athleteId": "14922144",
+     "slug": "weldon-langat-14922144",
+     "birthDate": "24 FEB 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:07:00",
+     "name": "Hillary KIPKOECH",
+     "nat": "KEN",
+     "athleteId": "14823019",
+     "slug": "hillary-kipkoech-14823019",
+     "birthDate": "20 DEC 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:07:15",
+     "name": "Deogracius MUSOBO",
+     "nat": "UGA",
+     "athleteId": "15255525",
+     "slug": "deogracius-musobo-15255525",
+     "birthDate": "30 MAR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:07:20",
+     "name": "Kai OKAMOTO",
+     "nat": "JPN",
+     "athleteId": "15048725",
+     "slug": "kai-okamoto-15048725",
+     "birthDate": "22 FEB 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:09:59",
+     "name": "Pada ANUCHA",
+     "nat": "THA",
+     "athleteId": "15119626",
+     "slug": "pada-anucha-15119626",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:11:04",
+     "name": "Sanchai NAMKHET",
+     "nat": "THA",
+     "athleteId": "14383586",
+     "slug": "sanchai-namkhet-14383586",
+     "birthDate": "16 DEC 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:11:33",
+     "name": "Nattawut INNUM",
+     "nat": "THA",
+     "athleteId": "14478661",
+     "slug": "nattawut-innum-14478661",
+     "birthDate": "02 FEB 1994",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 9
+  },
+  {
+   "event": "Women's Half Marathon",
+   "eventId": 10229541,
+   "gender": "W",
+   "distance": "half-marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:09:40",
+     "name": "Loice CHEMNUNG",
+     "nat": "KEN",
+     "athleteId": "14590680",
+     "slug": "loice-chemnung-14590680",
+     "birthDate": "22 FEB 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:09:54",
+     "name": "Dolphine Nyaboke OMARE",
+     "nat": "KEN",
+     "athleteId": "14758190",
+     "slug": "dolphine-nyaboke-omare-14758190",
+     "birthDate": "26 JUL 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:11:58",
+     "name": "Faith CHERONO",
+     "nat": "KEN",
+     "athleteId": "14808815",
+     "slug": "faith-cherono-14808815",
+     "birthDate": "18 DEC 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:13:36",
+     "name": "Sheila CHEPKIRUI",
+     "nat": "KEN",
+     "athleteId": "14289156",
+     "slug": "sheila-chepkirui-14289156",
+     "birthDate": "27 DEC 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:14:12",
+     "name": "Deborah SAMUM",
+     "nat": "KEN",
+     "athleteId": "14749931",
+     "slug": "deborah-samum-14749931",
+     "birthDate": "27 SEP 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:15:32",
+     "name": "Netsanet DESTA",
+     "nat": "ETH",
+     "athleteId": "14805824",
+     "slug": "netsanet-desta-14805824",
+     "birthDate": "26 OCT 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:15:43",
+     "name": "Volha MAZURONAK",
+     "nat": "BLR",
+     "athleteId": "14269741",
+     "slug": "volha-mazuronak-14269741",
+     "birthDate": "14 APR 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:22:52",
+     "name": "Pareeya SONSEM",
+     "nat": "THA",
+     "athleteId": "15039053",
+     "slug": "pareeya-sonsem-15039053",
+     "birthDate": "25 NOV 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:24:19",
+     "name": "Chiaki MORIKAWA",
+     "nat": "JPN",
+     "athleteId": "14560515",
+     "slug": "chiaki-morikawa-14560515",
+     "birthDate": "22 SEP 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:26:21",
+     "name": "Ornanong WONGSORN",
+     "nat": "THA",
+     "athleteId": "15039044",
+     "slug": "ornanong-wongsorn-15039044",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 10
+  }
+ ]
+}

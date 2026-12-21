@@ -1,0 +1,465 @@
+{
+ "id": 7235584,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7235584",
+ "events": [
+  {
+   "event": "Men's Marathon",
+   "eventId": 10229634,
+   "gender": "M",
+   "distance": "marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "2:12:46",
+     "name": "Collins Kipkirui KIPKORIR",
+     "nat": "KEN",
+     "athleteId": "14997361",
+     "slug": "collins-kipkirui-kipkorir-14997361",
+     "birthDate": "09 JUN 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "2:13:25",
+     "name": "Alex KORIO",
+     "nat": "KEN",
+     "athleteId": "14433946",
+     "slug": "alex-korio-14433946",
+     "birthDate": "20 NOV 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "2:13:38",
+     "name": "Aredom DEGEFA",
+     "nat": "ETH",
+     "athleteId": "14549295",
+     "slug": "aredom-degefa-14549295",
+     "birthDate": "21 NOV 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "2:14:50",
+     "name": "Bethwel KIBET",
+     "nat": "KEN",
+     "athleteId": "14918111",
+     "slug": "bethwel-kibet-14918111",
+     "birthDate": "04 AUG 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:14:59",
+     "name": "Benard KIPKORIR",
+     "nat": "KEN",
+     "athleteId": "15048801",
+     "slug": "benard-kipkorir-15048801",
+     "birthDate": "10 OCT 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:16:04",
+     "name": "Martin NDUNG'U",
+     "nat": "KEN",
+     "athleteId": "15126581",
+     "slug": "martin-ndungu-15126581",
+     "birthDate": "26 AUG 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "2:18:06",
+     "name": "Tatsuya ITAGAKI",
+     "nat": "JPN",
+     "athleteId": "14335220",
+     "slug": "tatsuya-itagaki-14335220",
+     "birthDate": "04 JAN 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:21:32",
+     "name": "Ting-Yin CHOU",
+     "nat": "TPE",
+     "athleteId": "14377884",
+     "slug": "ting-yin-chou-14377884",
+     "birthDate": "07 JUL 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:22:26",
+     "name": "Motoshi SUZUKI",
+     "nat": "JPN",
+     "athleteId": "14858398",
+     "slug": "motoshi-suzuki-14858398",
+     "birthDate": "23 SEP 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:22:39",
+     "name": "Yu-Tso SHIH",
+     "nat": "TPE",
+     "athleteId": "14963524",
+     "slug": "yu-tso-shih-14963524",
+     "birthDate": "05 DEC 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:22:45",
+     "name": "Samir NASER",
+     "nat": "ETH",
+     "athleteId": "14822322",
+     "slug": "samir-naser-14822322",
+     "birthDate": "28 MAY 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:24:21",
+     "name": "Hua-Fan HUANG",
+     "nat": "TPE",
+     "athleteId": "15009317",
+     "slug": "hua-fan-huang-15009317",
+     "birthDate": "24 OCT 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:24:57",
+     "name": "Hung-Yu CHOU",
+     "nat": "TPE",
+     "athleteId": "14847134",
+     "slug": "hung-yu-chou-14847134",
+     "birthDate": "17 APR 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "2:26:20",
+     "name": "Yuta SATO",
+     "nat": "JPN",
+     "athleteId": "14868834",
+     "slug": "yuta-sato-14868834",
+     "birthDate": "23 APR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "2:27:38",
+     "name": "Shunsuke TAKAKI",
+     "nat": "JPN",
+     "athleteId": "15066374",
+     "slug": "shunsuke-takaki-15066374",
+     "birthDate": "29 NOV 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "2:27:38",
+     "name": "Andrew NELLES",
+     "nat": "CAN",
+     "athleteId": "15343280",
+     "slug": "andrew-nelles-15343280",
+     "birthDate": null,
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "2:27:45",
+     "name": "Po-Hsien HUANG",
+     "nat": "TPE",
+     "athleteId": "15076266",
+     "slug": "po-hsien-huang-15076266",
+     "birthDate": "25 JAN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "2:28:25",
+     "name": "Chieh-Wen CHIANG",
+     "nat": "TPE",
+     "athleteId": "14228740",
+     "slug": "chieh-wen-chiang-14228740",
+     "birthDate": "05 FEB 1982",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "2:28:38",
+     "name": "Jih-Hung YEH",
+     "nat": "TPE",
+     "athleteId": "14651482",
+     "slug": "jih-hung-yeh-14651482",
+     "birthDate": "11 FEB 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "2:28:46",
+     "name": "Masaki OTA",
+     "nat": "JPN",
+     "athleteId": "14911750",
+     "slug": "masaki-ota-14911750",
+     "birthDate": "13 AUG 1997",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 41
+  },
+  {
+   "event": "Women's Marathon",
+   "eventId": 10229534,
+   "gender": "W",
+   "distance": "marathon",
+   "results": [
+    {
+     "place": "1",
+     "mark": "2:22:43",
+     "name": "Tigist GASHAW",
+     "nat": "BRN",
+     "athleteId": "14477333",
+     "slug": "tigist-gashaw-14477333",
+     "birthDate": "25 DEC 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "2:26:45",
+     "name": "Winfridah Moraa MOSETI",
+     "nat": "KEN",
+     "athleteId": "14704937",
+     "slug": "winfridah-moraa-moseti-14704937",
+     "birthDate": "10 FEB 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "2:28:23",
+     "name": "Fridah NDINDA",
+     "nat": "KEN",
+     "athleteId": "15035985",
+     "slug": "fridah-ndinda-15035985",
+     "birthDate": "14 JUL 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "2:29:12",
+     "name": "Emebet NIGUSE",
+     "nat": "ETH",
+     "athleteId": "15008618",
+     "slug": "emebet-niguse-15008618",
+     "birthDate": "12 SEP 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:36:17",
+     "name": "Amlak FENTAHUN",
+     "nat": "ETH",
+     "athleteId": "15268880",
+     "slug": "amlak-fentahun-15268880",
+     "birthDate": "05 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:42:47",
+     "name": "Yoshimi TANAKA",
+     "nat": "JPN",
+     "athleteId": "14778829",
+     "slug": "yoshimi-tanaka-14778829",
+     "birthDate": "24 AUG 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "2:45:48",
+     "name": "Chih-Hsuan CHANG",
+     "nat": "TPE",
+     "athleteId": "14735723",
+     "slug": "chih-hsuan-chang-14735723",
+     "birthDate": "07 OCT 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:47:54",
+     "name": "Trillium CHANG",
+     "nat": "TPE",
+     "athleteId": "15082899",
+     "slug": "trillium-chang-15082899",
+     "birthDate": "29 MAR 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:50:41",
+     "name": "Yenling CHENG",
+     "nat": "TPE",
+     "athleteId": "15190880",
+     "slug": "yenling-cheng-15190880",
+     "birthDate": "30 OCT 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:52:25",
+     "name": "Chien-Ho HSIEH",
+     "nat": "TPE",
+     "athleteId": "14302830",
+     "slug": "chien-ho-hsieh-14302830",
+     "birthDate": "25 NOV 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:53:53",
+     "name": "Mei-Tung CHEN",
+     "nat": "TPE",
+     "athleteId": "14727865",
+     "slug": "mei-tung-chen-14727865",
+     "birthDate": "22 JAN 1985",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:55:09",
+     "name": "Yi-Ning CHEN",
+     "nat": "TPE",
+     "athleteId": "15079445",
+     "slug": "yi-ning-chen-15079445",
+     "birthDate": "18 SEP 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:57:00",
+     "name": "Linh VU KHANH",
+     "nat": "VIE",
+     "athleteId": "14651410",
+     "slug": "linh-vu-khanh-14651410",
+     "birthDate": "29 OCT 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "2:57:10",
+     "name": "Chih-Ju PAI",
+     "nat": "TPE",
+     "athleteId": "15238865",
+     "slug": "chih-ju-pai-15238865",
+     "birthDate": "25 JUL 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "2:57:37",
+     "name": "Yuting LIN",
+     "nat": "TPE",
+     "athleteId": "15190886",
+     "slug": "yuting-lin-15190886",
+     "birthDate": "30 OCT 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "2:59:01",
+     "name": "Yuxin LIN",
+     "nat": "TPE",
+     "athleteId": "15190885",
+     "slug": "yuxin-lin-15190885",
+     "birthDate": "04 SEP 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "2:59:41",
+     "name": "HSING HUANG",
+     "nat": "TPE",
+     "athleteId": "15057346",
+     "slug": "hsing-huang-15057346",
+     "birthDate": "08 MAY 1981",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "3:00:09",
+     "name": "Yuri HAYASHI",
+     "nat": "JPN",
+     "athleteId": "15357631",
+     "slug": "yuri-hayashi-15357631",
+     "birthDate": "11 NOV 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "3:00:11",
+     "name": "Iris WU",
+     "nat": "USA",
+     "athleteId": "15363999",
+     "slug": "iris-wu-15363999",
+     "birthDate": "02 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "3:01:49",
+     "name": "Wei WEN",
+     "nat": "TPE",
+     "athleteId": "15364000",
+     "slug": "wei-wen-15364000",
+     "birthDate": "08 JAN 1986",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 24
+  }
+ ]
+}

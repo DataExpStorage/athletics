@@ -1,7 +1,29 @@
 {
  "source": "https://www.athleticsintegrity.org",
- "fetched": "2026-12-15",
+ "fetched": "2026-12-21",
  "firstInstance": [
+  {
+   "date": "2026-12-16",
+   "respondent": "John Nzau MWANGANGI",
+   "nat": "KEN",
+   "violation": "Presence/Use of Prohibited Substance (Trimetazidine) (Article 2.1 and Article 2.2)",
+   "outcome": "3 years from 30 November 2026.DQ results from 4 October 2026..",
+   "links": [
+    "https://athleticsintegrity.sharepoint.com/:b:/r/sites/COMMS/Shared%20Documents/Forms/AllItems.aspx?id=/sites/COMMS/Shared%20Documents/Decisions/AIU%2026-456%20-%20John%20Nzau%20Mwangangi%20-%20Decision.pdf&parent=/sites/COMMS/Shared%20Documents/Decisions&p=true&share=cQre1P02BDoiTKEbomz3jctyEgUDMt-vl4i8SuaNbU2l93dE6w"
+   ],
+   "status": "AIU decision appealable"
+  },
+  {
+   "date": "2026-12-14",
+   "respondent": "Lais Mascarenhas Gomes Araujo",
+   "nat": "BRA",
+   "violation": "Presence/Use of a Prohibited Substance (Drostanolone) (Article 2.1 and Article 2.2)",
+   "outcome": "3 years from 8 October 2026 DQ results since 30 August 2026.",
+   "links": [
+    "https://athleticsintegrity.sharepoint.com/:b:/r/sites/COMMS/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions%2FAIU%2026%2D408%20%2D%20Lais%20MASCARENHAS%20GOMES%20ARAUJO%20%2D%20Decision%2Epdf&parent=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions&p=true&share=cQpOhQ5xI8wRSZX%5FhArTFstsEgUDRuZcwksdr98wFKTy0SWI0w"
+   ],
+   "status": "AIU decision appealable"
+  },
   {
    "date": "2026-12-10",
    "respondent": "Emmanuel Wafula",
@@ -2404,7 +2426,7 @@
  "matches": [
   {
    "table": "firstInstance",
-   "index": 0,
+   "index": 2,
    "athleteId": "15020081",
    "name": "Emmanuel WAFULA",
    "nat": "KEN",
@@ -2414,7 +2436,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 1,
+   "index": 3,
    "athleteId": "15259523",
    "name": "Vincent KIPTOO",
    "nat": "KEN",
@@ -2424,7 +2446,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 4,
+   "index": 6,
    "athleteId": "14593938",
    "name": "Peres JEPCHIRCHIR",
    "nat": "KEN",
@@ -2434,7 +2456,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 5,
+   "index": 7,
    "athleteId": "15040766",
    "name": "Veronica LOLEO",
    "nat": "KEN",
@@ -2444,14 +2466,14 @@
   },
   {
    "table": "firstInstance",
-   "index": 12,
+   "index": 14,
    "athleteId": "15198777",
    "name": "Hunde LECHISA",
    "nat": "ETH"
   },
   {
    "table": "firstInstance",
-   "index": 13,
+   "index": 15,
    "athleteId": "14534530",
    "name": "Ruti AGA",
    "nat": "ETH",
@@ -2461,7 +2483,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 15,
+   "index": 17,
    "athleteId": "14862286",
    "name": "Philemon KIPLIMO",
    "nat": "KEN",
@@ -2471,7 +2493,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 17,
+   "index": 19,
    "athleteId": "15001325",
    "name": "Tiruye MESFIN",
    "nat": "ETH",
@@ -2481,7 +2503,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 57,
+   "index": 59,
    "athleteId": "14766298",
    "name": "Ruth CHEPNGETICH",
    "nat": "KEN",
@@ -2491,7 +2513,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 61,
+   "index": 63,
    "athleteId": "14748391",
    "name": "Cornelius Kibet KIPLAGAT",
    "nat": "KEN",
@@ -2501,7 +2523,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 67,
+   "index": 69,
    "athleteId": "15112956",
    "name": "Judy Jelagat KEMBOI",
    "nat": "KEN",
@@ -2511,7 +2533,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 109,
+   "index": 111,
    "athleteId": "15154016",
    "name": "Faith CHEPKOECH",
    "nat": "KEN",
@@ -2521,7 +2543,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 189,
+   "index": 191,
    "athleteId": "15081024",
    "name": "Maria GONZALEZ",
    "nat": "MEX"
