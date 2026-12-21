@@ -1,6 +1,6 @@
 """The publish stage of the weekly pipeline: one fixed sequence, no judgement.
 
-  python scripts/publish.py <week>
+  python scripts/publish.py <week> [--discipline race-walking] [previews]
 
 1. the publish gate (python scripts/check_stage.py gate publish): every check again, and
    no file may have changed that no checker accepted;
@@ -22,7 +22,11 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import wa  # noqa: E402 - reads --discipline and passes it on to the scripts started here
+
 ROOT = os.path.dirname(HERE)
+RUNS = wa.RUNS_REL  # pipeline/runs, or RaceWalking/pipeline/runs
 NAME = "github-actions[bot]"  # used only when git has no identity configured (the cloud run has one)
 EMAIL = "41898282+github-actions[bot]@users.noreply.github.com"
 
@@ -65,14 +69,16 @@ def main():
         say(summary)
         say("Nothing was accepted in this run: nothing to publish.")
         return 0
-    git("add", "--", "pipeline/runs/" + week)
-    rec_path = os.path.join(ROOT, "pipeline", "runs", week, "newsletter.json")
+    git("add", "--", RUNS + "/" + week)
+    rec_path = os.path.join(ROOT, RUNS, week, "newsletter.json")
     try:
         with open(rec_path, encoding="utf-8") as f:
             newsletter = json.load(f).get("status")
     except (OSError, ValueError):
         newsletter = None
-    message = "Weekly update %s" % week + ("" if newsletter in ("passed", "skipped") else " - no newsletter")
+    label = "" if wa.DISCIPLINE == "road-running" else " (%s)" % wa.DISCIPLINE
+    kind = "Previews update" if "previews" in sys.argv[2:] else "Weekly update"  # the midweek preview run
+    message = "%s%s %s" % (kind, label, week) + ("" if newsletter in ("passed", "skipped") else " - no newsletter")
     _, who = git("config", "user.email")
     ident = [] if who.strip() else ["-c", "user.name=" + NAME, "-c", "user.email=" + EMAIL]
     code, text = git(*(ident + ["commit", "-q", "-m", message]))

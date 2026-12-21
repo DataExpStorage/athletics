@@ -1,0 +1,556 @@
+{
+ "id": "14908884",
+ "givenName": "Alexandrina",
+ "familyName": "MIHAI",
+ "country": "ITA",
+ "countryName": "Italy",
+ "birthDate": "2003-05-27",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "12:41.79",
+   "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+   "date": "17 FEB 2024",
+   "resultScore": 1077,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk Short Track",
+   "mark": "12:41.79",
+   "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+   "date": "17 FEB 2024",
+   "resultScore": 1077,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "21:37.56",
+   "venue": "Stadio Guidobaldi, Rieti (ITA)",
+   "date": "20 JUN 2026",
+   "resultScore": 1101,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "24:38",
+   "venue": "Modena (ITA)",
+   "date": "18 OCT 2020",
+   "resultScore": 896,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "43:49.55",
+   "venue": "Fana Stadion, Bergen (NOR)",
+   "date": "19 JUL 2025",
+   "resultScore": 1127,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "44:29",
+   "venue": "Firenze (ITA)",
+   "date": "26 JUL 2026",
+   "resultScore": 1104,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometers Race Walk",
+   "mark": "1:10:53",
+   "venue": "Grottammare (ITA)",
+   "date": "16 OCT 2022",
+   "resultScore": 1036,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:28:57",
+   "venue": "Sant'Alessio Siculo (ITA)",
+   "date": "30 MAR 2025",
+   "resultScore": 1156,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:31:04",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1214,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:46:41",
+   "venue": "Acquaviva delle Fonti (ITA)",
+   "date": "26 JAN 2025",
+   "resultScore": 1175,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "21:37.56",
+   "venue": "Stadio Guidobaldi, Rieti (ITA)",
+   "date": "20 JUN 2026",
+   "resultScore": 1101,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "C.D.S. Assoluto su Pista - Finale \"A\" Oro",
+   "listPosition": "21"
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "44:29",
+   "venue": "Firenze (ITA)",
+   "date": "26 JUL 2026",
+   "resultScore": 1104,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Italian 10km Race Walking Championships",
+   "listPosition": "10"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:31:04",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1214,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "European Athletics Championships",
+   "listPosition": "2"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-08-15",
+   "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
+   "country": "GBR",
+   "category": "GL",
+   "race": "F",
+   "place": "2",
+   "mark": "1:31:04",
+   "score": 1214,
+   "competitionId": "7192415"
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "date": "2026-07-26",
+   "competition": "Italian 10km Race Walking Championships, Firenze",
+   "country": "ITA",
+   "category": "D",
+   "race": "F",
+   "place": "1",
+   "mark": "44:29",
+   "score": 1104,
+   "competitionId": "7245133"
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "date": "2026-06-20",
+   "competition": "C.D.S. Assoluto su Pista - Finale \"A\" Oro, Stadio Guidobaldi, Rieti",
+   "country": "ITA",
+   "category": "E",
+   "race": "F",
+   "place": "2",
+   "mark": "21:37.56",
+   "score": 1101,
+   "competitionId": "7239858"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-05-23",
+   "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+   "country": "ESP",
+   "category": "A",
+   "race": "F",
+   "place": "10",
+   "mark": "1:33:51",
+   "score": 1167,
+   "competitionId": "7231428"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-03-08",
+   "competition": "Italian Half Marathon Race Walking Championships, Alessandria",
+   "country": "ITA",
+   "category": "B",
+   "race": "F",
+   "place": "2",
+   "mark": "1:36:45",
+   "score": 1119,
+   "competitionId": "7235961"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2020",
+     "mark": "15:08.06",
+     "venue": "Palaindoor, Padova (ITA) (i)",
+     "date": "12 JAN 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "14:49.86",
+     "venue": "Palaindoor, Padova (ITA) (i)",
+     "date": "17 JAN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "13:49.40",
+     "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+     "date": "05 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "12:51.73",
+     "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+     "date": "18 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "12:41.79",
+     "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+     "date": "17 FEB 2024"
+    }
+   ]
+  },
+  {
+   "discipline": "3000 Metres Race Walk Short Track",
+   "results": [
+    {
+     "season": "2020",
+     "mark": "15:08.06",
+     "venue": "Palaindoor, Padova (ITA) (i)",
+     "date": "12 JAN 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "14:49.86",
+     "venue": "Palaindoor, Padova (ITA) (i)",
+     "date": "17 JAN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "13:49.40",
+     "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+     "date": "05 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "12:51.73",
+     "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+     "date": "18 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "12:41.79",
+     "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+     "date": "17 FEB 2024"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "24:37.10",
+     "venue": "Agropoli (ITA)",
+     "date": "21 JUN 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "25:01.0h",
+     "venue": "Stadio delle Terme, Abano Terme (ITA)",
+     "date": "27 SEP 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "24:16.69",
+     "venue": "Campo Sportivo Putti, Bergamo (ITA)",
+     "date": "11 SEP 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "22:19.54",
+     "venue": "Campo Comunale, Modena (ITA)",
+     "date": "01 OCT 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "22:10.14",
+     "venue": "Stadio delle Palme, Palermo (ITA)",
+     "date": "10 JUN 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "21:48.38",
+     "venue": "Centro Gabre Gabric, Brescia (ITA)",
+     "date": "14 JUN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "21:37.56",
+     "venue": "Stadio Guidobaldi, Rieti (ITA)",
+     "date": "20 JUN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2020",
+     "mark": "24:38",
+     "venue": "Modena (ITA)",
+     "date": "18 OCT 2020"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "49:46.26",
+     "venue": "Stadio Zecchini, Grosseto (ITA)",
+     "date": "13 JUN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "45:53.49",
+     "venue": "Stadio Guidobaldi, Rieti (ITA)",
+     "date": "08 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "45:12.18",
+     "venue": "Pista Pietro Mennea, Agropoli (ITA)",
+     "date": "17 JUN 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "46:54.01",
+     "venue": "Campo Comunale N. Palladino, Campobasso (ITA)",
+     "date": "24 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "43:49.55",
+     "venue": "Fana Stadion, Bergen (NOR)",
+     "date": "19 JUL 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "49:17",
+     "venue": "Stadio Quercia, Rovereto (ITA)",
+     "date": "25 JUN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "46:57",
+     "venue": "Poděbrady (CZE)",
+     "date": "02 APR 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "47:47",
+     "venue": "Madrid (ESP)",
+     "date": "30 APR 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "44:37",
+     "venue": "Poděbrady (CZE)",
+     "date": "18 MAY 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "44:29",
+     "venue": "Firenze (ITA)",
+     "date": "26 JUL 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "15 Kilometers Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "1:16:09",
+     "venue": "Grottammare (ITA)",
+     "date": "24 OCT 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:10:53",
+     "venue": "Grottammare (ITA)",
+     "date": "16 OCT 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "1:55:49",
+     "venue": "Ostia (ITA)",
+     "date": "23 JAN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:35:59",
+     "venue": "Montreuil (FRA)",
+     "date": "25 SEP 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:32:32",
+     "venue": "Leppävaaran Stadion, Espoo (FIN)",
+     "date": "12 JUL 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:30:50",
+     "venue": "La Coruña (ESP)",
+     "date": "18 MAY 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:28:57",
+     "venue": "Sant'Alessio Siculo (ITA)",
+     "date": "30 MAR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:31:04",
+     "venue": "Alexander Stadium, Birmingham (GBR)",
+     "date": "15 AUG 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "2:46:41",
+     "venue": "Acquaviva delle Fonti (ITA)",
+     "date": "26 JAN 2025"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "European Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:31:04",
+     "date": "15 AUG 2026"
+    }
+   ]
+  },
+  {
+   "category": "European U23 Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "European Athletics U23 Championships",
+     "mark": "43:49.55",
+     "date": "19 JUL 2025"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Athletics U23 Championships",
+     "mark": "1:32:32",
+     "date": "12 JUL 2023"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Italian Race Walking Championships",
+     "mark": "1:28:57",
+     "date": "30 MAR 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "Italian 10km Race Walking Championships",
+     "mark": "44:29",
+     "date": "26 JUL 2026"
+    }
+   ]
+  },
+  {
+   "category": "National Indoor Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "3000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "12:51.73",
+     "date": "18 FEB 2023"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 20km Race Walking",
+   "place": 12,
+   "rankingScore": 1211
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 589,
+   "rankingScore": 1211
+  }
+ ],
+ "representative": {
+  "name": "Silvia Saliti",
+  "country": "Italy",
+  "website": "www.jump4excellence.com"
+ },
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/athletes/italy/alexandrina-mihai-14908884"
+}

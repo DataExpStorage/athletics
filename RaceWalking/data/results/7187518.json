@@ -1,0 +1,146 @@
+{
+ "id": 7187518,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7187518",
+ "events": [
+  {
+   "event": "Men's 10,000 Metres Race Walk",
+   "eventId": 10229637,
+   "gender": "M",
+   "distance": "10000m-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "38:45.51",
+     "name": "Isaac BEACROFT",
+     "nat": "AUS",
+     "athleteId": "14963962",
+     "slug": "australia/isaac-beacroft-14963962",
+     "birthDate": "18 JUL 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "38:46.57",
+     "name": "Stephen Ndangiri KIHU",
+     "nat": "KEN",
+     "athleteId": "15020084",
+     "slug": "kenya/stephen-ndangiri-kihu-15020084",
+     "birthDate": "14 DEC 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "40:03.39",
+     "name": "Evan DUNFEE",
+     "nat": "CAN",
+     "athleteId": "14174336",
+     "slug": "canada/evan-dunfee-14174336",
+     "birthDate": "28 SEP 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "41:06.05",
+     "name": "Declan TINGAY",
+     "nat": "AUS",
+     "athleteId": "14619618",
+     "slug": "australia/declan-tingay-14619618",
+     "birthDate": "06 FEB 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Tim FRASER",
+     "nat": "AUS",
+     "athleteId": "14733124",
+     "slug": "australia/tim-fraser-14733124",
+     "birthDate": "22 FEB 2000",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 4
+  },
+  {
+   "event": "Women's 10,000 Metres Race Walk",
+   "eventId": 10229639,
+   "gender": "W",
+   "distance": "10000m-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "42:13.40",
+     "name": "Jemima MONTAG",
+     "nat": "AUS",
+     "athleteId": "14457807",
+     "slug": "australia/jemima-montag-14457807",
+     "birthDate": "15 FEB 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "42:39.87",
+     "name": "Elizabeth MCMILLEN",
+     "nat": "AUS",
+     "athleteId": "14771862",
+     "slug": "australia/elizabeth-mcmillen-14771862",
+     "birthDate": "10 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "43:27.46",
+     "name": "Rebecca HENDERSON",
+     "nat": "AUS",
+     "athleteId": "14636668",
+     "slug": "australia/rebecca-henderson-14636668",
+     "birthDate": "04 JUL 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "45:53.93",
+     "name": " PRIYANKA",
+     "nat": "IND",
+     "athleteId": "14998037",
+     "slug": "india/priyanka-14998037",
+     "birthDate": "10 MAR 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "51:30.80",
+     "name": "Silvia Jerono KEMBOI",
+     "nat": "KEN",
+     "athleteId": "14830906",
+     "slug": "kenya/silvia-jerono-kemboi-14830906",
+     "birthDate": "11 DEC 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": " RAVINA",
+     "nat": "IND",
+     "athleteId": "14670524",
+     "slug": "india/ravina-14670524",
+     "birthDate": "21 MAY 1997",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 5
+  }
+ ]
+}

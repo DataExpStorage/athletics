@@ -1,0 +1,439 @@
+{
+ "id": 7234498,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7234498",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:27:58",
+     "name": "Caio BONFIM",
+     "nat": "BRA",
+     "athleteId": "14175843",
+     "slug": "brazil/caio-bonfim-14175843",
+     "birthDate": "19 MAR 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:32:48",
+     "name": "Matheus CORREA",
+     "nat": "BRA",
+     "athleteId": "14674309",
+     "slug": "brazil/matheus-correa-14674309",
+     "birthDate": "22 AUG 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:35:37",
+     "name": "Lucas MAZZO",
+     "nat": "BRA",
+     "athleteId": "14517839",
+     "slug": "brazil/lucas-mazzo-14517839",
+     "birthDate": "19 MAY 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:36:58",
+     "name": "Joao Paulo NOBRE",
+     "nat": "BRA",
+     "athleteId": "14995223",
+     "slug": "brazil/joao-paulo-nobre-14995223",
+     "birthDate": "26 SEP 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:38:56",
+     "name": "Klaubert Emanoel FERREIRA",
+     "nat": "BRA",
+     "athleteId": "15044404",
+     "slug": "brazil/klaubert-emanoel-ferreira-15044404",
+     "birthDate": "20 JUN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:40:39",
+     "name": "Luiz Henrique WEISS",
+     "nat": "BRA",
+     "athleteId": "15028939",
+     "slug": "brazil/luiz-henrique-weiss-15028939",
+     "birthDate": "17 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:42:28",
+     "name": "Edson Erico ALVES DE AGUIAR",
+     "nat": "BRA",
+     "athleteId": "14974263",
+     "slug": "brazil/edson-erico-alves-de-aguiar-14974263",
+     "birthDate": "04 JUN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:43:47",
+     "name": "Gustavo Leone PINHEIRO",
+     "nat": "BRA",
+     "athleteId": "15246792",
+     "slug": "brazil/gustavo-leone-pinheiro-15246792",
+     "birthDate": "03 NOV 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:48:23",
+     "name": "Rudney DIAS NOGUEIRA",
+     "nat": "BRA",
+     "athleteId": "14384055",
+     "slug": "brazil/rudney-dias-nogueira-14384055",
+     "birthDate": "01 FEB 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:51:17",
+     "name": "Yan Kerne DIAS",
+     "nat": "BRA",
+     "athleteId": "15244946",
+     "slug": "brazil/yan-kerne-dias-15244946",
+     "birthDate": "27 AUG 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:11:13",
+     "name": "Joao Victor SILVA",
+     "nat": "BRA",
+     "athleteId": "14983556",
+     "slug": "brazil/joao-victor-silva-14983556",
+     "birthDate": "01 MAR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:32:18",
+     "name": "Carlos Andre CONCEICAO",
+     "nat": "BRA",
+     "athleteId": "15263319",
+     "slug": "brazil/carlos-andre-conceicao-15263319",
+     "birthDate": "19 MAY 1983",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:33:24",
+     "name": "José Marcio VIEIRA",
+     "nat": "BRA",
+     "athleteId": "15281023",
+     "slug": "brazil/jose-marcio-vieira-15281023",
+     "birthDate": "08 MAY 1960",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Jose Nilton BARROS",
+     "nat": "BRA",
+     "athleteId": "15281024",
+     "slug": "brazil/jose-nilton-barros-15281024",
+     "birthDate": "19 MAR 1966",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 13
+  },
+  {
+   "event": "Men's Marathon Race Walk",
+   "eventId": 10230474,
+   "gender": "M",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:28:33",
+     "name": "Max Batista GONCALVES DOS SANTOS",
+     "nat": "BRA",
+     "athleteId": "14496090",
+     "slug": "brazil/max-batista-goncalves-dos-santos-14496090",
+     "birthDate": "09 OCT 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:39:51",
+     "name": "Paulo Henrique RIBEIRO",
+     "nat": "BRA",
+     "athleteId": "14853552",
+     "slug": "brazil/paulo-henrique-ribeiro-14853552",
+     "birthDate": "19 FEB 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:45:49",
+     "name": "Diego PEREIRA LIMA",
+     "nat": "BRA",
+     "athleteId": "14585392",
+     "slug": "brazil/diego-pereira-lima-14585392",
+     "birthDate": "04 OCT 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "4:42:32",
+     "name": "Bryan William SCHMOEGEL",
+     "nat": "BRA",
+     "athleteId": "14473850",
+     "slug": "brazil/bryan-william-schmoegel-14473850",
+     "birthDate": "16 JUL 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Santiago David GONZALEZ",
+     "nat": "BRA",
+     "athleteId": "15079184",
+     "slug": "brazil/santiago-david-gonzalez-15079184",
+     "birthDate": "12 AUG 2005",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 4
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:45:09",
+     "name": "Gabriela DE SOUSA",
+     "nat": "BRA",
+     "athleteId": "14816432",
+     "slug": "brazil/gabriela-de-sousa-14816432",
+     "birthDate": "12 JUN 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:49:57",
+     "name": "Mayara Luize VICENTAINER",
+     "nat": "BRA",
+     "athleteId": "14268792",
+     "slug": "brazil/mayara-luize-vicentainer-14268792",
+     "birthDate": "03 FEB 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:52:44",
+     "name": "Laryssa Fernanda FROIS",
+     "nat": "BRA",
+     "athleteId": "14782103",
+     "slug": "brazil/laryssa-fernanda-frois-14782103",
+     "birthDate": "05 AUG 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:54:16",
+     "name": "Bruna BATISTA DE OLIVEIRA",
+     "nat": "BRA",
+     "athleteId": "14931621",
+     "slug": "brazil/bruna-batista-de-oliveira-14931621",
+     "birthDate": "05 MAR 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:57:59",
+     "name": "Maria Luiza JAIME",
+     "nat": "BRA",
+     "athleteId": "15017113",
+     "slug": "brazil/maria-luiza-jaime-15017113",
+     "birthDate": "27 MAR 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:11:37",
+     "name": "Marina MARQUES",
+     "nat": "BRA",
+     "athleteId": "15252276",
+     "slug": "brazil/marina-marques-15252276",
+     "birthDate": "21 MAY 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "2:12:10",
+     "name": "Gabrielly PEREIRA",
+     "nat": "BRA",
+     "athleteId": "15045426",
+     "slug": "brazil/gabrielly-pereira-15045426",
+     "birthDate": "12 MAY 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:18:48",
+     "name": "Ximena Alien VARGAS",
+     "nat": "BRA",
+     "athleteId": "15281019",
+     "slug": "brazil/ximena-alien-vargas-15281019",
+     "birthDate": "04 DEC 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:21:51",
+     "name": "Leticia Eleutherio RODRIGUES",
+     "nat": "BRA",
+     "athleteId": "15281020",
+     "slug": "brazil/leticia-eleutherio-rodrigues-15281020",
+     "birthDate": "10 FEB 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:22:29",
+     "name": "Ana Julya HILARIO DA SILVA",
+     "nat": "BRA",
+     "athleteId": "15281021",
+     "slug": "brazil/ana-julya-hilario-da-silva-15281021",
+     "birthDate": "18 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Thaliane Janaina MIRANDA",
+     "nat": "BRA",
+     "athleteId": "14980944",
+     "slug": "brazil/thaliane-janaina-miranda-14980944",
+     "birthDate": "12 MAY 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Viviane LYRA",
+     "nat": "BRA",
+     "athleteId": "14481747",
+     "slug": "brazil/viviane-lyra-14481747",
+     "birthDate": "29 JUL 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Pietra Fernanda FERREIRA VALÉRIO",
+     "nat": "BRA",
+     "athleteId": "14653428",
+     "slug": "brazil/pietra-fernanda-ferreira-valerio-14653428",
+     "birthDate": "01 DEC 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Floraci RAMOS",
+     "nat": "BRA",
+     "athleteId": "15281022",
+     "slug": "brazil/floraci-ramos-15281022",
+     "birthDate": "29 JUN 1956",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 10
+  },
+  {
+   "event": "Women's Marathon Race Walk",
+   "eventId": 10230475,
+   "gender": "W",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "4:11:52",
+     "name": "Elianay PEREIRA",
+     "nat": "BRA",
+     "athleteId": "14269272",
+     "slug": "brazil/elianay-pereira-14269272",
+     "birthDate": "11 MAY 1984",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "4:23:46",
+     "name": "Thaissa Gabrielle SANTOS",
+     "nat": "BRA",
+     "athleteId": "14964834",
+     "slug": "brazil/thaissa-gabrielle-santos-14964834",
+     "birthDate": "23 MAY 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "4:42:24",
+     "name": "Nair DA ROSA",
+     "nat": "BRA",
+     "athleteId": "14269336",
+     "slug": "brazil/nair-da-rosa-14269336",
+     "birthDate": "22 MAR 1980",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 3
+  }
+ ]
+}

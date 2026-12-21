@@ -5,10 +5,11 @@ profiles are not fetched here: the twice-daily profile batches (profiles.yml) do
 
   python scripts/fetch_all.py           fetch everything
   python scripts/fetch_all.py --build   ... then rebuild the dashboard data
+  add --discipline race-walking for another discipline (default road running)
 
 Each script runs on its own; its output is shown as it comes. Afterwards one summary
 lists each script's result line, failures and refusals, and is saved to
-.cache/fetch_summary.json. In GitHub Actions every failure also becomes a warning on the
+.cache[/<discipline>]/fetch_summary.json. In GitHub Actions every failure also becomes a warning on the
 run's page, so a failing optional fetch no longer passes unnoticed.
 
 Exit codes: 0 all core fetches worked (optional ones may have failed: see the warnings),
@@ -21,8 +22,11 @@ import subprocess
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import wa  # noqa: E402 - reads --discipline; the scripts started here work on the same
+
 ROOT = os.path.dirname(HERE)
-SUMMARY = os.path.join(ROOT, ".cache", "fetch_summary.json")
+SUMMARY = os.path.join(wa.CACHE, "fetch_summary.json")
 ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
 # (script, arguments, core?, what it brings in)
@@ -83,7 +87,7 @@ def main():
     os.makedirs(os.path.dirname(SUMMARY), exist_ok=True)
     with open(SUMMARY, "w", encoding="utf-8", newline="\n") as f:
         json.dump({"steps": results, "core_failed": core_failed}, f, ensure_ascii=False, indent=1)
-    print("\n== Fetch summary")
+    print("\n== Fetch summary (%s)" % wa.DISCIPLINE)
     for e in results:
         state = "FAILED" if e["exit"] else ("refused" if e["refused"] else "ok")
         print("  %-20s %-7s %s" % (e["script"], state, (e["summary"] or [""])[-1]))

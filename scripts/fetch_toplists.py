@@ -18,7 +18,8 @@ Three things the old pages did for us are done here:
 - Best mark per athlete: all results are read page by page (100 a page) and each
   athlete's first (best) remaining mark kept, until 100 athletes.
 
-A list with fewer than 10 rows is not saved (early in a season it is skipped quietly);
+A list with fewer than 10 rows ("toplist_min_rows") is not saved (early in a season, or
+for a discipline whose lists are "toplist_optional", it is skipped quietly);
 a list that would shrink below the stored one is refused. Each saved list records what
 was left out ("excluded"), so the weekly summary shows the filter at work.
 
@@ -210,8 +211,9 @@ def fetch_season(cfg, lists, season, excluded):
                 problems += 1
                 continue
             old = (wa.load_json(path) or {}).get("rows") or []
-            if len(rows) < 10:
-                if early:
+            if len(rows) < cfg.get("toplist_min_rows", 10):
+                # race walking: some lists (10,000 m race walk) are short all year
+                if early or cfg.get("toplist_optional"):
                     print("%s %-14s %-6s only %d rows so far - skipped" % (season, distance, gender, len(rows)))
                 else:
                     print("  ! %s %s %s: only %d rows - stored list kept" % (season, distance, gender, len(rows)))

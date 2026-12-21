@@ -1,0 +1,795 @@
+{
+ "id": "14261420",
+ "givenName": "Raquel",
+ "familyName": "GONZÁLEZ",
+ "country": "ESP",
+ "countryName": "Spain",
+ "birthDate": "1989-11-16",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:20:49",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1221,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:42:27",
+   "venue": "Autzen Complex, Eugene, OR (USA)",
+   "date": "22 JUL 2022",
+   "resultScore": 1214,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:14.12",
+   "venue": "Gijón (ESP)",
+   "date": "23 JUL 2016",
+   "resultScore": 1185,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "50 Kilometres Race Walk",
+   "mark": "4:11:01",
+   "venue": "El Vendrell (ESP)",
+   "date": "10 FEB 2019",
+   "resultScore": 1174,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:28:36",
+   "venue": "Taicang (CHN)",
+   "date": "03 MAY 2014",
+   "resultScore": 1162,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "12:06.05",
+   "venue": "Mataró (ESP)",
+   "date": "06 JUL 2016",
+   "resultScore": 1149,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "43:13",
+   "venue": "Viladecans (ESP)",
+   "date": "24 JAN 2016",
+   "resultScore": 1149,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "21:07.51",
+   "venue": "Cartagena (ESP)",
+   "date": "29 APR 2015",
+   "resultScore": 1138,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "21:43",
+   "venue": "Toledo (ESP)",
+   "date": "06 NOV 2021",
+   "resultScore": 1095,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:40:09",
+   "venue": "La Coruña (ESP)",
+   "date": "23 MAY 2026",
+   "resultScore": 1064,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:40:09",
+   "venue": "La Coruña (ESP)",
+   "date": "23 MAY 2026",
+   "resultScore": 1064,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha",
+   "listPosition": "107"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:20:49",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1221,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "European Athletics Championships",
+   "listPosition": "4"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-08-15",
+    "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
+    "country": "GBR",
+    "category": "GL",
+    "race": "F",
+    "place": "3",
+    "mark": "3:20:49",
+    "score": 1221,
+    "competitionId": "7192415"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-23",
+    "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "26",
+    "mark": "1:40:09",
+    "score": 1064,
+    "competitionId": "7231428"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "12:24.51",
+     "venue": "Huelva (ESP)",
+     "date": "10 JUN 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "12:06.05",
+     "venue": "Mataró (ESP)",
+     "date": "06 JUL 2016"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2007",
+     "mark": "25:17.55",
+     "venue": "Barcelona (ESP)",
+     "date": "02 JUN 2007"
+    },
+    {
+     "season": "2008",
+     "mark": "23:49.24",
+     "venue": "Barcelona (ESP)",
+     "date": "01 JUN 2008"
+    },
+    {
+     "season": "2009",
+     "mark": "23:13.71",
+     "venue": "Mataró (ESP)",
+     "date": "04 AUG 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "24:57.18",
+     "venue": "Barcelona (ESP)",
+     "date": "20 JUN 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "22:44.79",
+     "venue": "Castellón (ESP)",
+     "date": "07 MAY 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "22:05.17",
+     "venue": "Castellón (ESP)",
+     "date": "02 JUN 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "21:31.22",
+     "venue": "Mataró (ESP)",
+     "date": "03 JUL 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "21:10.92",
+     "venue": "Cartagena (ESP)",
+     "date": "09 MAY 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "21:07.51",
+     "venue": "Cartagena (ESP)",
+     "date": "29 APR 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "21:09.04",
+     "venue": "Barcelona (ESP)",
+     "date": "30 JUN 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "23:18.97",
+     "venue": "Barcelona (ESP)",
+     "date": "28 JUN 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "21:14.20",
+     "venue": "Granollers (ESP)",
+     "date": "14 JUL 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "21:07.54",
+     "venue": "Castellón (ESP)",
+     "date": "04 MAY 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "21:15.03",
+     "venue": "Complex Esportiu L’Hospitalet Nord, L'Hospitalet (ESP)",
+     "date": "10 JUL 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "21:50.11",
+     "venue": "Estadi Olímpic Camilo Cano, La Nucia (ESP)",
+     "date": "11 JUN 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "21:23.24",
+     "venue": "Complex Esportiu L’Hospitalet Nord, L'Hospitalet (ESP)",
+     "date": "09 JUL 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "21:25.63",
+     "venue": "Estadi Municipal d'Atletisme Congost, Manresa (ESP)",
+     "date": "15 JUN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "21:19.08",
+     "venue": "Estadi Municipal, Mataró (ESP)",
+     "date": "19 JUL 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2004",
+     "mark": "26:05",
+     "venue": "Zaragoza (ESP)",
+     "date": "08 FEB 2004"
+    },
+    {
+     "season": "2005",
+     "mark": "25:18",
+     "venue": "Rubi (ESP)",
+     "date": "03 APR 2005"
+    },
+    {
+     "season": "2006",
+     "mark": "24:17",
+     "venue": "Rubi (ESP)",
+     "date": "05 FEB 2006"
+    },
+    {
+     "season": "2007",
+     "mark": "23:54",
+     "venue": "Barcelona (ESP)",
+     "date": "14 JUL 2007"
+    },
+    {
+     "season": "2008",
+     "mark": "23:34",
+     "venue": "Barcelona (ESP)",
+     "date": "26 APR 2008"
+    },
+    {
+     "season": "2010",
+     "mark": "24:58",
+     "venue": "Granollers (ESP)",
+     "date": "13 FEB 2010"
+    },
+    {
+     "season": "2016",
+     "mark": "22:08",
+     "venue": "La Coruña (ESP)",
+     "date": "28 MAY 2016"
+    },
+    {
+     "season": "2021",
+     "mark": "21:43",
+     "venue": "Toledo (ESP)",
+     "date": "06 NOV 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "22:44",
+     "venue": "Toledo (ESP)",
+     "date": "05 NOV 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2007",
+     "mark": "50:10.80",
+     "venue": "FBK Stadium, Hengelo (NED)",
+     "date": "19 JUL 2007"
+    },
+    {
+     "season": "2008",
+     "mark": "48:53.69",
+     "venue": "Zdzisław Krzyszkowiak Stadium, Bydgoszcz (POL)",
+     "date": "09 JUL 2008"
+    },
+    {
+     "season": "2009",
+     "mark": "48:09.66",
+     "venue": "Córdoba (ESP)",
+     "date": "05 JUL 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "51:07.77",
+     "venue": "Calvia (ESP)",
+     "date": "03 JUL 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "48:08.51",
+     "venue": "Andújar (ESP)",
+     "date": "02 JUL 2011"
+    },
+    {
+     "season": "2014",
+     "mark": "43:31.21",
+     "venue": "Alcobendas (ESP)",
+     "date": "26 JUL 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "44:47.51",
+     "venue": "Castellón (ESP)",
+     "date": "01 AUG 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "42:14.12",
+     "venue": "Gijón (ESP)",
+     "date": "23 JUL 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "43:37.95",
+     "venue": "Getafe (ESP)",
+     "date": "21 JUL 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "44:44.32",
+     "venue": "Estadi Olímpic Camilo Cano, La Nucia (ESP)",
+     "date": "01 SEP 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "44:28.85",
+     "venue": "Polideportivo Juan de la Cierva, Getafe (ESP)",
+     "date": "26 JUN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "45:03.76",
+     "venue": "Estadio Enrique Lopez Cuenca, Nerja (ESP)",
+     "date": "24 JUN 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "44:51.51",
+     "venue": "AIS Athletics Track, Canberra (AUS)",
+     "date": "02 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "44:33.78",
+     "venue": "Estadi Olímpic Camilo Cano, La Nucia (ESP)",
+     "date": "28 JUN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "44:37.20",
+     "venue": "Estadi Natalia Rodríguez, Tarragona (ESP)",
+     "date": "02 AUG 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2005",
+     "mark": "51:19",
+     "venue": "Miskolc (HUN)",
+     "date": "21 MAY 2005"
+    },
+    {
+     "season": "2006",
+     "mark": "50:33",
+     "venue": "Santa Eulària des Riu (ESP)",
+     "date": "18 MAR 2006"
+    },
+    {
+     "season": "2007",
+     "mark": "49:26",
+     "venue": "Leamington (GBR)",
+     "date": "20 MAY 2007"
+    },
+    {
+     "season": "2008",
+     "mark": "49:03",
+     "venue": "Cheboksary (RUS)",
+     "date": "10 MAY 2008"
+    },
+    {
+     "season": "2009",
+     "mark": "48:55",
+     "venue": "Ejea de los Caballeros (ESP)",
+     "date": "18 MAR 2009"
+    },
+    {
+     "season": "2016",
+     "mark": "43:13",
+     "venue": "Viladecans (ESP)",
+     "date": "24 JAN 2016"
+    },
+    {
+     "season": "2020",
+     "mark": "46:07",
+     "venue": "Getafe (ESP)",
+     "date": "06 DEC 2020"
+    },
+    {
+     "season": "2023",
+     "mark": "45:00",
+     "venue": "Madrid (ESP)",
+     "date": "30 APR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "46:35",
+     "venue": "Gran Via, Madrid (ESP)",
+     "date": "06 OCT 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "45:26",
+     "venue": "Madrid (ESP)",
+     "date": "01 JUN 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2009",
+     "mark": "1:38:00",
+     "venue": "S. Darius & S. Girėnas Stadium, Kaunas (LTU)",
+     "date": "17 JUL 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "1:43:28",
+     "venue": "Santa Eulària des Riu (ESP)",
+     "date": "07 MAR 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "1:40:21",
+     "venue": "Villa di Serio (ITA)",
+     "date": "19 JUN 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "1:36:32",
+     "venue": "La Coruña (ESP)",
+     "date": "09 JUN 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "1:30:11",
+     "venue": "La Coruña (ESP)",
+     "date": "01 JUN 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "1:28:36",
+     "venue": "Taicang (CHN)",
+     "date": "03 MAY 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "1:29:34",
+     "venue": "Murcia (ESP)",
+     "date": "17 MAY 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:29:01",
+     "venue": "Roma (ITA)",
+     "date": "07 MAY 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "1:30:15",
+     "venue": "La Coruña (ESP)",
+     "date": "02 JUN 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:30:17",
+     "venue": "Rio Maior (POR)",
+     "date": "06 APR 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:32:02",
+     "venue": "El Vendrell (ESP)",
+     "date": "26 JAN 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:28:37",
+     "venue": "Poděbrady (CZE)",
+     "date": "16 MAY 2021"
+    },
+    {
+     "season": "2023",
+     "mark": "1:30:13",
+     "venue": "Córdoba (ESP)",
+     "date": "26 MAR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:29:07",
+     "venue": "Zaragoza (ESP)",
+     "date": "25 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:31:20",
+     "venue": "San Pedro del Pinatar (ESP)",
+     "date": "30 MAR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:40:09",
+     "venue": "La Coruña (ESP)",
+     "date": "23 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "2:48:40",
+     "venue": "Sevilla (ESP)",
+     "date": "14 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:42:27",
+     "venue": "Autzen Complex, Eugene, OR (USA)",
+     "date": "22 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:45:42",
+     "venue": "Poděbrady (CZE)",
+     "date": "21 MAY 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "2:45:41",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "13 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "3:20:49",
+     "venue": "Alexander Stadium, Birmingham (GBR)",
+     "date": "15 AUG 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "50 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "4:11:01",
+     "venue": "El Vendrell (ESP)",
+     "date": "10 FEB 2019"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "5.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Oregon 2022",
+     "mark": "2:42:27",
+     "date": "22 JUL 2022"
+    },
+    {
+     "place": "6.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "2:45:41",
+     "date": "13 SEP 2025"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "9.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Team Championships",
+     "mark": "1:29:01",
+     "date": "07 MAY 2016"
+    },
+    {
+     "place": "11.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Muscat 2022",
+     "mark": "3:02:44",
+     "date": "05 MAR 2022"
+    },
+    {
+     "place": "12.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Cup",
+     "mark": "1:28:36",
+     "date": "03 MAY 2014"
+    }
+   ]
+  },
+  {
+   "category": "European Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "2:49:10",
+     "date": "16 AUG 2022"
+    },
+    {
+     "place": "3.",
+     "discipline": "Marathon Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "3:20:49",
+     "date": "15 AUG 2026"
+    }
+   ]
+  },
+  {
+   "category": "European Cup Race Walking",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "European Race Walking Team Championships",
+     "mark": "2:45:42",
+     "date": "21 MAY 2023"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Race Walking Cup",
+     "mark": "1:30:17",
+     "date": "19 MAY 2019"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "44:33.78",
+     "date": "28 JUN 2024"
+    },
+    {
+     "place": "1.",
+     "discipline": "50 Kilometres Race Walk",
+     "competition": "Spanish 50km Race Walking Championships",
+     "mark": "4:11:01",
+     "date": "10 FEB 2019"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "43:37.95",
+     "date": "21 JUL 2018"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "42:14.12",
+     "date": "23 JUL 2016"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 35km Race Walking",
+   "place": 4,
+   "rankingScore": 1245
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 331,
+   "rankingScore": 1245
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/raquel-gonzalez-14261420"
+}

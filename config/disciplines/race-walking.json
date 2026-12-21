@@ -1,0 +1,386 @@
+{
+ "_about": "Race walking. All its data lives under RaceWalking/ ('root'). Followed: World Athletics and area championships that hold race walks, and the World Athletics Race Walking Tour (Gold, Silver, Bronze), plus the Chinese, Japanese (half marathon in Kobe, marathon in Nomi) and Russian national championships held over followed events (National) and one consistently deep Japanese race, Takahata (Extra). Chosen from the 2022-2026 calendars, results and season lists; see RaceWalking/docs/DATA_GATHERING.md.",
+ "root": "RaceWalking",
+ "seasons": [
+  2026,
+  2027
+ ],
+ "calendar": "calendar-search",
+ "calendar_queries": [
+  {
+   "kind": "tour",
+   "query": "competitionGroupId=3692",
+   "_about": "World Athletics Race Walking Tour, all levels"
+  },
+  {
+   "kind": "championship",
+   "query": "disciplineId=3&rankingCategoryId=4",
+   "_about": "ranking category OW: Olympic Games, World Championships"
+  },
+  {
+   "kind": "championship",
+   "query": "disciplineId=3&rankingCategoryId=5",
+   "_about": "GW: World Athletics Race Walking Team Championships"
+  },
+  {
+   "kind": "championship",
+   "query": "disciplineId=3&rankingCategoryId=6",
+   "_about": "GL: area championships (and some Gold meetings, which stay Gold)"
+  },
+  {
+   "kind": "championship",
+   "query": "disciplineId=3&rankingCategoryId=1",
+   "_about": "A: area games and championships (and Gold meetings, which stay Gold)"
+  }
+ ],
+ "tour_group": 3692,
+ "tour_group_about": "The World Athletics Race Walking Tour's calendar group: its own calendar (/en/api/odm-calendar/3692) gives each meeting's level (Gold, Silver, Bronze).",
+ "tiers": [
+  "Gold",
+  "Silver",
+  "Bronze"
+ ],
+ "global_categories": [
+  "OW",
+  "GW"
+ ],
+ "championship_groups": [
+  "Area Senior",
+  "Race Walking Team Championships",
+  "World Athletics Championships",
+  "Olympic Games"
+ ],
+ "championship_name": "\\b(European|Asian|African|Oceania|Oceanian|Pan American|South American|NACAC)\\b.*\\b(Championships|Cup|Games)\\b",
+ "championship_name_about": "A tour meeting whose name matches this is an area championship (e.g. the Asian Race Walking Championships in Nomi).",
+ "extra_label_races_about": "Bronze or Silver tour meetings that are consistently deep (2022-2026 season lists). They are followed and researched and get the entry's 'tier': 'Extra' by default (placings do not count for the athletes in focus), or 'National' for the Japanese Half Marathon (Kobe) and Marathon (Nomi) Race Walking Championships (top 3 count). In a year when Nomi holds an area championship (2026: the Asian RW Championships), that event is a Championship. The tour label is kept as 'label'. Matched by city in the venue (lower case, without accents); 'include'/'exclude' are words in the race name.",
+ "extra_label_races": [
+  {
+   "name": "Japanese Half Marathon Race Walking Championships, Kobe (February)",
+   "tier": "National",
+   "city": "kobe",
+   "distance": "multi",
+   "include": [],
+   "exclude": []
+  },
+  {
+   "name": "Japanese Marathon Race Walking Championships, Nomi (March)",
+   "tier": "National",
+   "city": "nomi",
+   "distance": "multi",
+   "include": [],
+   "exclude": []
+  },
+  {
+   "name": "All Japan Race Walking, Takahata (October)",
+   "city": "takahata",
+   "distance": "multi",
+   "include": [],
+   "exclude": []
+  }
+ ],
+ "national_championships": [
+  {
+   "country": "CHN",
+   "group": 3735,
+   "name": "Chinese Race Walking Championships"
+  },
+  {
+   "country": "RUS",
+   "group": 3731,
+   "name": "Russian Championships (track; its 10,000 m RW)"
+  }
+ ],
+ "national_championships_about": "National championships followed as tier National, found on every calendar refresh by World Athletics calendar group and the country code in the venue, so a new edition is added as soon as World Athletics lists it, wherever it is held. Group 3735 is 'National Senior Outdoor Race Walking Championships' (China: half marathon and marathon RW); group 3731 is 'National Senior Outdoor Championships' (Russia: the track championships with the 10,000 m RW). Only events listing Race Walking are taken. Not the Russian Race Walking Championships (group 3735), held over 20 km and 35 km. Japan's Kobe and Nomi championships are matched by city (extra_label_races) because they carry a tour label.",
+ "national_watch": [
+  {
+   "country": "RUS",
+   "group": 3735,
+   "from_season": 2027,
+   "match": "Russian Race Walking Championships",
+   "check": "Check its distances once World Athletics publishes them. In 2026 it was held over 20 km and 35 km and not followed. If it switches to half marathon and marathon race walk, add it to national_championships (country RUS, group 3735) so it is followed as National; then remove this watch rule."
+  }
+ ],
+ "national_watch_about": "National championships not followed yet that a person has to check: when the calendar refresh finds a matching edition, it is stored under 'watch' in the season's calendar (not as a race), status.py lists it in checks_for_owner, and the weekly run reports it.",
+ "extra_races": [],
+ "extra_races_about": "Races outside the tour, the championships and national_championships, added by hand with their World Athletics event id.",
+ "events_about": "The events kept from a results page, by name (regular expressions, case ignored); everything else is dropped.",
+ "events": [
+  {
+   "code": "half-marathon-rw",
+   "match": "half marathon race walk",
+   "not": "relay"
+  },
+  {
+   "code": "marathon-rw",
+   "match": "marathon race walk",
+   "not": "relay|half"
+  },
+  {
+   "code": "10000m-rw",
+   "match": "10,?000 ?(metres|m) race walk",
+   "not": "relay"
+  }
+ ],
+ "exclude_titles": "U20|U18|U23|Youth|Junior|Master|Open Event|Para",
+ "event_family": "race walk",
+ "toplists": {
+  "half-marathon-rw": "half-marathon-race-walk",
+  "marathon-rw": "marathon-race-walk",
+  "10000m-rw": "10000-metres-race-walk"
+ },
+ "toplist_optional": true,
+ "toplist_source": {
+  "_about": "Since the World Athletics redesign of 14 Dec 2026 the season lists come from the top-lists page's server action (scripts/fetch_toplists.py), as for road running. 'events' gives the profile discipline name and the site's discipline id per gender (read from the page's labels on 2026-12-21).",
+  "page": "/en/stats/top-lists",
+  "action": "getTopListsData",
+  "events": {
+   "half-marathon-rw": {
+    "discipline": "Half Marathon Race Walk",
+    "women": 10230473,
+    "men": 10230472
+   },
+   "marathon-rw": {
+    "discipline": "Marathon Race Walk",
+    "women": 10230475,
+    "men": 10230474
+   },
+   "10000m-rw": {
+    "discipline": "10,000 Metres Race Walk",
+    "women": 10229639,
+    "men": 10229637
+   }
+  },
+  "not_legal": []
+ },
+ "results_top_n": 20,
+ "athlete_refresh_days": 28,
+ "athlete_max_per_run": 8,
+ "athlete_request_interval_seconds": 6,
+ "progression_words": [
+  "race walk"
+ ],
+ "progression_exclude": [
+  "relay"
+ ],
+ "reports_tag": "world-athletics-race-walking-tour",
+ "reports_tag_about": "The content-API tag of the Race Walking Tour's stories (scripts/fetch_reports.py); its stories are served under /en/competitions/<tag>/news/<slug>.",
+ "prize_money": false,
+ "prize_money_about": "Off at the start: little prize money is published for race walking. Set to true to research it (the prize-money stage is also listed as skipped for race walking in pipeline/stages.json).",
+ "research_priority": [
+  [
+   "Championship"
+  ],
+  [
+   "Gold"
+  ],
+  [
+   "National"
+  ],
+  [
+   "Extra"
+  ],
+  [
+   "Silver"
+  ],
+  [
+   "Bronze"
+  ]
+ ],
+ "entries_tiers": [
+  "Championship",
+  "Gold"
+ ],
+ "entries_tiers_about": "The entries stage researches announced fields only for these tiers; other races are listed as upcoming without a search (status.py work list: entries.not_researched). Reviewed on the 2026 races (30 Nov 2026): championships publish official entry lists and federation team selections (Monday runs catch them); Gold meetings get a World Athletics preview about 3 days before; National, Extra, Silver and Bronze races had no entry list and at most a press piece.",
+ "preview_run": {
+  "days_ahead": 4,
+  "_about": "A midweek run (athletics-previews skill, routine/race_walking_previews_prompt.md) researches only races in entries_tiers that start in the next 1-4 days, because their World Athletics previews come out after the Monday run (2026: Tuesday to Thursday, 3 days before a Friday to Sunday race). With no such race it stops at once and changes nothing."
+ },
+ "profile_rule": {
+  "_about": "Who is in focus for a season (scripts/update_focus.py): the top 8 per event at global championships (Olympic Games, World Championships, World Race Walking Team Championships), the top 3 at area championships, the top 5 at Gold tour meetings, the top 3 at the Chinese, Japanese (half marathon in Kobe, marathon in Nomi) and Russian national championships (tier National); everyone else only through the season lists: the top 10 of each list with a mark better than the 10th mark of the same list in the previous season. Silver, Bronze and Extra placings do not count. Profiles are kept up to date for the previous season's final list and everyone on the current season's list.",
+  "championship_top": {
+   "global": 8,
+   "area": 3
+  },
+  "tier_top": {
+   "Gold": 5,
+   "National": 3
+  },
+  "toplist_top": {
+   "half-marathon-rw": 10,
+   "marathon-rw": 10,
+   "10000m-rw": 10
+  },
+  "toplist_threshold": "previous-season-nth"
+ },
+ "newsletter_title": "Race walking weekly",
+ "news_sources": [
+  "World Athletics news",
+  "European Athletics",
+  "national federations (RFEA, JAAF, FIDAL, Athletics Australia, FPA, FFA)",
+  "Athletics Weekly",
+  "national press (Marca, AS, Asahi, Corriere dello Sport)"
+ ],
+ "display": {
+  "_about": "How the dashboard shows this discipline (site.json 'display').",
+  "title": "Race walking",
+  "short": "Race Walking",
+  "pageTitle": "Race Walking Tracker",
+  "intro": "World and area championships, Race Walking Tour Gold, Silver and Bronze meetings, the Chinese, Japanese and Russian national championships (National), and the deep Japanese race at Takahata (Extra).",
+  "racesNoun": "race walks",
+  "sourceUrl": "https://www.worldathletics.org/en/competitions/world-athletics-race-walking-tour",
+  "distances": {
+   "half-marathon-rw": "Half marathon",
+   "marathon-rw": "Marathon",
+   "10000m-rw": "10,000 m",
+   "multi": "Several distances",
+   "other": "Other"
+  },
+  "mainDistances": [
+   "half-marathon-rw",
+   "marathon-rw",
+   "10000m-rw"
+  ],
+  "majors": false,
+  "multiEvent": true,
+  "tierFilter": [
+   "All",
+   "Championship",
+   "Gold",
+   "Silver",
+   "Bronze",
+   "National",
+   "Extra"
+  ],
+  "tierColors": {
+   "Championship": "champ",
+   "Gold": "gold",
+   "Silver": "silver",
+   "Bronze": "bronze",
+   "Extra": "extra",
+   "National": "national"
+  },
+  "legend": [
+   [
+    "champ",
+    "Championship"
+   ],
+   [
+    "gold",
+    "Gold"
+   ],
+   [
+    "silver",
+    "Silver"
+   ],
+   [
+    "bronze",
+    "Bronze"
+   ],
+   [
+    "national",
+    "National championship (China, Japan, Russia)"
+   ],
+   [
+    "extra",
+    "Extra (Takahata, deep national race)"
+   ]
+  ],
+  "timelineRows": [
+   {
+    "label": "Championships",
+    "tiers": [
+     "Championship"
+    ]
+   },
+   {
+    "label": "Gold",
+    "tiers": [
+     "Gold"
+    ]
+   },
+   {
+    "label": "Silver, Bronze",
+    "tiers": [
+     "Silver",
+     "Bronze"
+    ]
+   },
+   {
+    "label": "National",
+    "tiers": [
+     "National"
+    ]
+   },
+   {
+    "label": "Extra",
+    "rest": true
+   }
+  ],
+  "tierTile": {
+   "label": "Championships run",
+   "tier": "Championship",
+   "note": "World and area championships"
+  },
+  "labelTile": {
+   "label": "Race Walking Tour meetings",
+   "tiers": [
+    "Gold",
+    "Silver",
+    "Bronze"
+   ]
+  },
+  "pbTitle": "Race walking personal bests",
+  "pbPattern": "^(Half Marathon|Marathon|50 Kilometres|35 Kilometres|20 Kilometres|10 Kilometres|10,000 Metres|5000 Metres) Race Walk$",
+  "pbExclude": "short track|relay",
+  "otherPbTitle": null,
+  "featuredProgression": [
+   "Half Marathon Race Walk",
+   "Marathon Race Walk",
+   "20 Kilometres Race Walk",
+   "35 Kilometres Race Walk"
+  ],
+  "honours": [
+   [
+    "Olympic Games",
+    "Olympic Games"
+   ],
+   [
+    "World Championships",
+    "World Championships"
+   ],
+   [
+    "World Race Walking Cup",
+    "World Race Walking Team Championships (Cup)"
+   ],
+   [
+    "European Championships",
+    "European Championships"
+   ],
+   [
+    "European Cup Race Walking",
+    "European Race Walking Team Championships (Cup)"
+   ],
+   [
+    "Asian Games",
+    "Asian Games"
+   ],
+   [
+    "Asian Race Walking Championships",
+    "Asian Race Walking Championships"
+   ],
+   [
+    "Commonwealth Games",
+    "Commonwealth Games"
+   ],
+   [
+    "Oceania Race Walking Championships",
+    "Oceania Race Walking Championships"
+   ]
+  ],
+  "newsletterPrefix": "Race walking weekly",
+  "words": {
+   "runs": "Latest walks",
+   "next": "Walking next"
+  }
+ }
+}

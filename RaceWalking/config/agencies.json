@@ -1,0 +1,5 @@
+{
+ "_about": "Race walking's own map from a World Athletics representative (manager) to an agency; kept apart from road running's config/agencies.json. 'by_website' uses the website World Athletics lists for the representative: an official link, with the agency name taken from that website. 'by_representative' is researched, for representatives listed without a website; each needs a reliability grade and a source.",
+ "by_website": {},
+ "by_representative": {}
+}

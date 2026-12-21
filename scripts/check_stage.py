@@ -16,6 +16,9 @@ stage, and records the decision in a handoff file, pipeline/runs/<week>/<stage>.
   python scripts/check_stage.py summary               the state of every stage in this run
   python scripts/check_stage.py fresh                 was the data fetched today (UTC)?
   Add --week 2026-W47 to act on a run other than the current week's.
+  Add --discipline race-walking to work on another discipline (default road running).
+  Each discipline has its own folder (its "root"); the paths in pipeline/stages.json
+  are relative to it, and its run records are kept in <root>/pipeline/runs/.
 
 How a stage's work is judged:
   scope   - it changed only files it is allowed to change (pipeline/stages.json)
@@ -43,9 +46,9 @@ import sys
 import validate
 import wa
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RUNS = "pipeline/runs"
-DIFFS = os.path.join(ROOT, ".cache", "runs")
+ROOT = wa.ROOT
+RUNS = wa.RUNS_REL
+DIFFS = os.path.join(wa.CACHE, "runs")
 DONE = ("passed", "skipped")
 MAX_DIFF_BYTES = 400000
 
@@ -100,9 +103,16 @@ def write_record(week, stage, record):
         f.write("\n")
 
 
+def disabled(cfg):
+    """Stages this discipline does not use (pipeline/stages.json, 'disciplines')."""
+    return set(((cfg.get("disciplines") or {}).get(wa.DISCIPLINE) or {}).get("skip") or [])
+
+
 def matches(path, patterns):
-    """'data/reports/*.json' style patterns; '*' does not cross a folder boundary."""
+    """'data/reports/*.json' style patterns, relative to the discipline's folder;
+    '*' does not cross a folder boundary."""
     for pat in patterns:
+        pat = wa.droot_path(pat)
         rx = "^" + "[^/]*".join(re.escape(part) for part in pat.split("*")) + "$"
         if re.match(rx, path):
             return True
@@ -137,7 +147,7 @@ def shrunk_calendars(paths):
     not news: refuse it and keep the stored one."""
     problems = []
     for p in paths:
-        if not re.match(r"^data/calendar/\d{4}\.json$", p):
+        if not re.match("^" + re.escape(wa.droot_path("data/calendar/")) + r"\d{4}\.json$", p):
             continue
         try:
             before = len(json.loads(git("show", ":" + p)).get("races", []))
@@ -207,7 +217,13 @@ def cmd_start(cfg, week):
             os.replace(os.path.join(folder, f), os.path.join(aside, f))
         out("Records of an earlier run this week moved to %s" % os.path.relpath(aside, ROOT).replace("\\", "/"))
     os.makedirs(folder, exist_ok=True)
-    out("Run %s started. Stages: %s" % (week, ", ".join(cfg["order"])))
+    out("Run %s started for %s. Stages: %s" % (week, wa.DISCIPLINE, ", ".join(cfg["order"])))
+    out("Discipline folder (root): %s" % (wa.DROOT_REL + "/" if wa.DROOT_REL else "the repository root"))
+    for stage in cfg["order"]:
+        if stage in disabled(cfg):
+            write_record(week, stage, {"status": "skipped", "problems": [], "files": [],
+                                       "note": "not used for %s" % wa.DISCIPLINE})
+            out("  %s is not used for %s: recorded as skipped." % (stage, wa.DISCIPLINE))
     return 0
 
 
@@ -242,15 +258,15 @@ def was_handled(stage, part, it, inside, since):
     i = item_id(it)
     if stage == "reports":
         searched = ((wa.load_json(os.path.join(wa.DATA, "reports_searched.json")) or {}).get("races") or {}).get(i) or {}
-        return "data/reports/%s.json" % i in inside or (searched.get("checked") or "") >= since
+        return wa.droot_path("data/reports/%s.json" % i) in inside or (searched.get("checked") or "") >= since
     if stage == "prize-money":
-        prize = wa.load_json(os.path.join(ROOT, "config", "prize_money.json")) or {}
+        prize = wa.load_json(os.path.join(wa.DCONFIG, "prize_money.json")) or {}
         e = (prize.get("races") or {}).get(i) or (prize.get("searched") or {}).get(i) or {}
-        return "config/prize_money.json" in inside and (e.get("checked") or "") >= since
+        return wa.droot_path("config/prize_money.json") in inside and (e.get("checked") or "") >= since
     if stage == "entries":
-        return "data/entries/%s.json" % i in inside
+        return wa.droot_path("data/entries/%s.json" % i) in inside
     if stage == "team":
-        return "data/team/%s.json" % i in inside
+        return wa.droot_path("data/team/%s.json" % i) in inside
     if stage == "integrity":
         doc = wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}
         cases = [c for c in doc.get("cases") or [] if str(c.get("athleteId")) == i]
@@ -322,7 +338,7 @@ def cmd_plan(cfg, week):
         spec = cfg["stages"][stage]
         rec = read_record(week, stage)
         if stage == "newsletter":
-            exists = os.path.exists(os.path.join(ROOT, "newsletters", week + ".md"))
+            exists = os.path.exists(os.path.join(wa.NEWSLETTERS, week + ".md"))
             if exists and not rec and not pending_changes():
                 write_record(week, stage, {"status": "skipped", "problems": [], "files": [], "note": "already written"})
             out("  %-12s %s" % (stage, "already written" if exists else "to write"))
@@ -352,6 +368,9 @@ def cmd_plan(cfg, week):
         out("  calendar: distance not recognised: %s %s" % (r.get("id"), r.get("name")))
     for w in (worklist.get("health") or {}).get("warnings") or []:
         out("  health: " + w)
+    for w in worklist.get("checks_for_owner") or []:
+        # a national championship whose distances a person has to check (national_watch)
+        out("  CHECK for the owner: %s %s %s: %s %s" % (w.get("date"), w.get("id"), w.get("name"), w.get("check"), w.get("link")))
     return 0
 
 
@@ -366,6 +385,9 @@ def cmd_note(cfg, week, stage, text):
 
 
 def cmd_can_start(cfg, week, stage):
+    if stage in disabled(cfg):
+        out("%s is not used for %s (recorded as skipped); go on." % (stage, wa.DISCIPLINE))
+        return 1
     missing = unmet(cfg, week, stage)
     if missing:
         out("%s cannot start; it needs: %s" % (stage, ", ".join(missing)))
@@ -481,7 +503,7 @@ def cmd_fresh(cfg, week):
     """For runs that rely on GitHub Actions having fetched the data: the current season's
     calendar must carry today's date. If not, record the fetch stage as failed."""
     today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-    path = os.path.join(ROOT, "data", "calendar", "%s.json" % today[:4])
+    path = wa.calendar_path(today[:4])
     try:
         with open(path, encoding="utf-8") as f:
             updated = json.load(f).get("updated")
@@ -510,7 +532,7 @@ def cmd_skip(cfg, week, stage, reason):
 
 
 def cmd_summary(cfg, week):
-    out("Run %s" % week)
+    out("Run %s (%s)" % (week, wa.DISCIPLINE))
     worst = 0
     for stage in cfg["order"]:
         rec = read_record(week, stage)

@@ -56,7 +56,7 @@ def main():
     store = wa.load_json(PATH, {})
     rates = store.get("rates") or {}
     currencies = set(store.get("currencies") or [])
-    prize = wa.load_json(os.path.join(wa.ROOT, "config", "prize_money.json"), {"races": {}})
+    prize = wa.load_json(os.path.join(wa.DCONFIG, "prize_money.json"), {"races": {}})
     missing = sorted(p for p in needed(prize, wa.all_races(), wa.today()) if p[1] not in rates.get(p[0], {}))
     failed = stored = 0
     unlisted = []

@@ -1,0 +1,686 @@
+{
+ "id": "14293276",
+ "givenName": "Kimberly",
+ "familyName": "GARCÍA LEÓN",
+ "country": "PER",
+ "countryName": "Peru",
+ "birthDate": "1993-10-19",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:37:44",
+   "venue": "Dudince (SVK)",
+   "date": "25 MAR 2023",
+   "resultScore": 1258,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:31:44",
+   "venue": "Kolonáda, Poděbrady (CZE)",
+   "date": "08 MAY 2026",
+   "resultScore": 1203,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:26:22",
+   "venue": "National Stadium, Tokyo (JPN)",
+   "date": "20 SEP 2025",
+   "resultScore": 1202,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:45.06",
+   "venue": "Estadio Atlético de la VIDENA, Lima (PER)",
+   "date": "30 MAY 2026",
+   "resultScore": 1166,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "43:23",
+   "venue": "Suzhou (CHN)",
+   "date": "25 SEP 2017",
+   "resultScore": 1143,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "22:57.4h",
+   "venue": "Lima (PER)",
+   "date": "14 MAY 2011",
+   "resultScore": 1008,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "24:24",
+   "venue": "Cochabamba (BOL)",
+   "date": "06 MAR 2010",
+   "resultScore": 911,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:45.06",
+   "venue": "Estadio Atlético de la VIDENA, Lima (PER)",
+   "date": "30 MAY 2026",
+   "resultScore": 1166,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Ibero American Athletics Championships",
+   "listPosition": "8"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:31:44",
+   "venue": "Kolonáda, Poděbrady (CZE)",
+   "date": "08 MAY 2026",
+   "resultScore": 1203,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "94th Poděbrady Walking",
+   "listPosition": "7"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-05-30",
+    "competition": "Ibero American Athletics Championships, Estadio Atlético de la VIDENA, Lima",
+    "country": "PER",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "42:45.06",
+    "score": 1166,
+    "competitionId": "7229026"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-23",
+    "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "12",
+    "mark": "1:33:54",
+    "score": 1166,
+    "competitionId": "7231428"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-08",
+    "competition": "94th Poděbrady Walking, Kolonáda, Poděbrady",
+    "country": "CZE",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "1:31:44",
+    "score": 1203,
+    "competitionId": "7228658"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-12",
+    "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026, Brasilia",
+    "country": "BRA",
+    "category": "GW",
+    "race": "F1",
+    "place": "1",
+    "mark": "1:35:00",
+    "score": 1148,
+    "competitionId": "7226164"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-03-07",
+    "competition": "45th Dudinska 50, Dudince",
+    "country": "SVK",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "1:34:17",
+    "score": 1160,
+    "competitionId": "7228072"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2009",
+     "mark": "25:05.5h",
+     "venue": "Lima (PER)",
+     "date": "16 MAY 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "23:17.04",
+     "venue": "Singapore (SGP)",
+     "date": "21 AUG 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "22:57.4h",
+     "venue": "Lima (PER)",
+     "date": "14 MAY 2011"
+    },
+    {
+     "season": "2013",
+     "mark": "23:11.70",
+     "venue": "Barranco (PER)",
+     "date": "15 JUN 2013"
+    },
+    {
+     "season": "2018",
+     "mark": "25:51.49",
+     "venue": "Tacna (PER)",
+     "date": "27 OCT 2018"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2006",
+     "mark": "25:26",
+     "venue": "Lima (PER)",
+     "date": "24 SEP 2006"
+    },
+    {
+     "season": "2010",
+     "mark": "24:24",
+     "venue": "Cochabamba (BOL)",
+     "date": "06 MAR 2010"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2009",
+     "mark": "51:05.4h",
+     "venue": "Santiago de Chile (CHI)",
+     "date": "06 JUN 2009"
+    },
+    {
+     "season": "2011",
+     "mark": "47:20.0h",
+     "venue": "Lima (PER)",
+     "date": "26 JUN 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "47:42.49",
+     "venue": "Estadio Olímpico, Barcelona (ESP)",
+     "date": "11 JUL 2012"
+    },
+    {
+     "season": "2014",
+     "mark": "43:57.44",
+     "venue": "São Paulo (BRA)",
+     "date": "01 AUG 2014"
+    },
+    {
+     "season": "2016",
+     "mark": "52:54.85",
+     "venue": "Lima (PER)",
+     "date": "05 NOV 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "42:56.97",
+     "venue": "Trujillo (PER)",
+     "date": "25 AUG 2018"
+    },
+    {
+     "season": "2021",
+     "mark": "43:22.86",
+     "venue": "Estadio Atlético de la VIDENA, Lima (PER)",
+     "date": "13 NOV 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "43:41.50",
+     "venue": "La Nucia (ESP)",
+     "date": "21 MAY 2022"
+    },
+    {
+     "season": "2026",
+     "mark": "42:45.06",
+     "venue": "Estadio Atlético de la VIDENA, Lima (PER)",
+     "date": "30 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2009",
+     "mark": "51:57",
+     "venue": "Lima (PER)",
+     "date": "05 APR 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "54:02",
+     "venue": "Chihuahua (MEX)",
+     "date": "16 MAY 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "48:46",
+     "venue": "Lima (PER)",
+     "date": "27 FEB 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "47:56",
+     "venue": "Saransk (RUS)",
+     "date": "12 MAY 2012"
+    },
+    {
+     "season": "2017",
+     "mark": "43:23",
+     "venue": "Suzhou (CHN)",
+     "date": "25 SEP 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "44:37",
+     "venue": "Lima (PER)",
+     "date": "21 JUL 2018"
+    },
+    {
+     "season": "2022",
+     "mark": "43:37",
+     "venue": "Madrid (ESP)",
+     "date": "16 MAY 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2013",
+     "mark": "1:33:57",
+     "venue": "Luzhniki Stadion, Moskva (RUS)",
+     "date": "13 AUG 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "1:29:44",
+     "venue": "Taicang (CHN)",
+     "date": "03 MAY 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "1:31:13",
+     "venue": "Arica (CHI)",
+     "date": "09 MAY 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:29:38",
+     "venue": "Roma (ITA)",
+     "date": "07 MAY 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "1:29:13",
+     "venue": "Olympic Stadium, London (GBR)",
+     "date": "13 AUG 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:28:56",
+     "venue": "Taicang (CHN)",
+     "date": "05 MAY 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:29:00",
+     "venue": "Estadio Atlético de la VIDENA, Lima (PER)",
+     "date": "04 AUG 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "1:32:13",
+     "venue": "La Coruña (ESP)",
+     "date": "05 JUN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:26:58",
+     "venue": "Autzen Complex, Eugene, OR (USA)",
+     "date": "15 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:26:40",
+     "venue": "La Coruña (ESP)",
+     "date": "03 JUN 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:26:41",
+     "venue": "La Coruña (ESP)",
+     "date": "18 MAY 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:26:22",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "20 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "1:35:10",
+     "venue": "Estadio Atlético de la VIDENA, Lima (PER)",
+     "date": "29 NOV 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:31:44",
+     "venue": "Kolonáda, Poděbrady (CZE)",
+     "date": "08 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "2:39:16",
+     "venue": "Autzen Complex, Eugene, OR (USA)",
+     "date": "22 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:37:44",
+     "venue": "Dudince (SVK)",
+     "date": "25 MAR 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "2:45:59",
+     "venue": "Dudince (SVK)",
+     "date": "22 MAR 2025"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Olympic Games",
+   "results": [
+    {
+     "place": "4.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "2:51:56",
+     "date": "07 AUG 2024"
+    }
+   ]
+  },
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Oregon 2022",
+     "mark": "2:39:16",
+     "date": "22 JUL 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Oregon 2022",
+     "mark": "1:26:58",
+     "date": "15 JUL 2022"
+    },
+    {
+     "place": "2.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Budapest 2023",
+     "mark": "2:40:52",
+     "date": "24 AUG 2023"
+    },
+    {
+     "place": "4.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Budapest 2023",
+     "mark": "1:27:32",
+     "date": "20 AUG 2023"
+    },
+    {
+     "place": "5.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "1:26:22",
+     "date": "20 SEP 2025"
+    },
+    {
+     "place": "7.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Championships in Athletics",
+     "mark": "1:29:13",
+     "date": "13 AUG 2017"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026",
+     "mark": "1:35:00",
+     "date": "12 APR 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Antalya 2024",
+     "mark": "1:27:12",
+     "date": "21 APR 2024"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Muscat 2022",
+     "mark": "1:32:27",
+     "date": "04 MAR 2022"
+    },
+    {
+     "place": "8.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Team Championships",
+     "mark": "1:28:56",
+     "date": "05 MAY 2018"
+    },
+    {
+     "place": "12.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Team Championships",
+     "mark": "1:29:38",
+     "date": "07 MAY 2016"
+    }
+   ]
+  },
+  {
+   "category": "Pan American Games",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "Pan American Games",
+     "mark": "3:01:14",
+     "date": "04 NOV 2023"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Pan American Games",
+     "mark": "1:29:00",
+     "date": "04 AUG 2019"
+    },
+    {
+     "place": "5.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Pan American Games",
+     "mark": "1:32:45",
+     "date": "19 JUL 2015"
+    }
+   ]
+  },
+  {
+   "category": "South American Race Walking Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "South American Race Walking Championships",
+     "mark": "1:35:34",
+     "date": "15 FEB 2014"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "South American Race Walking Championships",
+     "mark": "1:32:00",
+     "date": "06 FEB 2022"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Sucúa South American Race Walking Championships",
+     "mark": "1:32:48",
+     "date": "10 MAR 2018"
+    }
+   ]
+  },
+  {
+   "category": "Pan American Race Walking Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Guatemala City Pan American Race Walking Cup",
+     "mark": "1:35:01",
+     "date": "25 MAY 2013"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Lima Pan-American Race Walking Cup",
+     "mark": "1:29:15",
+     "date": "13 MAY 2017"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Arica Pan American Race Walking Cup",
+     "mark": "1:31:13",
+     "date": "09 MAY 2015"
+    }
+   ]
+  },
+  {
+   "category": "Ibero-American Championships ",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Ibero American Athletics Championships",
+     "mark": "42:45.06",
+     "date": "30 MAY 2026"
+    },
+    {
+     "place": "2.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Ibero American Athletics Championships",
+     "mark": "43:41.50",
+     "date": "21 MAY 2022"
+    },
+    {
+     "place": "2.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Trujillo Ibero American Championships",
+     "mark": "42:56.97",
+     "date": "25 AUG 2018"
+    },
+    {
+     "place": "3.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Sao Paulo Ibero-American Championships",
+     "mark": "43:57.44",
+     "date": "01 AUG 2014"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Peruvian Race Walking Championships",
+     "mark": "1:29:14",
+     "date": "10 MAR 2019"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Peruvian Championships",
+     "mark": "46:56.07",
+     "date": "22 APR 2018"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 20km Race Walking",
+   "place": 3,
+   "rankingScore": 1279
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 178,
+   "rankingScore": 1289
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/kimberly-garcia-leon-14293276"
+}

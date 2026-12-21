@@ -1,0 +1,223 @@
+{
+ "id": 7228650,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7228650",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:28:58",
+     "name": "Maher BEN HLIMA",
+     "nat": "POL",
+     "athleteId": "14329343",
+     "slug": "poland/maher-ben-hlima-14329343",
+     "birthDate": "24 JUL 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:31:49",
+     "name": "Vikash SINGH",
+     "nat": "IND",
+     "athleteId": "14716483",
+     "slug": "india/vikash-singh-14716483",
+     "birthDate": "06 JUL 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:32:26",
+     "name": "Cristhian JUÁREZ LÓPEZ",
+     "nat": "MEX",
+     "athleteId": "14831734",
+     "slug": "mexico/cristhian-juarez-lopez-14831734",
+     "birthDate": "02 DEC 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:38:29",
+     "name": "Rafał GOLAWSKI",
+     "nat": "POL",
+     "athleteId": "14216669",
+     "slug": "poland/rafal-golawski-14216669",
+     "birthDate": "24 OCT 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:39:42",
+     "name": "Kacper ŁUC",
+     "nat": "POL",
+     "athleteId": "14985998",
+     "slug": "poland/kacper-luc-14985998",
+     "birthDate": "10 MAR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:43:57",
+     "name": "Gonzalo Antonio BUSTAN JAPON",
+     "nat": "ECU",
+     "athleteId": "14746396",
+     "slug": "ecuador/gonzalo-antonio-bustan-japon-14746396",
+     "birthDate": "15 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:56:04",
+     "name": "Karol SROKA",
+     "nat": "POL",
+     "athleteId": "15087407",
+     "slug": "poland/karol-sroka-15087407",
+     "birthDate": "02 APR 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:02:12",
+     "name": "Olaf RYNKIEWICZ",
+     "nat": "POL",
+     "athleteId": "14899515",
+     "slug": "poland/olaf-rynkiewicz-14899515",
+     "birthDate": "12 FEB 2002",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 8
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:35:48",
+     "name": "Katarzyna ZDZIEBŁO",
+     "nat": "POL",
+     "athleteId": "14473908",
+     "slug": "poland/katarzyna-zdzieblo-14473908",
+     "birthDate": "28 NOV 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:40:43",
+     "name": "Magdalena ŻELAZNA",
+     "nat": "POL",
+     "athleteId": "14892075",
+     "slug": "poland/magdalena-zelazna-14892075",
+     "birthDate": "16 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:43:01",
+     "name": "Ilse GUERRERO",
+     "nat": "MEX",
+     "athleteId": "14365568",
+     "slug": "mexico/ilse-guerrero-14365568",
+     "birthDate": "24 MAR 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:43:12",
+     "name": "Heta VEIKKOLA",
+     "nat": "FIN",
+     "athleteId": "14861827",
+     "slug": "finland/heta-veikkola-14861827",
+     "birthDate": "23 MAY 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:44:04",
+     "name": "Mayara Luize VICENTAINER",
+     "nat": "BRA",
+     "athleteId": "14268792",
+     "slug": "brazil/mayara-luize-vicentainer-14268792",
+     "birthDate": "03 FEB 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:45:00",
+     "name": "Agnieszka ELLWARD",
+     "nat": "POL",
+     "athleteId": "14293604",
+     "slug": "poland/agnieszka-ellward-14293604",
+     "birthDate": "26 MAR 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:46:17",
+     "name": "Maria Fernanda SANTIAGO",
+     "nat": "MEX",
+     "athleteId": "14818727",
+     "slug": "mexico/maria-fernanda-santiago-14818727",
+     "birthDate": "13 FEB 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:47:32",
+     "name": "Anna ZDZIEBŁO",
+     "nat": "POL",
+     "athleteId": "14948446",
+     "slug": "poland/anna-zdzieblo-014948446",
+     "birthDate": "20 NOV 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:48:49",
+     "name": "Enni NURMI",
+     "nat": "FIN",
+     "athleteId": "14632416",
+     "slug": "finland/enni-nurmi-14632416",
+     "birthDate": "04 JUL 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:59:31",
+     "name": "Ewelina CYMBALIŃSKA",
+     "nat": "POL",
+     "athleteId": "14917793",
+     "slug": "poland/ewelina-cymbalinska-14917793",
+     "birthDate": "06 NOV 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 10
+  }
+ ]
+}

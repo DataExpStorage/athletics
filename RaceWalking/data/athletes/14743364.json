@@ -1,0 +1,342 @@
+{
+ "id": "14743364",
+ "givenName": "Koki",
+ "familyName": "IKEDA",
+ "country": "JPN",
+ "countryName": "Japan",
+ "birthDate": "1998-05-03",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "18:20.14",
+   "venue": "Juntendo University Stadium, Inzai (JPN)",
+   "date": "25 OCT 2020",
+   "resultScore": 1195,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "36:28.86",
+   "venue": "University of Tokyo Stadium, Tokyo (JPN)",
+   "date": "14 NOV 2026",
+   "resultScore": 1284,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "40:34",
+   "venue": "Kobe (JPN)",
+   "date": "19 FEB 2017",
+   "resultScore": 1103,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:16:51",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "18 FEB 2024",
+   "resultScore": 1260,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "36:28.86",
+   "venue": "University of Tokyo Stadium, Tokyo (JPN)",
+   "date": "14 NOV 2026",
+   "resultScore": 1284,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "The University of Tokyo 11th Race Walking Challenge Games",
+   "listPosition": "1"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "date": "2026-11-14",
+   "competition": "The University of Tokyo 11th Race Walking Challenge Games, University of Tokyo Stadium, Tokyo",
+   "country": "JPN",
+   "category": "F",
+   "race": "F1",
+   "place": "1",
+   "mark": "36:28.86",
+   "score": 1284,
+   "competitionId": "7246695"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "20:27.55",
+     "venue": "Okayama (JPN)",
+     "date": "31 JUL 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "19:24.13",
+     "venue": "Abashiri (JPN)",
+     "date": "04 JUL 2018"
+    },
+    {
+     "season": "2020",
+     "mark": "18:20.14",
+     "venue": "Juntendo University Stadium, Inzai (JPN)",
+     "date": "25 OCT 2020"
+    },
+    {
+     "season": "2022",
+     "mark": "18:40.62",
+     "venue": "Honjo Athletic Stadium, Kitakyushu (JPN)",
+     "date": "21 MAY 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "40:28.48",
+     "venue": "Fukui (JPN)",
+     "date": "09 SEP 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "38:40.04",
+     "venue": "Kitami (JPN)",
+     "date": "07 JUL 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "39:18.03",
+     "venue": "Sagamihara (JPN)",
+     "date": "25 MAY 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "37:25.90",
+     "venue": "Juntendo University Stadium, Inzai (JPN)",
+     "date": "14 NOV 2020"
+    },
+    {
+     "season": "2022",
+     "mark": "38:15.86",
+     "venue": "Nagaragawa Stadium, Gifu (JPN)",
+     "date": "24 SEP 2022"
+    },
+    {
+     "season": "2024",
+     "mark": "38:48.03",
+     "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+     "date": "22 SEP 2024"
+    },
+    {
+     "season": "2026",
+     "mark": "36:28.86",
+     "venue": "University of Tokyo Stadium, Tokyo (JPN)",
+     "date": "14 NOV 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "42:21",
+     "venue": "Kobe (JPN)",
+     "date": "21 FEB 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "40:34",
+     "venue": "Kobe (JPN)",
+     "date": "19 FEB 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "41:24",
+     "venue": "Wajima (JPN)",
+     "date": "14 APR 2018"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "1:20:48",
+     "venue": "Takahata (JPN)",
+     "date": "22 OCT 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:19:13",
+     "venue": "Kobe (JPN)",
+     "date": "18 FEB 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:17:25",
+     "venue": "Nomi (JPN)",
+     "date": "17 MAR 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:18:22",
+     "venue": "Nomi (JPN)",
+     "date": "15 MAR 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:18:45",
+     "venue": "Kobe (JPN)",
+     "date": "21 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:18:53",
+     "venue": "Wajima (JPN)",
+     "date": "17 APR 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:18:36",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "19 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:16:51",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "18 FEB 2024"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Olympic Games",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "The XXXII Olympic Games",
+     "mark": "1:21:14",
+     "date": "05 AUG 2021"
+    },
+    {
+     "place": "7.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "1:19:41",
+     "date": "01 AUG 2024"
+    }
+   ]
+  },
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships, Oregon 2022",
+     "mark": "1:19:14",
+     "date": "15 JUL 2022"
+    },
+    {
+     "place": "6.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Championships in Athletics",
+     "mark": "1:29:02",
+     "date": "04 OCT 2019"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Team Championships",
+     "mark": "1:21:13",
+     "date": "06 MAY 2018"
+    },
+    {
+     "place": "2.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "World Athletics Race Walking Team Championships",
+     "mark": "2:57:04",
+     "date": "21 APR 2024"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships",
+     "mark": "1:23:29",
+     "date": "05 MAR 2022"
+    }
+   ]
+  },
+  {
+   "category": "Asian Race Walking Championships ",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Asian Race Walking Championships",
+     "mark": "1:17:25",
+     "date": "17 MAR 2019"
+    }
+   ]
+  },
+  {
+   "category": "World University Games",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Universiade",
+     "mark": "1:22:49",
+     "date": "12 JUL 2019"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "107th Japanese Race Walking Championships",
+     "mark": "1:16:51",
+     "date": "18 FEB 2024"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Japanese Race Walking Championships",
+     "mark": "1:18:36",
+     "date": "19 FEB 2023"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [],
+ "representative": null,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/athletes/athlete=14743364"
+}

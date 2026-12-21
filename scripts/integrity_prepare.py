@@ -32,7 +32,7 @@ def main():
     if len(sys.argv) < 2:
         print(__doc__)
         return 2
-    path = os.path.join(wa.ROOT, "pipeline", "runs", sys.argv[1], "worklist.json")
+    path = os.path.join(wa.ROOT, wa.RUNS_REL, sys.argv[1], "worklist.json")
     work = (wa.load_json(path) or {}).get("integrity")
     if work is None:
         print("No work list at %s: run python scripts/check_stage.py plan first." % path)

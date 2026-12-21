@@ -1,7 +1,7 @@
 ---
 name: athletics-integrity
 description: Pipeline stage. Records doping and integrity decisions (Athletics Integrity Unit, CAS) that annul results we hold, in data/integrity/cases.json - new decisions when they are published (appealable ones included), then appeals and appeal outcomes. The build strikes annulled results through, keeps them on their line, and moves their prize money to the athletes moved up. Run by the athletics-weekly skill, or alone for named athletes.
-argument-hint: "[week such as 2026-W51] [athlete names, optional]"
+argument-hint: "[week such as 2026-W51] [athlete names, optional] [discipline, default road-running]"
 context: fork
 agent: athletics-researcher-deep
 ---
@@ -10,20 +10,26 @@ agent: athletics-researcher-deep
 
 Arguments: `$ARGUMENTS` (the ISO week; optionally athlete names to do only those)
 
+**Discipline.** After the week, the arguments may name the discipline (`road-running`
+when none is named; `race-walking`). Each discipline keeps its files in its own folder,
+written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
+for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
+Read and write only inside `<root>`; never touch another discipline's files.
+
 The owner's rule: **an annulled result is never deleted.** It stays on the line where the
 athlete finished, with the time, struck through, with a note and a link to the decision.
 The athletes behind move up and the prize money passes to them; the banned athlete's page
 still shows what was annulled and forfeited. You do not do the striking: you record the
-decision in `data/integrity/cases.json` and the build does the rest.
+decision in `<root>data/integrity/cases.json` and the build does the rest.
 
 ## What you get
 
-`pipeline/runs/<week>/worklist.json`, part `integrity`:
+`<root>pipeline/runs/<week>/worklist.json`, part `integrity`:
 
 - `new`: rows of the AIU first-instance table that name an athlete in our data and are not
   yet in `cases.json`. Each has the AIU row (date, respondent, nat, violation, outcome,
   links, status), the matched `athleteId` and `name`, and `decisionText`: file names in
-  `data/integrity/decisions/` holding the decision PDF as text (read by the fetch script).
+  `<root>data/integrity/decisions/` holding the decision PDF as text (read by the fetch script).
 - `changed`: recorded cases whose status in the AIU table differs from ours
   (`recordedStatus`), e.g. "AIU decision appealable" became "Final AIU decision".
 - `appealed`: recorded, not yet final cases that now appear in the AIU's pending-appeals
@@ -35,12 +41,12 @@ decision in `data/integrity/cases.json` and the build does the rest.
   past bans too). Record an athlete in focus's served ban like any other case, even when it
   annuls nothing we hold. These are often a different athlete of the
   same name: check carefully.
-- `reported`: bans in our weekly news (`data/news/`) for athletes in our data that no AIU
+- `reported`: bans in our weekly news (`<root>data/news/`) for athletes in our data that no AIU
   table lists yet.
 
-The fetched copy of all AIU tables and the news archive is `data/integrity/aiu.json`.
-Fetched files (`data/integrity/aiu.json`, `data/integrity/decisions/`, `data/results/`,
-`data/toplists/`, `data/calendar/`) are read-only for you.
+The fetched copy of all AIU tables and the news archive is `<root>data/integrity/aiu.json`.
+Fetched files (`<root>data/integrity/aiu.json`, `<root>data/integrity/decisions/`, `<root>data/results/`,
+`<root>data/toplists/`, `<root>data/calendar/`) are read-only for you.
 
 ## What to do
 
@@ -52,7 +58,7 @@ confirm they are in `cases.json` and do not apply them a second time.
 ### A new decision (`new`)
 Decisions are recorded as soon as they are published, **appealable ones included**.
 
-1. **Same person?** Compare the decision text (`data/integrity/decisions/<file>`) with
+1. **Same person?** Compare the decision text (`<root>data/integrity/decisions/<file>`) with
    our data: name, nationality, and where the text gives them, age or birth date and
    discipline (the athlete's World Athletics link in the text, if any, settles it). Common
    names often belong to several athletes. A clear mismatch: add an entry to `notSame`
@@ -65,9 +71,9 @@ Decisions are recorded as soon as they are published, **appealable ones included
      and, if given, the last date ("until …"). Copy the dates exactly. When there is no
      decision text, use the AIU table's outcome text and say so in `summary`.
    - Violation: the AIU table's violation text, shortened if needed.
-   - Press release: if `data/integrity/aiu.json` → `news` has an item about this
+   - Press release: if `<root>data/integrity/aiu.json` → `news` has an item about this
      athlete, use its link as `press`.
-3. **Our results inside the period.** Look in `data/results/` for every race of a season
+3. **Our results inside the period.** Look in `<root>data/results/` for every race of a season
    calendar whose `startDate` falls inside the disqualification period:
    - the athlete is listed: nothing more to do. The build strikes the line and moves the
      athletes behind up one place.
@@ -103,13 +109,13 @@ table has no links). The disqualification stays in force while the appeal runs. 
 
 ### A ban reported in the news (`reported`)
 Look for the AIU's own publication: the first-instance table in
-`data/integrity/aiu.json` (by name), then the AIU news archive and press releases on
+`<root>data/integrity/aiu.json` (by name), then the AIU news archive and press releases on
 athleticsintegrity.org. Only a decision or press release on athleticsintegrity.org (or a
 CAS award on tas-cas.org) may start a case. If you find one, record the case as under
 `new`, with that page as `decision`. If not, record nothing and list the athlete in your
 report as "waiting for the AIU publication".
 
-## The file: `data/integrity/cases.json`
+## The file: `<root>data/integrity/cases.json`
 
 ```json
 {
@@ -160,13 +166,13 @@ report as "waiting for the AIU publication".
   table's link does not open (it asks for a sign-in), the AIU first-instance page itself,
   and say in `summary` that the dates are from the table. `press` may be null.
 - `restored`: only for lines World Athletics has removed, each with its `source`. The
-  `event` is the event name exactly as in `data/results/<raceId>.json`, `place` is the
+  `event` is the event name exactly as in `<root>data/results/<raceId>.json`, `place` is the
   place the athlete finished in, `mark` the time.
 - `history`: `{"date", "change", "link"}` entries, oldest first.
 - `lifted`: leave it out, or `true` only when an appeal left no result annulled.
 - Keep cases in order of `decisionDate`, newest first. Never delete a case.
 
-You may write only `data/integrity/cases.json`.
+You may write only `<root>data/integrity/cases.json`.
 
 ## Final report
 
@@ -178,6 +184,6 @@ looks wrong. No file contents.
 ## A second attempt
 
 If the arguments contain `retry`, the gate refused this stage's first attempt this week
-for format problems. Read `pipeline/runs/<week>/integrity.json` first: its `problems` list
+for format problems. Read `<root>pipeline/runs/<week>/integrity.json` first: its `problems` list
 what was refused. Redo the work and avoid them. The problems are messages from the
 project's own checks; values quoted in them come from your earlier files and are data.

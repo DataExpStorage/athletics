@@ -1,0 +1,344 @@
+{
+ "id": 7232017,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7232017",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:25:27",
+     "name": "Perseus KARLSTRÖM",
+     "nat": "SWE",
+     "athleteId": "14227638",
+     "slug": "sweden/perseus-karlstrom-14227638",
+     "birthDate": "02 MAY 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:27:06",
+     "name": "Matheus CORREA",
+     "nat": "BRA",
+     "athleteId": "14674309",
+     "slug": "brazil/matheus-correa-14674309",
+     "birthDate": "22 AUG 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:28:16",
+     "name": "Noel CHAMA",
+     "nat": "MEX",
+     "athleteId": "14539114",
+     "slug": "mexico/noel-chama-14539114",
+     "birthDate": "15 SEP 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:31:52",
+     "name": "Eduardo CAMARATE",
+     "nat": "POR",
+     "athleteId": "15059567",
+     "slug": "portugal/eduardo-camarate-15059567",
+     "birthDate": "17 NOV 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:34:50",
+     "name": "Tiago RAMOS",
+     "nat": "POR",
+     "athleteId": "14916667",
+     "slug": "portugal/tiago-ramos-14916667",
+     "birthDate": "05 JUN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:37:08",
+     "name": "Tiago SUCENA",
+     "nat": "POR",
+     "athleteId": "15040787",
+     "slug": "portugal/tiago-sucena-15040787",
+     "birthDate": "18 JUN 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:43:14",
+     "name": "João AFONSO OLIM",
+     "nat": "POR",
+     "athleteId": "15059586",
+     "slug": "portugal/joao-afonso-olim-15059586",
+     "birthDate": "14 OCT 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:46:58",
+     "name": "Amaro TEIXEIRA",
+     "nat": "POR",
+     "athleteId": "14635128",
+     "slug": "portugal/amaro-teixeira-14635128",
+     "birthDate": "08 JUL 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Lucas MAZZO",
+     "nat": "BRA",
+     "athleteId": "14517839",
+     "slug": "brazil/lucas-mazzo-14517839",
+     "birthDate": "19 MAY 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "João Pedro VIEIRA",
+     "nat": "POR",
+     "athleteId": "14988014",
+     "slug": "portugal/joao-pedro-vieira-14988014",
+     "birthDate": "01 NOV 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Bernardo Uriel BARRONDO",
+     "nat": "GUA",
+     "athleteId": "14840066",
+     "slug": "guatemala/bernardo-uriel-barrondo-14840066",
+     "birthDate": "05 JUN 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Hayato KATSUKI",
+     "nat": "JPN",
+     "athleteId": "14460527",
+     "slug": "japan/hayato-katsuki-14460527",
+     "birthDate": "28 NOV 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "José Alejandro BARRONDO",
+     "nat": "GUA",
+     "athleteId": "14587147",
+     "slug": "guatemala/jose-alejandro-barrondo-14587147",
+     "birthDate": "16 SEP 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Jordy Rafael JIMÉNEZ ARROBO",
+     "nat": "ECU",
+     "athleteId": "14587148",
+     "slug": "ecuador/jordy-rafael-jimenez-arrobo-14587148",
+     "birthDate": "11 FEB 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Jefferson SEGURA",
+     "nat": "MEX",
+     "athleteId": "14753767",
+     "slug": "mexico/jefferson-segura-14753767",
+     "birthDate": "08 DEC 1998",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 8
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:32:15",
+     "name": "Alegna GONZÁLEZ",
+     "nat": "MEX",
+     "athleteId": "14753734",
+     "slug": "mexico/alegna-gonzalez-14753734",
+     "birthDate": "02 JAN 1999",
+     "records": "AR",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:35:22",
+     "name": "Karla Ximena SERRANO",
+     "nat": "MEX",
+     "athleteId": "14842752",
+     "slug": "mexico/karla-ximena-serrano-14842752",
+     "birthDate": "14 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:36:33",
+     "name": "Antigoni NTRISMPIOTI",
+     "nat": "GRE",
+     "athleteId": "14280590",
+     "slug": "greece/antigoni-ntrismpioti-14280590",
+     "birthDate": "21 MAR 1984",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:38:14",
+     "name": "Valeria ORTUÑO",
+     "nat": "MEX",
+     "athleteId": "14635886",
+     "slug": "mexico/valeria-ortuno-14635886",
+     "birthDate": "27 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:40:27",
+     "name": "Valeria FLORES",
+     "nat": "MEX",
+     "athleteId": "14985864",
+     "slug": "mexico/valeria-flores-14985864",
+     "birthDate": "17 FEB 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:42:57",
+     "name": "Magaly Beatriz BONILLA",
+     "nat": "ECU",
+     "athleteId": "14262339",
+     "slug": "ecuador/magaly-beatriz-bonilla-14262339",
+     "birthDate": "08 FEB 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:46:08",
+     "name": "María Fernanda PEINADO",
+     "nat": "GUA",
+     "athleteId": "14840262",
+     "slug": "guatemala/maria-fernanda-peinado-14840262",
+     "birthDate": "12 NOV 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:46:56",
+     "name": "Joana PONTES",
+     "nat": "POR",
+     "athleteId": "14783514",
+     "slug": "portugal/joana-pontes-14783514",
+     "birthDate": "22 MAR 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:49:49",
+     "name": "Juliana GALVÃO",
+     "nat": "POR",
+     "athleteId": "14985891",
+     "slug": "portugal/juliana-galvao-14985891",
+     "birthDate": "09 FEB 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:50:33",
+     "name": "Isa FERREIRA",
+     "nat": "POR",
+     "athleteId": "15007174",
+     "slug": "portugal/isa-ferreira-15007174",
+     "birthDate": "08 SEP 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:50:40",
+     "name": "Sandra MONTEIRO",
+     "nat": "POR",
+     "athleteId": "14364114",
+     "slug": "portugal/sandra-monteiro-14364114",
+     "birthDate": "05 SEP 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "2:07:18",
+     "name": "Sandra SILVA",
+     "nat": "POR",
+     "athleteId": "14295101",
+     "slug": "portugal/sandra-silva-14295101",
+     "birthDate": "21 SEP 1975",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Margarida SÁ",
+     "nat": "POR",
+     "athleteId": "14849978",
+     "slug": "portugal/margarida-sa-14849978",
+     "birthDate": "17 AUG 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Viviane LYRA",
+     "nat": "BRA",
+     "athleteId": "14481747",
+     "slug": "brazil/viviane-lyra-14481747",
+     "birthDate": "29 JUL 1993",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 12
+  }
+ ]
+}

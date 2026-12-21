@@ -1,0 +1,972 @@
+{
+ "id": "14411785",
+ "givenName": "Francesco",
+ "familyName": "FORTUNATO",
+ "country": "ITA",
+ "countryName": "Italy",
+ "birthDate": "1994-12-13",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:23:00",
+   "venue": "Kolonáda, Poděbrady (CZE)",
+   "date": "08 MAY 2026",
+   "resultScore": 1236,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "37:34.90",
+   "venue": "Campo Mauro Ferrari, Prato (ITA)",
+   "date": "13 APR 2025",
+   "resultScore": 1234,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "17:54.48",
+   "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+   "date": "28 FEB 2026",
+   "resultScore": 1233,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk Short Track",
+   "mark": "17:54.48",
+   "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+   "date": "28 FEB 2026",
+   "resultScore": 1233,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:18:16",
+   "venue": "Lázeňský Park, Poděbrady (CZE)",
+   "date": "18 MAY 2025",
+   "resultScore": 1229,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "10:57.77",
+   "venue": "Stadio Olimpico, Roma (ITA)",
+   "date": "09 JUN 2022",
+   "resultScore": 1182,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "38:56",
+   "venue": "Madrid (ESP)",
+   "date": "30 APR 2023",
+   "resultScore": 1174,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometers Race Walk",
+   "mark": "1:08:51",
+   "venue": "Latina (ITA)",
+   "date": "29 JAN 2012",
+   "resultScore": 920,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "23:19",
+   "venue": "Locorotondo (ITA)",
+   "date": "17 JAN 2010",
+   "resultScore": 790,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "100 Metres",
+   "mark": "11.40",
+   "venue": "Rieti (ITA)",
+   "date": "16 JUN 2017",
+   "resultScore": 775,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "200 Metres",
+   "mark": "23.22",
+   "venue": "Rieti (ITA)",
+   "date": "17 JUN 2017",
+   "resultScore": 767,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "200 Metres",
+   "mark": "23.12",
+   "venue": "Vicenza (ITA)",
+   "date": "01 OCT 2017",
+   "resultScore": 763,
+   "indoor": false,
+   "notLegal": true
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "17:54.48",
+   "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+   "date": "28 FEB 2026",
+   "resultScore": 1233,
+   "indoor": true,
+   "notLegal": false,
+   "competition": "Italian Indoor Championships",
+   "listPosition": "3"
+  },
+  {
+   "discipline": "5000 Metres Race Walk Short Track",
+   "mark": "17:54.48",
+   "venue": "Palaindoor Ancona, Ancona (ITA) (i)",
+   "date": "28 FEB 2026",
+   "resultScore": 1233,
+   "indoor": true,
+   "notLegal": false,
+   "competition": "Italian Indoor Championships",
+   "listPosition": "1"
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "38:48.31",
+   "venue": "Stadio Guidobaldi, Rieti (ITA)",
+   "date": "20 JUN 2026",
+   "resultScore": 1180,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "C.D.S. Assoluto su Pista - Finale \"A\" Oro",
+   "listPosition": "20"
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "39:15",
+   "venue": "Gran Via, Madrid (ESP)",
+   "date": "31 MAY 2026",
+   "resultScore": 1160,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "V GPI Madrid Marcha Silbo Telecom",
+   "listPosition": "1"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:23:00",
+   "venue": "Kolonáda, Poděbrady (CZE)",
+   "date": "08 MAY 2026",
+   "resultScore": 1236,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "94th Poděbrady Walking",
+   "listPosition": "17"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-08-15",
+    "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
+    "country": "GBR",
+    "category": "GL",
+    "race": "F",
+    "place": "2",
+    "mark": "1:23:36",
+    "score": 1224,
+    "competitionId": "7192415"
+   },
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-06-20",
+    "competition": "C.D.S. Assoluto su Pista - Finale \"A\" Oro, Stadio Guidobaldi, Rieti",
+    "country": "ITA",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "38:48.31",
+    "score": 1180,
+    "competitionId": "7239858"
+   },
+   {
+    "discipline": "10 Kilometres Race Walk",
+    "date": "2026-05-31",
+    "competition": "V GPI Madrid Marcha Silbo Telecom, Gran Via, Madrid",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "39:15",
+    "score": 1160,
+    "competitionId": "7231210"
+   },
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-05-16",
+    "competition": "CDS Assoluti su pista fase regionale, Stadio Pastena, Battipaglia",
+    "country": "ITA",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "39:47.77",
+    "score": 1136,
+    "competitionId": "7238468"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-08",
+    "competition": "94th Poděbrady Walking, Kolonáda, Poděbrady",
+    "country": "CZE",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "1:23:00",
+    "score": 1236,
+    "competitionId": "7228658"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-12",
+    "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026, Brasilia",
+    "country": "BRA",
+    "category": "GW",
+    "race": "F",
+    "place": "1",
+    "mark": "1:27:25",
+    "score": 1147,
+    "competitionId": "7226164"
+   },
+   {
+    "discipline": "5000 Metres Race Walk Short Track",
+    "date": "2026-02-28",
+    "competition": "Italian Indoor Championships, Palaindoor Ancona, Ancona",
+    "country": "ITA",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "17:54.48",
+    "score": 1233,
+    "competitionId": "7235463"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "10:57.77",
+     "venue": "Stadio Olimpico, Roma (ITA)",
+     "date": "09 JUN 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2010",
+     "mark": "22:01.48",
+     "venue": "Bari (ITA)",
+     "date": "19 SEP 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "20:43.83",
+     "venue": "Orvieto (ITA)",
+     "date": "24 SEP 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "20:26.00",
+     "venue": "Napoli (ITA)",
+     "date": "05 FEB 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "20:37.00",
+     "venue": "Ancona (ITA)",
+     "date": "16 FEB 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "19:44.34",
+     "venue": "Milano (ITA)",
+     "date": "24 MAY 2014"
+    },
+    {
+     "season": "2016",
+     "mark": "18:53.91",
+     "venue": "Modena (ITA)",
+     "date": "17 JUN 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "18:59.06",
+     "venue": "Ancona (ITA)",
+     "date": "18 FEB 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "18:55.26",
+     "venue": "Ancona (ITA)",
+     "date": "17 FEB 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "18:47.63",
+     "venue": "Ancona (ITA)",
+     "date": "16 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "18:50.22",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "22 FEB 2020"
+    },
+    {
+     "season": "2023",
+     "mark": "18:37.63",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "18 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "18:25.15",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "17 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "17:55.65",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "22 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "17:54.48",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "28 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2010",
+     "mark": "23:19",
+     "venue": "Locorotondo (ITA)",
+     "date": "17 JAN 2010"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk Short Track",
+   "results": [
+    {
+     "season": "2011",
+     "mark": "22:44.05",
+     "venue": "Ancona (ITA)",
+     "date": "13 FEB 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "20:26.00",
+     "venue": "Napoli (ITA)",
+     "date": "05 FEB 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "20:37.00",
+     "venue": "Ancona (ITA)",
+     "date": "16 FEB 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "20:12.34",
+     "venue": "Ancona (ITA)",
+     "date": "22 FEB 2014"
+    },
+    {
+     "season": "2016",
+     "mark": "19:12.00",
+     "venue": "Ancona (ITA)",
+     "date": "05 MAR 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "18:59.06",
+     "venue": "Ancona (ITA)",
+     "date": "18 FEB 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "18:55.26",
+     "venue": "Ancona (ITA)",
+     "date": "17 FEB 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "18:47.63",
+     "venue": "Ancona (ITA)",
+     "date": "16 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "18:50.22",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "22 FEB 2020"
+    },
+    {
+     "season": "2023",
+     "mark": "18:37.63",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "18 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "18:25.15",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "17 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "17:55.65",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "22 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "17:54.48",
+     "venue": "Palaindoor Ancona, Ancona (ITA)",
+     "date": "28 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2010",
+     "mark": "45:19.29",
+     "venue": "Orvieto (ITA)",
+     "date": "25 SEP 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "43:25.28",
+     "venue": "Molfetta (ITA)",
+     "date": "21 JUL 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "41:57.90",
+     "venue": "Marano (ITA)",
+     "date": "19 MAY 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "41:39.62",
+     "venue": "Milano (ITA)",
+     "date": "26 JUL 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "41:01.06",
+     "venue": "Torino (ITA)",
+     "date": "06 JUN 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "41:30.95",
+     "venue": "Jesolo (ITA)",
+     "date": "26 SEP 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "39:46.25",
+     "venue": "Tunis (TUN)",
+     "date": "04 JUN 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "39:44.14",
+     "venue": "Orvieto (ITA)",
+     "date": "23 APR 2017"
+    },
+    {
+     "season": "2019",
+     "mark": "39:00.79",
+     "venue": "Firenze (ITA)",
+     "date": "15 JUN 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "40:48.2h",
+     "venue": "Stadio Olindo Galli, Tivoli (ITA)",
+     "date": "03 OCT 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "39:42.7h",
+     "venue": "Stadio N.Martellini Caracalla, Roma (ITA)",
+     "date": "18 APR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "39:55.00",
+     "venue": "Campo Comunale, Brescia (ITA)",
+     "date": "17 SEP 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "39:23.00",
+     "venue": "Campo Mauro Ferrari, Prato (ITA)",
+     "date": "16 APR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "38:51.71",
+     "venue": "Campo Comunale N. Palladino, Campobasso (ITA)",
+     "date": "24 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "37:34.90",
+     "venue": "Campo Mauro Ferrari, Prato (ITA)",
+     "date": "13 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "38:48.31",
+     "venue": "Stadio Guidobaldi, Rieti (ITA)",
+     "date": "20 JUN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2010",
+     "mark": "48:06",
+     "venue": "Melfi (ITA)",
+     "date": "12 SEP 2010"
+    },
+    {
+     "season": "2012",
+     "mark": "42:13",
+     "venue": "Saransk (RUS)",
+     "date": "12 MAY 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "42:51",
+     "venue": "Poděbrady (CZE)",
+     "date": "13 APR 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "41:00",
+     "venue": "Rovereto (ITA)",
+     "date": "18 JUL 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "41:46",
+     "venue": "Torino (ITA)",
+     "date": "24 JUL 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "40:31",
+     "venue": "Rieti (ITA)",
+     "date": "26 JUN 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "40:03",
+     "venue": "Pescara (ITA)",
+     "date": "07 SEP 2018"
+    },
+    {
+     "season": "2020",
+     "mark": "39:06",
+     "venue": "Modena (ITA)",
+     "date": "18 OCT 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "40:02",
+     "venue": "Stadio Quercia, Rovereto (ITA)",
+     "date": "25 JUN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "39:21",
+     "venue": "Madrid (ESP)",
+     "date": "16 MAY 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "38:56",
+     "venue": "Madrid (ESP)",
+     "date": "30 APR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "40:18",
+     "venue": "Avenida de Buenos Aires, Guadix (ESP)",
+     "date": "04 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "39:06",
+     "venue": "Madrid (ESP)",
+     "date": "01 JUN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "39:15",
+     "venue": "Gran Via, Madrid (ESP)",
+     "date": "31 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "15 Kilometers Race Walk",
+   "results": [
+    {
+     "season": "2012",
+     "mark": "1:08:51",
+     "venue": "Latina (ITA)",
+     "date": "29 JAN 2012"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "1:25:57",
+     "venue": "Taicang (CHN)",
+     "date": "04 MAY 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "1:24:44",
+     "venue": "Cassino (ITA)",
+     "date": "29 MAR 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:22:57",
+     "venue": "Cassino (ITA)",
+     "date": "20 MAR 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "1:22:01",
+     "venue": "Olympic Stadium, London (GBR)",
+     "date": "13 AUG 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:23:04",
+     "venue": "Olympiastadion, Berlin (GER)",
+     "date": "11 AUG 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:22:38",
+     "venue": "Cassino (ITA)",
+     "date": "24 MAR 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:22:42",
+     "venue": "Poděbrady (CZE)",
+     "date": "10 OCT 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:19:43",
+     "venue": "Poděbrady (CZE)",
+     "date": "16 MAY 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:20:06",
+     "venue": "Odeonplatz, München (GER)",
+     "date": "20 AUG 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:18:59",
+     "venue": "Poděbrady (CZE)",
+     "date": "21 MAY 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:19:54",
+     "venue": "Stadio Olimpico, Roma (ITA)",
+     "date": "08 JUN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:18:16",
+     "venue": "Lázeňský Park, Poděbrady (CZE)",
+     "date": "18 MAY 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:23:00",
+     "venue": "Kolonáda, Poděbrady (CZE)",
+     "date": "08 MAY 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026",
+     "mark": "1:27:25",
+     "date": "12 APR 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "World Athletics Race Walking Team Championships Antalya 2024",
+     "mark": "2:56:45",
+     "date": "21 APR 2024"
+    },
+    {
+     "place": "9.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Team Championships",
+     "mark": "1:23:31",
+     "date": "06 MAY 2018"
+    }
+   ]
+  },
+  {
+   "category": "European Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:23:36",
+     "date": "15 AUG 2026"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:19:54",
+     "date": "08 JUN 2024"
+    },
+    {
+     "place": "5.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:20:06",
+     "date": "20 AUG 2022"
+    }
+   ]
+  },
+  {
+   "category": "Diamond League",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "3000 Metres Race Walk",
+     "competition": "Golden Gala Pietro Mennea",
+     "mark": "10:57.77",
+     "date": "09 JUN 2022"
+    }
+   ]
+  },
+  {
+   "category": "European Cup Race Walking",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Race Walking Team Championships",
+     "mark": "1:18:59",
+     "date": "21 MAY 2023"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Race Walking Team Championships",
+     "mark": "1:18:16",
+     "date": "18 MAY 2025"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "Italian Championships",
+     "mark": "39:50",
+     "date": "28 JUL 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "Italian Championships",
+     "mark": "39:59",
+     "date": "24 JUN 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "Italian Championships",
+     "mark": "40:02",
+     "date": "25 JUN 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "Italian Championships",
+     "mark": "40:31",
+     "date": "26 JUN 2016"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Italian Race Walking Championships",
+     "mark": "1:21:11",
+     "date": "19 MAR 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Italian 20km Race Walking Championships",
+     "mark": "1:22:38",
+     "date": "24 MAR 2019"
+    },
+    {
+     "place": "1.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "Italian 10km Race Walking Championships",
+     "mark": "39:06",
+     "date": "18 OCT 2020"
+    }
+   ]
+  },
+  {
+   "category": "National Indoor Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "17:54.48",
+     "date": "28 FEB 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "17:55.65",
+     "date": "22 FEB 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "18:25.15",
+     "date": "17 FEB 2024"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "18:37.63",
+     "date": "18 FEB 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "18:50.22",
+     "date": "22 FEB 2020"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "18:47.63",
+     "date": "16 FEB 2019"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "18:55.26",
+     "date": "17 FEB 2018"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "18:59.06",
+     "date": "18 FEB 2017"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Italian Indoor Championships",
+     "mark": "19:12.00",
+     "date": "05 MAR 2016"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 20km Race Walking",
+   "place": 5,
+   "rankingScore": 1288
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 187,
+   "rankingScore": 1304
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/francesco-fortunato-14411785"
+}

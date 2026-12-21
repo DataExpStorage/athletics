@@ -1,7 +1,7 @@
 ---
 name: athletics-weekly
 description: Runs the whole weekly Athletics tracker update as a pipeline of stages (fetch, news, integrity decisions, race reports, prize money, entries, athlete teams, newsletter, publish), with a checker after every stage. Use when asked to run the weekly update, the weekly pipeline, or to produce this week's newsletter.
-argument-hint: "[no-fetch]"
+argument-hint: "[discipline, default road-running] [no-fetch]"
 allowed-tools: Bash(python scripts/check_stage.py *), Bash(python scripts/integrity_prepare.py *), Bash(python scripts/newsletter_input.py *), Skill
 model: sonnet
 effort: low
@@ -14,6 +14,23 @@ run each stage, hand its output to the checker, and record the outcome. Scripts 
 every decision that can be counted (what to do, what to skip, whether work was done);
 you follow their output. The stages, their order, what each may write and what each
 needs are defined in `pipeline/stages.json`.
+
+## The discipline
+
+The arguments may name the discipline: `road-running` (the default when none is named)
+or `race-walking`. Each discipline has its own folder, its own data and its own
+newsletter; a run works on one discipline only.
+
+- For road running, run every `python scripts/...` command below exactly as written.
+- For another discipline, add `--discipline <discipline>` to every `python scripts/...`
+  command (for example `python scripts/check_stage.py start --discipline race-walking`),
+  and pass the discipline after the week to every stage skill and to the reviewer (for
+  example `athletics-reports 2026-W47 race-walking`, `athletics-check reports 2026-W47
+  race-walking`).
+- `<root>` below is the folder that `check_stage.py start` prints: nothing for road
+  running, `RaceWalking/` for race walking.
+- Some stages are not used for some disciplines (prize money for race walking).
+  `check_stage.py start` records them as skipped, and `can-start` says so; go on.
 
 ## Rules for you
 
@@ -72,7 +89,7 @@ needs are defined in `pipeline/stages.json`.
       - "await review" / "await strict review": continue with d.
       - The gate may also say the stage is INCOMPLETE: that is recorded; carry on.
    d. Run the `athletics-check-strict` skill if the gate said "strict review", else the
-      `athletics-check` skill, with `<stage> <week>`. It answers `VERDICT: passed`
+      `athletics-check` skill, with `<stage> <week>` (and the discipline). It answers `VERDICT: passed`
       (possibly followed by notes) or `VERDICT: failed` and a list of problems.
    e. Record the verdict:
       `python scripts/check_stage.py review <stage> passed` (with notes:
@@ -90,7 +107,7 @@ needs are defined in `pipeline/stages.json`.
    Whatever happens here, go on to publish: the research is published without a
    newsletter if need be.
 
-6. **Publish.** Run the `athletics-publish` skill with the week.
+6. **Publish.** Run the `athletics-publish` skill with the week (and the discipline).
 
 7. **Report** to the person, briefly:
    - the output of `python scripts/check_stage.py summary` (it includes the stages'
@@ -99,7 +116,10 @@ needs are defined in `pipeline/stages.json`.
      rejected, passed with notes, or is INCOMPLETE;
    - whether a newsletter was written and whether the work was pushed;
    - the `calendar` changes and health warnings the plan printed, one line each, as
-     notes for the owner; do not change any file because of them.
+     notes for the owner; do not change any file because of them;
+   - every "CHECK for the owner" line the plan printed (a national championship whose
+     distances a person has to check), one line each, as a request for the person. Do
+     not act on it yourself.
 
 ## Running one stage by itself
 

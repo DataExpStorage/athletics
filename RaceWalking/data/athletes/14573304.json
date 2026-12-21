@@ -1,0 +1,521 @@
+{
+ "id": "14573304",
+ "givenName": "Tomohiro",
+ "familyName": "NODA",
+ "country": "JPN",
+ "countryName": "Japan",
+ "birthDate": "1996-01-24",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:20:57",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1278,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:23:13",
+   "venue": "Wajima Race Walk Course, Wajima (JPN)",
+   "date": "16 APR 2023",
+   "resultScore": 1239,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "50 Kilometres Race Walk",
+   "mark": "3:39:47",
+   "venue": "Takahata (JPN)",
+   "date": "28 OCT 2018",
+   "resultScore": 1224,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:19:00",
+   "venue": "Kobe (JPN)",
+   "date": "17 FEB 2019",
+   "resultScore": 1213,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "39:07.08",
+   "venue": "Nagaragawa Stadium, Gifu (JPN)",
+   "date": "24 SEP 2022",
+   "resultScore": 1166,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "39:29",
+   "venue": "Nomi (JPN)",
+   "date": "15 MAR 2015",
+   "resultScore": 1150,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "19:09.89",
+   "venue": "Prefectural Stadium, Kumagaya (JPN)",
+   "date": "19 SEP 2020",
+   "resultScore": 1122,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "12:39.5h",
+   "venue": "Tokyo (JPN)",
+   "date": "11 JAN 2015",
+   "resultScore": 942,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "41:25",
+   "venue": "Gran Via, Madrid (ESP)",
+   "date": "31 MAY 2026",
+   "resultScore": 1068,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "V GPI Madrid Marcha Silbo Telecom",
+   "listPosition": "53"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:20:57",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1278,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Japanese Half Marathon Race Walking Championships",
+   "listPosition": "3"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-10-25",
+    "competition": "63rd All Japan Race Walking Takahata, Takahata Race Walk Course, Takahata",
+    "country": "JPN",
+    "category": "C",
+    "race": "F",
+    "place": "",
+    "mark": "DQ",
+    "score": 0,
+    "competitionId": "7244534"
+   },
+   {
+    "discipline": "10 Kilometres Race Walk",
+    "date": "2026-05-31",
+    "competition": "V GPI Madrid Marcha Silbo Telecom, Gran Via, Madrid",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "18",
+    "mark": "41:25",
+    "score": 1068,
+    "competitionId": "7231210"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-23",
+    "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "8",
+    "mark": "1:24:53",
+    "score": 1197,
+    "competitionId": "7231428"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-12",
+    "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026, Brasilia",
+    "country": "BRA",
+    "category": "GW",
+    "race": "F",
+    "place": "8",
+    "mark": "1:28:42",
+    "score": 1121,
+    "competitionId": "7226164"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-03-15",
+    "competition": "Asian Race Walking Championships, Nomi",
+    "country": "JPN",
+    "category": "A",
+    "race": "F",
+    "place": "3",
+    "mark": "1:21:58",
+    "score": 1257,
+    "competitionId": "7233121"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-02-15",
+    "competition": "Japanese Half Marathon Race Walking Championships, Rokko Island Konan Univ. West side, Kobe",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "1:20:57",
+    "score": 1278,
+    "competitionId": "7233322"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "12:39.5h",
+     "venue": "Tokyo (JPN)",
+     "date": "11 JAN 2015"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "19:59.22",
+     "venue": "Tokyo (JPN)",
+     "date": "11 JAN 2015"
+    },
+    {
+     "season": "2017",
+     "mark": "20:20.10",
+     "venue": "Koganei (JPN)",
+     "date": "08 JAN 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "19:27.10",
+     "venue": "Abashiri (JPN)",
+     "date": "04 JUL 2018"
+    },
+    {
+     "season": "2020",
+     "mark": "19:09.89",
+     "venue": "Prefectural Stadium, Kumagaya (JPN)",
+     "date": "19 SEP 2020"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "40:00.09",
+     "venue": "Osaka (JPN)",
+     "date": "13 SEP 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "41:53.92",
+     "venue": "Kumagaya (JPN)",
+     "date": "04 SEP 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "40:51.90",
+     "venue": "Fukui (JPN)",
+     "date": "09 SEP 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "40:16.16",
+     "venue": "Osaka (JPN)",
+     "date": "22 SEP 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "39:15.61",
+     "venue": "Municipal Stadium, Sasebo (JPN)",
+     "date": "08 DEC 2019"
+    },
+    {
+     "season": "2022",
+     "mark": "39:07.08",
+     "venue": "Nagaragawa Stadium, Gifu (JPN)",
+     "date": "24 SEP 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2013",
+     "mark": "42:37",
+     "venue": "Kobe (JPN)",
+     "date": "17 FEB 2013"
+    },
+    {
+     "season": "2015",
+     "mark": "39:29",
+     "venue": "Nomi (JPN)",
+     "date": "15 MAR 2015"
+    },
+    {
+     "season": "2024",
+     "mark": "40:36",
+     "venue": "Osaka (JPN)",
+     "date": "10 NOV 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "40:33",
+     "venue": "Madrid (ESP)",
+     "date": "01 JUN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "41:25",
+     "venue": "Gran Via, Madrid (ESP)",
+     "date": "31 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "1:22:37",
+     "venue": "Takahata (JPN)",
+     "date": "26 OCT 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "1:20:08",
+     "venue": "Nomi (JPN)",
+     "date": "15 MAR 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:22:29",
+     "venue": "Nomi (JPN)",
+     "date": "20 MAR 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "1:20:04",
+     "venue": "Nomi (JPN)",
+     "date": "19 MAR 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:19:49",
+     "venue": "La Coruña (ESP)",
+     "date": "02 JUN 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:19:00",
+     "venue": "Kobe (JPN)",
+     "date": "17 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:20:26",
+     "venue": "Kobe (JPN)",
+     "date": "16 FEB 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:20:57",
+     "venue": "Kobe (JPN)",
+     "date": "21 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:20:24",
+     "venue": "Kobe (JPN)",
+     "date": "20 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:19:52",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "19 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:19:26",
+     "venue": "La Coruña (ESP)",
+     "date": "18 MAY 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:20:06",
+     "venue": "La Coruña (ESP)",
+     "date": "07 JUN 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "1:25:11",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "26 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:20:57",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "15 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "2:25:29",
+     "venue": "Autzen Complex, Eugene, OR (USA)",
+     "date": "24 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:23:13",
+     "venue": "Wajima Race Walk Course, Wajima (JPN)",
+     "date": "16 APR 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "50 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "3:39:47",
+     "venue": "Takahata (JPN)",
+     "date": "28 OCT 2018"
+    },
+    {
+     "season": "2021",
+     "mark": "3:45:26",
+     "venue": "Wajima (JPN)",
+     "date": "11 APR 2021"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "6.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Budapest 2023",
+     "mark": "2:25:50",
+     "date": "24 AUG 2023"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "8.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026",
+     "mark": "1:28:42",
+     "date": "12 APR 2026"
+    }
+   ]
+  },
+  {
+   "category": "Asian Games",
+   "results": [
+    {
+     "place": "4.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "19th Asian Games",
+     "mark": "1:27:08",
+     "date": "29 SEP 2023"
+    }
+   ]
+  },
+  {
+   "category": "Asian Race Walking Championships ",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "Asian Race Walking Championships",
+     "mark": "1:21:58",
+     "date": "15 MAR 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "Nomi Asian Race Walking Championships",
+     "mark": "39:29",
+     "date": "15 MAR 2015"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Nomi Asian Race Walking Championships",
+     "mark": "1:20:04",
+     "date": "19 MAR 2017"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "Japanese 35km Race Walking Championships",
+     "mark": "2:23:13",
+     "date": "16 APR 2023"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 20km Race Walking",
+   "place": 6,
+   "rankingScore": 1280
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 267,
+   "rankingScore": 1280
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/tomohiro-noda-14573304"
+}

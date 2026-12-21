@@ -1,0 +1,351 @@
+{
+ "id": 7235114,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7235114",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:33:00",
+     "name": "Mikail DERE",
+     "nat": "TUR",
+     "athleteId": "14993977",
+     "slug": "turkiye/mikail-dere-14993977",
+     "birthDate": "25 MAR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:33:19",
+     "name": "Alexandros PAPAMICHAIL",
+     "nat": "GRE",
+     "athleteId": "14195399",
+     "slug": "greece/alexandros-papamichail-14195399",
+     "birthDate": "18 SEP 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:40:06",
+     "name": "Şeyhmus ÇAPAT",
+     "nat": "TUR",
+     "athleteId": "14973634",
+     "slug": "turkiye/seyhmus-capat-14973634",
+     "birthDate": "01 MAY 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Hayrettin YILDIZ",
+     "nat": "TUR",
+     "athleteId": "14828208",
+     "slug": "turkiye/hayrettin-yildiz-14828208",
+     "birthDate": "04 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Ozan BAYRAM",
+     "nat": "TUR",
+     "athleteId": "14968453",
+     "slug": "turkiye/ozan-bayram-14968453",
+     "birthDate": "18 SEP 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Misgana WAKUMA",
+     "nat": "ETH",
+     "athleteId": "15038266",
+     "slug": "ethiopia/misgana-wakuma-15038266",
+     "birthDate": "05 JUL 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Mervan TAN",
+     "nat": "TUR",
+     "athleteId": "15125787",
+     "slug": "turkiye/mervan-tan-15125787",
+     "birthDate": "01 FEB 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Stephen Ndangiri KIHU",
+     "nat": "KEN",
+     "athleteId": "15020084",
+     "slug": "kenya/stephen-ndangiri-kihu-15020084",
+     "birthDate": "14 DEC 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Erkan KARAYIL",
+     "nat": "TUR",
+     "athleteId": "15012045",
+     "slug": "turkiye/erkan-karayil-15012045",
+     "birthDate": "01 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Ilhan GÖVCE",
+     "nat": "TUR",
+     "athleteId": "15079276",
+     "slug": "turkiye/ilhan-govce-15079276",
+     "birthDate": "20 AUG 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Azizkhon KAMILZHANOV",
+     "nat": "KAZ",
+     "athleteId": "14802873",
+     "slug": "kazakhstan/azizkhon-kamilzhanov-14802873",
+     "birthDate": "23 MAR 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Zharylkasyn EGIZBAY",
+     "nat": "KAZ",
+     "athleteId": "15019862",
+     "slug": "kazakhstan/zharylkasyn-egizbay-15019862",
+     "birthDate": "07 JAN 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 3
+  },
+  {
+   "event": "Men's Marathon Race Walk",
+   "eventId": 10230474,
+   "gender": "M",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:22:07",
+     "name": "Salih KORKMAZ",
+     "nat": "TUR",
+     "athleteId": "14686326",
+     "slug": "turkiye/salih-korkmaz-14686326",
+     "birthDate": "01 JAN 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:25:44",
+     "name": "Diyar BAYRAM",
+     "nat": "TUR",
+     "athleteId": "15009793",
+     "slug": "turkiye/diyar-bayram-15009793",
+     "birthDate": "18 SEP 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:37:37",
+     "name": "Harun BILIR",
+     "nat": "TUR",
+     "athleteId": "14985853",
+     "slug": "turkiye/harun-bilir-14985853",
+     "birthDate": "15 DEC 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 3
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:39:42",
+     "name": "Kristina MOROZOVA",
+     "nat": "KAZ",
+     "athleteId": "14791278",
+     "slug": "kazakhstan/kristina-morozova-14791278",
+     "birthDate": "18 JAN 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:41:25",
+     "name": "Mina STANKOVIĆ",
+     "nat": "SRB",
+     "athleteId": "15037466",
+     "slug": "serbia/mina-stankovic-15037466",
+     "birthDate": "23 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:42:00",
+     "name": "Ema KLIMENTOVÁ",
+     "nat": "CZE",
+     "athleteId": "14887209",
+     "slug": "czechia/ema-klimentova-14887209",
+     "birthDate": "06 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:42:29",
+     "name": "Meryem BEKMEZ",
+     "nat": "TUR",
+     "athleteId": "14698109",
+     "slug": "turkiye/meryem-bekmez-14698109",
+     "birthDate": "31 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:46:07",
+     "name": "Kader DOST",
+     "nat": "TUR",
+     "athleteId": "14735421",
+     "slug": "turkiye/kader-dost-14735421",
+     "birthDate": "01 JAN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:46:29",
+     "name": "Elmira KALIMULLINA",
+     "nat": "KAZ",
+     "athleteId": "15155287",
+     "slug": "kazakhstan/elmira-kalimullina-15155287",
+     "birthDate": "28 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:47:45",
+     "name": "Alžběta FRANKLOVÁ",
+     "nat": "CZE",
+     "athleteId": "14977285",
+     "slug": "czechia/alzbeta-franklova-14977285",
+     "birthDate": "05 NOV 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Tiziana SPILLER",
+     "nat": "HUN",
+     "athleteId": "14724997",
+     "slug": "hungary/tiziana-spiller-14724997",
+     "birthDate": "23 DEC 2003",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 7
+  },
+  {
+   "event": "Women's Marathon Race Walk",
+   "eventId": 10230475,
+   "gender": "W",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:52:21",
+     "name": "Galina YAKUSHEVA",
+     "nat": "KAZ",
+     "athleteId": "14288626",
+     "slug": "kazakhstan/galina-yakusheva-14288626",
+     "birthDate": "14 JUL 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:59:22",
+     "name": "Ayşe ASLAN",
+     "nat": "TUR",
+     "athleteId": "14671701",
+     "slug": "turkiye/ayse-aslan-14671701",
+     "birthDate": "28 OCT 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "4:17:09",
+     "name": "Esma ÖZTEKİN",
+     "nat": "TUR",
+     "athleteId": "14996042",
+     "slug": "turkiye/esma-oztekin-14996042",
+     "birthDate": "01 APR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Elif Ela GÖZ",
+     "nat": "TUR",
+     "athleteId": "15209297",
+     "slug": "turkiye/elif-ela-goz-15209297",
+     "birthDate": "03 OCT 2008",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Kader GÜVENÇ",
+     "nat": "TUR",
+     "athleteId": "14735418",
+     "slug": "turkiye/kader-guvenc-14735418",
+     "birthDate": "27 NOV 2001",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 3
+  }
+ ]
+}

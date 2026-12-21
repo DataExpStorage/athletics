@@ -1,6 +1,9 @@
 """Results of priority races already run -> data/results/{id}.json
 
 A race is fetched until results are found; after that the stored file is kept.
+A race that was held without any of the events the discipline follows (e.g. a race
+walking meeting with 5000 m walks only) is stored with no events and the names of the
+events it did hold ("notFollowed"), so it is not asked for again.
 Run with --force to refetch everything.
 """
 import datetime
@@ -13,6 +16,44 @@ import wa
 RESULTS_PAGE = "/en/competitions/calendar-results/results/%s"
 RECHECK_DAYS = 7  # stored results are read again for this many days after the race
 GENDER = {"m": "M", "w": "W", "x": "X"}
+DAY_ACTION = "getCompetitionResultsView"  # loads one day of a results page in the browser
+ACTION_RE = r'createServerReference\)\("([0-9a-f]{40,48})"[^)]{0,160}"%s"'
+_day_action = {}
+
+
+def day_action(page):
+    """The current id of the server action that serves the other days of a results page,
+    read from the page's own scripts (it changes whenever the site is redeployed)."""
+    if "id" not in _day_action:
+        rx = re.compile(ACTION_RE % DAY_ACTION)
+        found = None
+        for name in sorted(set(re.findall(r'chunks/([A-Za-z0-9_.~-]+\.js)', wa.fetch(page, max_age_hours=12)))):
+            try:
+                m = rx.search(wa.fetch("/en/_next/static/chunks/" + name, max_age_hours=24 * 30))
+            except wa.Refused:
+                raise
+            except RuntimeError:
+                continue
+            if m:
+                found = m.group(1)
+                break
+        _day_action["id"] = found
+    return _day_action["id"]
+
+
+def other_day(race_id, page, day):
+    """One later day of a multi-day results page, through the site's server action; the
+    action id is read again once if the site no longer knows it."""
+    for attempt in (0, 1):
+        action = day_action(page)
+        if not action:
+            raise RuntimeError("%s not found in the results page's scripts (site changed?)" % DAY_ACTION)
+        try:
+            return wa.post_action(page, action, [str(race_id), int(day)])
+        except wa.ActionGone:
+            if attempt:
+                raise
+            _day_action.pop("id", None)
 
 
 def athlete_slug(url):
@@ -31,11 +72,30 @@ def birth_date(iso, year):
     return wa.wa_date(iso)
 
 
-def parse_events(view):
-    """The events of one results page (its 'initialView' data) in the stored format."""
+def event_code(cfg, name):
+    """The discipline's code for an event name ('events' in the settings), or None when
+    the event is not followed. Without 'events', every event is kept and its distance is
+    guessed from the name (road running)."""
+    events = cfg.get("events")
+    if not events:
+        return wa.distance_from_name(name or "")
+    for e in events:
+        if re.search(e["match"], name or "", re.I) and not (e.get("not") and re.search(e["not"], name or "", re.I)):
+            return e["code"]
+    return None
+
+
+def parse_events(view, cfg=None, skipped=None):
+    """The events of one results page (its 'initialView' data) in the stored format.
+    skipped: a list that collects the names of events with results that are not followed."""
+    cfg = cfg or {}
+    skip_titles = cfg.get("exclude_titles")
+    family = cfg.get("event_family")  # e.g. only race walks are worth naming as not followed
     genders = dict((str(o.get("value")), o.get("genderCode")) for o in view.get("disciplineOptions") or [])
     out = []
     for group in view.get("groups") or []:
+        if skip_titles and re.search(skip_titles, group.get("heading") or "", re.I):
+            continue  # e.g. U20 races and masters events at a race walking meeting
         for disc in group.get("disciplines") or []:
             # the final is the last race listed; road races have one race only
             races = [r for r in disc.get("races") or [] if r.get("rows")
@@ -43,6 +103,11 @@ def parse_events(view):
             if not races:
                 continue
             race = races[-1]
+            code = event_code(cfg, race.get("disciplineName"))
+            if code is None:
+                if skipped is not None and (not family or re.search(family, race.get("disciplineName") or "", re.I)):
+                    skipped.append(race.get("disciplineName"))
+                continue
             rows = []
             for r in race["rows"]:
                 ath = r.get("athlete") or {}
@@ -63,27 +128,42 @@ def parse_events(view):
                 "event": name,
                 "eventId": int(disc["id"]) if str(disc.get("id", "")).isdigit() else disc.get("id"),
                 "gender": GENDER.get(genders.get(str(disc.get("id"))) or "", None),
-                "distance": wa.distance_from_name(name),
+                "distance": code,
                 "results": rows,
             })
     return out
 
 
-def fetch_race(race, top_n, max_age_hours=0):
+def fetch_race(race, top_n, max_age_hours=0, skipped=None):
     """max_age_hours > 0 re-reads the page from the local cache when it is that fresh."""
     merged = {}
     order = []
-    view = wa.rsc_find(wa.fetch(RESULTS_PAGE % race["id"], max_age_hours=max_age_hours), "initialView")
+    page = RESULTS_PAGE % race["id"]
+    view = wa.rsc_find(wa.fetch(page, max_age_hours=max_age_hours), "initialView")
     if not isinstance(view, dict):
         raise RuntimeError("no results view on the page (layout changed?)")
     days = view.get("dayOptions") or []
     race["_days"] = len(days)
+    views = [view]
     if len(days) > 1:
-        # Since the December 2026 redesign the page serves its first day only; the other
-        # days are loaded by the browser. Multi-day championships need a hand check.
-        print("  ! %s: %d days, only the first day's results are read" % (
-            race["name"].encode("ascii", "replace").decode(), len(days)))
-    for ev in parse_events(view):
+        # Since the December 2026 redesign the page serves its first day only; the browser
+        # loads the other days through a server action, which is called the same way here.
+        # If that fails, only the first day is read (and main() keeps stored other days).
+        try:
+            for d in days[1:]:
+                other = other_day(race["id"], page, d.get("value"))
+                if not isinstance(other, dict) or not isinstance(other.get("groups"), list):
+                    raise RuntimeError("day %s: no results view in the answer" % d.get("value"))
+                views.append(other)
+            race["_days"] = 1  # every day was read
+        except wa.Refused:
+            raise
+        except Exception as e:  # noqa: BLE001 - the first day is still worth keeping
+            views = [view]
+            print("  ! %s: %d days, only the first day's results are read (%s)" % (
+                race["name"].encode("ascii", "replace").decode(), len(days), e))
+    cfg = wa.config()
+    for ev in [ev for v in views for ev in parse_events(v, cfg, skipped)]:
         key = (ev["eventId"], ev["gender"])
         if key not in merged:
             merged[key] = dict(ev, _groups=1)
@@ -135,8 +215,9 @@ def main():
         if stored and not force and race.get("endDate", race["startDate"]) < recheck_from:
             kept += 1
             continue
+        skipped = []
         try:
-            events = fetch_race(race, cfg["results_top_n"])
+            events = fetch_race(race, cfg["results_top_n"], skipped=skipped)
         except wa.Refused:
             raise
         except Exception as e:
@@ -157,6 +238,19 @@ def main():
             # only the first day was read: keep the stored events of the other days
             have = set((e["eventId"], e["gender"]) for e in events)
             events = events + [e for e in old["events"] if (e["eventId"], e["gender"]) not in have]
+        if not events and skipped and not stored and race.get("_days", 1) == 1:
+            other = sorted(set(re.sub(r"^(Men's|Women's|Mixed) ", "", x or "") for x in skipped))
+            wa.save_json(path, {
+                "id": race["id"],
+                "fetched": today,
+                "source": wa.BASE + RESULTS_PAGE % race["id"],
+                "events": [],
+                "notFollowed": other,
+            })
+            print("  held without followed events: %s %s (%s)" % (
+                race["startDate"], race["name"].encode("ascii", "replace").decode(), ", ".join(other)))
+            got += 1
+            continue
         if not events:
             if stored:
                 kept += 1  # a re-read that found nothing keeps what is stored

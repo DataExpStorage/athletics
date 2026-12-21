@@ -1,0 +1,311 @@
+{
+ "id": "15021517",
+ "givenName": "Riku",
+ "familyName": "KANEKO",
+ "country": "JPN",
+ "countryName": "Japan",
+ "birthDate": "2005-03-15",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "17:59.32",
+   "venue": "Oi Stadium, Tokyo (JPN)",
+   "date": "05 APR 2026",
+   "resultScore": 1226,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "37:39.60",
+   "venue": "University of Tokyo Stadium, Tokyo (JPN)",
+   "date": "14 NOV 2026",
+   "resultScore": 1230,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "48:23",
+   "venue": "Nomi (JPN)",
+   "date": "20 MAR 2022",
+   "resultScore": 796,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:26:44",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "16 FEB 2025",
+   "resultScore": 1049,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:23:39",
+   "venue": "Takahata Race Walk Course, Takahata (JPN)",
+   "date": "25 OCT 2026",
+   "resultScore": 1223,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "17:59.32",
+   "venue": "Oi Stadium, Tokyo (JPN)",
+   "date": "05 APR 2026",
+   "resultScore": 1226,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "The 10th Tokyo Gakugei University Race Walking Meeting & The 1st School Team Championships , Middle",
+   "listPosition": "2"
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "37:39.60",
+   "venue": "University of Tokyo Stadium, Tokyo (JPN)",
+   "date": "14 NOV 2026",
+   "resultScore": 1230,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "The University of Tokyo 11th Race Walking Challenge Games",
+   "listPosition": "2"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:23:39",
+   "venue": "Takahata Race Walk Course, Takahata (JPN)",
+   "date": "25 OCT 2026",
+   "resultScore": 1223,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "63rd All Japan Race Walking Takahata",
+   "listPosition": "29"
+  }
+ ],
+ "seasonYear": 2026,
+ "seasonResults": [
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "date": "2026-11-14",
+   "competition": "The University of Tokyo 11th Race Walking Challenge Games, University of Tokyo Stadium, Tokyo",
+   "country": "JPN",
+   "category": "F",
+   "race": "F1",
+   "place": "2",
+   "mark": "37:39.60",
+   "score": 1230,
+   "competitionId": "7246695"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-10-25",
+   "competition": "63rd All Japan Race Walking Takahata, Takahata Race Walk Course, Takahata",
+   "country": "JPN",
+   "category": "C",
+   "race": "F",
+   "place": "4",
+   "mark": "1:23:39",
+   "score": 1223,
+   "competitionId": "7244534"
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "date": "2026-09-05",
+   "competition": "95th Japan Inter-University Athletics Championships, International Stadium, Yokohama",
+   "country": "JPN",
+   "category": "E",
+   "race": "F",
+   "place": "",
+   "mark": "DQ",
+   "score": 0,
+   "competitionId": "7244594"
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "date": "2026-05-22",
+   "competition": "The 105th Kanto Inter-University Track＆Field Championships, Kanseki Stadium, Utsunomiya",
+   "country": "JPN",
+   "category": "E",
+   "race": "F",
+   "place": "3",
+   "mark": "39:35.39",
+   "score": 1145,
+   "competitionId": "7239443"
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "date": "2026-04-26",
+   "competition": "All Japan University Track & Field Challenge, Lemon Gas Stadium, Hiratsuka",
+   "country": "JPN",
+   "category": "F",
+   "race": "F",
+   "place": "4",
+   "mark": "40:07.16",
+   "score": 1123,
+   "competitionId": "7239022"
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "date": "2026-04-05",
+   "competition": "The 10th Tokyo Gakugei University Race Walking Meeting & The 1st School Team Championships , Middle, Oi Stadium, Tokyo",
+   "country": "JPN",
+   "category": "F",
+   "race": "F",
+   "place": "1",
+   "mark": "17:59.32",
+   "score": 1226,
+   "competitionId": "7238580"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-03-15",
+   "competition": "Asian Race Walking Championships, Nomi",
+   "country": "JPN",
+   "category": "C",
+   "race": "F",
+   "place": "9",
+   "mark": "1:24:14",
+   "score": 1211,
+   "competitionId": "7233121"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "date": "2026-02-15",
+   "competition": "Japanese Half Marathon Race Walking Championships, Rokko Island Konan Univ. West side, Kobe - Japanese Race Walking Championships",
+   "country": "JPN",
+   "category": "B",
+   "race": "F",
+   "place": "22",
+   "mark": "1:26:52",
+   "score": 1158,
+   "competitionId": "7233322"
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "date": "2026-01-01",
+   "competition": "New Year Race Walk in Tokyo, Meijijingu Gaien area, Tokyo",
+   "country": "JPN",
+   "category": "F",
+   "race": "F",
+   "place": "",
+   "mark": "DQ",
+   "score": 0,
+   "competitionId": "7232793"
+  }
+ ],
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "19:58.23",
+     "venue": "University of Tokyo Stadium, Tokyo (JPN)",
+     "date": "12 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "17:59.32",
+     "venue": "Oi Stadium, Tokyo (JPN)",
+     "date": "05 APR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "44:52.39",
+     "venue": "Gion Stadium, Sagamihara (JPN)",
+     "date": "23 SEP 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "41:29.35",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "11 MAY 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "39:22.02",
+     "venue": "Lemon Gas Stadium, Hiratsuka (JPN)",
+     "date": "26 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "37:39.60",
+     "venue": "University of Tokyo Stadium, Tokyo (JPN)",
+     "date": "14 NOV 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "48:23",
+     "venue": "Nomi (JPN)",
+     "date": "20 MAR 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "1:27:15",
+     "venue": "Tokyo (JPN)",
+     "date": "01 JAN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:26:44",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "16 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "1:28:25",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "26 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:23:39",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "25 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 20km Race Walking",
+   "place": 22,
+   "rankingScore": 1231
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 565,
+   "rankingScore": 1231
+  }
+ ],
+ "representative": null,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/athletes/japan/riku-kaneko-15021517"
+}

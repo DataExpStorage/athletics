@@ -1,0 +1,2690 @@
+{
+ "season": 2026,
+ "closed": false,
+ "athletes": {
+  "14165989": {
+   "name": "Miguel Ángel LÓPEZ",
+   "since": "2026-08-10",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 5,
+     "mark": "2:56:57",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14174336": {
+   "name": "Evan DUNFEE",
+   "since": "2026-07-27",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7187518,
+     "level": "championship",
+     "event": "Men's 10,000 Metres Race Walk",
+     "place": 3,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  "14175843": {
+   "name": "Caio BONFIM",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-05-08"
+    },
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-01"
+    },
+    {
+     "kind": "race",
+     "raceId": 7246486,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-22"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 5,
+     "mark": "1:21:44",
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  "14193195": {
+   "name": "Christopher LINKE",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-07"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-05-08"
+    }
+   ]
+  },
+  "14218673": {
+   "name": "João VIEIRA",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14227638": {
+   "name": "Perseus KARLSTRÖM",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-07"
+    },
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "14261420": {
+   "name": "Raquel GONZÁLEZ",
+   "since": "2026-08-10",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 4,
+     "mark": "3:20:49",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14280590": {
+   "name": "Antigoni NTRISMPIOTI",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-05-16"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 5,
+     "mark": "3:22:16",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14280966": {
+   "name": "Panagiota TSINOPOULOU",
+   "since": "2026-08-15",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 9,
+     "mark": "3:25:14",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14284455": {
+   "name": "Eleonora Anna GIORGI",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 7,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14284942": {
+   "name": "Antonella PALMISANO",
+   "since": "2026-05-08",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-05-08"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 9,
+     "mark": "1:32:10",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14286162": {
+   "name": "Masumi FUCHISE",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  "14291173": {
+   "name": "Alejandra ORTEGA",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-07"
+    },
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7236768,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-06-26"
+    }
+   ]
+  },
+  "14293276": {
+   "name": "Kimberly GARCÍA LEÓN",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-07"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-05-08"
+    },
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 7,
+     "mark": "42:45.06",
+     "date": "2026-05-30"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 7,
+     "mark": "1:31:44",
+     "date": "2026-05-08"
+    }
+   ]
+  },
+  "14327128": {
+   "name": "Massimo STANO",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 5,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 4,
+     "mark": "2:56:49",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14334602": {
+   "name": "Byeongkwang CHOE",
+   "since": "2026-09-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  "14335205": {
+   "name": "Federica CURIAZZI",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 4,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14380236": {
+   "name": "Andrea AGRUSTI",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 8,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14383374": {
+   "name": "Eider ARÉVALO",
+   "since": "2026-05-08",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-05-08"
+    },
+    {
+     "kind": "race",
+     "raceId": 7236768,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-06-26"
+    }
+   ]
+  },
+  "14388489": {
+   "name": "Lyudmila OLYANOVSKA",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 8,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 3,
+     "mark": "1:31:07",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14390519": {
+   "name": "Bence VENYERCSÁN",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14404859": {
+   "name": "Aurélien QUINION",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 6,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 9,
+     "mark": "2:59:29",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14411785": {
+   "name": "Francesco FORTUNATO",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-05-08"
+    }
+   ]
+  },
+  "14421697": {
+   "name": "Satoshi MARUO",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 4,
+     "mark": "1:21:25",
+     "date": "2026-02-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 7,
+     "mark": "2:57:07",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  "14430739": {
+   "name": "Raivo SAULGRIEZIS",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 5,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14457807": {
+   "name": "Jemima MONTAG",
+   "since": "2026-07-27",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7187518,
+     "level": "championship",
+     "event": "Women's 10,000 Metres Race Walk",
+     "place": 1,
+     "date": "2026-07-27"
+    },
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 2,
+     "mark": "42:13.40",
+     "date": "2026-08-01"
+    }
+   ]
+  },
+  "14460527": {
+   "name": "Hayato KATSUKI",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 9,
+     "mark": "1:22:06",
+     "date": "2026-02-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 6,
+     "mark": "2:56:59",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  "14464937": {
+   "name": "Ricardo ORTIZ",
+   "since": "2026-06-26",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7236768,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-06-26"
+    }
+   ]
+  },
+  "14470735": {
+   "name": "María PÉREZ",
+   "since": "2026-05-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 1,
+     "mark": "42:12.93",
+     "date": "2026-07-25"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 1,
+     "mark": "1:30:06",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14473908": {
+   "name": "Katarzyna ZDZIEBŁO",
+   "since": "2026-07-25",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 8,
+     "mark": "42:56.69",
+     "date": "2026-07-25"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 3,
+     "mark": "3:19:50",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14481747": {
+   "name": "Viviane LYRA",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 5,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14510349": {
+   "name": "Bianca Maria DITTRICH",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 5,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14515373": {
+   "name": "Nathaly LEON",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14517841": {
+   "name": "Karla JARAMILLO",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 8,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14518350": {
+   "name": "Karl JUNGHANNß",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14518352": {
+   "name": "Mateusz NOWAK",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14538834": {
+   "name": "Hanna SHEVCHUK",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 7,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14539114": {
+   "name": "Noel CHAMA",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "14546586": {
+   "name": "Evelyn INGA",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 6,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-07"
+    },
+    {
+     "kind": "race",
+     "raceId": 7236768,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-06-26"
+    },
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 3,
+     "mark": "42:14.56",
+     "date": "2026-09-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 6,
+     "mark": "3:22:45",
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  "14573292": {
+   "name": "Toshikazu YAMANISHI",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 7,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 1,
+     "mark": "1:20:34",
+     "date": "2026-02-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  "14573304": {
+   "name": "Tomohiro NODA",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 8,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 3,
+     "mark": "1:20:57",
+     "date": "2026-02-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  "14575198": {
+   "name": "Liujing YANG",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-01"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 8,
+     "mark": "1:32:08",
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14587148": {
+   "name": "Jordy Rafael JIMÉNEZ ARROBO",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 6,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7246486,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-22"
+    }
+   ]
+  },
+  "14627938": {
+   "name": "Reykhan KAGRAMANOVA",
+   "since": "2026-06-18",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 4,
+     "mark": "42:38.03",
+     "date": "2026-06-18"
+    },
+    {
+     "kind": "race",
+     "raceId": 7243535,
+     "level": "national",
+     "event": "Women's 10,000 Metres Race Walk",
+     "place": 1,
+     "date": "2026-07-23"
+    }
+   ]
+  },
+  "14634962": {
+   "name": "Mao LA",
+   "since": "2026-09-05",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Women's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14635886": {
+   "name": "Valeria ORTUÑO",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "14636468": {
+   "name": "Xianghong HE",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-01"
+    },
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Men's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14636668": {
+   "name": "Rebecca HENDERSON",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7187518,
+     "level": "championship",
+     "event": "Women's 10,000 Metres Race Walk",
+     "place": 3,
+     "date": "2026-07-27"
+    },
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 1,
+     "mark": "3:14:52",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  "14652260": {
+   "name": "César HERRERA",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 4,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14654345": {
+   "name": "Rachelle DE ORBETA",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14665531": {
+   "name": "Riccardo ORSONI",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 7,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14674309": {
+   "name": "Matheus CORREA",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "14679687": {
+   "name": "Masatora KAWANO",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 6,
+     "mark": "1:21:52",
+     "date": "2026-03-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 1,
+     "mark": "2:55:14",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  "14686838": {
+   "name": "Maika YAGI",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  "14688824": {
+   "name": "Vasiliy MIZINOV",
+   "since": "2026-07-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7243535,
+     "level": "national",
+     "event": "Men's 10,000 Metres Race Walk",
+     "place": 2,
+     "date": "2026-07-23"
+    }
+   ]
+  },
+  "14690230": {
+   "name": "Andres Eduardo OLIVAS NÚÑEZ",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14692536": {
+   "name": "Yuxia SHI",
+   "since": "2026-09-05",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14698819": {
+   "name": "Lauren HARRIS",
+   "since": "2026-05-08",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-05-08"
+    }
+   ]
+  },
+  "14701543": {
+   "name": "David HURTADO",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7246486,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-22"
+    }
+   ]
+  },
+  "14702376": {
+   "name": "Leo KÖPP",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14718137": {
+   "name": "Glenda MOREJÓN",
+   "since": "2026-06-26",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7236768,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-06-26"
+    }
+   ]
+  },
+  "14743364": {
+   "name": "Koki IKEDA",
+   "since": "2026-11-14",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-men",
+     "rank": 1,
+     "mark": "36:28.86",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  "14743369": {
+   "name": "Hiroto JUSHO",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 10,
+     "mark": "2:59:31",
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  "14743593": {
+   "name": "Kristina LYUBUSHKINA",
+   "since": "2026-07-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7243535,
+     "level": "national",
+     "event": "Women's 10,000 Metres Race Walk",
+     "place": 2,
+     "date": "2026-07-23"
+    }
+   ]
+  },
+  "14744745": {
+   "name": "Li MA",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-23"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 8,
+     "mark": "3:25:13",
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "14746400": {
+   "name": "Paula Milena TORRES",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-03-07"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 6,
+     "mark": "3:24:37",
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14746476": {
+   "name": "Mary Luz ANDIA",
+   "since": "2026-09-12",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 9,
+     "mark": "43:09.01",
+     "date": "2026-09-12"
+    }
+   ]
+  },
+  "14753734": {
+   "name": "Alegna GONZÁLEZ",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-05-16"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 10,
+     "mark": "1:32:15",
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "14766546": {
+   "name": "Nanako FUJII",
+   "since": "2026-11-29",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 4,
+     "mark": "42:22.29",
+     "date": "2026-11-29"
+    }
+   ]
+  },
+  "14771862": {
+   "name": "Elizabeth MCMILLEN",
+   "since": "2026-07-27",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7187518,
+     "level": "championship",
+     "event": "Women's 10,000 Metres Race Walk",
+     "place": 2,
+     "date": "2026-07-27"
+    },
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 5,
+     "mark": "42:39.87",
+     "date": "2026-08-01"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 5,
+     "mark": "1:31:31",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  "14780703": {
+   "name": "Andrea COSI",
+   "since": "2026-05-08",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-05-08"
+    }
+   ]
+  },
+  "14781810": {
+   "name": "Ayumi SUGIBAYASHI",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  "14783781": {
+   "name": "Haifeng QIAN",
+   "since": "2026-05-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14783906": {
+   "name": "Paul MCGRATH",
+   "since": "2026-07-24",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-men",
+     "rank": 8,
+     "mark": "38:23.52",
+     "date": "2026-07-24"
+    }
+   ]
+  },
+  "14791278": {
+   "name": "Kristina MOROZOVA",
+   "since": "2026-09-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  "14795513": {
+   "name": "Sofia RAMOS RODRÍGUEZ",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14800942": {
+   "name": "Sergey KOZHEVNIKOV",
+   "since": "2026-06-19",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-men",
+     "rank": 3,
+     "mark": "37:47.39",
+     "date": "2026-06-19"
+    },
+    {
+     "kind": "race",
+     "raceId": 7243535,
+     "level": "national",
+     "event": "Men's 10,000 Metres Race Walk",
+     "place": 3,
+     "date": "2026-07-23"
+    }
+   ]
+  },
+  "14802582": {
+   "name": "Jerry JOKINEN",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14811060": {
+   "name": "Kazuki TAKAHASHI",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 10,
+     "mark": "1:22:25",
+     "date": "2026-02-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 3,
+     "mark": "2:56:45",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  "14812946": {
+   "name": "Lucia REDONDO",
+   "since": "2026-05-08",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-05-08"
+    }
+   ]
+  },
+  "14816226": {
+   "name": "Marine ROTTIER",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 4,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14819341": {
+   "name": "Ricuo XI",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14823283": {
+   "name": "Motofumi SUWA",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 8,
+     "mark": "2:58:21",
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  "14831087": {
+   "name": "Anastasiya KOLCHINA",
+   "since": "2026-06-18",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-women",
+     "rank": 6,
+     "mark": "42:43.66",
+     "date": "2026-06-18"
+    }
+   ]
+  },
+  "14837181": {
+   "name": "Xiaoqiang ZHU",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 5,
+     "date": "2026-03-01"
+    },
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Men's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14837326": {
+   "name": "Lamei YIN",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-01"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 10,
+     "mark": "3:25:22",
+     "date": "2026-03-02"
+    }
+   ]
+  },
+  "14837337": {
+   "name": "Quzong DANZENG",
+   "since": "2026-09-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  "14840153": {
+   "name": "Kento YOSHIKAWA",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 2,
+     "mark": "1:20:50",
+     "date": "2026-02-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  "14842752": {
+   "name": "Karla Ximena SERRANO",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "14850216": {
+   "name": "Pauline STEY",
+   "since": "2026-08-15",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 4,
+     "mark": "1:31:12",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14850881": {
+   "name": "Xin WANG",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 4,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14879828": {
+   "name": "Laura Monje MARTINEZ",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14881159": {
+   "name": "Kazuya IWAI",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-men",
+     "rank": 2,
+     "mark": "2:55:55",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  "14882113": {
+   "name": "Maksim BOYKO",
+   "since": "2026-06-19",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-men",
+     "rank": 5,
+     "mark": "37:55.72",
+     "date": "2026-06-19"
+    }
+   ]
+  },
+  "14886051": {
+   "name": "Elvina CARRÉ",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14886308": {
+   "name": "Xiangfei ZHAO",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14886412": {
+   "name": "Yunyan JIANG",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-01"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 6,
+     "mark": "1:31:39",
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14886540": {
+   "name": "Haiying JI",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14895645": {
+   "name": "Ayane YANAI",
+   "since": "2026-02-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  "14902860": {
+   "name": "Sofia FIORINI",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 2,
+     "mark": "3:15:11",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14908884": {
+   "name": "Alexandrina MIHAI",
+   "since": "2026-08-10",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7192415,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-08-10"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-women",
+     "rank": 2,
+     "mark": "1:31:04",
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  "14910321": {
+   "name": "Yingcheng ZHOU",
+   "since": "2026-09-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Men's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  "14910330": {
+   "name": "Shuo DING",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14910338": {
+   "name": "Yanhong LI",
+   "since": "2026-09-05",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Women's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14916667": {
+   "name": "Tiago RAMOS",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "14922987": {
+   "name": "Yukiko UMENO",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-15"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233322,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  "14927976": {
+   "name": "Na GUO",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-03-01"
+    },
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14929117": {
+   "name": "Oscar MARTINEZ",
+   "since": "2026-03-07",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228072,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 4,
+     "date": "2026-03-07"
+    }
+   ]
+  },
+  "14935862": {
+   "name": "Aldara MEILÁN",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14947023": {
+   "name": "Ana DELAHAIE",
+   "since": "2026-05-08",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7228658,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-05-08"
+    }
+   ]
+  },
+  "14963962": {
+   "name": "Isaac BEACROFT",
+   "since": "2026-07-27",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7187518,
+     "level": "championship",
+     "event": "Men's 10,000 Metres Race Walk",
+     "place": 1,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  "14970236": {
+   "name": "Yasmina TOXANBAYEVA",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  "14970539": {
+   "name": "Sofia SANTACREU",
+   "since": "2026-04-12",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-04-12"
+    }
+   ]
+  },
+  "14975139": {
+   "name": "Ting ZHANG",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  "14975141": {
+   "name": "Jiahui ZHANG",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Women's Marathon Race Walk",
+     "place": 6,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 5,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14978597": {
+   "name": "Mengyuan CHEN",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-01"
+    },
+    {
+     "kind": "toplist",
+     "list": "marathon-rw-women",
+     "rank": 7,
+     "mark": "3:24:48",
+     "date": "2026-03-02"
+    },
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Women's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14978612": {
+   "name": "Xinrui ZHANG",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "14978635": {
+   "name": "Guangtao XIE",
+   "since": "2026-09-05",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Men's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "14984612": {
+   "name": "Viktoriya BIKUZINA",
+   "since": "2026-07-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7243535,
+     "level": "national",
+     "event": "Women's 10,000 Metres Race Walk",
+     "place": 3,
+     "date": "2026-07-23"
+    }
+   ]
+  },
+  "14985864": {
+   "name": "Valeria FLORES",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "15010452": {
+   "name": "Ivan Dario OÑA COLCHA",
+   "since": "2026-06-26",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7236768,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-06-26"
+    }
+   ]
+  },
+  "15020084": {
+   "name": "Stephen Ndangiri KIHU",
+   "since": "2026-07-27",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7187518,
+     "level": "championship",
+     "event": "Men's 10,000 Metres Race Walk",
+     "place": 2,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  "15021517": {
+   "name": "Riku KANEKO",
+   "since": "2026-11-14",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-men",
+     "rank": 2,
+     "mark": "37:39.60",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  "15034670": {
+   "name": "Aleksey LEMONOV",
+   "since": "2026-06-19",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-men",
+     "rank": 4,
+     "mark": "37:49.59",
+     "date": "2026-06-19"
+    },
+    {
+     "kind": "race",
+     "raceId": 7243535,
+     "level": "national",
+     "event": "Men's 10,000 Metres Race Walk",
+     "place": 1,
+     "date": "2026-07-23"
+    }
+   ]
+  },
+  "15038266": {
+   "name": "Misgana WAKUMA",
+   "since": "2026-03-28",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7226164,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-04-12"
+    },
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-men",
+     "rank": 6,
+     "mark": "38:04.09",
+     "date": "2026-03-28"
+    }
+   ]
+  },
+  "15049455": {
+   "name": "Jinxi WANG",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "15052837": {
+   "name": "Taisei YOSHIZAKO",
+   "since": "2026-04-26",
+   "reasons": [
+    {
+     "kind": "toplist",
+     "list": "10000m-rw-men",
+     "rank": 4,
+     "mark": "37:49.24",
+     "date": "2026-11-29"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 8,
+     "mark": "1:22:04",
+     "date": "2026-10-25"
+    }
+   ]
+  },
+  "15059567": {
+   "name": "Eduardo CAMARATE",
+   "since": "2026-05-16",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232017,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 4,
+     "date": "2026-05-16"
+    }
+   ]
+  },
+  "15075726": {
+   "name": "Haiyan LIU",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  "15075748": {
+   "name": "Maocuo DOU",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 5,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "15075749": {
+   "name": "Jinlin NING",
+   "since": "2026-09-05",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Women's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "15075758": {
+   "name": "Quzhen SANGDAN",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Women's Marathon Race Walk",
+     "place": 4,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "15075774": {
+   "name": "Chenjie LI",
+   "since": "2026-05-23",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-05-23"
+    }
+   ]
+  },
+  "15075800": {
+   "name": "Yuzhuo FAN",
+   "since": "2026-09-05",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-05"
+    }
+   ]
+  },
+  "15096365": {
+   "name": "Shengji SHI",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7176091,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-09-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "15110424": {
+   "name": "Yanlong GAO",
+   "since": "2026-03-01",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7232206,
+     "level": "gold",
+     "event": "Men's Marathon Race Walk",
+     "place": 1,
+     "date": "2026-03-01"
+    }
+   ]
+  },
+  "15128180": {
+   "name": "Keisuke HARA",
+   "since": "2026-03-15",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7231428,
+     "level": "gold",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-05-23"
+    },
+    {
+     "kind": "race",
+     "raceId": 7233121,
+     "level": "championship",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 2,
+     "date": "2026-03-15"
+    },
+    {
+     "kind": "toplist",
+     "list": "half-marathon-rw-men",
+     "rank": 7,
+     "mark": "1:21:55",
+     "date": "2026-03-15"
+    }
+   ]
+  },
+  "15157073": {
+   "name": "Kaiyuan YANG",
+   "since": "2026-09-05",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7244992,
+     "level": "national",
+     "event": "Men's Half Marathon Race Walk",
+     "place": 3,
+     "date": "2026-09-05"
+    }
+   ]
+  }
+ },
+ "thresholds": {
+  "10000m-rw-men": {
+   "mark": "38:24.07",
+   "from": 2025
+  },
+  "10000m-rw-women": {
+   "mark": "43:18.05",
+   "from": 2025
+  },
+  "half-marathon-rw-men": {
+   "mark": "1:25:48",
+   "from": 2025
+  },
+  "half-marathon-rw-women": {
+   "mark": "1:39:57",
+   "from": 2025
+  },
+  "marathon-rw-men": {
+   "mark": "3:05:19",
+   "from": 2025
+  },
+  "marathon-rw-women": {
+   "mark": "3:47:51",
+   "from": 2025
+  }
+ },
+ "updated": "2026-12-21"
+}

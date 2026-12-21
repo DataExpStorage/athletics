@@ -1,0 +1,791 @@
+{
+ "id": 7235140,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7235140",
+ "events": [
+  {
+   "event": "Men's Marathon Race Walk",
+   "eventId": 10230474,
+   "gender": "M",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:09:17",
+     "name": "Ram BABOO",
+     "nat": "IND",
+     "athleteId": "14919137",
+     "slug": "india/ram-baboo-14919137",
+     "birthDate": "20 MAR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:11:18",
+     "name": "Sandeep KUMAR",
+     "nat": "IND",
+     "athleteId": "14381862",
+     "slug": "india/sandeep-kumar-14381862",
+     "birthDate": "01 MAY 1986",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:12:11",
+     "name": "Resham MIDHUN",
+     "nat": "IND",
+     "athleteId": "14498306",
+     "slug": "india/resham-midhun-014498306",
+     "birthDate": "06 DEC 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "3:15:06",
+     "name": "Bajarangi PRAJAPATI",
+     "nat": "IND",
+     "athleteId": "14918521",
+     "slug": "india/bajarangi-prajapati-14918521",
+     "birthDate": "12 JUL 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "3:15:20",
+     "name": "Khazan SINGH",
+     "nat": "IND",
+     "athleteId": "15295540",
+     "slug": "india/khazan-singh-15295540",
+     "birthDate": "24 MAY 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "3:15:36",
+     "name": "Sandeep SINGH",
+     "nat": "IND",
+     "athleteId": "14813107",
+     "slug": "india/sandeep-singh-14813107",
+     "birthDate": "16 AUG 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "3:17:58",
+     "name": ". AMIT",
+     "nat": "IND",
+     "athleteId": "14862012",
+     "slug": "india/amit-14862012",
+     "birthDate": "25 DEC 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "3:19:49",
+     "name": "Dhir GOYAL",
+     "nat": "IND",
+     "athleteId": "15114643",
+     "slug": "india/dhir-goyal-15114643",
+     "birthDate": "16 DEC 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "3:20:45",
+     "name": "Juned KHAN",
+     "nat": "IND",
+     "athleteId": "14768626",
+     "slug": "india/juned-khan-14768626",
+     "birthDate": "10 MAY 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "3:21:32",
+     "name": "Mukesh NITHARWA",
+     "nat": "IND",
+     "athleteId": "15010721",
+     "slug": "india/mukesh-nitharwa-15010721",
+     "birthDate": "04 JUN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "3:23:26",
+     "name": "Paramdeep MOR",
+     "nat": "IND",
+     "athleteId": "14830833",
+     "slug": "india/paramdeep-mor-14830833",
+     "birthDate": "11 DEC 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "3:24:17",
+     "name": "Sanjay KUMAR",
+     "nat": "IND",
+     "athleteId": "14932787",
+     "slug": "india/sanjay-kumar-14932787",
+     "birthDate": "20 FEB 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "3:27:16",
+     "name": "Damen Singh SANABAM",
+     "nat": "IND",
+     "athleteId": "14421526",
+     "slug": "india/damen-singh-sanabam-14421526",
+     "birthDate": "15 OCT 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "3:28:16",
+     "name": "Sachin SHARMA",
+     "nat": "IND",
+     "athleteId": "15129268",
+     "slug": "india/sachin-sharma-15129268",
+     "birthDate": "12 AUG 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "3:32:31",
+     "name": "Raj MISHRA",
+     "nat": "IND",
+     "athleteId": "14971006",
+     "slug": "india/raj-mishra-14971006",
+     "birthDate": "05 JUL 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "3:35:56",
+     "name": "Vikash KUMAR YADAV",
+     "nat": "IND",
+     "athleteId": "14917738",
+     "slug": "india/vikash-kumar-yadav-14917738",
+     "birthDate": "25 OCT 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "3:58:04",
+     "name": "Amit SHISHRAM",
+     "nat": "IND",
+     "athleteId": "15045549",
+     "slug": "india/amit-shishram-15045549",
+     "birthDate": "01 MAY 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "4:04:32",
+     "name": "Arun KUMAR",
+     "nat": "IND",
+     "athleteId": "15051270",
+     "slug": "india/arun-kumar-15051270",
+     "birthDate": "07 OCT 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "4:08:56",
+     "name": "SK Maidul ISLAM",
+     "nat": "IND",
+     "athleteId": "15295538",
+     "slug": "india/sk-maidul-islam-15295538",
+     "birthDate": "02 SEP 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "George MATHEW",
+     "nat": "IND",
+     "athleteId": "15033989",
+     "slug": "india/george-mathew-15033989",
+     "birthDate": "25 JUN 1991",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 19
+  },
+  {
+   "event": "Women's Marathon Race Walk",
+   "eventId": 10230475,
+   "gender": "W",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:33:24",
+     "name": "Manju RANI",
+     "nat": "IND",
+     "athleteId": "14818419",
+     "slug": "india/manju-rani-14818419",
+     "birthDate": "22 MAR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:37:25",
+     "name": " PRIYANKA",
+     "nat": "IND",
+     "athleteId": "14477764",
+     "slug": "india/priyanka-14477764",
+     "birthDate": "10 MAR 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:39:57",
+     "name": ". PAYAL",
+     "nat": "IND",
+     "athleteId": "14925543",
+     "slug": "india/payal-14925543",
+     "birthDate": "05 MAY 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "4:01:17",
+     "name": "Deepika SHARMA",
+     "nat": "IND",
+     "athleteId": "14970991",
+     "slug": "india/deepika-sharma-14970991",
+     "birthDate": "15 FEB 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "4:04:14",
+     "name": "Bharti BHADANA",
+     "nat": "IND",
+     "athleteId": "14969732",
+     "slug": "india/bharti-bhadana-14969732",
+     "birthDate": "25 JUL 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "4:09:14",
+     "name": "Pramila SAJJANWAR",
+     "nat": "IND",
+     "athleteId": "15036824",
+     "slug": "india/pramila-sajjanwar-15036824",
+     "birthDate": "06 JUL 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "4:21:23",
+     "name": ". TAPSI",
+     "nat": "IND",
+     "athleteId": "15053306",
+     "slug": "india/tapsi-15053306",
+     "birthDate": "01 SEP 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Ramandeep KAUR",
+     "nat": "IND",
+     "athleteId": "14830845",
+     "slug": "india/ramandeep-kaur-14830845",
+     "birthDate": "30 APR 1999",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 7
+  },
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:25:48",
+     "name": ". SAHIL",
+     "nat": "IND",
+     "athleteId": "14932765",
+     "slug": "india/sahil-14932765",
+     "birthDate": "09 APR 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:25:50",
+     "name": "Servin SEBASTHIYAN",
+     "nat": "IND",
+     "athleteId": "14841043",
+     "slug": "india/servin-sebasthiyan-14841043",
+     "birthDate": "26 NOV 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:26:03",
+     "name": ". HARDEEP",
+     "nat": "IND",
+     "athleteId": "14768586",
+     "slug": "india/hardeep-14768586",
+     "birthDate": "22 SEP 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:26:07",
+     "name": "Paramjeet Singh BISHT",
+     "nat": "IND",
+     "athleteId": "14791340",
+     "slug": "india/paramjeet-singh-bisht-14791340",
+     "birthDate": "03 MAR 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:26:59",
+     "name": "William SINGH",
+     "nat": "IND",
+     "athleteId": "14831013",
+     "slug": "india/william-singh-14831013",
+     "birthDate": "01 MAR 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:27:34",
+     "name": "Deepak GURJAR",
+     "nat": "IND",
+     "athleteId": "15113898",
+     "slug": "india/deepak-gurjar-15113898",
+     "birthDate": "15 MAR 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:27:37",
+     "name": "Akshdeep SINGH",
+     "nat": "IND",
+     "athleteId": "14792584",
+     "slug": "india/akshdeep-singh-14792584",
+     "birthDate": "22 NOV 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:28:04",
+     "name": "Vishvendra SINGH",
+     "nat": "IND",
+     "athleteId": "14791341",
+     "slug": "india/vishvendra-singh-14791341",
+     "birthDate": "10 JUL 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:28:40",
+     "name": "Frederick WEIGEL",
+     "nat": "GER",
+     "athleteId": "14977283",
+     "slug": "germany/frederick-weigel-14977283",
+     "birthDate": "08 MAY 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:29:54",
+     "name": "Vikash SINGH",
+     "nat": "IND",
+     "athleteId": "14716483",
+     "slug": "india/vikash-singh-14716483",
+     "birthDate": "06 JUL 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:30:01",
+     "name": ". RAHUL",
+     "nat": "IND",
+     "athleteId": "14830829",
+     "slug": "india/rahul-14830829",
+     "birthDate": "07 JAN 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:30:22",
+     "name": "Sachin GARHWAL",
+     "nat": "IND",
+     "athleteId": "15117009",
+     "slug": "india/sachin-garhwal-15117009",
+     "birthDate": "02 FEB 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:30:41",
+     "name": "Tanish VATS",
+     "nat": "IND",
+     "athleteId": "14791344",
+     "slug": "india/tanish-vats-14791344",
+     "birthDate": "05 DEC 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:31:29",
+     "name": "A ANEESS",
+     "nat": "IND",
+     "athleteId": "14650010",
+     "slug": "india/a-aneess-014650010",
+     "birthDate": "24 MAR 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:32:47",
+     "name": " SACHIN",
+     "nat": "IND",
+     "athleteId": "15036764",
+     "slug": "india/sachin-15036764",
+     "birthDate": "22 DEC 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:33:14",
+     "name": "RAJANPREET SING",
+     "nat": "IND",
+     "athleteId": "14781326",
+     "slug": "india/rajanpreet-sing-14781326",
+     "birthDate": "11 FEB 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:33:47",
+     "name": "Jat BABULAL",
+     "nat": "IND",
+     "athleteId": "15116806",
+     "slug": "india/jat-babulal-15116806",
+     "birthDate": "26 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "1:35:27",
+     "name": "K.P. PRAVEEN",
+     "nat": "IND",
+     "athleteId": "14914281",
+     "slug": "india/kp-praveen-14914281",
+     "birthDate": "24 JUN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "1:35:27",
+     "name": "Singhmar ANKIT",
+     "nat": "IND",
+     "athleteId": "15026405",
+     "slug": "india/singhmar-ankit-15026405",
+     "birthDate": "10 JUL 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "1:35:47",
+     "name": "Dushyant KUMAR",
+     "nat": "IND",
+     "athleteId": "15263579",
+     "slug": "india/dushyant-kumar-15263579",
+     "birthDate": "10 DEC 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 31
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:39:15",
+     "name": " RAVINA",
+     "nat": "IND",
+     "athleteId": "14670524",
+     "slug": "india/ravina-14670524",
+     "birthDate": "21 MAY 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:39:26",
+     "name": "Munita PRAJAPATI",
+     "nat": "IND",
+     "athleteId": "14791359",
+     "slug": "india/munita-prajapati-14791359",
+     "birthDate": "15 JAN 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:42:58",
+     "name": "Mansi NEGI",
+     "nat": "IND",
+     "athleteId": "14831020",
+     "slug": "india/mansi-negi-14831020",
+     "birthDate": "03 MAY 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:43:15",
+     "name": " AARTI",
+     "nat": "IND",
+     "athleteId": "15046413",
+     "slug": "india/aarti-15046413",
+     "birthDate": "06 SEP 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:44:50",
+     "name": ". BALJEET KAUR",
+     "nat": "IND",
+     "athleteId": "14932789",
+     "slug": "india/baljeet-kaur-14932789",
+     "birthDate": "28 JAN 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:49:12",
+     "name": ". INDU",
+     "nat": "IND",
+     "athleteId": "15026413",
+     "slug": "india/indu-15026413",
+     "birthDate": "12 FEB 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:51:37",
+     "name": ". JYOTI",
+     "nat": "IND",
+     "athleteId": "14822244",
+     "slug": "india/jyoti-14822244",
+     "birthDate": "01 NOV 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:02:40",
+     "name": "Fahima NAMEERA",
+     "nat": "IND",
+     "athleteId": "15116810",
+     "slug": "india/fahima-nameera-15116810",
+     "birthDate": "14 FEB 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:17:45",
+     "name": "Kajal VERMA",
+     "nat": "IND",
+     "athleteId": "15296560",
+     "slug": "india/kajal-verma-15296560",
+     "birthDate": "17 MAR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:26:41",
+     "name": ". RAGINI",
+     "nat": "IND",
+     "athleteId": "15116807",
+     "slug": "india/ragini-15116807",
+     "birthDate": "03 APR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:34:13",
+     "name": "  SEMAL",
+     "nat": "IND",
+     "athleteId": "15296561",
+     "slug": "india/semal-15296561",
+     "birthDate": "14 JUL 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Nikita LAMBA",
+     "nat": "IND",
+     "athleteId": "15018344",
+     "slug": "india/nikita-lamba-15018344",
+     "birthDate": "01 JUL 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": ". TANYA",
+     "nat": "IND",
+     "athleteId": "15190049",
+     "slug": "india/tanya-15190049",
+     "birthDate": "23 NOV 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Khushi RAWAT",
+     "nat": "IND",
+     "athleteId": "15190050",
+     "slug": "india/khushi-rawat-15190050",
+     "birthDate": "16 DEC 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Reshma PATEL",
+     "nat": "IND",
+     "athleteId": "14917732",
+     "slug": "india/reshma-patel-14917732",
+     "birthDate": "15 SEP 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "KAUR JASPAL",
+     "nat": "IND",
+     "athleteId": "14781505",
+     "slug": "india/kaur-jaspal-14781505",
+     "birthDate": "08 FEB 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "K. Mary MARGARET",
+     "nat": "IND",
+     "athleteId": "14621353",
+     "slug": "india/k-mary-margaret-14621353",
+     "birthDate": "18 JAN 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": ". KOMAL",
+     "nat": "IND",
+     "athleteId": "15100709",
+     "slug": "india/komal-15100709",
+     "birthDate": "14 OCT 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": ". SHALINI",
+     "nat": "IND",
+     "athleteId": "15114645",
+     "slug": "india/shalini-15114645",
+     "birthDate": "08 OCT 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Sejal SINGH",
+     "nat": "IND",
+     "athleteId": "15030798",
+     "slug": "india/sejal-singh-15030798",
+     "birthDate": "12 AUG 2003",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 11
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 {
+ "root": "",
  "seasons": [
   2026,
   2027
@@ -258,5 +259,134 @@
     "month": 4
    }
   ]
+ },
+ "research_priority": [
+  [
+   "Platinum",
+   "Championship"
+  ]
+ ],
+ "display": {
+  "_about": "How the dashboard shows this discipline (site.json 'display').",
+  "title": "Road running",
+  "short": "Road Running",
+  "pageTitle": "Road Running Tracker",
+  "intro": "Platinum and Gold label races, championships, and selected consistently fast races (Extra).",
+  "racesNoun": "road races",
+  "sourceUrl": "https://worldathletics.org/competitions/world-athletics-label-road-races",
+  "distances": {
+   "marathon": "Marathon",
+   "half-marathon": "Half marathon",
+   "10km": "10 km",
+   "5km": "5 km",
+   "25km": "25 km",
+   "mile": "Mile",
+   "multi": "Several distances",
+   "other": "Other"
+  },
+  "mainDistances": [
+   "marathon",
+   "half-marathon",
+   "10km"
+  ],
+  "majors": true,
+  "multiEvent": false,
+  "tierFilter": [
+   "All",
+   "Majors",
+   "Platinum",
+   "Gold",
+   "Extra",
+   "Championship"
+  ],
+  "tierColors": {
+   "Platinum": "platinum",
+   "Gold": "gold",
+   "Extra": "extra",
+   "Championship": "champ"
+  },
+  "legend": [
+   [
+    "platinum",
+    "Platinum"
+   ],
+   [
+    "gold",
+    "Gold"
+   ],
+   [
+    "champ",
+    "Championship"
+   ],
+   [
+    "extra",
+    "Extra (fast race)"
+   ]
+  ],
+  "timelineRows": [
+   {
+    "label": "Marathon",
+    "distances": [
+     "marathon"
+    ]
+   },
+   {
+    "label": "Half marathon",
+    "distances": [
+     "half-marathon"
+    ]
+   },
+   {
+    "label": "10 km & other",
+    "rest": true
+   }
+  ],
+  "labelTile": {
+   "label": "Label races worldwide",
+   "tiers": [
+    "Platinum",
+    "Gold"
+   ]
+  },
+  "pbTitle": "Road personal bests",
+  "pbPattern": "marathon|\\broad\\b",
+  "pbExclude": "race walk",
+  "otherPbTitle": "Track (Olympic events)",
+  "featuredProgression": [
+   "Marathon",
+   "Half Marathon",
+   "10 Kilometres Road"
+  ],
+  "honours": [
+   [
+    "Major Marathon",
+    "Marathon Majors"
+   ],
+   [
+    "International Marathon",
+    "International Marathons"
+   ],
+   [
+    "Olympic Games",
+    "Olympic Games"
+   ],
+   [
+    "World Championships",
+    "World Championships"
+   ],
+   [
+    "World Road Running Championships",
+    "World Road Running Championships"
+   ],
+   [
+    "World Cross Country Championships",
+    "World Cross Country Championships"
+   ]
+  ],
+  "newsletterPrefix": "Road running weekly",
+  "words": {
+   "runs": "Latest runs",
+   "next": "Running next"
+  }
  }
 }

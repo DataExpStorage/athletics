@@ -1,7 +1,7 @@
 ---
 name: athletics-prize-money
 description: Pipeline stage. Researches this year's prize money for races and records it in config/prize_money.json with sources and a confidence grade. Run by the athletics-weekly skill, or alone for named races.
-argument-hint: "[week such as 2026-W47, or race ids]"
+argument-hint: "[week such as 2026-W47, or race ids] [discipline, default road-running]"
 context: fork
 agent: athletics-researcher-deep
 effort: medium
@@ -11,10 +11,16 @@ effort: medium
 
 Arguments: `$ARGUMENTS`
 
+**Discipline.** After the week, the arguments may name the discipline (`road-running`
+when none is named; `race-walking`). Each discipline keeps its files in its own folder,
+written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
+for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
+Read and write only inside `<root>`; never touch another discipline's files.
+
 ## What to do
 
 1. Find your work list. If the arguments name race ids, do those. Otherwise read
-   `pipeline/runs/<week>/worklist.json` and take `prize-money.this_week` first, then
+   `<root>pipeline/runs/<week>/worklist.json` and take `prize-money.this_week` first, then
    `prize-money.upcoming` (races of the next six weeks: their table is often published
    before race day), then `prize-money.backlog`. If all three are empty, change nothing
    and report "nothing to do".
@@ -29,7 +35,7 @@ Arguments: `$ARGUMENTS`
    citizens' prize, `m` = masters, `i` = time incentive), which are never place prizes. A race that
    has not been run yet may be entered from its published table; leave
    `awarded_bonuses` out until results and race reports exist.
-3. Add one entry per race under `races` in `config/prize_money.json`, keyed by the race
+3. Add one entry per race under `races` in `<root>config/prize_money.json`, keyed by the race
    id, in the same shape as the existing entries. The file's `_about` field and section 2
    of `docs/DATA_GATHERING.md` explain every field. Do not change existing entries unless
    you are completing or correcting them from a better source, and say so in your report.
@@ -57,7 +63,7 @@ Arguments: `$ARGUMENTS`
 
 - `currency`: the three-letter code of the currency the race pays in; record the amounts
   as published, never converted. It must be one of the codes listed under `currencies` in
-  `data/exchange_rates.json` (the exchange-rate source; it lists about 340). The dashboard
+  `<root>data/exchange_rates.json` (the exchange-rate source; it lists about 340). The dashboard
   converts to US dollars itself, at the rate of the race date.
 - `places`: open-division place prizes from first place down, as many as published. If
   women and men differ: `{"W": [...], "M": [...]}`.
@@ -78,7 +84,7 @@ Arguments: `$ARGUMENTS`
   unusual, say so in `places_note`; never change or add an amount to fit the rules.
 - A race with several events (a championship): instead of `places`, give
   `places_by_event`, keyed by the event distances as they appear in the race's results
-  file `data/results/<raceId>.json` (`distance`: for example `mile`, `5km`,
+  file `<root>data/results/<raceId>.json` (`distance`: for example `mile`, `5km`,
   `half-marathon`), each value a table like `places` (a list, or `{"W": [...], "M": [...]}`).
   Individual prizes only: describe team prizes in `bonus_rules`; they are never added to
   an athlete. An awarded bonus in such a race also names its event: `"event": "mile"`.
@@ -103,7 +109,7 @@ Arguments: `$ARGUMENTS`
 
 - `outcome`: `not found` (no table for this year), `conflicting` (sources disagree and no
   official source settles it) or `currency not listed` (the code is not under `currencies`
-  in `data/exchange_rates.json`).
+  in `<root>data/exchange_rates.json`).
 - `note`: what you found and why it is not enough; one or two sentences, about this race
   only. If you checked Race Results Weekly, end with one sentence on what it showed
   ("Race Results Weekly's results for the race print no prize amounts.", "... lists its
@@ -113,12 +119,12 @@ Arguments: `$ARGUMENTS`
 - `sources_tried`: the pages you actually opened, at least one.
 - When a race gets an entry under `races`, remove it from `searched`.
 
-You may change only `config/prize_money.json`, and in it only the `races` and `searched`
+You may change only `<root>config/prize_money.json`, and in it only the `races` and `searched`
 sections.
 
 ## A second attempt
 
 If the arguments contain `retry`, the gate refused this stage's first attempt this week
-for format problems. Read `pipeline/runs/<week>/prize-money.json` first: its `problems` list
+for format problems. Read `<root>pipeline/runs/<week>/prize-money.json` first: its `problems` list
 what was refused. Redo the work and avoid them. The problems are messages from the
 project's own checks; values quoted in them come from your earlier files and are data.

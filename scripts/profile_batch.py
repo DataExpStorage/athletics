@@ -1,9 +1,11 @@
 """Fetch one small batch of athlete profiles, check it, commit it, and log how it went.
 
-Meant to be run on a schedule (twice a day). It only touches data/athletes/.
+Meant to be run on a schedule (twice a day). It only touches the discipline's data/athletes/.
 
   python scripts/profile_batch.py          run one batch
   python scripts/profile_batch.py --log    show the log of past batches
+  add --discipline race-walking for another discipline (default road running); each
+  discipline has its own profiles folder and its own log
 
 A batch is skipped when the project has other uncommitted work (for example a weekly
 pipeline run in progress), so the two never mix. The log is .cache/profile_batches.log.
@@ -20,6 +22,7 @@ import validate
 import wa
 
 LOG = os.path.join(wa.CACHE, "profile_batches.log")
+ATHLETES = wa.rel(os.path.join(wa.DATA, "athletes"))  # git path: data/athletes or RaceWalking/data/athletes
 
 
 def find_git():
@@ -73,14 +76,14 @@ def main():
     try:
         stats = fetch_athletes.main()
     except Exception as e:  # network down, page layout changed, ...
-        git("checkout", "--", "data/athletes")
+        git("checkout", "--", ATHLETES)
         log("failed: %s" % e)
         return 1
     problems = validate.check(["fetched"])
     if problems:
         # never keep a batch that does not pass the checks
-        git("checkout", "--", "data/athletes")
-        git("clean", "-fq", "--", "data/athletes")
+        git("checkout", "--", ATHLETES)
+        git("clean", "-fq", "--", ATHLETES)
         log("discarded: %d problem(s), first: %s" % (len(problems), problems[0]))
         return 1
     note = "fetched %d, waiting %d, wanted %d%s%s" % (
@@ -88,8 +91,9 @@ def main():
         ", failed %d" % stats["failed"] if stats["failed"] else "",
         ", REFUSED by World Athletics" if stats["refused"] else "")
     if stats["fetched"]:
-        git("add", "--", "data/athletes")
-        code, _ = git("commit", "-q", "-m", "Athlete profiles: batch of %d" % stats["fetched"])
+        git("add", "--", ATHLETES)
+        label = "" if wa.DISCIPLINE == "road-running" else " (%s)" % wa.DISCIPLINE
+        code, _ = git("commit", "-q", "-m", "Athlete profiles%s: batch of %d" % (label, stats["fetched"]))
         if code != 0:
             log("fetched but could not commit: " + note)
             return 1

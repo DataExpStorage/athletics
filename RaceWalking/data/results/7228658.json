@@ -1,0 +1,465 @@
+{
+ "id": 7228658,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7228658",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:23:00",
+     "name": "Francesco FORTUNATO",
+     "nat": "ITA",
+     "athleteId": "14411785",
+     "slug": "italy/francesco-fortunato-14411785",
+     "birthDate": "13 DEC 1994",
+     "records": "AR",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:23:40",
+     "name": "Caio BONFIM",
+     "nat": "BRA",
+     "athleteId": "14175843",
+     "slug": "brazil/caio-bonfim-14175843",
+     "birthDate": "19 MAR 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:23:46",
+     "name": "Christopher LINKE",
+     "nat": "GER",
+     "athleteId": "14193195",
+     "slug": "germany/christopher-linke-14193195",
+     "birthDate": "24 OCT 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:23:59",
+     "name": "Andrea COSI",
+     "nat": "ITA",
+     "athleteId": "14780703",
+     "slug": "italy/andrea-cosi-14780703",
+     "birthDate": "30 APR 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:23:59",
+     "name": "Eider ARÉVALO",
+     "nat": "COL",
+     "athleteId": "14383374",
+     "slug": "colombia/eider-arevalo-14383374",
+     "birthDate": "09 MAR 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:24:01",
+     "name": "Aurélien QUINION",
+     "nat": "FRA",
+     "athleteId": "14404859",
+     "slug": "france/aurelien-quinion-14404859",
+     "birthDate": "27 JAN 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:24:27",
+     "name": "Leo KÖPP",
+     "nat": "GER",
+     "athleteId": "14702376",
+     "slug": "germany/leo-kopp-14702376",
+     "birthDate": "23 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:24:49",
+     "name": "Declan TINGAY",
+     "nat": "AUS",
+     "athleteId": "14619618",
+     "slug": "australia/declan-tingay-14619618",
+     "birthDate": "06 FEB 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:25:05",
+     "name": "Iván LÓPEZ",
+     "nat": "ESP",
+     "athleteId": "14645142",
+     "slug": "spain/ivan-lopez-14645142",
+     "birthDate": "29 MAR 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:25:31",
+     "name": "Perseus KARLSTRÖM",
+     "nat": "SWE",
+     "athleteId": "14227638",
+     "slug": "sweden/perseus-karlstrom-14227638",
+     "birthDate": "02 MAY 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:25:54",
+     "name": "César CÓRDOVA FERNÁNDEZ",
+     "nat": "MEX",
+     "athleteId": "14801319",
+     "slug": "mexico/cesar-cordova-fernandez-014801319",
+     "birthDate": "20 OCT 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:26:10",
+     "name": "Kilian LEBRETON",
+     "nat": "FRA",
+     "athleteId": "14816780",
+     "slug": "france/kilian-lebreton-14816780",
+     "birthDate": "23 AUG 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:26:27",
+     "name": "Veli-Matti PARTANEN",
+     "nat": "FIN",
+     "athleteId": "14182365",
+     "slug": "finland/veli-matti-partanen-14182365",
+     "birthDate": "28 OCT 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:26:42",
+     "name": "Oscar MARTINEZ",
+     "nat": "ESP",
+     "athleteId": "14929117",
+     "slug": "spain/oscar-martinez-14929117",
+     "birthDate": "28 SEP 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:27:11",
+     "name": "Martin MADELINE-DEGY",
+     "nat": "FRA",
+     "athleteId": "14731312",
+     "slug": "france/martin-madeline-degy-14731312",
+     "birthDate": "07 MAR 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:27:30",
+     "name": "Frederick WEIGEL",
+     "nat": "GER",
+     "athleteId": "14977283",
+     "slug": "germany/frederick-weigel-14977283",
+     "birthDate": "08 MAY 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:27:32",
+     "name": "Gabriele GAMBA",
+     "nat": "ITA",
+     "athleteId": "14812546",
+     "slug": "italy/gabriele-gamba-14812546",
+     "birthDate": "22 JAN 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "1:27:37",
+     "name": "Adam ZAJÍČEK",
+     "nat": "CZE",
+     "athleteId": "14788767",
+     "slug": "czechia/adam-zajicek-14788767",
+     "birthDate": "09 MAY 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "1:27:49",
+     "name": "Maher BEN HLIMA",
+     "nat": "POL",
+     "athleteId": "14329343",
+     "slug": "poland/maher-ben-hlima-14329343",
+     "birthDate": "24 JUL 1989",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "1:27:50",
+     "name": "Albert KUKLA",
+     "nat": "CZE",
+     "athleteId": "15023102",
+     "slug": "czechia/albert-kukla-15023102",
+     "birthDate": "13 JAN 2005",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 61
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:31:44",
+     "name": "Kimberly GARCÍA LEÓN",
+     "nat": "PER",
+     "athleteId": "14293276",
+     "slug": "peru/kimberly-garcia-leon-14293276",
+     "birthDate": "19 OCT 1993",
+     "records": "AR",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:32:21",
+     "name": "Antonella PALMISANO",
+     "nat": "ITA",
+     "athleteId": "14284942",
+     "slug": "italy/antonella-palmisano-14284942",
+     "birthDate": "06 AUG 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:34:22",
+     "name": "Lucia REDONDO",
+     "nat": "ESP",
+     "athleteId": "14812946",
+     "slug": "spain/lucia-redondo-14812946",
+     "birthDate": "03 AUG 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:36:04",
+     "name": "Lauren HARRIS",
+     "nat": "USA",
+     "athleteId": "14698819",
+     "slug": "united-states/lauren-harris-14698819",
+     "birthDate": "23 JUL 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:36:42",
+     "name": "Ana DELAHAIE",
+     "nat": "FRA",
+     "athleteId": "14947023",
+     "slug": "france/ana-delahaie-14947023",
+     "birthDate": "13 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:36:59",
+     "name": "Ema KLIMENTOVÁ",
+     "nat": "CZE",
+     "athleteId": "14887209",
+     "slug": "czechia/ema-klimentova-14887209",
+     "birthDate": "06 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:37:20",
+     "name": "Kristina MOROZOVA",
+     "nat": "KAZ",
+     "athleteId": "14791278",
+     "slug": "kazakhstan/kristina-morozova-14791278",
+     "birthDate": "18 JAN 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:37:43",
+     "name": "Clémence BERETTA",
+     "nat": "FRA",
+     "athleteId": "14714656",
+     "slug": "france/clemence-beretta-14714656",
+     "birthDate": "22 DEC 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:37:45",
+     "name": "Giada TRAINA",
+     "nat": "ITA",
+     "athleteId": "14896463",
+     "slug": "italy/giada-traina-14896463",
+     "birthDate": "17 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:37:51",
+     "name": "Theresia Emma MOHR",
+     "nat": "AUT",
+     "athleteId": "15023058",
+     "slug": "austria/theresia-emma-mohr-15023058",
+     "birthDate": "18 MAY 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:37:54",
+     "name": "Glenda MOREJÓN",
+     "nat": "ECU",
+     "athleteId": "14718137",
+     "slug": "ecuador/glenda-morejon-14718137",
+     "birthDate": "30 MAY 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:38:00",
+     "name": "Elisa MARINI",
+     "nat": "ITA",
+     "athleteId": "14940201",
+     "slug": "italy/elisa-marini-14940201",
+     "birthDate": "03 MAR 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:38:36",
+     "name": "Johana ORDÓŇEZ",
+     "nat": "ECU",
+     "athleteId": "14262292",
+     "slug": "ecuador/johana-ordonez-14262292",
+     "birthDate": "12 DEC 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:38:50",
+     "name": "Hana ČERNÁ",
+     "nat": "SVK",
+     "athleteId": "14662815",
+     "slug": "slovak-republic/hana-cerna-14662815",
+     "birthDate": "03 NOV 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:39:08",
+     "name": "Elmira KALIMULLINA",
+     "nat": "KAZ",
+     "athleteId": "15155287",
+     "slug": "kazakhstan/elmira-kalimullina-15155287",
+     "birthDate": "28 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:41:39",
+     "name": "Nelly LAGRANGE",
+     "nat": "FRA",
+     "athleteId": "14924505",
+     "slug": "france/nelly-lagrange-14924505",
+     "birthDate": "12 DEC 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:41:58",
+     "name": "Valeria ORTUÑO",
+     "nat": "MEX",
+     "athleteId": "14635886",
+     "slug": "mexico/valeria-ortuno-14635886",
+     "birthDate": "27 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "1:42:10",
+     "name": "Liv MASSON",
+     "nat": "FRA",
+     "athleteId": "14836037",
+     "slug": "france/liv-masson-14836037",
+     "birthDate": "30 OCT 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "1:42:54",
+     "name": "Heta VEIKKOLA",
+     "nat": "FIN",
+     "athleteId": "14861827",
+     "slug": "finland/heta-veikkola-14861827",
+     "birthDate": "23 MAY 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "1:42:59",
+     "name": "Marine ROTTIER",
+     "nat": "FRA",
+     "athleteId": "14816226",
+     "slug": "france/marine-rottier-14816226",
+     "birthDate": "05 FEB 2000",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 42
+  }
+ ]
+}

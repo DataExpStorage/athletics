@@ -1,0 +1,256 @@
+{
+ "id": 7243535,
+ "fetched": "2026-11-30",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7243535",
+ "events": [
+  {
+   "event": "Women's 10,000 Metres Race Walk",
+   "eventId": 10229639,
+   "gender": "W",
+   "distance": "10000m-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "44:33.69",
+     "name": "Reykhan KAGRAMANOVA",
+     "nat": "RUS",
+     "athleteId": "14627938",
+     "slug": "russia/reykhan-kagramanova-14627938",
+     "birthDate": "01 JUN 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "44:51.23",
+     "name": "Kristina LYUBUSHKINA",
+     "nat": "RUS",
+     "athleteId": "14743593",
+     "slug": "russia/kristina-lyubushkina-14743593",
+     "birthDate": "19 SEP 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "45:14.58",
+     "name": "Viktoriya BIKUZINA",
+     "nat": "RUS",
+     "athleteId": "14984612",
+     "slug": "russia/viktoriya-bikuzina-14984612",
+     "birthDate": "31 OCT 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "45:33.63",
+     "name": "Alena KOZHEVNIKOVA",
+     "nat": "RUS",
+     "athleteId": "15014194",
+     "slug": "russia/alena-kozhevnikova-15014194",
+     "birthDate": "17 JUL 2008",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "46:42.48",
+     "name": "Yekaterina YARMULNIK",
+     "nat": "RUS",
+     "athleteId": "15009798",
+     "slug": "russia/yekaterina-yarmulnik-15009798",
+     "birthDate": "01 MAR 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "47:58.11",
+     "name": "Irina MUSIKHINA",
+     "nat": "RUS",
+     "athleteId": "14330065",
+     "slug": "russia/irina-musikhina-14330065",
+     "birthDate": "07 JUN 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "49:02.29",
+     "name": "Tatyana AFANASOVA",
+     "nat": "RUS",
+     "athleteId": "15014197",
+     "slug": "russia/tatyana-afanasova-15014197",
+     "birthDate": "23 DEC 2008",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "49:18.58",
+     "name": "Alina SHISHKOVA",
+     "nat": "RUS",
+     "athleteId": "14882094",
+     "slug": "russia/alina-shishkova-14882094",
+     "birthDate": "27 DEC 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "51:29.52",
+     "name": "Arina AMINEVA",
+     "nat": "RUS",
+     "athleteId": "15088910",
+     "slug": "russia/arina-amineva-15088910",
+     "birthDate": "18 APR 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "52:11.59",
+     "name": "Nina SAPOZHNIKOVA",
+     "nat": "RUS",
+     "athleteId": "15155836",
+     "slug": "russia/nina-sapozhnikova-15155836",
+     "birthDate": "27 SEP 2001",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 10
+  },
+  {
+   "event": "Men's 10,000 Metres Race Walk",
+   "eventId": 10229637,
+   "gender": "M",
+   "distance": "10000m-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "39:06.19",
+     "name": "Aleksey LEMONOV",
+     "nat": "RUS",
+     "athleteId": "15034670",
+     "slug": "russia/aleksey-lemonov-15034670",
+     "birthDate": "25 OCT 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "39:13.33",
+     "name": "Vasiliy MIZINOV",
+     "nat": "RUS",
+     "athleteId": "14688824",
+     "slug": "russia/vasiliy-mizinov-14688824",
+     "birthDate": "29 DEC 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "39:30.19",
+     "name": "Sergey KOZHEVNIKOV",
+     "nat": "RUS",
+     "athleteId": "14800942",
+     "slug": "russia/sergey-kozhevnikov-14800942",
+     "birthDate": "09 MAY 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "40:15.00",
+     "name": "Artemiy VERSHININ",
+     "nat": "RUS",
+     "athleteId": "14950434",
+     "slug": "russia/artemiy-vershinin-14950434",
+     "birthDate": "03 OCT 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "41:23.44",
+     "name": "Sergey SHARYPOV",
+     "nat": "RUS",
+     "athleteId": "14445428",
+     "slug": "russia/sergey-sharypov-14445428",
+     "birthDate": "14 APR 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "42:08.19",
+     "name": "Danila MARTYNOV",
+     "nat": "RUS",
+     "athleteId": "14882109",
+     "slug": "russia/danila-martynov-14882109",
+     "birthDate": "01 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "42:59.10",
+     "name": "Sergey SHMYROV",
+     "nat": "RUS",
+     "athleteId": "15071586",
+     "slug": "russia/sergey-shmyrov-15071586",
+     "birthDate": "17 JUN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "43:31.68",
+     "name": "Maksim BOYKO",
+     "nat": "RUS",
+     "athleteId": "14882113",
+     "slug": "russia/maksim-boyko-14882113",
+     "birthDate": "08 AUG 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "44:24.90",
+     "name": "Nikita MELENTYEV",
+     "nat": "RUS",
+     "athleteId": "15034666",
+     "slug": "russia/nikita-melentyev-15034666",
+     "birthDate": "31 MAY 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "48:30.99",
+     "name": "Denis MAKSHAKOV",
+     "nat": "RUS",
+     "athleteId": "15220189",
+     "slug": "russia/denis-makshakov-15220189",
+     "birthDate": "31 DEC 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "OC",
+     "mark": "39:19.09",
+     "name": "Salih KORKMAZ",
+     "nat": "TUR",
+     "athleteId": "14686326",
+     "slug": "turkiye/salih-korkmaz-14686326",
+     "birthDate": "01 JAN 1997",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 11
+  }
+ ]
+}

@@ -1,8 +1,9 @@
-"""World Athletics race reports and previews for road races -> .cache/reports/{slug}.txt
+"""World Athletics race reports and previews -> .cache[/<discipline>]/reports/{slug}.txt
 
 Since the redesign of 2026-12-14 the articles come from the site's content API: the
-latest stories (up to MAX_STORIES) are listed, those tagged as label road race stories
-are kept, and the full text of each new one is read. They are World Athletics'
+latest stories (up to MAX_STORIES) carrying the discipline's series tag ('reports_tag'
+in the settings: the label road races for road running, the Race Walking Tour for race
+walking) are listed, and the full text of each new one is read. They are World Athletics'
 copyright, so they stay in the local cache and are never committed or published. The
 summaries written from them go in data/reports/{raceId}.json (see
 routine/newsletter_prompt.md).
@@ -22,8 +23,10 @@ import sys
 
 import wa
 
-TAG = "world-athletics-label-road-races"
-STORY_PAGE = "/en/competitions/world-athletics-label-road-races/news/%s"
+TAG = wa.config().get("reports_tag") or "world-athletics-label-road-races"
+if not re.match(r"^[a-z0-9-]{1,80}$", TAG):
+    raise RuntimeError("Bad reports_tag in the settings: %r" % TAG)
+STORY_PAGE = "/en/competitions/%s/news/%%s" % TAG
 OUT = os.path.join(wa.CACHE, "reports")
 INDEX = os.path.join(wa.DATA, "reports_index.json")
 INDEX_KEEP_DAYS = 120  # articles older than this are dropped from the index
@@ -32,8 +35,9 @@ MAX_STORIES = 100  # the API serves the latest 100 stories of the whole site
 
 
 def stories(max_age_hours):
-    """The latest stories carrying the label road races tag, newest first."""
-    url, found, pages = wa.DAPI + "/stories", [], 0
+    """The latest stories carrying the series tag, newest first. The API filters by tag
+    (tags.slug); the tag is still checked on every story in case it stops doing so."""
+    url, found, pages = wa.DAPI + "/stories?tags.slug=" + TAG, [], 0
     while url and pages < MAX_STORIES // 25:
         if not url.startswith(wa.DAPI):
             break  # follow the API's own paging only
@@ -70,7 +74,7 @@ def save_index(found):
     keep_from = (wa.today_date() - datetime.timedelta(days=INDEX_KEEP_DAYS)).isoformat()
     articles = sorted((a for a in by_slug.values() if (a.get("date") or "") >= keep_from),
                       key=lambda a: (a.get("date") or "", a["slug"]), reverse=True)
-    wa.save_json(INDEX, {"source": wa.DAPI + "/stories", "updated": wa.today(), "articles": articles})
+    wa.save_json(INDEX, {"source": wa.DAPI + "/stories?tags.slug=" + TAG, "updated": wa.today(), "articles": articles})
     print("Report index: %d articles listed now, %d kept (last %d days)." % (len(found), len(articles), INDEX_KEEP_DAYS))
 
 

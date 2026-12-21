@@ -1,0 +1,234 @@
+{
+ "id": 7234038,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7234038",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:27:32",
+     "name": "Álvaro LÓPEZ",
+     "nat": "ESP",
+     "athleteId": "14818345",
+     "slug": "spain/alvaro-lopez-14818345",
+     "birthDate": "24 MAR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:29:54",
+     "name": "Miguel ESPINOSA",
+     "nat": "ESP",
+     "athleteId": "14964224",
+     "slug": "spain/miguel-espinosa-14964224",
+     "birthDate": "30 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:30:21",
+     "name": "Oscar MARTINEZ",
+     "nat": "ESP",
+     "athleteId": "14929117",
+     "slug": "spain/oscar-martinez-14929117",
+     "birthDate": "28 SEP 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:35:03",
+     "name": "Daniel JIMENO",
+     "nat": "ESP",
+     "athleteId": "14753865",
+     "slug": "spain/daniel-jimeno-14753865",
+     "birthDate": "11 DEC 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:36:03",
+     "name": "Ivan MOLINA",
+     "nat": "ESP",
+     "athleteId": "15013579",
+     "slug": "spain/ivan-molina-15013579",
+     "birthDate": "19 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:36:44",
+     "name": "Franklin Eduardo MINCHALA ",
+     "nat": "ESP",
+     "athleteId": "14968490",
+     "slug": "spain/franklin-eduardo-minchala-14968490",
+     "birthDate": "01 JUN 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:39:07",
+     "name": "Elies BALLESTER TATARET",
+     "nat": "ESP",
+     "athleteId": "15006577",
+     "slug": "spain/elies-ballester-tataret-15006577",
+     "birthDate": "22 JUL 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:39:38",
+     "name": "Urien FERNANDEZ",
+     "nat": "ESP",
+     "athleteId": "15013581",
+     "slug": "spain/urien-fernandez-15013581",
+     "birthDate": "25 MAY 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 8
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:36:34",
+     "name": "Sofia SANTACREU",
+     "nat": "ESP",
+     "athleteId": "14970539",
+     "slug": "spain/sofia-santacreu-14970539",
+     "birthDate": "07 FEB 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:42:57",
+     "name": "Griselda SERRET",
+     "nat": "ESP",
+     "athleteId": "14817958",
+     "slug": "spain/griselda-serret-14817958",
+     "birthDate": "09 JUL 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:45:23",
+     "name": "Alicia SÁNCHEZ",
+     "nat": "ESP",
+     "athleteId": "14751943",
+     "slug": "spain/alicia-sanchez-14751943",
+     "birthDate": "15 MAY 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:46:03",
+     "name": "Laura Monje MARTINEZ",
+     "nat": "ESP",
+     "athleteId": "14879828",
+     "slug": "spain/laura-monje-martinez-14879828",
+     "birthDate": "02 JUL 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:48:27",
+     "name": "Beatriz CANTERO",
+     "nat": "ESP",
+     "athleteId": "14957162",
+     "slug": "spain/beatriz-cantero-14957162",
+     "birthDate": "26 SEP 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:52:30",
+     "name": "Marta JIMÉNEZ",
+     "nat": "ESP",
+     "athleteId": "14970540",
+     "slug": "spain/marta-jimenez-14970540",
+     "birthDate": "23 OCT 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:56:04",
+     "name": "Alexia PALOMERO",
+     "nat": "ESP",
+     "athleteId": "14686948",
+     "slug": "spain/alexia-palomero-14686948",
+     "birthDate": "19 NOV 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "2:01:00",
+     "name": "Noa RODRIGUEZ",
+     "nat": "ESP",
+     "athleteId": "14817969",
+     "slug": "spain/noa-rodriguez-14817969",
+     "birthDate": "23 APR 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "2:01:21",
+     "name": "Marta NOGUEIRA",
+     "nat": "ESP",
+     "athleteId": "15067540",
+     "slug": "spain/marta-nogueira-15067540",
+     "birthDate": "12 OCT 1981",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "2:03:12",
+     "name": "Alexia GONZALEZ",
+     "nat": "ESP",
+     "athleteId": "15136320",
+     "slug": "spain/alexia-gonzalez-15136320",
+     "birthDate": "21 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "2:04:02",
+     "name": "Claudia SANCHEZ",
+     "nat": "ESP",
+     "athleteId": "14817962",
+     "slug": "spain/claudia-sanchez-14817962",
+     "birthDate": "05 MAR 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 11
+  }
+ ]
+}

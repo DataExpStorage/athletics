@@ -20,7 +20,9 @@ import re
 import update_focus
 import wa
 
-ROAD_WORDS = ("marathon", "kilometres", "road", "mile")
+# events whose progression of season bests is kept ('progression_words' in the settings)
+ROAD_WORDS = tuple(wa.config().get("progression_words") or ("marathon", "kilometres", "road", "mile"))
+EXCLUDE_WORDS = tuple(wa.config().get("progression_exclude") or ())
 TABS = ("bests", "results", "progression", "honours", "current_world_ranking")
 KEEP_FILLED = ("personalBests", "roadProgression", "honours")  # never replaced by an empty list
 
@@ -218,7 +220,7 @@ def parse_progression(text, names):
         if not name:
             m = re.match(r"^(\d+)RR$", code)
             name = "%s Kilometres Road" % m.group(1) if m else code
-        if not any(w in name.lower() for w in ROAD_WORDS):
+        if not any(w in name.lower() for w in ROAD_WORDS) or any(w in name.lower() for w in EXCLUDE_WORDS):
             continue
         # One mark per season. The page can show several: the season's best on the lists
         # and faster marks that are not on them (list position 0, e.g. point-to-point

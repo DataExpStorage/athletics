@@ -1,0 +1,380 @@
+{
+ "id": "14800942",
+ "givenName": "Sergey",
+ "familyName": "KOZHEVNIKOV",
+ "country": "RUS",
+ "countryName": "Russian Federation",
+ "birthDate": "2001-05-09",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:17:23",
+   "venue": "Votkinsk (RUS)",
+   "date": "25 MAY 2025",
+   "resultScore": 1248,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:24:19",
+   "venue": "Avtodrom, Sochi (RUS)",
+   "date": "13 FEB 2023",
+   "resultScore": 1227,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "37:47.39",
+   "venue": "Olympic Stadium, Cheboksary (RUS)",
+   "date": "19 JUN 2026",
+   "resultScore": 1225,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "38:04",
+   "venue": "Voronovo (RUS)",
+   "date": "01 JUN 2024",
+   "resultScore": 1212,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "18:47.2h",
+   "venue": "Saransk (RUS) (i)",
+   "date": "29 DEC 2019",
+   "resultScore": 1155,
+   "indoor": true,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "37:47.39",
+   "venue": "Olympic Stadium, Cheboksary (RUS)",
+   "date": "19 JUN 2026",
+   "resultScore": 1225,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Russian Cup",
+   "listPosition": "3"
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:20:04",
+   "venue": "Avtodrom, Sochi (RUS)",
+   "date": "16 FEB 2026",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "National Race Walking Cup",
+   "listPosition": "7"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "20 Kilometres Race Walk",
+    "date": "2026-09-12",
+    "competition": "National Race Walking Team Championships, Cheboksary",
+    "country": "RUS",
+    "category": "F",
+    "race": "F",
+    "place": "2",
+    "mark": "1:27:25",
+    "score": 1036,
+    "competitionId": "7245670"
+   },
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-07-26",
+    "competition": "Russian Championships, Kalininets Stadium, Yekaterinburg",
+    "country": "RUS",
+    "category": "D",
+    "race": "F",
+    "place": "3",
+    "mark": "39:30.19",
+    "score": 1149,
+    "competitionId": "7243535"
+   },
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-07-03",
+    "competition": "Cup of the Strongest Athletes of Russia and Belarus, Meteor, Zhukovskiy",
+    "country": "RUS",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "39:57.69",
+    "score": 1129,
+    "competitionId": "7244085"
+   },
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-06-19",
+    "competition": "Russian Cup, Olympic Stadium, Cheboksary",
+    "country": "RUS",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "37:47.39",
+    "score": 1225,
+    "competitionId": "7242981"
+   },
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-06-05",
+    "competition": "Znamensky Memorial, Luzhniki Stadion, Moskva",
+    "country": "RUS",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "38:30.81",
+    "score": 1192,
+    "competitionId": "7242520"
+   },
+   {
+    "discipline": "20 Kilometres Race Walk",
+    "date": "2026-05-24",
+    "competition": "Russian Race Walking Championships, Saransk",
+    "country": "RUS",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "1:20:37",
+    "score": 1178,
+    "competitionId": "7241903"
+   },
+   {
+    "discipline": "20 Kilometres Race Walk",
+    "date": "2026-02-16",
+    "competition": "National Race Walking Cup, Avtodrom, Sochi",
+    "country": "RUS",
+    "category": "F",
+    "race": "F",
+    "place": "2",
+    "mark": "1:20:04",
+    "score": 1189,
+    "competitionId": "7236998"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "18:47.2h",
+     "venue": "Saransk (RUS)",
+     "date": "29 DEC 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "18:50.7h",
+     "venue": "Football and athletics Arena, Saransk (RUS)",
+     "date": "27 DEC 2020"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "41:26.65",
+     "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+     "date": "15 JUL 2017"
+    },
+    {
+     "season": "2019",
+     "mark": "39:51.54",
+     "venue": "Cheboksary (RUS)",
+     "date": "03 AUG 2019"
+    },
+    {
+     "season": "2022",
+     "mark": "39:14.44",
+     "venue": "Olympic Stadium, Cheboksary (RUS)",
+     "date": "02 AUG 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "38:49.9h",
+     "venue": "Football and athletics Arena, Saransk (RUS)",
+     "date": "24 SEP 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "38:28.29",
+     "venue": "Kalininets Stadium, Yekaterinburg (RUS)",
+     "date": "18 AUG 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "38:10.39",
+     "venue": "Meteor, Zhukovskiy (RUS)",
+     "date": "21 JUN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "37:47.39",
+     "venue": "Olympic Stadium, Cheboksary (RUS)",
+     "date": "19 JUN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "43:25",
+     "venue": "Kostroma (RUS)",
+     "date": "03 SEP 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "43:08",
+     "venue": "Cheboksary (RUS)",
+     "date": "11 JUN 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "41:54",
+     "venue": "Sochi (RUS)",
+     "date": "18 FEB 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "40:31",
+     "venue": "Sochi (RUS)",
+     "date": "17 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "39:04",
+     "venue": "Sochi (RUS)",
+     "date": "17 FEB 2020"
+    },
+    {
+     "season": "2024",
+     "mark": "38:04",
+     "venue": "Voronovo (RUS)",
+     "date": "01 JUN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "38:32",
+     "venue": "Voronovo (RUS)",
+     "date": "26 JUL 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2020",
+     "mark": "1:22:02",
+     "venue": "Voronovo (RUS)",
+     "date": "05 SEP 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:21:20",
+     "venue": "Sochi (RUS)",
+     "date": "19 FEB 2021"
+    },
+    {
+     "season": "2024",
+     "mark": "1:18:18",
+     "venue": "Avtodrom, Sochi (RUS)",
+     "date": "27 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:17:23",
+     "venue": "Votkinsk (RUS)",
+     "date": "25 MAY 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:20:04",
+     "venue": "Avtodrom, Sochi (RUS)",
+     "date": "16 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "2:26:40",
+     "venue": "Yelena Yelesina Stadium, Chelyabinsk (RUS)",
+     "date": "27 AUG 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:24:19",
+     "venue": "Avtodrom, Sochi (RUS)",
+     "date": "13 FEB 2023"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Russian Championships",
+     "mark": "38:19.42",
+     "date": "10 AUG 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Russian Race Walking Championships",
+     "mark": "1:17:23",
+     "date": "25 MAY 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Russian Race Walking Championships",
+     "mark": "1:19:01",
+     "date": "10 MAY 2024"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "Russian Race Walking Championships",
+     "mark": "2:27:52",
+     "date": "20 MAY 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Russian Race Walking Championships",
+     "mark": "1:20:37",
+     "date": "24 MAY 2026"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/sergey-kozhevnikov-14800942"
+}

@@ -1,0 +1,20 @@
+{
+ "source": "https://dapi.worldathletics.org/v2/content/en-gb/stories?tags.slug=world-athletics-race-walking-tour",
+ "updated": "2026-12-21",
+ "articles": [
+  {
+   "slug": "all-japan-race-walking-takahata-henderson-kawano-world-marathon-race-walk-record",
+   "title": "FLASH: Henderson and Kawano set world marathon race walk records in Takahata",
+   "kind": "report",
+   "date": "2026-10-25",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-race-walking-tour/news/all-japan-race-walking-takahata-henderson-kawano-world-marathon-race-walk-record"
+  },
+  {
+   "slug": "lusatian-race-walking-zittau-karlstrom-andia-quinion-krzyzanowska",
+   "title": "Karlström dominates with national and course record in Zittau",
+   "kind": "report",
+   "date": "2026-10-24",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-race-walking-tour/news/lusatian-race-walking-zittau-karlstrom-andia-quinion-krzyzanowska"
+  }
+ ]
+}

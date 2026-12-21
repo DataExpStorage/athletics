@@ -1,0 +1,348 @@
+{
+ "season": 2027,
+ "updated": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/competitions/calendar-results",
+ "labelRaceCounts": {
+  "Silver": 5,
+  "Bronze": 10,
+  "Gold": 8
+ },
+ "changes": [
+  {
+   "date": "2026-12-21",
+   "season": 2027,
+   "change": "added",
+   "id": 7250135,
+   "name": "Indian Open Race Walking Championships",
+   "tier": "Bronze",
+   "startDate": "2027-04-02",
+   "detail": "Bronze multi on 2027-04-02"
+  },
+  {
+   "date": "2026-12-21",
+   "season": 2027,
+   "change": "added",
+   "id": 7250349,
+   "name": "48. Békéscsabai Gyalogló Gála",
+   "tier": "Bronze",
+   "startDate": "2027-04-11",
+   "detail": "Bronze multi on 2027-04-11"
+  },
+  {
+   "date": "2026-12-21",
+   "season": 2027,
+   "change": "added",
+   "id": 7247563,
+   "name": "RWA Race Walking Carnival",
+   "tier": "Bronze",
+   "startDate": "2027-06-01",
+   "detail": "Bronze multi on 2027-06-01"
+  },
+  {
+   "date": "2026-12-21",
+   "season": 2027,
+   "change": "changed",
+   "id": 7216591,
+   "name": "World Athletics Championships Beijing 2027",
+   "tier": "Championship",
+   "startDate": "2027-09-10",
+   "detail": "name World Athletics Championships, Beijing 2027 -> World Athletics Championships Beijing 2027"
+  }
+ ],
+ "races": [
+  {
+   "id": 7244995,
+   "name": "Supernova",
+   "venue": "Woden Park, Canberra (AUS)",
+   "country": "AUS",
+   "startDate": "2027-01-23",
+   "endDate": "2027-01-24",
+   "tier": "Silver",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7245333,
+   "name": "USATF International Invitational Race Walk & US Marathon Race Walk Championships",
+   "venue": "Trolley Square, Santee, CA (USA)",
+   "country": "USA",
+   "startDate": "2027-01-24",
+   "endDate": "2027-01-24",
+   "tier": "Silver",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7248478,
+   "name": "4. International Antalya Race Walking Tour",
+   "venue": "Konyaaltı Boulvared, Antalya (TUR)",
+   "country": "TUR",
+   "startDate": "2027-02-06",
+   "endDate": "2027-02-06",
+   "tier": "Silver",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7246224,
+   "name": "110th JAAF Athletics Championships Half Marathon Race Walk",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "country": "JPN",
+   "startDate": "2027-02-21",
+   "endDate": "2027-02-21",
+   "tier": "National",
+   "major": false,
+   "distance": "multi",
+   "label": "Bronze"
+  },
+  {
+   "id": 7247512,
+   "name": "Tour Continental de Marcha CDMX",
+   "venue": "Circuito Tlalloc - Paseo de la Reforma, Ciudad de México (MEX)",
+   "country": "MEX",
+   "startDate": "2027-02-21",
+   "endDate": "2027-02-21",
+   "tier": "Gold",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7247645,
+   "name": "Chinese Race Walking Grand Prix",
+   "venue": "Taicang (CHN)",
+   "country": "CHN",
+   "startDate": "2027-02-27",
+   "endDate": "2027-02-28",
+   "tier": "Gold",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7246442,
+   "name": "Copa Brasil Loterias CAIXA de Marcha Atletica",
+   "venue": "Esplanada dos Ministérios, Brasilia (BRA)",
+   "country": "BRA",
+   "startDate": "2027-03-07",
+   "endDate": "2027-03-07",
+   "tier": "Bronze",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7249398,
+   "name": "Gran Premi de Marxa del Vendrell",
+   "venue": "El Vendrell (ESP)",
+   "country": "ESP",
+   "startDate": "2027-03-14",
+   "endDate": "2027-03-14",
+   "tier": "Bronze",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7244474,
+   "name": "46th Dudinska 50",
+   "venue": "Dudince (SVK)",
+   "country": "SVK",
+   "startDate": "2027-03-20",
+   "endDate": "2027-03-20",
+   "tier": "Gold",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7248619,
+   "name": "111th Japanese Marathon Race Walking Championships",
+   "venue": "Nomi (JPN)",
+   "country": "JPN",
+   "startDate": "2027-03-21",
+   "endDate": "2027-03-21",
+   "tier": "National",
+   "major": false,
+   "distance": "multi",
+   "label": "Bronze"
+  },
+  {
+   "id": 7247905,
+   "name": "Asian Half Marathon Race Walking Championships",
+   "venue": "Nomi (JPN)",
+   "country": "JPN",
+   "startDate": "2027-03-21",
+   "endDate": "2027-03-21",
+   "tier": "Championship",
+   "major": false,
+   "distance": "multi",
+   "championship": "area"
+  },
+  {
+   "id": 7245006,
+   "name": "Australian Half Marathon Race Walking Championships",
+   "venue": "Castray Esplande, Hobart (AUS)",
+   "country": "AUS",
+   "startDate": "2027-03-21",
+   "endDate": "2027-03-21",
+   "tier": "Bronze",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7250135,
+   "name": "Indian Open Race Walking Championships",
+   "venue": "Sukhna Lake, Chandigarh (IND)",
+   "country": "IND",
+   "startDate": "2027-04-02",
+   "endDate": "2027-04-03",
+   "tier": "Bronze",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7247179,
+   "name": "34º Grande Prémio Internacional de Rio Maior em Marcha",
+   "venue": "Rio Maior (POR)",
+   "country": "POR",
+   "startDate": "2027-04-03",
+   "endDate": "2027-04-03",
+   "tier": "Gold",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7250349,
+   "name": "48. Békéscsabai Gyalogló Gála",
+   "venue": "Békéscsaba (HUN)",
+   "country": "HUN",
+   "startDate": "2027-04-11",
+   "endDate": "2027-04-11",
+   "tier": "Bronze",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7243784,
+   "name": "6 th Korzeniowski Warsaw Race Walking Cup",
+   "venue": "Świetokrzyska Street, Warszawa (POL)",
+   "country": "POL",
+   "startDate": "2027-04-17",
+   "endDate": "2027-04-17",
+   "tier": "Gold",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7243913,
+   "name": "95th Poděbrady Walking",
+   "venue": "Kolonáda, Poděbrady (CZE)",
+   "country": "CZE",
+   "startDate": "2027-05-01",
+   "endDate": "2027-05-01",
+   "tier": "Gold",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7204667,
+   "name": "European Race Walking Team Championships",
+   "venue": "Serres (GRE)",
+   "country": "GRE",
+   "startDate": "2027-05-16",
+   "endDate": "2027-05-16",
+   "tier": "Championship",
+   "major": false,
+   "distance": "multi",
+   "championship": "area"
+  },
+  {
+   "id": 7248683,
+   "name": "27th Asian Athletics Championships",
+   "venue": "Egret Stadium, Xiamen (CHN)",
+   "country": "CHN",
+   "startDate": "2027-05-28",
+   "endDate": "2027-06-02",
+   "tier": "Championship",
+   "major": false,
+   "distance": "multi",
+   "championship": "area"
+  },
+  {
+   "id": 7248863,
+   "name": "VI GPI Madrid Marcha",
+   "venue": "Gran Via, Madrid (ESP)",
+   "country": "ESP",
+   "startDate": "2027-05-30",
+   "endDate": "2027-05-30",
+   "tier": "Gold",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7247563,
+   "name": "RWA Race Walking Carnival",
+   "venue": "Stromlo Forest Park, Canberra (AUS)",
+   "country": "AUS",
+   "startDate": "2027-06-01",
+   "endDate": "2027-06-13",
+   "tier": "Bronze",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7248574,
+   "name": "Zahoracka 20",
+   "venue": "Borsky Mikulás (SVK)",
+   "country": "SVK",
+   "startDate": "2027-06-05",
+   "endDate": "2027-06-05",
+   "tier": "Silver",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7244487,
+   "name": "XL Gran Premio Cantones de A Coruña de Marcha",
+   "venue": "La Coruña (ESP)",
+   "country": "ESP",
+   "startDate": "2027-06-12",
+   "endDate": "2027-06-12",
+   "tier": "Gold",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7216591,
+   "name": "World Athletics Championships Beijing 2027",
+   "venue": "National Stadium, Beijing (CHN)",
+   "country": "CHN",
+   "startDate": "2027-09-10",
+   "endDate": "2027-09-19",
+   "tier": "Championship",
+   "major": false,
+   "distance": "multi",
+   "championship": "global"
+  },
+  {
+   "id": 7249382,
+   "name": "Lusatian Race Walking",
+   "venue": "Weinauparkstadion, Zittau (GER)",
+   "country": "GER",
+   "startDate": "2027-10-23",
+   "endDate": "2027-10-23",
+   "tier": "Silver",
+   "major": false,
+   "distance": "multi"
+  },
+  {
+   "id": 7248607,
+   "name": "64th All Japan Race Walking Takahata",
+   "venue": "Takahata Race Walk Course, Takahata (JPN)",
+   "country": "JPN",
+   "startDate": "2027-10-24",
+   "endDate": "2027-10-24",
+   "tier": "Extra",
+   "major": false,
+   "distance": "multi",
+   "label": "Bronze"
+  }
+ ],
+ "watch": []
+}

@@ -1,0 +1,245 @@
+{
+ "id": 7233065,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7233065",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:26:16",
+     "name": "Mukola RUSHCHAK",
+     "nat": "UKR",
+     "athleteId": "14815200",
+     "slug": "ukraine/mukola-rushchak-14815200",
+     "birthDate": "30 OCT 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:28:46",
+     "name": "Serhii SVITLYCHNYI",
+     "nat": "UKR",
+     "athleteId": "14539344",
+     "slug": "ukraine/serhii-svitlychnyi-14539344",
+     "birthDate": "13 JUL 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:34:47",
+     "name": "Eduard MURAVSKYI",
+     "nat": "UKR",
+     "athleteId": "14985184",
+     "slug": "ukraine/eduard-muravskyi-14985184",
+     "birthDate": "28 JUL 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:35:38",
+     "name": "Yevhen SOLDATENKO",
+     "nat": "UKR",
+     "athleteId": "15123781",
+     "slug": "ukraine/yevhen-soldatenko-15123781",
+     "birthDate": "25 JUN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:36:52",
+     "name": "Yehor SHELEST",
+     "nat": "UKR",
+     "athleteId": "14815204",
+     "slug": "ukraine/yehor-shelest-14815204",
+     "birthDate": "13 JUL 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:38:13",
+     "name": "Oleksii POLISHCHUK",
+     "nat": "UKR",
+     "athleteId": "14985703",
+     "slug": "ukraine/oleksii-polishchuk-14985703",
+     "birthDate": "18 APR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:45:13",
+     "name": "Lukas LASEVIČIUS",
+     "nat": "LTU",
+     "athleteId": "15014573",
+     "slug": "lithuania/lukas-lasevicius-15014573",
+     "birthDate": "22 JUN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:46:18",
+     "name": "Tauras Jokūbas GRINCEVIČIUS",
+     "nat": "LTU",
+     "athleteId": "14953809",
+     "slug": "lithuania/tauras-jokubas-grincevicius-14953809",
+     "birthDate": "27 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:47:01",
+     "name": "Darius JEZEPČIKAS",
+     "nat": "LTU",
+     "athleteId": "14739264",
+     "slug": "lithuania/darius-jezepcikas-14739264",
+     "birthDate": "06 MAY 1980",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:49:58",
+     "name": "Chun Hung TSE",
+     "nat": "HKG",
+     "athleteId": "14326061",
+     "slug": "hong-kong-china/chun-hung-tse-14326061",
+     "birthDate": "23 DEC 1981",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:55:29",
+     "name": "Gatis Kristiāns ROMANOVS",
+     "nat": "LAT",
+     "athleteId": "15169671",
+     "slug": "latvia/gatis-kristians-romanovs-15169671",
+     "birthDate": "26 MAR 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:57:47",
+     "name": "Markuss MIČULIS",
+     "nat": "LAT",
+     "athleteId": "15233169",
+     "slug": "latvia/markuss-miculis-15233169",
+     "birthDate": "29 OCT 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:01:37",
+     "name": "Thomas GLOAGUEN",
+     "nat": "FRA",
+     "athleteId": "14913140",
+     "slug": "france/thomas-gloaguen-14913140",
+     "birthDate": "11 JUL 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "2:10:47",
+     "name": "Modris LIEPIŅŠ",
+     "nat": "LAT",
+     "athleteId": "14211010",
+     "slug": "latvia/modris-liepins-14211010",
+     "birthDate": "03 AUG 1966",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 14
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:34:18",
+     "name": "Lyudmila OLYANOVSKA",
+     "nat": "UKR",
+     "athleteId": "14388489",
+     "slug": "ukraine/lyudmila-olyanovska-14388489",
+     "birthDate": "20 FEB 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:40:37",
+     "name": "Mayara Luize VICENTAINER",
+     "nat": "BRA",
+     "athleteId": "14268792",
+     "slug": "brazil/mayara-luize-vicentainer-14268792",
+     "birthDate": "03 FEB 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:42:27",
+     "name": "Austėja KAVALIAUSKAITĖ",
+     "nat": "LTU",
+     "athleteId": "14558959",
+     "slug": "lithuania/austeja-kavaliauskaite-14558959",
+     "birthDate": "25 MAY 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:52:26",
+     "name": "Anniina KIVIMÄKI",
+     "nat": "FIN",
+     "athleteId": "14659904",
+     "slug": "finland/anniina-kivimaki-14659904",
+     "birthDate": "03 MAR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:53:29",
+     "name": "Modra LIEPIŅA",
+     "nat": "LAT",
+     "athleteId": "14289995",
+     "slug": "latvia/modra-liepina-14289995",
+     "birthDate": "02 AUG 1985",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:04:40",
+     "name": "Nadežda NOVIKOVA",
+     "nat": "LTU",
+     "athleteId": "15015404",
+     "slug": "lithuania/nadezda-novikova-15015404",
+     "birthDate": "12 DEC 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 6
+  }
+ ]
+}

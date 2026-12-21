@@ -1,0 +1,615 @@
+{
+ "id": 7234919,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7234919",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:23:24",
+     "name": "Perseus KARLSTRÖM",
+     "nat": "SWE",
+     "athleteId": "14227638",
+     "slug": "sweden/perseus-karlstrom-14227638",
+     "birthDate": "02 MAY 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:27:45",
+     "name": "Leo KÖPP",
+     "nat": "GER",
+     "athleteId": "14702376",
+     "slug": "germany/leo-kopp-14702376",
+     "birthDate": "23 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:28:00",
+     "name": "Raivo SAULGRIEZIS",
+     "nat": "LAT",
+     "athleteId": "14430739",
+     "slug": "latvia/raivo-saulgriezis-14430739",
+     "birthDate": "04 JUL 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:29:56",
+     "name": "Adam ZAJÍČEK",
+     "nat": "CZE",
+     "athleteId": "14788767",
+     "slug": "czechia/adam-zajicek-14788767",
+     "birthDate": "09 MAY 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:29:57",
+     "name": "Mateusz NOWAK",
+     "nat": "POL",
+     "athleteId": "14518352",
+     "slug": "poland/mateusz-nowak-14518352",
+     "birthDate": "06 MAY 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:30:14",
+     "name": "Ellis BATIFOL",
+     "nat": "FRA",
+     "athleteId": "14836049",
+     "slug": "france/ellis-batifol-14836049",
+     "birthDate": "06 AUG 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:30:31",
+     "name": "Josafat SÁNCHEZ PEÑA",
+     "nat": "MEX",
+     "athleteId": "14854050",
+     "slug": "mexico/josafat-sanchez-pena-14854050",
+     "birthDate": "20 MAR 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:30:40",
+     "name": "João VIEIRA",
+     "nat": "POR",
+     "athleteId": "14218673",
+     "slug": "portugal/joao-vieira-14218673",
+     "birthDate": "20 FEB 1976",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:30:48",
+     "name": "Dominik ČERNÝ",
+     "nat": "SVK",
+     "athleteId": "14612644",
+     "slug": "slovak-republic/dominik-cerny-14612644",
+     "birthDate": "01 NOV 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:31:19",
+     "name": "Jassam ABU EL WAFA",
+     "nat": "GER",
+     "athleteId": "14981345",
+     "slug": "germany/jassam-abu-el-wafa-14981345",
+     "birthDate": "03 JUL 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:36:59",
+     "name": "Michal DUDA",
+     "nat": "SVK",
+     "athleteId": "14887208",
+     "slug": "slovak-republic/michal-duda-14887208",
+     "birthDate": "04 MAR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:36:59",
+     "name": "Albert KUKLA",
+     "nat": "CZE",
+     "athleteId": "15023102",
+     "slug": "czechia/albert-kukla-15023102",
+     "birthDate": "13 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:38:42",
+     "name": "Arkadiusz SCHIEDEL",
+     "nat": "POL",
+     "athleteId": "14799537",
+     "slug": "poland/arkadiusz-schiedel-14799537",
+     "birthDate": "17 AUG 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:39:17",
+     "name": "Dominik BARBUŻYŃSKI",
+     "nat": "POL",
+     "athleteId": "14983724",
+     "slug": "poland/dominik-barbuzynski-14983724",
+     "birthDate": "18 MAR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:41:47",
+     "name": "Shamseddine MONAYAJO",
+     "nat": "FRA",
+     "athleteId": "15234474",
+     "slug": "france/shamseddine-monayajo-15234474",
+     "birthDate": "1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:43:51",
+     "name": "Roman HANYK",
+     "nat": "CZE",
+     "athleteId": "14952130",
+     "slug": "czechia/roman-hanyk-14952130",
+     "birthDate": "06 JUN 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:46:32",
+     "name": "Jiří ARNOŠT",
+     "nat": "CZE",
+     "athleteId": "15238775",
+     "slug": "czechia/jiri-arnost-15238775",
+     "birthDate": "2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "18",
+     "mark": "1:48:37",
+     "name": "Karol SROKA",
+     "nat": "POL",
+     "athleteId": "15087407",
+     "slug": "poland/karol-sroka-15087407",
+     "birthDate": "02 APR 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "19",
+     "mark": "1:50:35",
+     "name": "Gonzalo Antonio BUSTAN JAPON",
+     "nat": "ECU",
+     "athleteId": "14746396",
+     "slug": "ecuador/gonzalo-antonio-bustan-japon-14746396",
+     "birthDate": "15 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "20",
+     "mark": "1:51:36",
+     "name": "Alexandr MALYSA",
+     "nat": "CZE",
+     "athleteId": "14637313",
+     "slug": "czechia/alexandr-malysa-14637313",
+     "birthDate": "10 NOV 1997",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 24
+  },
+  {
+   "event": "Men's Marathon Race Walk",
+   "eventId": 10230474,
+   "gender": "M",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:01:35",
+     "name": "Aurélien QUINION",
+     "nat": "FRA",
+     "athleteId": "14404859",
+     "slug": "france/aurelien-quinion-14404859",
+     "birthDate": "27 JAN 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:02:29",
+     "name": "Martin MADELINE-DEGY",
+     "nat": "FRA",
+     "athleteId": "14731312",
+     "slug": "france/martin-madeline-degy-14731312",
+     "birthDate": "07 MAR 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:10:16",
+     "name": "Teodorico CAPORASO",
+     "nat": "ITA",
+     "athleteId": "14199823",
+     "slug": "italy/teodorico-caporaso-14199823",
+     "birthDate": "14 SEP 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "3:21:23",
+     "name": "Rafał GOLAWSKI",
+     "nat": "POL",
+     "athleteId": "14216669",
+     "slug": "poland/rafal-golawski-14216669",
+     "birthDate": "24 OCT 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "3:57:26",
+     "name": "Olaf RYNKIEWICZ",
+     "nat": "POL",
+     "athleteId": "14899515",
+     "slug": "poland/olaf-rynkiewicz-14899515",
+     "birthDate": "12 FEB 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "4:29:53",
+     "name": "Sebastian KARPIŃSKI",
+     "nat": "POL",
+     "athleteId": "15087416",
+     "slug": "poland/sebastian-karpinski-15087416",
+     "birthDate": "25 OCT 1981",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Julio César SALAZAR",
+     "nat": "MEX",
+     "athleteId": "14365572",
+     "slug": "mexico/julio-cesar-salazar-14365572",
+     "birthDate": "08 JUL 1993",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Rudolf COGAN",
+     "nat": "CZE",
+     "athleteId": "14169015",
+     "slug": "czechia/rudolf-cogan-14169015",
+     "birthDate": "25 AUG 1971",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Ryan GOGNIES",
+     "nat": "FRA",
+     "athleteId": "14695944",
+     "slug": "france/ryan-gognies-14695944",
+     "birthDate": "17 MAR 2000",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 6
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:34:29",
+     "name": "Mary Luz ANDIA",
+     "nat": "PER",
+     "athleteId": "14746476",
+     "slug": "peru/mary-luz-andia-14746476",
+     "birthDate": "09 NOV 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:36:59",
+     "name": "Hana ČERNÁ",
+     "nat": "SVK",
+     "athleteId": "14662815",
+     "slug": "slovak-republic/hana-cerna-14662815",
+     "birthDate": "03 NOV 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:39:16",
+     "name": "Maële BIRÉ-HESLOUIS",
+     "nat": "FRA",
+     "athleteId": "14820624",
+     "slug": "france/maele-bire-heslouis-14820624",
+     "birthDate": "17 DEC 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:40:59",
+     "name": "Rosalie DRAPEAU",
+     "nat": "CAN",
+     "athleteId": "14860211",
+     "slug": "canada/rosalie-drapeau-14860211",
+     "birthDate": "2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:41:47",
+     "name": "Ema KLIMENTOVÁ",
+     "nat": "CZE",
+     "athleteId": "14887209",
+     "slug": "czechia/ema-klimentova-14887209",
+     "birthDate": "06 JAN 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:46:50",
+     "name": "Nika Helene ILLING",
+     "nat": "GER",
+     "athleteId": "15182179",
+     "slug": "germany/nika-helene-illing-15182179",
+     "birthDate": "23 NOV 2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:47:25",
+     "name": "Aisling LANE",
+     "nat": "IRL",
+     "athleteId": "14999201",
+     "slug": "ireland/aisling-lane-14999201",
+     "birthDate": "21 DEC 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:47:35",
+     "name": "Mia BANDOLY",
+     "nat": "GER",
+     "athleteId": "15107651",
+     "slug": "germany/mia-bandoly-15107651",
+     "birthDate": "2007",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:49:26",
+     "name": "Amelia BŁAŻEJEWSKA",
+     "nat": "POL",
+     "athleteId": "14840181",
+     "slug": "poland/amelia-blazejewska-14840181",
+     "birthDate": "31 MAR 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:52:10",
+     "name": "Alžběta FRANKLOVÁ",
+     "nat": "CZE",
+     "athleteId": "14977285",
+     "slug": "czechia/alzbeta-franklova-14977285",
+     "birthDate": "05 NOV 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:54:09",
+     "name": "Ana Raquel RODRIGUEZ",
+     "nat": "MEX",
+     "athleteId": "15135098",
+     "slug": "mexico/ana-raquel-rodriguez-15135098",
+     "birthDate": "24 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:59:05",
+     "name": "Bianca SCHENKER",
+     "nat": "GER",
+     "athleteId": "14279539",
+     "slug": "germany/bianca-schenker-14279539",
+     "birthDate": "1974",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "2:04:08",
+     "name": "Katalin BODORKÓS-HORVÁTH",
+     "nat": "HUN",
+     "athleteId": "14712688",
+     "slug": "hungary/katalin-bodorkos-horvath-014712688",
+     "birthDate": "27 DEC 1967",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "2:14:05",
+     "name": "Jana KELLER",
+     "nat": "GER",
+     "athleteId": "15354397",
+     "slug": "germany/jana-keller-15354397",
+     "birthDate": "1974",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "3:24:16",
+     "name": "Martina NETOLICKÁ",
+     "nat": "CZE",
+     "athleteId": "14262873",
+     "slug": "czechia/martina-netolicka-14262873",
+     "birthDate": "25 MAY 1982",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Tabea KIEFER",
+     "nat": "GER",
+     "athleteId": "14984078",
+     "slug": "germany/tabea-kiefer-14984078",
+     "birthDate": "22 APR 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Fride MØLLER FLATIN",
+     "nat": "NOR",
+     "athleteId": "14715941",
+     "slug": "norway/fride-moller-flatin-14715941",
+     "birthDate": "28 SEP 1997",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 15
+  },
+  {
+   "event": "Women's Marathon Race Walk",
+   "eventId": 10230475,
+   "gender": "W",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:49:54",
+     "name": "Izabela KRZYŻANOWSKA",
+     "nat": "POL",
+     "athleteId": "14933097",
+     "slug": "poland/izabela-krzyzanowska-14933097",
+     "birthDate": "25 FEB 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:56:36",
+     "name": "Kinga WALERIAŃCZYK",
+     "nat": "POL",
+     "athleteId": "14840175",
+     "slug": "poland/kinga-walerianczyk-14840175",
+     "birthDate": "19 AUG 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "4:04:01",
+     "name": "Julia SCHMIDT",
+     "nat": "GER",
+     "athleteId": "14951644",
+     "slug": "germany/julia-schmidt-14951644",
+     "birthDate": "10 DEC 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "4:05:23",
+     "name": "Michaela ŘÍHOVÁ",
+     "nat": "CZE",
+     "athleteId": "15279451",
+     "slug": "czechia/michaela-rihova-15279451",
+     "birthDate": "2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Ada JUNGHANNß",
+     "nat": "GER",
+     "athleteId": "14928033",
+     "slug": "germany/ada-junghann-14928033",
+     "birthDate": "04 NOV 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Magdalena ŻELAZNA",
+     "nat": "POL",
+     "athleteId": "14892075",
+     "slug": "poland/magdalena-zelazna-14892075",
+     "birthDate": "16 APR 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 4
+  }
+ ]
+}

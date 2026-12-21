@@ -1,0 +1,928 @@
+{
+ "id": "14473908",
+ "givenName": "Katarzyna",
+ "familyName": "ZDZIEBŁO",
+ "country": "POL",
+ "countryName": "Poland",
+ "birthDate": "1996-11-28",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:40:03",
+   "venue": "Autzen Complex, Eugene, OR (USA)",
+   "date": "22 JUL 2022",
+   "resultScore": 1236,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:19:50",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:27:31",
+   "venue": "Autzen Complex, Eugene, OR (USA)",
+   "date": "15 JUL 2022",
+   "resultScore": 1181,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:56.69",
+   "venue": "Stadion BOSiR, Białystok (POL)",
+   "date": "25 JUL 2026",
+   "resultScore": 1159,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:35:48",
+   "venue": "Świetokrzyska Street, Warszawa (POL)",
+   "date": "25 APR 2026",
+   "resultScore": 1135,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "21:13.69",
+   "venue": "Stadion OSiR, Wloclawek (POL)",
+   "date": "29 AUG 2020",
+   "resultScore": 1130,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk Short Track",
+   "mark": "21:35.73",
+   "venue": "Hala Uniwersytetu, Rzeszów (POL) (i)",
+   "date": "31 JAN 2026",
+   "resultScore": 1104,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "12:27.97",
+   "venue": "Hala Uniwersytetu, Rzeszów (POL) (i)",
+   "date": "08 FEB 2025",
+   "resultScore": 1104,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk Short Track",
+   "mark": "12:27.97",
+   "venue": "Hala Uniwersytetu, Rzeszów (POL) (i)",
+   "date": "08 FEB 2025",
+   "resultScore": 1104,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "46:04",
+   "venue": "Zaniemsyl (POL)",
+   "date": "18 APR 2015",
+   "resultScore": 1049,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "23:03",
+   "venue": "Gdansk (POL)",
+   "date": "30 AUG 2014",
+   "resultScore": 1002,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2000 Metres",
+   "mark": "8:31.58",
+   "venue": "Hala Uniwersytetu, Rzeszów (POL) (i)",
+   "date": "08 FEB 2025",
+   "resultScore": 396,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "2000 Metres Short Track",
+   "mark": "8:31.58",
+   "venue": "Hala Uniwersytetu, Rzeszów (POL) (i)",
+   "date": "08 FEB 2025",
+   "resultScore": 396,
+   "indoor": true,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "21:35.73",
+   "venue": "Hala Uniwersytetu, Rzeszów (POL) (i)",
+   "date": "31 JAN 2026",
+   "resultScore": 1104,
+   "indoor": true,
+   "notLegal": false,
+   "competition": "Polish Indoor Race Walking Championships",
+   "listPosition": "18"
+  },
+  {
+   "discipline": "5000 Metres Race Walk Short Track",
+   "mark": "21:35.73",
+   "venue": "Hala Uniwersytetu, Rzeszów (POL) (i)",
+   "date": "31 JAN 2026",
+   "resultScore": 1104,
+   "indoor": true,
+   "notLegal": false,
+   "competition": "Polish Indoor Race Walking Championships",
+   "listPosition": "2"
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "42:56.69",
+   "venue": "Stadion BOSiR, Białystok (POL)",
+   "date": "25 JUL 2026",
+   "resultScore": 1159,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Polish Championships",
+   "listPosition": "9"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:35:48",
+   "venue": "Świetokrzyska Street, Warszawa (POL)",
+   "date": "25 APR 2026",
+   "resultScore": 1135,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Korzeniowski Warsaw Race Walking Cup",
+   "listPosition": "47"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:19:50",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "European Athletics Championships",
+   "listPosition": "3"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-12-20",
+    "competition": "World Race Walking Tour, St Anne's Park, Dublin",
+    "country": "IRL",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "3:21:23",
+    "score": 1216,
+    "competitionId": "7236472"
+   },
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-08-15",
+    "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
+    "country": "GBR",
+    "category": "GL",
+    "race": "F",
+    "place": "2",
+    "mark": "3:19:50",
+    "score": 1228,
+    "competitionId": "7192415"
+   },
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-07-25",
+    "competition": "Polish Championships, Stadion BOSiR, Białystok",
+    "country": "POL",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "42:56.69",
+    "score": 1159,
+    "competitionId": "7231706"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-25",
+    "competition": "Korzeniowski Warsaw Race Walking Cup, Świetokrzyska Street, Warszawa",
+    "country": "POL",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:35:48",
+    "score": 1135,
+    "competitionId": "7228650"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-12",
+    "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026, Brasilia",
+    "country": "BRA",
+    "category": "GW",
+    "race": "F1",
+    "place": "17",
+    "mark": "1:40:16",
+    "score": 1062,
+    "competitionId": "7226164"
+   },
+   {
+    "discipline": "5000 Metres Race Walk Short Track",
+    "date": "2026-01-31",
+    "competition": "Polish Indoor Race Walking Championships, Hala Uniwersytetu, Rzeszów",
+    "country": "POL",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "21:35.73",
+    "score": 1104,
+    "competitionId": "7235409"
+   },
+   {
+    "discipline": "3000 Metres Race Walk Short Track",
+    "date": "2026-01-17",
+    "competition": "Halowy mityng Podkarpackiego Okręgowego Związku Lekkiej Atletyki, Hala Uniwersytetu, Rzeszów",
+    "country": "POL",
+    "category": "F",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7235217"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2011",
+     "mark": "14:32.15",
+     "venue": "Kielce (POL)",
+     "date": "01 OCT 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "14:38.03",
+     "venue": "Spala (POL)",
+     "date": "27 JAN 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "14:31.34",
+     "venue": "Stalowa Wola (POL)",
+     "date": "01 MAY 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "14:01.57",
+     "venue": "Spala (POL)",
+     "date": "24 JAN 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "12:55.68",
+     "venue": "Toruń (POL)",
+     "date": "22 FEB 2015"
+    },
+    {
+     "season": "2018",
+     "mark": "12:54.93",
+     "venue": "Toruń (POL)",
+     "date": "18 FEB 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "13:19.81",
+     "venue": "Toruń (POL)",
+     "date": "17 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "12:56.51",
+     "venue": "Arena Toruń, Toruń (POL)",
+     "date": "29 FEB 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "12:39.95",
+     "venue": "Arena Toruń, Toruń (POL)",
+     "date": "21 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "12:35.45",
+     "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+     "date": "11 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "12:47.20",
+     "venue": "Arena Toruń, Toruń (POL)",
+     "date": "19 FEB 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "12:27.97",
+     "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+     "date": "08 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "3000 Metres Race Walk Short Track",
+   "results": [
+    {
+     "season": "2012",
+     "mark": "14:38.03",
+     "venue": "Spala (POL)",
+     "date": "27 JAN 2012"
+    },
+    {
+     "season": "2014",
+     "mark": "14:01.57",
+     "venue": "Spala (POL)",
+     "date": "24 JAN 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "12:55.68",
+     "venue": "Toruń (POL)",
+     "date": "22 FEB 2015"
+    },
+    {
+     "season": "2018",
+     "mark": "12:54.93",
+     "venue": "Toruń (POL)",
+     "date": "18 FEB 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "13:19.81",
+     "venue": "Toruń (POL)",
+     "date": "17 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "12:56.51",
+     "venue": "Arena Toruń, Toruń (POL)",
+     "date": "29 FEB 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "12:39.95",
+     "venue": "Arena Toruń, Toruń (POL)",
+     "date": "21 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "12:35.45",
+     "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+     "date": "11 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "12:47.20",
+     "venue": "Arena Toruń, Toruń (POL)",
+     "date": "19 FEB 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "12:27.97",
+     "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+     "date": "08 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2011",
+     "mark": "25:54.30",
+     "venue": "Rzeszów (POL)",
+     "date": "22 MAY 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "24:31.09",
+     "venue": "Rzeszów (POL)",
+     "date": "19 MAY 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "23:30.17",
+     "venue": "Rzeszów (POL)",
+     "date": "08 JUN 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "22:44.56",
+     "venue": "Mielec (POL)",
+     "date": "06 JUN 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "22:36.68",
+     "venue": "Stalowa Wola (POL)",
+     "date": "19 SEP 2015"
+    },
+    {
+     "season": "2017",
+     "mark": "23:23.97",
+     "venue": "Białystok (POL)",
+     "date": "21 JUL 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "23:19.65",
+     "venue": "Lublin (POL)",
+     "date": "20 JUL 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "22:23.64",
+     "venue": "Stadion im. Marszałka Józefa Piłsudskiego, Radom (POL)",
+     "date": "24 AUG 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "21:13.69",
+     "venue": "Stadion OSiR, Wloclawek (POL)",
+     "date": "29 AUG 2020"
+    },
+    {
+     "season": "2022",
+     "mark": "21:29.23",
+     "venue": "Stadion Lekkoatletyczny, Suwalki (POL)",
+     "date": "10 JUN 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "21:44.29",
+     "venue": "Stadion im.Lubuskich Olimpijczyków, Gorzów Wielkopolski (POL)",
+     "date": "28 JUL 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "21:50.47",
+     "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+     "date": "01 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "21:35.73",
+     "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+     "date": "31 JAN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2012",
+     "mark": "24:15",
+     "venue": "Zaniemsyl (POL)",
+     "date": "21 APR 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "24:08",
+     "venue": "Gdansk (POL)",
+     "date": "31 AUG 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "23:03",
+     "venue": "Gdansk (POL)",
+     "date": "30 AUG 2014"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk Short Track",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "21:50.47",
+     "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+     "date": "01 FEB 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "21:35.73",
+     "venue": "Hala Uniwersytetu, Rzeszów (POL)",
+     "date": "31 JAN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "47:10.01",
+     "venue": "Hayward Field, Eugene, OR (USA)",
+     "date": "23 JUL 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "46:31.38",
+     "venue": "Ekängens Friidrottsarena, Eskilstuna (SWE)",
+     "date": "16 JUL 2015"
+    },
+    {
+     "season": "2022",
+     "mark": "45:10.15",
+     "venue": "Warszawa (POL)",
+     "date": "09 APR 2022"
+    },
+    {
+     "season": "2024",
+     "mark": "44:08.43",
+     "venue": "Stadion Zygmunta Szelesta, Warszawa (POL)",
+     "date": "27 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "44:10.65",
+     "venue": "Zdzisław Krzyszkowiak Stadium, Bydgoszcz (POL)",
+     "date": "23 AUG 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "42:56.69",
+     "venue": "Stadion BOSiR, Białystok (POL)",
+     "date": "25 JUL 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "47:59",
+     "venue": "Zaniemsyl (POL)",
+     "date": "05 APR 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "46:04",
+     "venue": "Zaniemsyl (POL)",
+     "date": "18 APR 2015"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "1:38:32",
+     "venue": "Gdansk (POL)",
+     "date": "29 AUG 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:34:49",
+     "venue": "Zaniemsyl (POL)",
+     "date": "16 APR 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "1:32:50",
+     "venue": "Zaniemsyl (POL)",
+     "date": "14 APR 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:32:03",
+     "venue": "Zaniemsyl (POL)",
+     "date": "13 APR 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:30:41",
+     "venue": "Warszawa (POL)",
+     "date": "26 SEP 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:29:57",
+     "venue": "Poděbrady (CZE)",
+     "date": "16 MAY 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:27:31",
+     "venue": "Autzen Complex, Eugene, OR (USA)",
+     "date": "15 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:34:18",
+     "venue": "Poděbrady (CZE)",
+     "date": "21 MAY 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:30:31",
+     "venue": "Poděbrady (CZE)",
+     "date": "06 APR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:29:19",
+     "venue": "Lázeňský Park, Poděbrady (CZE)",
+     "date": "18 MAY 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:35:48",
+     "venue": "Świetokrzyska Street, Warszawa (POL)",
+     "date": "25 APR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "2:50:54",
+     "venue": "Ivano-Frankivsk (UKR)",
+     "date": "24 OCT 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:40:03",
+     "venue": "Autzen Complex, Eugene, OR (USA)",
+     "date": "22 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:48:53",
+     "venue": "Dudince (SVK)",
+     "date": "25 MAR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:45:55",
+     "venue": "Weinauparkstadion, Zittau (GER)",
+     "date": "26 OCT 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:44:37",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "13 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "3:24:19",
+     "venue": "Weinauparkstadion, Zittau (GER)",
+     "date": "25 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "3:19:50",
+     "venue": "Alexander Stadium, Birmingham (GBR)",
+     "date": "15 AUG 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Oregon 2022",
+     "mark": "2:40:03",
+     "date": "22 JUL 2022"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Oregon 2022",
+     "mark": "1:27:31",
+     "date": "15 JUL 2022"
+    },
+    {
+     "place": "5.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "2:44:37",
+     "date": "13 SEP 2025"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Muscat 2022",
+     "mark": "2:51:48",
+     "date": "05 MAR 2022"
+    }
+   ]
+  },
+  {
+   "category": "European Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "Marathon Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "3:19:50",
+     "date": "15 AUG 2026"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:29:20",
+     "date": "20 AUG 2022"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "3rd Korzeniowski Warsaw Race Walking Cup",
+     "mark": "1:31:18",
+     "date": "05 MAY 2024"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "43rd Dudinska 50",
+     "mark": "2:48:53",
+     "date": "25 MAR 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Polish Championships",
+     "mark": "42:56.69",
+     "date": "25 JUL 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Polish Championships",
+     "mark": "44:10.65",
+     "date": "23 AUG 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk",
+     "competition": "Polish Championships",
+     "mark": "21:29.23",
+     "date": "10 JUN 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Polish Race Walking Championships",
+     "mark": "1:30:11",
+     "date": "23 APR 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Polish Race Walking Championships",
+     "mark": "1:33:43",
+     "date": "06 JUN 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Polish 20km Race Walking Championships",
+     "mark": "1:30:41",
+     "date": "26 SEP 2020"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk",
+     "competition": "Polish Championships",
+     "mark": "21:13.69",
+     "date": "29 AUG 2020"
+    },
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk",
+     "competition": "Polish Championships",
+     "mark": "22:23.64",
+     "date": "24 AUG 2019"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Polish 20km Race Walking Championships",
+     "mark": "1:34:48",
+     "date": "22 JUN 2019"
+    }
+   ]
+  },
+  {
+   "category": "National Indoor Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "5000 Metres Race Walk Short Track",
+     "competition": "Polish Indoor Race Walking Championships",
+     "mark": "21:35.73",
+     "date": "31 JAN 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "3000 Metres Race Walk Short Track",
+     "competition": "Polish Indoor Championships",
+     "mark": "12:45.7h",
+     "date": "22 FEB 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "3000 Metres Race Walk Short Track",
+     "competition": "Polish Indoor Championships",
+     "mark": "12:47.20",
+     "date": "19 FEB 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "3000 Metres Race Walk Short Track",
+     "competition": "Polish Indoor Championships",
+     "mark": "12:39.95",
+     "date": "21 FEB 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "3000 Metres Race Walk Short Track",
+     "competition": "Polish Indoor Championships",
+     "mark": "12:54.93",
+     "date": "18 FEB 2018"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 35km Race Walking",
+   "place": 3,
+   "rankingScore": 1265
+  },
+  {
+   "eventGroup": "Women's 20km Race Walking",
+   "place": 33,
+   "rankingScore": 1141
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 244,
+   "rankingScore": 1265
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/katarzyna-zdziebo-14473908"
+}

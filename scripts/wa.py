@@ -10,13 +10,12 @@ import http.cookiejar
 import json
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
-CACHE = os.path.join(ROOT, ".cache")
 BASE = "https://www.worldathletics.org"
 DAPI = "https://dapi.worldathletics.org/v2/content/en-gb"  # the site's content API (articles)
 USER_AGENT = "Mozilla/5.0 (compatible; personal-athletics-tracker)"
@@ -302,18 +301,72 @@ def save_json(path, obj):
         f.write("\n")
 
 
-DISCIPLINE = os.environ.get("ATHLETICS_DISCIPLINE", "road-running")
+def _discipline_from_args():
+    """'--discipline race-walking' (or '--discipline=race-walking') on the command line.
+    It is taken out of sys.argv, so the scripts' own arguments are not disturbed."""
+    argv = sys.argv
+    for i, a in enumerate(argv):
+        if a == "--discipline" and i + 1 < len(argv):
+            name = argv[i + 1]
+            del argv[i:i + 2]
+            return name
+        if a.startswith("--discipline="):
+            del argv[i]
+            return a.split("=", 1)[1]
+    return None
+
+
+# The discipline being worked on: --discipline on the command line, else the
+# ATHLETICS_DISCIPLINE environment variable, else road running.
+DISCIPLINE = _discipline_from_args() or os.environ.get("ATHLETICS_DISCIPLINE") or "road-running"
+if not re.match(r"^[a-z0-9-]{1,40}$", DISCIPLINE):
+    raise RuntimeError("Bad discipline name: %r" % DISCIPLINE)
+os.environ["ATHLETICS_DISCIPLINE"] = DISCIPLINE  # scripts started from this one work on the same
+
+
+def discipline_names():
+    """Every discipline that has a settings file, road running first."""
+    folder = os.path.join(ROOT, "config", "disciplines")
+    names = sorted(n[:-5] for n in os.listdir(folder) if n.endswith(".json"))
+    return sorted(names, key=lambda n: n != "road-running")
+
+
+def settings_of(name):
+    cfg = load_json(os.path.join(ROOT, "config", "disciplines", name + ".json"))
+    if cfg is None:
+        raise RuntimeError("No settings file config/disciplines/%s.json" % name)
+    return cfg
 
 
 def config():
-    """Settings of the discipline being worked on (config/disciplines/<discipline>.json).
-    Road running is the default; set ATHLETICS_DISCIPLINE to work on another."""
-    if not re.match(r"^[a-z0-9-]{1,40}$", DISCIPLINE):
-        raise RuntimeError("Bad discipline name: %r" % DISCIPLINE)
-    cfg = load_json(os.path.join(ROOT, "config", "disciplines", DISCIPLINE + ".json"))
-    if cfg is None:
-        raise RuntimeError("No settings file config/disciplines/%s.json" % DISCIPLINE)
-    return cfg
+    """Settings of the discipline being worked on (config/disciplines/<discipline>.json)."""
+    return settings_of(DISCIPLINE)
+
+
+# Where the discipline's files live. Road running uses the repository root (its layout
+# from before there were other disciplines); every other discipline has its own folder
+# ("root" in its settings, e.g. RaceWalking/), so the data of two disciplines never mix.
+DROOT_REL = config().get("root") or ""
+if not re.match(r"^[A-Za-z0-9_-]{0,40}$", DROOT_REL):
+    raise RuntimeError("Bad root folder in the %s settings: %r" % (DISCIPLINE, DROOT_REL))
+DROOT = os.path.join(ROOT, DROOT_REL) if DROOT_REL else ROOT
+DATA = os.path.join(DROOT, "data")                 # fetched and researched data
+NEWSLETTERS = os.path.join(DROOT, "newsletters")   # one Markdown issue per week
+DCONFIG = os.path.join(DROOT, "config")            # prize_money.json, agencies.json
+RUNS_REL = (DROOT_REL + "/" if DROOT_REL else "") + "pipeline/runs"  # weekly run records (git path)
+# downloaded pages; never committed. Road running keeps the original place.
+CACHE = os.path.join(ROOT, ".cache") if not DROOT_REL else os.path.join(ROOT, ".cache", DISCIPLINE)
+SITE_DATA = os.path.join(ROOT, "site", "data", DISCIPLINE)  # generated dashboard data
+
+
+def rel(path):
+    """Repository-relative path with forward slashes, as git and the checks print it."""
+    return os.path.relpath(path, ROOT).replace("\\", "/")
+
+
+def droot_path(path):
+    """A path given relative to the discipline's folder -> repository-relative path."""
+    return (DROOT_REL + "/" if DROOT_REL else "") + path
 
 
 def today_date():

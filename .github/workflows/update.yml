@@ -2,7 +2,7 @@ name: Update data and publish dashboard
 
 on:
   schedule:
-    - cron: "0 4 * * 1"   # Mondays 04:00 UTC: hours before the weekly Claude routine (09:00 UTC)
+    - cron: "0 4 * * 1"   # Mondays 04:00 UTC: hours before the weekly Claude routines (09:00 UTC road running, then race walking)
   workflow_dispatch:
     inputs:
       mode:
@@ -12,7 +12,8 @@ on:
     branches: [main]
     # any change to the data, the site or the scripts redeploys (a publish that only
     # changes data/integrity/cases.json must strike results through on the site at once)
-    paths-ignore: ["docs/**", ".claude/**", "routine/**", "pipeline/**", "README.md"]
+    paths-ignore: ["docs/**", ".claude/**", "routine/**", "pipeline/**", "README.md",
+                   "RaceWalking/docs/**", "RaceWalking/pipeline/**", "RaceWalking/README.md"]
 
 permissions:
   contents: write
@@ -29,7 +30,9 @@ jobs:
     env:
       # a push, or a deploy started after a profile batch, only builds and deploys
       FETCH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode != 'deploy') }}
-    timeout-minutes: 30
+      # every discipline, and the folder its data lives in (config/disciplines/<name>.json "root")
+      DISCIPLINES: "road-running:data race-walking:RaceWalking/data"
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -42,35 +45,57 @@ jobs:
         # AIU decision PDFs of athletes in our data are stored as text
         if: env.FETCH == 'true'
         run: sudo apt-get install -y -qq poppler-utils > /dev/null || echo "::warning::poppler-utils not installed; AIU decision texts are not read"
-      - name: Fetch World Athletics, AIU and exchange-rate data
-        # scripts/fetch_all.py: a failed core fetch (calendar, results, focus lists) fails
-        # the job; a failed optional one (rates, AIU, report index) shows as a warning
+      - name: Fetch and check World Athletics, AIU and exchange-rate data
+        # scripts/fetch_all.py per discipline: a failed core fetch (calendar, results, focus
+        # lists) or a download that fails the project's checks discards that discipline's
+        # download (its stored data stays); the other discipline is still committed. A
+        # failed optional fetch (rates, AIU, report index) shows as a warning.
         if: env.FETCH == 'true'
-        run: python scripts/fetch_all.py
+        run: |
+          failed=""
+          for item in $DISCIPLINES; do
+            d="${item%%:*}"; dir="${item#*:}"
+            echo "################ $d"
+            if python scripts/fetch_all.py --discipline "$d" && python scripts/validate.py --discipline "$d"; then
+              echo "$d: fetched and checked"
+            else
+              echo "::error::$d: the fetch or its checks failed; this discipline's download is not committed"
+              git checkout -- "$dir"
+              git clean -fdq -- "$dir"
+              failed="$failed $d"
+            fi
+          done
+          echo "FAILED_DISCIPLINES=$failed" >> "$GITHUB_ENV"
       - name: Fetch exchange rates
         # on a push the rate of a newly researched prize table is used for the build and
         # committed by the next scheduled run
         if: env.FETCH != 'true'
-        run: python scripts/fetch_rates.py || echo "::warning::Exchange rates could not be fetched; stored rates are used."
-      - name: Check fetched data
-        # never commit a download that fails the project's checks (the stored data stays)
-        if: env.FETCH == 'true'
-        run: python scripts/validate.py
+        run: |
+          for item in $DISCIPLINES; do
+            python scripts/fetch_rates.py --discipline "${item%%:*}" || echo "::warning::Exchange rates (${item%%:*}) could not be fetched; stored rates are used."
+          done
       - name: Commit data
         if: env.FETCH == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
+          for item in $DISCIPLINES; do git add -- "${item#*:}"; done
           git diff --cached --quiet || git commit -m "Weekly data update"
           # a profile batch or a weekly publish may have pushed while this job ran
           git pull --rebase origin main
           git push origin HEAD:main
       - name: Build site data
-        run: python scripts/build_index.py
+        run: |
+          for item in $DISCIPLINES; do python scripts/build_index.py --discipline "${item%%:*}"; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Report failed fetches
+        # after the deploy, so one discipline's failure does not hold back the other
+        if: env.FETCH == 'true' && env.FAILED_DISCIPLINES != ''
+        run: |
+          echo "::error::Not committed this run:$FAILED_DISCIPLINES (see the fetch step)"
+          exit 1

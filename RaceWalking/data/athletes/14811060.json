@@ -1,0 +1,565 @@
+{
+ "id": "14811060",
+ "givenName": "Kazuki",
+ "familyName": "TAKAHASHI",
+ "country": "JPN",
+ "countryName": "Japan",
+ "birthDate": "1996-06-17",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "2:56:45",
+   "venue": "Takahata Race Walk Course, Takahata (JPN)",
+   "date": "25 OCT 2026",
+   "resultScore": 1250,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:22:25",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1248,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:18:23",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "16 FEB 2025",
+   "resultScore": 1226,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:25:45",
+   "venue": "Nomi (JPN)",
+   "date": "16 MAR 2025",
+   "resultScore": 1212,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "18:21.46",
+   "venue": "Takebishi Stadium, Kyoto (JPN)",
+   "date": "12 SEP 2026",
+   "resultScore": 1193,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "10:55.17",
+   "venue": "Nishishina Athletic Stadium, Nobeoka (JPN)",
+   "date": "04 MAY 2026",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "50 Kilometres Race Walk",
+   "mark": "3:47:38",
+   "venue": "Wajima (JPN)",
+   "date": "11 APR 2021",
+   "resultScore": 1177,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "39:00.78",
+   "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+   "date": "22 SEP 2024",
+   "resultScore": 1171,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "40:14",
+   "venue": "Gran Via, Madrid (ESP)",
+   "date": "31 MAY 2026",
+   "resultScore": 1118,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "mark": "10:55.17",
+   "venue": "Nishishina Athletic Stadium, Nobeoka (JPN)",
+   "date": "04 MAY 2026",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "37th Golden Games in Nobeoka",
+   "listPosition": "2"
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "18:21.46",
+   "venue": "Takebishi Stadium, Kyoto (JPN)",
+   "date": "12 SEP 2026",
+   "resultScore": 1193,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "74th Japan Corporate Teams Athletics Championships",
+   "listPosition": "7"
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "40:14",
+   "venue": "Gran Via, Madrid (ESP)",
+   "date": "31 MAY 2026",
+   "resultScore": 1118,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "V GPI Madrid Marcha Silbo Telecom",
+   "listPosition": "15"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:22:25",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1248,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Japanese Half Marathon Race Walking Championships",
+   "listPosition": "10"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "2:56:45",
+   "venue": "Takahata Race Walk Course, Takahata (JPN)",
+   "date": "25 OCT 2026",
+   "resultScore": 1250,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "63rd All Japan Race Walking Takahata",
+   "listPosition": "3"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-12-20",
+    "competition": "World Race Walking Tour, St Anne's Park, Dublin",
+    "country": "IRL",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:23:20",
+    "score": 1229,
+    "competitionId": "7236472"
+   },
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-10-25",
+    "competition": "63rd All Japan Race Walking Takahata, Takahata Race Walk Course, Takahata",
+    "country": "JPN",
+    "category": "C",
+    "race": "F",
+    "place": "3",
+    "mark": "2:56:45",
+    "score": 1250,
+    "competitionId": "7244534"
+   },
+   {
+    "discipline": "5000 Metres Race Walk",
+    "date": "2026-09-12",
+    "competition": "74th Japan Corporate Teams Athletics Championships, Takebishi Stadium, Kyoto",
+    "country": "JPN",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "18:21.46",
+    "score": 1193,
+    "competitionId": "7245132"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-06-06",
+    "competition": "Záhorácka 20, 57th edition, Borsky Mikulás",
+    "country": "SVK",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "1:25:45",
+    "score": 1180,
+    "competitionId": "7233055"
+   },
+   {
+    "discipline": "10 Kilometres Race Walk",
+    "date": "2026-05-31",
+    "competition": "V GPI Madrid Marcha Silbo Telecom, Gran Via, Madrid",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "9",
+    "mark": "40:14",
+    "score": 1118,
+    "competitionId": "7231210"
+   },
+   {
+    "discipline": "5000 Metres Race Walk",
+    "date": "2026-05-16",
+    "competition": "68th East Japan Corporate Athletics Championships, ND Soft Stadium, Tendo",
+    "country": "JPN",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "18:57.41",
+    "score": 1140,
+    "competitionId": "7239747"
+   },
+   {
+    "discipline": "3000 Metres Race Walk",
+    "date": "2026-05-04",
+    "competition": "37th Golden Games in Nobeoka, Nishishina Athletic Stadium, Nobeoka",
+    "country": "JPN",
+    "category": "F",
+    "race": "F",
+    "place": "2",
+    "mark": "10:55.17",
+    "score": 1189,
+    "competitionId": "7239067"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-12",
+    "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026, Brasilia",
+    "country": "BRA",
+    "category": "GW",
+    "race": "F",
+    "place": "16",
+    "mark": "1:29:48",
+    "score": 1100,
+    "competitionId": "7226164"
+   },
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-03-15",
+    "competition": "Asian Race Walking Championships, Nomi",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "3:02:45",
+    "score": 1203,
+    "competitionId": "7233121"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-02-15",
+    "competition": "Japanese Half Marathon Race Walking Championships, Rokko Island Konan Univ. West side, Kobe",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "7",
+    "mark": "1:22:25",
+    "score": 1248,
+    "competitionId": "7233322"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "3000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "10:55.17",
+     "venue": "Nishishina Athletic Stadium, Nobeoka (JPN)",
+     "date": "04 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "19:35.57",
+     "venue": "Kitami (JPN)",
+     "date": "17 JUL 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "19:33.69",
+     "venue": "Prefectural Stadium, Kumagaya (JPN)",
+     "date": "19 SEP 2020"
+    },
+    {
+     "season": "2026",
+     "mark": "18:21.46",
+     "venue": "Takebishi Stadium, Kyoto (JPN)",
+     "date": "12 SEP 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "41:22.43",
+     "venue": "Osaka (JPN)",
+     "date": "13 SEP 2015"
+    },
+    {
+     "season": "2017",
+     "mark": "40:35.88",
+     "venue": "Fukui (JPN)",
+     "date": "09 SEP 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "40:27.90",
+     "venue": "Hiratsuka (JPN)",
+     "date": "15 JUN 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "40:30.98",
+     "venue": "Yanmar Stadium Nagai, Osaka (JPN)",
+     "date": "21 SEP 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "44:35.93",
+     "venue": "Gion Stadium, Sagamihara (JPN)",
+     "date": "22 NOV 2020"
+    },
+    {
+     "season": "2022",
+     "mark": "40:27.51",
+     "venue": "Nagaragawa Stadium, Gifu (JPN)",
+     "date": "24 SEP 2022"
+    },
+    {
+     "season": "2024",
+     "mark": "39:00.78",
+     "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+     "date": "22 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "39:53.16",
+     "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+     "date": "27 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "41:38",
+     "venue": "Kobe (JPN)",
+     "date": "15 FEB 2015"
+    },
+    {
+     "season": "2017",
+     "mark": "41:30",
+     "venue": "Wajima (JPN)",
+     "date": "15 APR 2017"
+    },
+    {
+     "season": "2025",
+     "mark": "40:29",
+     "venue": "Madrid (ESP)",
+     "date": "01 JUN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "40:14",
+     "venue": "Gran Via, Madrid (ESP)",
+     "date": "31 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "1:28:16",
+     "venue": "Takahata (JPN)",
+     "date": "25 OCT 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:23:21",
+     "venue": "Takahata (JPN)",
+     "date": "23 OCT 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "1:24:34",
+     "venue": "Takahata (JPN)",
+     "date": "22 OCT 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:23:45",
+     "venue": "Tokyo (JPN)",
+     "date": "01 JAN 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:22:36",
+     "venue": "Nomi (JPN)",
+     "date": "17 MAR 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:24:05",
+     "venue": "Kobe (JPN)",
+     "date": "16 FEB 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:23:58",
+     "venue": "Kobe (JPN)",
+     "date": "21 FEB 2021"
+    },
+    {
+     "season": "2023",
+     "mark": "1:19:26",
+     "venue": "Takahata (JPN)",
+     "date": "22 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:19:01",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "18 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:18:23",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "16 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:22:25",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "15 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "2:31:26",
+     "venue": "Wajima (JPN)",
+     "date": "17 APR 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:30:55",
+     "venue": "Wajima Race Walk Course, Wajima (JPN)",
+     "date": "16 APR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:26:18",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "27 OCT 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:25:45",
+     "venue": "Nomi (JPN)",
+     "date": "16 MAR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "3:05:19",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "26 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:56:45",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "25 OCT 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "50 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "4:03:40",
+     "venue": "Takahata (JPN)",
+     "date": "27 OCT 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "3:47:38",
+     "venue": "Wajima (JPN)",
+     "date": "11 APR 2021"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "10.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Muscat 2022",
+     "mark": "2:39:08",
+     "date": "05 MAR 2022"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 35km Race Walking",
+   "place": 7,
+   "rankingScore": 1244
+  },
+  {
+   "eventGroup": "Men's 20km Race Walking",
+   "place": 22,
+   "rankingScore": 1229
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 418,
+   "rankingScore": 1252
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/kazuki-takahashi-14811060"
+}

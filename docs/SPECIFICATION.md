@@ -25,8 +25,10 @@ Constraints:
 ## 2. Scope
 
 The owner divides athletics into four groups: Olympic track and field, race walking,
-cross country, and road running. **Phase 1 covers road running only.** The method is
-meant to be adapted to the other three groups later (section 11).
+cross country, and road running. **Road running** (phase 1) and **race walking** (phase 2,
+November 2026) are built. Race walking is described in
+[RaceWalking/docs/DATA_GATHERING.md](../RaceWalking/docs/DATA_GATHERING.md); this
+document describes road running, and the parts both share (section 3a).
 
 Priority races for a season ("the priority set"):
 
@@ -133,6 +135,37 @@ Two kinds of data, kept strictly apart:
 Technology: Python 3.7+ standard library only (no packages to install); a static site in
 plain HTML, CSS and JavaScript with no build step; git for storage and history.
 
+## 3a. Disciplines
+
+Each discipline has a settings file, `config/disciplines/<discipline>.json`, and a
+folder for its files (`root` in the settings): the repository root for road running,
+`RaceWalking/` for race walking. Inside that folder the layout is the same: `data/`,
+`newsletters/`, `config/prize_money.json`, `config/agencies.json`, `pipeline/runs/`.
+
+- Every script takes `--discipline <discipline>` (or the `ATHLETICS_DISCIPLINE`
+  environment variable); without it, it works on road running. `scripts/wa.py` resolves
+  the discipline and its paths; no other script builds a data path by itself.
+- The calendar source is chosen per discipline: the label road races calendar
+  (`/en/api/odm-calendar/3775`) for road running; the World Athletics calendar search
+  (`/en/api/competitions`, any date range, by series and ranking category, with the Tour
+  levels from `/en/api/odm-calendar/3692`) for race walking.
+- Multi-day results pages: the page serves its first day; the other days are read through
+  the page's server action (`getCompetitionResultsView`, id read from the page's scripts).
+  If that fails, only the first day is read, as before.
+- Race reports are listed by the discipline's content-API tag (`reports_tag`).
+- Results keep only the events listed in `events` (race walking); road running keeps all
+  and guesses the distance from the event name.
+- The rule for athletes in focus is set per discipline in `profile_rule`, with limits
+  by tier, by championship class and per season list.
+- The dashboard is built per discipline into `site/data/<discipline>/`, with
+  `site/data/disciplines.json` listing what has been built; the header switch reloads
+  the page with `?d=<discipline>`. Labels, distances, tiers, colours, personal-best and
+  honours rules come from `display` in the settings.
+- The weekly pipeline runs one discipline at a time. `pipeline/stages.json` paths are
+  relative to the discipline's folder, and the checker rejects any change outside it.
+  Stages a discipline does not use are listed under `disciplines` (race walking skips
+  prize money).
+
 ## 4. Repository layout
 
 | Path | Contents |
@@ -171,7 +204,8 @@ plain HTML, CSS and JavaScript with no build step; git for storage and history.
 | `data/reports/<raceId>.json` | Researched summaries of race reports |
 | `newsletters/<ISO week>.md` | One newsletter per week |
 | `routine/newsletter_prompt.md` | Instructions for the weekly Claude run |
-| `site/` | The dashboard (`index.html`, `app.js`, `style.css`); `site/data/` is generated and not committed |
+| `site/` | The dashboard (`index.html`, `app.js`, `style.css`); `site/data/<discipline>/` is generated and not committed |
+| `RaceWalking/` | Race walking: the same layout as the road-running folders above (`data/`, `newsletters/`, `config/`, `pipeline/runs/`), plus its README and `docs/DATA_GATHERING.md` |
 | `.github/workflows/update.yml` | Weekly data update, site build and publication |
 | `.cache/` | Downloaded pages and report texts; never committed |
 
@@ -443,15 +477,18 @@ settings file and fetch support for its pages, not new stages.
 
 | Job | Where | When | Does |
 |---|---|---|---|
-| Data update | GitHub Actions `update.yml` | Mondays 04:00 UTC, on demand (`mode`: fetch or deploy), and on every push except docs, skills, routine and pipeline records | Fetches with `scripts/fetch_all.py` (scheduled and manual fetch runs only; failures of optional fetches show as warnings on the run), commits `data/` after `git pull --rebase`, builds `site/data/`, publishes to GitHub Pages |
-| Athlete profiles | GitHub Actions `profiles.yml` | Daily 07:00 and 19:00 UTC | Fetches a batch of athlete profiles, commits and pushes them, then starts a deploy-only run of `update.yml`; a rebase conflict fails the job |
-| Research and newsletter | Claude routine "Athletics weekly update", which invokes the `athletics-weekly` skill with `no-fetch` (`routine/newsletter_prompt.md`) | Mondays 09:00 UTC | Checks the data was fetched today, then the pipeline above: research, newsletter, publish |
+| Data update | GitHub Actions `update.yml` | Mondays 04:00 UTC, on demand (`mode`: fetch or deploy), and on every push except docs, skills, routine and pipeline records | Fetches both disciplines one after the other with `scripts/fetch_all.py --discipline <d>` and checks each with `validate.py` (scheduled and manual fetch runs only; failures of optional fetches show as warnings on the run). A discipline whose core fetch or checks fail is not committed; the other one is, and the job fails at the end. Commits `data/` and `RaceWalking/data/` after `git pull --rebase`, builds `site/data/<discipline>/` for both, publishes to GitHub Pages |
+| Athlete profiles | GitHub Actions `profiles.yml` | Road running 07:00 and 19:00 UTC, race walking 01:00 and 13:00 UTC | Fetches a batch of athlete profiles for that discipline, commits and pushes them, then starts a deploy-only run of `update.yml`; a rebase conflict fails the job |
+| Research and newsletter, road running | Claude routine "Athletics weekly update", which invokes the `athletics-weekly` skill with `no-fetch` (`routine/newsletter_prompt.md`) | Mondays 09:00 UTC | Checks the data was fetched today, then the pipeline above: research, newsletter, publish |
+| Research and newsletter, race walking | Claude routine with `routine/race_walking_prompt.md` (`athletics-weekly race-walking no-fetch`) | Mondays, after the road running run (planned 10:00 UTC) | The same pipeline for race walking |
+| Preview run, race walking | Claude routine with `routine/race_walking_previews_prompt.md` (`athletics-previews race-walking`) | Midweek (planned Thursday 15:00 UTC) | Entries only, for Championship and Gold races of the next few days; usually nothing to do |
 
 GitHub starts scheduled workflows late when it is busy (the 06:00 run of 23 Nov 2026
 started at 07:08; runs in December started at about 07:15). The fetch therefore runs at
 04:00, five hours before the routine, and the routine checks the fetch date before
 working. If a deploy fails with "No artifacts named github-pages were found", it is a
-GitHub-side fault: re-run the workflow later (`gh run rerun <id>`).
+GitHub-side fault: start a fresh run (`gh workflow run update.yml -f mode=deploy`); a
+re-run of the failed run (`gh run rerun <id>`) has failed the same way.
 
 Fallback if the cloud jobs cannot reach World Athletics or cannot push: run
 `python scripts/fetch_all.py --build` and the weekly pipeline on the owner's PC and
@@ -505,10 +542,11 @@ Known risks and open points:
    championship road races to `extra_races`; check the Majors list; review the first
    2027 calendar for races that gained or lost a label. Each later season: add its year
    to `seasons` in the autumn before.
-4. Adapt the method to the other three groups, one at a time: Olympic track and field,
-   race walking, cross country. Each needs its own definition of the priority set
-   (for example Diamond League and championships for track and field), its own top list
-   addresses, and views suited to its events.
+4. Adapt the method to the remaining two groups, one at a time: Olympic track and field
+   and cross country (race walking was added in November 2026; see section 3a for what a
+   new discipline needs: a settings file with its `root`, calendar source, events, top
+   lists, focus rule and `display` block). Each needs its own definition of the priority
+   set (for example Diamond League and championships for track and field).
 
 ## 12. How to run it
 

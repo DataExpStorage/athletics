@@ -1,7 +1,7 @@
 ---
 name: athletics-team-verify
 description: Pipeline stage helper (part of the team stage). Opens the recorded source of each unverified coach or shoe-sponsor entry and records whether the page states it - no searching, no new facts. Run by the athletics-weekly skill before the team gate.
-argument-hint: "[week such as 2026-W47, or athlete ids]"
+argument-hint: "[week such as 2026-W47, or athlete ids] [discipline, default road-running]"
 context: fork
 agent: athletics-verifier
 ---
@@ -10,10 +10,16 @@ agent: athletics-verifier
 
 Arguments: `$ARGUMENTS`
 
+**Discipline.** After the week, the arguments may name the discipline (`road-running`
+when none is named; `race-walking`). Each discipline keeps its files in its own folder,
+written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
+for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
+Read and write only inside `<root>`; never touch another discipline's files.
+
 1. Your work list: the athlete ids in the arguments, or `team.to_verify` in
-   `pipeline/runs/<week>/worklist.json`. If it is empty, write nothing and report
+   `<root>pipeline/runs/<week>/worklist.json`. If it is empty, write nothing and report
    "nothing to do".
-2. For each athlete, open `data/team/<athleteId>.json`. For every entry (`coach`, `shoe`,
+2. For each athlete, open `<root>data/team/<athleteId>.json`. For every entry (`coach`, `shoe`,
    `agency`, `manager`) with `"verified": false`:
    - open its `source` page with WebFetch (only that address);
    - if the page states the same fact (the same coach, the same brand as the athlete's
@@ -24,6 +30,6 @@ Arguments: `$ARGUMENTS`
    - change nothing else: not `value`, not `reliability`, not `source`.
 3. Set the file's `checked` to today. Edit only the files of your work list.
 
-You may change only files matching `data/team/<number>.json`.
+You may change only files matching `<root>data/team/<number>.json`.
 
 Report: per athlete, which entries you verified and which you marked for research.

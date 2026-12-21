@@ -1,0 +1,318 @@
+{
+ "id": 7235729,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7235729",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:29:03",
+     "name": "Jordy Rafael JIMÉNEZ ARROBO",
+     "nat": "ECU",
+     "athleteId": "14587148",
+     "slug": "ecuador/jordy-rafael-jimenez-arrobo-14587148",
+     "birthDate": "11 FEB 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:29:26",
+     "name": "David HURTADO",
+     "nat": "ECU",
+     "athleteId": "14701543",
+     "slug": "ecuador/david-hurtado-14701543",
+     "birthDate": "21 APR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:29:44",
+     "name": "Saul WAMPUTSRIK",
+     "nat": "ECU",
+     "athleteId": "14885196",
+     "slug": "ecuador/saul-wamputsrik-14885196",
+     "birthDate": "12 OCT 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:32:05",
+     "name": "Jhon Sebastian CHAMBA SARANGO",
+     "nat": "ECU",
+     "athleteId": "15073607",
+     "slug": "ecuador/jhon-sebastian-chamba-sarango-15073607",
+     "birthDate": "27 SEP 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:32:30",
+     "name": "Oscar PATÍN",
+     "nat": "ECU",
+     "athleteId": "14838399",
+     "slug": "ecuador/oscar-patin-14838399",
+     "birthDate": "01 FEB 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:36:24",
+     "name": "Alex Mateo SANCHEZ GUAMAN",
+     "nat": "ECU",
+     "athleteId": "15010451",
+     "slug": "ecuador/alex-mateo-sanchez-guaman-15010451",
+     "birthDate": "29 OCT 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:41:06",
+     "name": "Carlos Joel RAMIREZ",
+     "nat": "ECU",
+     "athleteId": "15255688",
+     "slug": "ecuador/carlos-joel-ramirez-15255688",
+     "birthDate": "27 NOV 2005",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:43:15",
+     "name": "Joan Alexander OCHOA",
+     "nat": "ECU",
+     "athleteId": "15289878",
+     "slug": "ecuador/joan-alexander-ochoa-15289878",
+     "birthDate": "22 APR 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:51:21",
+     "name": "Hector Fernando BARONA GUEVARA",
+     "nat": "ECU",
+     "athleteId": "15073608",
+     "slug": "ecuador/hector-fernando-barona-guevara-15073608",
+     "birthDate": "04 NOV 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DQ",
+     "name": "Ivan Dario OÑA COLCHA",
+     "nat": "ECU",
+     "athleteId": "15010452",
+     "slug": "ecuador/ivan-dario-ona-colcha-15010452",
+     "birthDate": "25 FEB 2006",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 9
+  },
+  {
+   "event": "Men's Marathon Race Walk",
+   "eventId": 10230474,
+   "gender": "M",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:15:51",
+     "name": "Jinson Octavio CALDERÓN",
+     "nat": "ECU",
+     "athleteId": "14817186",
+     "slug": "ecuador/jinson-octavio-calderon-14817186",
+     "birthDate": "02 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:18:49",
+     "name": "Xavier MENA",
+     "nat": "ECU",
+     "athleteId": "14701544",
+     "slug": "ecuador/xavier-mena-14701544",
+     "birthDate": "18 MAY 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:56:00",
+     "name": "Gonzalo Antonio BUSTAN JAPON",
+     "nat": "ECU",
+     "athleteId": "14746396",
+     "slug": "ecuador/gonzalo-antonio-bustan-japon-14746396",
+     "birthDate": "15 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "4:01:13",
+     "name": "Santiago Abraham RODRIGUEZ JARA",
+     "nat": "ECU",
+     "athleteId": "15073606",
+     "slug": "ecuador/santiago-abraham-rodriguez-jara-15073606",
+     "birthDate": "10 DEC 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Claudio Paulino VILLANUEVA FLORES",
+     "nat": "ECU",
+     "athleteId": "14167583",
+     "slug": "ecuador/claudio-paulino-villanueva-flores-14167583",
+     "birthDate": "03 AUG 1988",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "David VELASQUEZ",
+     "nat": "ECU",
+     "athleteId": "14691590",
+     "slug": "ecuador/david-velasquez-14691590",
+     "birthDate": "26 NOV 1994",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 4
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:42:50",
+     "name": "Paula Milena TORRES",
+     "nat": "ECU",
+     "athleteId": "14746400",
+     "slug": "ecuador/paula-milena-torres-14746400",
+     "birthDate": "17 OCT 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:53:13",
+     "name": "Myrian Pamela JARAMILLO",
+     "nat": "ECU",
+     "athleteId": "14663386",
+     "slug": "ecuador/myrian-pamela-jaramillo-14663386",
+     "birthDate": "02 JUN 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:53:13",
+     "name": "Karen Daniela LITARDO",
+     "nat": "ECU",
+     "athleteId": "15006466",
+     "slug": "ecuador/karen-daniela-litardo-15006466",
+     "birthDate": "27 AUG 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:59:14",
+     "name": "Paula VALDEZ",
+     "nat": "ECU",
+     "athleteId": "14933200",
+     "slug": "ecuador/paula-valdez-14933200",
+     "birthDate": "13 NOV 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "2:00:39",
+     "name": "Miriam CARTAGENA",
+     "nat": "ECU",
+     "athleteId": "14382242",
+     "slug": "ecuador/miriam-cartagena-14382242",
+     "birthDate": "09 APR 1992",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 5
+  },
+  {
+   "event": "Women's Marathon Race Walk",
+   "eventId": 10230475,
+   "gender": "W",
+   "distance": "marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "3:36:29",
+     "name": "Nathaly LEON",
+     "nat": "ECU",
+     "athleteId": "14515373",
+     "slug": "ecuador/nathaly-leon-14515373",
+     "birthDate": "03 JUN 1998",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "3:38:13",
+     "name": "Johana ORDÓŇEZ",
+     "nat": "ECU",
+     "athleteId": "14262292",
+     "slug": "ecuador/johana-ordonez-14262292",
+     "birthDate": "12 DEC 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "3:46:42",
+     "name": "Karla JARAMILLO",
+     "nat": "ECU",
+     "athleteId": "14517841",
+     "slug": "ecuador/karla-jaramillo-14517841",
+     "birthDate": "21 JAN 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "3:51:31",
+     "name": "María DE LOS ÁNGELES RODRÍGUEZ JARA",
+     "nat": "ECU",
+     "athleteId": "15073603",
+     "slug": "ecuador/maria-de-los-angeles-rodriguez-jara-15073603",
+     "birthDate": "18 MAY 1996",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 4
+  }
+ ]
+}

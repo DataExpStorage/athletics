@@ -1,8 +1,17 @@
 # Athletics tracker
 
-A personal dashboard and weekly newsletter for following athletics. Phase 1 covers road
-running: the season's Platinum and Gold label races, the World Marathon Majors,
-championship road races and 15 consistently fast "extra" races. Data comes from the public World Athletics website.
+A personal dashboard and weekly newsletter for following athletics. Data comes from the
+public World Athletics website. Two disciplines are covered, each with its own data,
+newsletter and weekly run, on the same scripts, pipeline and dashboard:
+
+- **Road running** (files at the repository root): the season's Platinum and Gold label
+  races, the World Marathon Majors, championship road races and 15 consistently fast
+  "extra" races.
+- **Race walking** (all files under [`RaceWalking/`](RaceWalking/README.md)): World
+  Athletics and area championships, the Race Walking Tour and three deep Japanese races;
+  key events Half Marathon and Marathon Race Walk, with 20 km and 10,000 m monitored.
+
+The dashboard has a switch between the two; their data never mix.
 
 ## Use it on this PC
 
@@ -11,19 +20,25 @@ python scripts/fetch_all.py --build   # fetch new data and rebuild the site data
 python scripts/serve.py        # open the dashboard at http://localhost:8765
 ```
 
+Every script works on road running unless given `--discipline race-walking`
+(for example `python scripts/update_all.py --discipline race-walking`).
+
 Needs Python 3.7 or newer; no extra packages.
 
 ## What is where
 
 | Path | Purpose |
 |---|---|
-| `config/disciplines/road-running.json` | Season, label tiers to follow, Marathon Majors, extra races (by World Athletics event ID), limits |
+| `config/disciplines/road-running.json` | Season, label tiers to follow, Marathon Majors, extra races (by World Athletics event ID), limits, dashboard labels |
+| `config/disciplines/race-walking.json` | The same for race walking; its `root` (`RaceWalking`) is the folder all its files live in |
+| `RaceWalking/` | Race walking's data, newsletters, research config and run records |
 | `scripts/wa.py` | Everything that knows how World Athletics pages are built |
 | `scripts/fetch_*.py` | Calendar, race results, season top lists, athlete profiles → `data/` |
 | `scripts/build_index.py` | Merges `data/` and `newsletters/` into `site/data/` |
 | `site/` | The dashboard (static page) |
 | `newsletters/` | One Markdown file per week; all of them are shown in the dashboard's Newsletter section |
-| `routine/newsletter_prompt.md` | Instructions for the weekly Claude run that writes the newsletter |
+| `routine/newsletter_prompt.md` | Instructions for the weekly Claude run that writes the newsletter (road running) |
+| `routine/race_walking_prompt.md` | The same for race walking |
 | `.github/workflows/` | Weekly data update and publishing of the dashboard |
 
 ## Things to know
@@ -69,8 +84,10 @@ Needs Python 3.7 or newer; no extra packages.
 
 The weekly work runs as eight stages, each a skill in `.claude/skills/` with a checker
 after it: fetch, reports, prize-money, entries, team, news, newsletter, publish. In
-Claude Code, run `/athletics-weekly` in this folder. A single stage can be run alone, for
-example `/athletics-reports 7235563`. See section 9 of `docs/SPECIFICATION.md`.
+Claude Code, run `/athletics-weekly` in this folder (road running) or
+`/athletics-weekly race-walking`. A single stage can be run alone, for example
+`/athletics-reports 7235563`. A run works on one discipline and may change nothing outside
+that discipline's folder. See section 9 of `docs/SPECIFICATION.md`.
 
 - `python scripts/check_stage.py summary` shows the state of this week's run.
 - `python scripts/validate.py` checks every researched and fetched file.

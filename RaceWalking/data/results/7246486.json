@@ -1,0 +1,82 @@
+{
+ "id": 7246486,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7246486",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:22:31",
+     "name": "Caio BONFIM",
+     "nat": "BRA",
+     "athleteId": "14175843",
+     "slug": "brazil/caio-bonfim-14175843",
+     "birthDate": "19 MAR 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:22:38",
+     "name": "David HURTADO",
+     "nat": "ECU",
+     "athleteId": "14701543",
+     "slug": "ecuador/david-hurtado-14701543",
+     "birthDate": "21 APR 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:23:26",
+     "name": "Jordy Rafael JIMÉNEZ ARROBO",
+     "nat": "ECU",
+     "athleteId": "14587148",
+     "slug": "ecuador/jordy-rafael-jimenez-arrobo-14587148",
+     "birthDate": "11 FEB 1994",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:23:56",
+     "name": "César HERRERA",
+     "nat": "COL",
+     "athleteId": "14652260",
+     "slug": "colombia/cesar-herrera-14652260",
+     "birthDate": "28 JAN 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:24:45",
+     "name": "Luis Henry CAMPOS",
+     "nat": "PER",
+     "athleteId": "14591647",
+     "slug": "peru/luis-henry-campos-14591647",
+     "birthDate": "11 OCT 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:27:14",
+     "name": "Jaime CCANTO",
+     "nat": "PER",
+     "athleteId": "14885172",
+     "slug": "peru/jaime-ccanto-14885172",
+     "birthDate": "05 DEC 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 6
+  }
+ ]
+}

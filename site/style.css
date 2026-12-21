@@ -14,6 +14,9 @@
   --gold: #eb6834;
   --champ: #1baf7a;
   --extra: #a6a59e;
+  --silver: #7f8ea3;
+  --bronze: #a8743f;
+  --national: #8a5cc9;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -32,6 +35,9 @@
     --gold: #d95926;
     --champ: #199e70;
     --extra: #8f8e87;
+    --silver: #8d9bb0;
+    --bronze: #b5814c;
+    --national: #9d77d9;
   }
 }
 * { box-sizing: border-box; }
@@ -47,6 +53,12 @@ a:hover { text-decoration: underline; }
 .top { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 5; }
 .top-in { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
 .brand { font-weight: 700; font-size: 17px; color: var(--ink); white-space: nowrap; }
+.disc { display: inline-flex; border: 1px solid var(--axis); border-radius: 7px; overflow: hidden; font-size: 13px; }
+.disc:empty { display: none; }
+.disc a { color: var(--ink-2); padding: 3px 10px; white-space: nowrap; }
+.disc a + a { border-left: 1px solid var(--axis); }
+.disc a:hover { background: var(--wash); text-decoration: none; }
+.disc a.on { color: var(--ink); background: var(--wash); font-weight: 600; }
 .brand select { font: inherit; font-weight: 700; color: var(--ink); background: var(--surface); border: 1px solid var(--axis); border-radius: 6px; padding: 1px 4px; }
 nav { display: flex; gap: 4px; overflow-x: auto; }
 nav a { color: var(--ink-2); padding: 5px 10px; border-radius: 6px; white-space: nowrap; }
@@ -90,6 +102,9 @@ td.nowrap { white-space: nowrap; }
 .dot.Gold { background: var(--gold); }
 .dot.Championship { background: var(--champ); }
 .dot.Extra { background: var(--extra); }
+.dot.Silver { background: var(--silver); }
+.dot.Bronze { background: var(--bronze); }
+.dot.National { background: var(--national); }
 .major { font-size: 11px; font-weight: 700; border: 1px solid var(--axis); border-radius: 4px; padding: 0 4px; color: var(--ink-2); margin-left: 6px; white-space: nowrap; }
 .rec { font-size: 11px; font-weight: 700; color: var(--ink-2); border: 1px solid var(--axis); border-radius: 4px; padding: 0 4px; margin-left: 4px; }
 .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; align-items: center; }

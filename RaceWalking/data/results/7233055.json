@@ -1,0 +1,333 @@
+{
+ "id": 7233055,
+ "fetched": "2026-11-17",
+ "source": "https://worldathletics.org/competition/calendar-results/results/7233055",
+ "events": [
+  {
+   "event": "Men's Half Marathon Race Walk",
+   "eventId": 10230472,
+   "gender": "M",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:25:15",
+     "name": "Massimo STANO",
+     "nat": "ITA",
+     "athleteId": "14327128",
+     "slug": "italy/massimo-stano-14327128",
+     "birthDate": "27 FEB 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:25:45",
+     "name": "Kazuki TAKAHASHI",
+     "nat": "JPN",
+     "athleteId": "14811060",
+     "slug": "japan/kazuki-takahashi-14811060",
+     "birthDate": "17 JUN 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:27:19",
+     "name": "Salih KORKMAZ",
+     "nat": "TUR",
+     "athleteId": "14686326",
+     "slug": "turkiye/salih-korkmaz-14686326",
+     "birthDate": "01 JAN 1997",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:28:32",
+     "name": "Karl JUNGHANNß",
+     "nat": "GER",
+     "athleteId": "14518350",
+     "slug": "germany/karl-junghann-14518350",
+     "birthDate": "06 APR 1996",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:29:33",
+     "name": "Akshdeep SINGH",
+     "nat": "IND",
+     "athleteId": "14792584",
+     "slug": "india/akshdeep-singh-14792584",
+     "birthDate": "22 NOV 1999",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "1:29:43",
+     "name": "Gabriele GAMBA",
+     "nat": "ITA",
+     "athleteId": "14812546",
+     "slug": "italy/gabriele-gamba-14812546",
+     "birthDate": "22 JAN 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "7",
+     "mark": "1:29:51",
+     "name": "Georgios KRITOULIS",
+     "nat": "GRE",
+     "athleteId": "14948429",
+     "slug": "greece/georgios-kritoulis-14948429",
+     "birthDate": "13 DEC 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "8",
+     "mark": "1:29:54",
+     "name": "César CÓRDOVA FERNÁNDEZ",
+     "nat": "MEX",
+     "athleteId": "14801319",
+     "slug": "mexico/cesar-cordova-fernandez-014801319",
+     "birthDate": "20 OCT 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "9",
+     "mark": "1:29:55",
+     "name": "Aldo ANDREI",
+     "nat": "ITA",
+     "athleteId": "14780701",
+     "slug": "italy/aldo-andrei-14780701",
+     "birthDate": "15 JUL 2001",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "10",
+     "mark": "1:30:03",
+     "name": "Isaac PALMA",
+     "nat": "MEX",
+     "athleteId": "14213147",
+     "slug": "mexico/isaac-palma-14213147",
+     "birthDate": "26 OCT 1990",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "11",
+     "mark": "1:30:39",
+     "name": "Mazlum DEMIR",
+     "nat": "TUR",
+     "athleteId": "14828209",
+     "slug": "turkiye/mazlum-demir-14828209",
+     "birthDate": "19 DEC 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "12",
+     "mark": "1:31:17",
+     "name": "Carlos MERCENARIO",
+     "nat": "MEX",
+     "athleteId": "14753762",
+     "slug": "mexico/carlos-mercenario-14753762",
+     "birthDate": "26 JUL 2000",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "13",
+     "mark": "1:32:16",
+     "name": "Ever Jair PALMA OLIVARES",
+     "nat": "MEX",
+     "athleteId": "14365569",
+     "slug": "mexico/ever-jair-palma-olivares-14365569",
+     "birthDate": "18 MAR 1992",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "14",
+     "mark": "1:34:59",
+     "name": "Ozan BAYRAM",
+     "nat": "TUR",
+     "athleteId": "14968453",
+     "slug": "turkiye/ozan-bayram-14968453",
+     "birthDate": "18 SEP 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "15",
+     "mark": "1:36:21",
+     "name": "Andreas PAPASTERGIOU",
+     "nat": "GRE",
+     "athleteId": "14947640",
+     "slug": "greece/andreas-papastergiou-14947640",
+     "birthDate": "29 JUN 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "16",
+     "mark": "1:37:30",
+     "name": "Jonathan EKBERG",
+     "nat": "FIN",
+     "athleteId": "14908381",
+     "slug": "finland/jonathan-ekberg-14908381",
+     "birthDate": "17 OCT 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "17",
+     "mark": "1:54:16",
+     "name": "Panagiotis MOUZAKIS",
+     "nat": "GRE",
+     "athleteId": "14443937",
+     "slug": "greece/panagiotis-mouzakis-14443937",
+     "birthDate": "15 MAY 1991",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Hayrettin YILDIZ",
+     "nat": "TUR",
+     "athleteId": "14828208",
+     "slug": "turkiye/hayrettin-yildiz-14828208",
+     "birthDate": "04 MAY 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Matthew GLENNON",
+     "nat": "IRL",
+     "athleteId": "14889961",
+     "slug": "ireland/matthew-glennon-14889961",
+     "birthDate": "14 NOV 2003",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Cristian SERRA",
+     "nat": "ITA",
+     "athleteId": "14968976",
+     "slug": "italy/cristian-serra-14968976",
+     "birthDate": "23 AUG 2005",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 17
+  },
+  {
+   "event": "Women's Half Marathon Race Walk",
+   "eventId": 10230473,
+   "gender": "W",
+   "distance": "half-marathon-rw",
+   "results": [
+    {
+     "place": "1",
+     "mark": "1:39:21",
+     "name": "Sofia RAMOS RODRÍGUEZ",
+     "nat": "MEX",
+     "athleteId": "14795513",
+     "slug": "mexico/sofia-ramos-rodriguez-14795513",
+     "birthDate": "25 AUG 2002",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "2",
+     "mark": "1:40:35",
+     "name": "Mina STANKOVIĆ",
+     "nat": "SRB",
+     "athleteId": "15037466",
+     "slug": "serbia/mina-stankovic-15037466",
+     "birthDate": "23 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "3",
+     "mark": "1:41:29",
+     "name": "Johana ORDÓŇEZ",
+     "nat": "ECU",
+     "athleteId": "14262292",
+     "slug": "ecuador/johana-ordonez-14262292",
+     "birthDate": "12 DEC 1987",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "4",
+     "mark": "1:45:33",
+     "name": "Anastasia ANTONOPOULOU",
+     "nat": "GRE",
+     "athleteId": "14860093",
+     "slug": "greece/anastasia-antonopoulou-14860093",
+     "birthDate": "27 OCT 2004",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "5",
+     "mark": "1:45:55",
+     "name": "Alexandra KOVÁCS",
+     "nat": "HUN",
+     "athleteId": "14917336",
+     "slug": "hungary/alexandra-kovacs-14917336",
+     "birthDate": "27 JAN 2006",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "6",
+     "mark": "2:00:12",
+     "name": "Alexandra KAFKOULA",
+     "nat": "GRE",
+     "athleteId": "15316350",
+     "slug": "greece/alexandra-kafkoula-15316350",
+     "birthDate": "13 SEP 1995",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Ainhoa PINEDO",
+     "nat": "ESP",
+     "athleteId": "14260734",
+     "slug": "spain/ainhoa-pinedo-14260734",
+     "birthDate": "17 FEB 1983",
+     "records": "",
+     "remark": ""
+    },
+    {
+     "place": "",
+     "mark": "DNF",
+     "name": "Izabela KRZYŻANOWSKA",
+     "nat": "POL",
+     "athleteId": "14933097",
+     "slug": "poland/izabela-krzyzanowska-14933097",
+     "birthDate": "25 FEB 2004",
+     "records": "",
+     "remark": ""
+    }
+   ],
+   "finishers": 6
+  }
+ ]
+}

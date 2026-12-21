@@ -39,7 +39,7 @@ def main():
         if e.code:
             print("The dashboard data could not be built; no newsletter input written.")
             return 1
-    site = wa.load_json(os.path.join(wa.ROOT, "site", "data", "site.json")) or {}
+    site = wa.load_json(os.path.join(wa.SITE_DATA, "site.json")) or {}
     today = wa.today_date()
     since = (today - datetime.timedelta(days=7)).isoformat()
     until = (today + datetime.timedelta(days=10)).isoformat()
@@ -74,6 +74,10 @@ def main():
         if r.get("events") or not (today.isoformat() <= r["startDate"] <= until):
             continue
         e = entries.get(str(r["id"])) or {}
+        tiers = wa.config().get("entries_tiers")  # None: every tier's field is researched
+        if tiers is not None and r.get("tier") not in tiers:
+            upcoming.append(dict(head(r), fieldResearched=False))
+            continue
         upcoming.append(dict(head(r), field=[dict((k, x.get(k)) for k in ("name", "nat", "gender", "pb", "status")
                                                    if x.get(k)) for x in e.get("entries") or []]))
     changes = []
@@ -90,16 +94,16 @@ def main():
              if (c.get("recorded") or "") >= since or (c.get("updated") or "") >= since]
     stages = {}
     for stage in ("news", "integrity", "reports", "prize-money", "entries", "team"):
-        rec = wa.load_json(os.path.join(wa.ROOT, "pipeline", "runs", week, stage + ".json")) or {}
+        rec = wa.load_json(os.path.join(wa.ROOT, wa.RUNS_REL, week, stage + ".json")) or {}
         stages[stage] = dict((k, rec.get(k)) for k in ("status", "rejected", "unhandled") if rec.get(k)) or {"status": "not run"}
     out = {
         "week": week, "today": today.isoformat(), "window": {"results_from": since, "next_until": until},
-        "already_written": os.path.exists(os.path.join(wa.ROOT, "newsletters", week + ".md")),
+        "already_written": os.path.exists(os.path.join(wa.NEWSLETTERS, week + ".md")),
         "stages": stages, "results": results, "next": upcoming, "entry_changes": changes,
         "news": (wa.load_json(os.path.join(wa.DATA, "news", week + ".json")) or {}).get("items") or [],
         "integrity": cases,
     }
-    path = os.path.join(wa.ROOT, "pipeline", "runs", week, "newsletter_input.json")
+    path = os.path.join(wa.ROOT, wa.RUNS_REL, week, "newsletter_input.json")
     wa.save_json(path, out)
     print("Newsletter input written to %s: %d race(s) with results, %d coming up, %d entry change(s), "
           "%d news item(s), %d integrity case(s)." % (os.path.relpath(path, wa.ROOT).replace("\\", "/"), len(results),

@@ -1,0 +1,1181 @@
+{
+ "id": "14175843",
+ "givenName": "Caio",
+ "familyName": "BONFIM",
+ "country": "BRA",
+ "countryName": "Brazil",
+ "birthDate": "1991-03-19",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:21:44",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1262,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:17:37",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "16 FEB 2025",
+   "resultScore": 1243,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20,000 Metres Race Walk",
+   "mark": "1:18:37.9h",
+   "venue": "Centro de Treinamento Paralímpico Brasileiro, São Paulo (BRA)",
+   "date": "31 JUL 2025",
+   "resultScore": 1221,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:25:14",
+   "venue": "Autzen Complex, Eugene, OR (USA)",
+   "date": "24 JUL 2022",
+   "resultScore": 1218,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Track Walk",
+   "mark": "1:24:30.93",
+   "venue": "Estádio Olímpico do Ibirapuera - Ícaro de Castro Melo, São Paulo (BRA)",
+   "date": "23 JUL 2026",
+   "resultScore": 1205,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "50 Kilometres Race Walk",
+   "mark": "3:47:02",
+   "venue": "Estádio Olímpico, Rio de Janeiro (BRA)",
+   "date": "19 AUG 2016",
+   "resultScore": 1180,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "38:55",
+   "venue": "Madrid (ESP)",
+   "date": "01 JUN 2025",
+   "resultScore": 1175,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "18:37.35",
+   "venue": "CNDA, Bragança Paulista (BRA)",
+   "date": "24 APR 2026",
+   "resultScore": 1169,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35,000 Metres Race Walk",
+   "mark": "2:31:09.7h",
+   "venue": "Estádio Olímpico do Ibirapuera - Ícaro de Castro Melo, São Paulo (BRA)",
+   "date": "26 JUL 2026",
+   "resultScore": 1157,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:10:35",
+   "venue": "St Anne's Park, Dublin (IRL)",
+   "date": "20 DEC 2026",
+   "resultScore": 1144,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "39:57.59",
+   "venue": "La Nucia (ESP)",
+   "date": "21 MAY 2022",
+   "resultScore": 1129,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "18:37.35",
+   "venue": "CNDA, Bragança Paulista (BRA)",
+   "date": "24 APR 2026",
+   "resultScore": 1169,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Troféu Adhemar Ferreira da Silva Loterias Caixa de Atletismo",
+   "listPosition": "13"
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "39:31",
+   "venue": "Gran Via, Madrid (ESP)",
+   "date": "31 MAY 2026",
+   "resultScore": 1149,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "V GPI Madrid Marcha Silbo Telecom",
+   "listPosition": "4"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:21:44",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1262,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Japanese Half Marathon Race Walking Championships",
+   "listPosition": "5"
+  },
+  {
+   "discipline": "Half Marathon Track Walk",
+   "mark": "1:24:30.93",
+   "venue": "Estádio Olímpico do Ibirapuera - Ícaro de Castro Melo, São Paulo (BRA)",
+   "date": "23 JUL 2026",
+   "resultScore": 1205,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Brazilian Championships - XLV Troféu Brasil Interclubes Loterias Caixa de Atletismo"
+  },
+  {
+   "discipline": "35,000 Metres Race Walk",
+   "mark": "2:31:09.7h",
+   "venue": "Estádio Olímpico do Ibirapuera - Ícaro de Castro Melo, São Paulo (BRA)",
+   "date": "26 JUL 2026",
+   "resultScore": 1157,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Brazilian Championships - XLV Troféu Brasil Interclubes Loterias Caixa de Atletismo"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:10:35",
+   "venue": "St Anne's Park, Dublin (IRL)",
+   "date": "20 DEC 2026",
+   "resultScore": 1144,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "World Race Walking Tour",
+   "listPosition": "54"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-12-20",
+    "competition": "World Race Walking Tour, St Anne's Park, Dublin",
+    "country": "IRL",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "3:10:35",
+    "score": 1144,
+    "competitionId": "7236472"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-09-23",
+    "competition": "South American Games, CARD Pedro Candioti, Santa Fé",
+    "country": "ARG",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "1:22:31",
+    "score": 1246,
+    "competitionId": "7246486"
+   },
+   {
+    "discipline": "35,000 Metres Race Walk",
+    "date": "2026-07-26",
+    "competition": "Brazilian Championships - XLV Troféu Brasil Interclubes Loterias Caixa de Atletismo, Estádio Olímpico do Ibirapuera - Ícaro de Castro Melo, São Paulo",
+    "country": "BRA",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "2:31:09.7h",
+    "score": 1157,
+    "competitionId": "7237636"
+   },
+   {
+    "discipline": "Half Marathon Track Walk",
+    "date": "2026-07-23",
+    "competition": "Brazilian Championships - XLV Troféu Brasil Interclubes Loterias Caixa de Atletismo, Estádio Olímpico do Ibirapuera - Ícaro de Castro Melo, São Paulo",
+    "country": "BRA",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "1:24:30.93",
+    "score": 1205,
+    "competitionId": "7237636"
+   },
+   {
+    "discipline": "10 Kilometres Race Walk",
+    "date": "2026-05-31",
+    "competition": "V GPI Madrid Marcha Silbo Telecom, Gran Via, Madrid",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "3",
+    "mark": "39:31",
+    "score": 1149,
+    "competitionId": "7231210"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-23",
+    "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "4",
+    "mark": "1:24:08",
+    "score": 1213,
+    "competitionId": "7231428"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-08",
+    "competition": "94th Poděbrady Walking, Kolonáda, Poděbrady",
+    "country": "CZE",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "1:23:40",
+    "score": 1222,
+    "competitionId": "7228658"
+   },
+   {
+    "discipline": "5000 Metres Race Walk",
+    "date": "2026-04-24",
+    "competition": "Troféu Adhemar Ferreira da Silva Loterias Caixa de Atletismo, CNDA, Bragança Paulista",
+    "country": "BRA",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "18:37.35",
+    "score": 1169,
+    "competitionId": "7238043"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-12",
+    "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026, Brasilia",
+    "country": "BRA",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "1:27:36",
+    "score": 1143,
+    "competitionId": "7226164"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-03-01",
+    "competition": "Chinese Race Walking Grand Prix, Taicang",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "1:23:00",
+    "score": 1236,
+    "competitionId": "7232206"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-02-15",
+    "competition": "Japanese Half Marathon Race Walking Championships, Rokko Island Konan Univ. West side, Kobe",
+    "country": "JPN",
+    "category": "C",
+    "race": "F",
+    "place": "5",
+    "mark": "1:21:44",
+    "score": 1262,
+    "competitionId": "7233322"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-01-25",
+    "competition": "Copa Brasil Loterias CAIXA de Marcha Atletica, Esplanada dos Ministérios, Brasilia",
+    "country": "BRA",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "1:27:58",
+    "score": 1136,
+    "competitionId": "7234498"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2011",
+     "mark": "19:47.99",
+     "venue": "Fortaleza (BRA)",
+     "date": "11 MAY 2011"
+    },
+    {
+     "season": "2026",
+     "mark": "18:37.35",
+     "venue": "CNDA, Bragança Paulista (BRA)",
+     "date": "24 APR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2007",
+     "mark": "45:16.88",
+     "venue": "Ostrava (CZE)",
+     "date": "14 JUL 2007"
+    },
+    {
+     "season": "2008",
+     "mark": "42:18.33",
+     "venue": "Zdzisław Krzyszkowiak Stadium, Bydgoszcz (POL)",
+     "date": "11 JUL 2008"
+    },
+    {
+     "season": "2009",
+     "mark": "40:40.0h",
+     "venue": "Blumenau (BRA)",
+     "date": "23 MAY 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "41:32.28",
+     "venue": "Croix-Bleue Medavie Stadium, Moncton (CAN)",
+     "date": "23 JUL 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "42:03.56",
+     "venue": "Campinas (BRA)",
+     "date": "06 NOV 2011"
+    },
+    {
+     "season": "2022",
+     "mark": "39:57.59",
+     "venue": "La Nucia (ESP)",
+     "date": "21 MAY 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2007",
+     "mark": "44:35",
+     "venue": "São Paulo (BRA)",
+     "date": "07 JUL 2007"
+    },
+    {
+     "season": "2008",
+     "mark": "49:19",
+     "venue": "Curitiba (BRA)",
+     "date": "23 FEB 2008"
+    },
+    {
+     "season": "2009",
+     "mark": "43:04",
+     "venue": "San Salvador (ESA)",
+     "date": "01 MAY 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "43:08",
+     "venue": "Cochabamba (BOL)",
+     "date": "07 MAR 2010"
+    },
+    {
+     "season": "2017",
+     "mark": "40:00",
+     "venue": "Suzhou (CHN)",
+     "date": "25 SEP 2017"
+    },
+    {
+     "season": "2022",
+     "mark": "39:13",
+     "venue": "Madrid (ESP)",
+     "date": "16 MAY 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "39:03",
+     "venue": "Madrid (ESP)",
+     "date": "30 APR 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "38:55",
+     "venue": "Madrid (ESP)",
+     "date": "01 JUN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "39:31",
+     "venue": "Gran Via, Madrid (ESP)",
+     "date": "31 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "20,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2009",
+     "mark": "1:30:17.9h",
+     "venue": "São Paulo (BRA)",
+     "date": "08 AUG 2009"
+    },
+    {
+     "season": "2010",
+     "mark": "1:27:21.3h",
+     "venue": "São Paulo (BRA)",
+     "date": "31 JUL 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "1:20:58.5h",
+     "venue": "Buenos Aires (ARG)",
+     "date": "05 JUN 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "1:21:36.0h",
+     "venue": "São Paulo (BRA)",
+     "date": "29 JUN 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "1:23:04.0h",
+     "venue": "Brasilia (BRA)",
+     "date": "05 MAY 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "1:24:49.52",
+     "venue": "São Paulo (BRA)",
+     "date": "02 AUG 2014"
+    },
+    {
+     "season": "2016",
+     "mark": "1:26:40.7h",
+     "venue": "Rio de Janeiro (BRA)",
+     "date": "14 MAY 2016"
+    },
+    {
+     "season": "2020",
+     "mark": "1:23:05.46",
+     "venue": "COTP Stadium, São Paulo (BRA)",
+     "date": "12 DEC 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:20:13.68",
+     "venue": "Bragança Paulista (BRA)",
+     "date": "25 APR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:21:32.25",
+     "venue": "Rio de Janeiro (BRA)",
+     "date": "22 JUN 2022"
+    },
+    {
+     "season": "2024",
+     "mark": "1:19:52.1h",
+     "venue": "Centro de Treinamento Paralímpico Brasileiro, São Paulo (BRA)",
+     "date": "27 JUN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:18:37.9h",
+     "venue": "Centro de Treinamento Paralímpico Brasileiro, São Paulo (BRA)",
+     "date": "31 JUL 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2009",
+     "mark": "1:35:10",
+     "venue": "La Coruña (ESP)",
+     "date": "20 JUN 2009"
+    },
+    {
+     "season": "2011",
+     "mark": "1:23:59",
+     "venue": "Sesto San Giovanni (ITA)",
+     "date": "01 MAY 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "1:22:05",
+     "venue": "Saransk (RUS)",
+     "date": "12 MAY 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "1:22:14",
+     "venue": "La Coruña (ESP)",
+     "date": "01 JUN 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "1:20:28",
+     "venue": "Taicang (CHN)",
+     "date": "04 MAY 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "1:20:44",
+     "venue": "National Stadium, Beijing (CHN)",
+     "date": "23 AUG 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:19:42",
+     "venue": "Estádio Olímpico, Rio de Janeiro (BRA)",
+     "date": "12 AUG 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "1:19:04",
+     "venue": "Olympic Stadium, London (GBR)",
+     "date": "13 AUG 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:25:31",
+     "venue": "Bragança Paulista (BRA)",
+     "date": "15 SEP 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:18:47",
+     "venue": "La Coruña (ESP)",
+     "date": "08 JUN 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:24:33",
+     "venue": "Lima (PER)",
+     "date": "07 MAR 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:20:15",
+     "venue": "COTP Stadium, São Paulo (BRA)",
+     "date": "12 JUN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:18:54",
+     "venue": "Poděbrady (CZE)",
+     "date": "02 APR 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:17:47",
+     "venue": "Hősök tere, Budapest (HUN)",
+     "date": "19 AUG 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:17:44",
+     "venue": "Taicang (CHN)",
+     "date": "03 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:17:37",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "16 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:21:44",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "15 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:31:09.7h",
+     "venue": "Estádio Olímpico do Ibirapuera - Ícaro de Castro Melo, São Paulo (BRA)",
+     "date": "26 JUL 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "2:41:27",
+     "venue": "COTP Stadium, São Paulo (BRA)",
+     "date": "13 JUN 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "2:25:14",
+     "venue": "Autzen Complex, Eugene, OR (USA)",
+     "date": "24 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:27:30",
+     "venue": "Dudince (SVK)",
+     "date": "25 MAR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:27:48",
+     "venue": "St Anne's Park, Dublin (IRL)",
+     "date": "15 DEC 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:28:55",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "13 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "3:10:35",
+     "venue": "St Anne's Park, Dublin (IRL)",
+     "date": "20 DEC 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "50 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "4:01:42",
+     "venue": "San Diego, CA (USA)",
+     "date": "22 NOV 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "3:47:02",
+     "venue": "Estádio Olímpico, Rio de Janeiro (BRA)",
+     "date": "19 AUG 2016"
+    },
+    {
+     "season": "2018",
+     "mark": "3:55:24",
+     "venue": "Melbourne (AUS)",
+     "date": "02 DEC 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "3:57:54",
+     "venue": "Estadio Atlético de la VIDENA, Lima (PER)",
+     "date": "11 AUG 2019"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Olympic Games",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "1:19:09",
+     "date": "01 AUG 2024"
+    },
+    {
+     "place": "4.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "The XXXI Olympic Games",
+     "mark": "1:19:42",
+     "date": "12 AUG 2016"
+    },
+    {
+     "place": "7.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "The XXXIII Olympic Games",
+     "mark": "2:54:08",
+     "date": "07 AUG 2024"
+    }
+   ]
+  },
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "1:18:35",
+     "date": "20 SEP 2025"
+    },
+    {
+     "place": "2.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "2:28:55",
+     "date": "13 SEP 2025"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Budapest 2023",
+     "mark": "1:17:47",
+     "date": "19 AUG 2023"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Championships in Athletics",
+     "mark": "1:19:04",
+     "date": "13 AUG 2017"
+    },
+    {
+     "place": "6.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Oregon 2022",
+     "mark": "1:19:51",
+     "date": "15 JUL 2022"
+    },
+    {
+     "place": "6.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Championships",
+     "mark": "1:20:44",
+     "date": "23 AUG 2015"
+    },
+    {
+     "place": "7.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Oregon 2022",
+     "mark": "2:25:14",
+     "date": "24 JUL 2022"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026",
+     "mark": "1:27:36",
+     "date": "12 APR 2026"
+    },
+    {
+     "place": "5.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "World Athletics Race Walking Team Championships Antalya 2024",
+     "mark": "2:59:55",
+     "date": "21 APR 2024"
+    },
+    {
+     "place": "8.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Muscat 2022",
+     "mark": "2:38:20",
+     "date": "05 MAR 2022"
+    },
+    {
+     "place": "8.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Team Championships",
+     "mark": "1:20:20",
+     "date": "07 MAY 2016"
+    },
+    {
+     "place": "12.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Race Walking Cup",
+     "mark": "1:22:05",
+     "date": "12 MAY 2012"
+    }
+   ]
+  },
+  {
+   "category": "World U20 Championships",
+   "results": [
+    {
+     "place": "4.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "IAAF World Junior Championships",
+     "mark": "41:32.28",
+     "date": "23 JUL 2010"
+    },
+    {
+     "place": "6.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Bydgoszcz IAAF World Junior Championships",
+     "mark": "42:18.33",
+     "date": "11 JUL 2008"
+    }
+   ]
+  },
+  {
+   "category": "South American Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "Cartagena South American Championships",
+     "mark": "1:24:28.73",
+     "date": "06 JUL 2013"
+    },
+    {
+     "place": "4.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "South American Championships",
+     "mark": "1:20:58.5h",
+     "date": "05 JUN 2011"
+    }
+   ]
+  },
+  {
+   "category": "Pan American Games",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Pan American Games",
+     "mark": "1:19:24",
+     "date": "29 OCT 2023"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Pan American Games",
+     "mark": "1:21:57",
+     "date": "04 AUG 2019"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Pan American Games",
+     "mark": "1:24:43",
+     "date": "19 JUL 2015"
+    },
+    {
+     "place": "3.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "Pan American Games",
+     "mark": "3:02:14",
+     "date": "04 NOV 2023"
+    },
+    {
+     "place": "4.",
+     "discipline": "50 Kilometres Race Walk",
+     "competition": "Pan American Games",
+     "mark": "3:57:54",
+     "date": "11 AUG 2019"
+    }
+   ]
+  },
+  {
+   "category": "South American Race Walking Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "South American Race Walking Championships",
+     "mark": "1:24:33",
+     "date": "07 MAR 2020"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "South American Race Walking Championships",
+     "mark": "1:23:59",
+     "date": "17 MAR 2012"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "South American Race Walking Championships",
+     "mark": "1:23:08",
+     "date": "06 FEB 2022"
+    }
+   ]
+  },
+  {
+   "category": "Pan American Race Walking Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Pan American Race Walking Cup",
+     "mark": "1:21:42",
+     "date": "07 MAY 2021"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Arica Pan American Race Walking Cup",
+     "mark": "1:21:26",
+     "date": "09 MAY 2015"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Guatemala City Pan American Race Walking Cup",
+     "mark": "1:25:27",
+     "date": "25 MAY 2013"
+    }
+   ]
+  },
+  {
+   "category": "Ibero-American Championships ",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "Rio de Janeiro Ibero-American Championships",
+     "mark": "1:26:40.7h",
+     "date": "14 MAY 2016"
+    },
+    {
+     "place": "2.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Ibero American Athletics Championships",
+     "mark": "39:57.59",
+     "date": "21 MAY 2022"
+    }
+   ]
+  },
+  {
+   "category": "South American U23 Championships",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "Medellín South American U23 Championships",
+     "mark": "1:33:05.1h",
+     "date": "21 MAR 2010"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "35,000 Metres Race Walk",
+     "competition": "Brazilian Championships - XLV Troféu Brasil Interclubes Loterias Caixa de Atletismo",
+     "mark": "2:31:09.7h",
+     "date": "26 JUL 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Track Walk",
+     "competition": "Brazilian Championships - XLV Troféu Brasil Interclubes Loterias Caixa de Atletismo",
+     "mark": "1:24:30.93",
+     "date": "23 JUL 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "1:18:37.9h",
+     "date": "31 JUL 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "1:19:52.1h",
+     "date": "27 JUN 2024"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "2:34:47",
+     "date": "09 JUL 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "1:20:55",
+     "date": "06 JUL 2023"
+    },
+    {
+     "place": "1.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "1:21:32.25",
+     "date": "22 JUN 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "Brazilian Race Walking Championships",
+     "mark": "2:33:57",
+     "date": "09 JAN 2022"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "2:41:27",
+     "date": "13 JUN 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "1:20:15",
+     "date": "12 JUN 2021"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Brazilian 20km and 35km Race Walking Championships",
+     "mark": "1:25:43",
+     "date": "16 FEB 2020"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "1:24:32",
+     "date": "31 AUG 2019"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Brazilian 20km Race Walking Championships",
+     "mark": "1:23:26",
+     "date": "17 MAR 2019"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "1:25:31",
+     "date": "15 SEP 2018"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "São Bernardo do Campo Brazilian Championships",
+     "mark": "1:21:25",
+     "date": "10 JUN 2017"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Brazilian Championships",
+     "mark": "1:23:26",
+     "date": "02 JUL 2016"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Sao Paulo Brazilian Championships",
+     "mark": "1:26:19",
+     "date": "07 JUN 2013"
+    },
+    {
+     "place": "1.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "Sao Paulo Brazilian Championships",
+     "mark": "1:21:36.0h",
+     "date": "29 JUN 2012"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Brazilian Race Walking Championships",
+     "mark": "1:21:48",
+     "date": "09 MAR 2025"
+    }
+   ]
+  },
+  {
+   "category": "South American Games",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "South American Games",
+     "mark": "1:22:31",
+     "date": "23 SEP 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "South American Games",
+     "mark": "2:34:17",
+     "date": "14 OCT 2022"
+    },
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "South American Games",
+     "mark": "1:21:01",
+     "date": "12 OCT 2022"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 20km Race Walking",
+   "place": 1,
+   "rankingScore": 1334
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 49,
+   "rankingScore": 1372
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/caio-bonfim-14175843"
+}
