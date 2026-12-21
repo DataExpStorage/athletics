@@ -553,6 +553,58 @@ Tiruye Mesfin, Ruth Chepngetich, Cornelius Kibet Kiplagat, Judy Jelagat Kemboi).
 Jepchirchir's ban was reported in the news on 19 November 2026 but was not yet in the AIU
 tables.
 
+## 5c. Press register and press index
+
+The sources the news stage reads beyond World Athletics, organisers and the AIU are listed
+in `config/press_sources.json` (road running; race walking has none yet). The plan behind
+it is `docs/plans/newsletter-broader-sources.md`.
+
+| Field | Meaning |
+|---|---|
+| `access` | `feed`: read every week by `scripts/fetch_press.py`. `page`: no usable feed; the news stage opens the page itself. `blocked`: could not be read on the date in the note; not tried |
+| `kind`, `grade` | specialist, national, federation, organiser or agency; graded official or reported as in section 1 |
+| `language` | two-letter code; titles in the register's `translate` languages get an English title (see the weekly press review below) |
+| `match` | which feed items are kept: `names` (only those naming an athlete in focus or a race near today), `running` (also those with a road-running word of the language, from `keywords`), `all` |
+
+**The press reader** (`scripts/fetch_press.py`, part of `fetch_all.py`, optional) keeps 21
+days of items in `data/press_index.json`: source, title, link, date, a short plain-text
+summary, the athletes in focus and the races it names. It never stores article text.
+- Athletes are matched by every word of the family name and one word of the given name,
+  accents ignored. Amharic and Japanese sources write names in their own scripts, so they
+  are kept by their running words and scanned by the news stage.
+- Races are matched by name, or by city together with a word for their distance.
+- Tags are hints for the news stage, which opens the article before using anything from
+  it (principle 2). An item from a site the agents cannot open (see the register's
+  notes) cannot be cited.
+
+State on 21 December 2026:
+- **Register:** 38 sources (29 feeds, 5 pages, 4 blocked) in English, Swahili, Amharic,
+  Japanese, Spanish, Italian, French, German and Portuguese.
+- **First run:** 95 items, 18 of them naming athletes in focus.
+- **Not usable:** social networks (Instagram, X, Facebook, TikTok, Strava, YouTube) need a
+  login, so they are not in the register; athletes' posts reach the tracker only when the
+  press quotes them. Agency sites have little dated news and serve the team stage
+  instead.
+
+To add a source, test its feed with the reader and record what you found in `note`, with
+the date. A feed that fails, or a press outlet with nothing in the window, prints a
+warning in the fetch summary.
+
+**The weekly press review** is the dashboard page `#/press/<week>`, linked under each
+newsletter. The newsletter itself does not change.
+- Each item in the index has `firstSeen`, the day the reader first stored it. Every run
+  writes `data/press/<ISO week>.json` with the items first seen in that week, so an
+  article is in one weekly review only. A later run in the same week rewrites that
+  week's file; earlier weeks stay as they were.
+- The 21-day window remembers what was already shown: an article that leaves a feed and
+  comes back is not new again, and an article older than 21 days is never stored.
+- **English titles:** the register's `translate` languages (`ja`, `sw`, `am`) get an
+  English title from the `press` stage (`athletics-press`, run by the `athletics-translator`
+  agent: files only, no web). They are kept in `data/press_translations.json`, keyed by
+  the item's url, so a title is translated once. A title that reads like an instruction,
+  or cannot be translated with confidence, is recorded under `skipped` with the reason.
+  The translation adds nothing to the title; the reviewer checks that.
+
 ## 6. Continuing into 2027 and later seasons
 
 The work in this document does not end with a season. Each season brings a new set of

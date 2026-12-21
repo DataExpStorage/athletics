@@ -137,6 +137,7 @@ td.nowrap { white-space: nowrap; }
 .news h1 { font-size: 21px; }
 .news h2 { margin-top: 20px; }
 .news li { margin-bottom: 6px; }
+.news .translation { color: var(--muted); font-size: 13.5px; margin-top: 2px; }
 .back { display: inline-block; margin-bottom: 10px; font-size: 13.5px; }
 
 .tiles.two { grid-template-columns: 1fr 1fr; }

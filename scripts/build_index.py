@@ -327,6 +327,49 @@ def build_focus():
     return out
 
 
+def build_press(races):
+    """site/data/<discipline>/press/<week>.json from each weekly press review
+    (data/press/<week>.json), with the English titles of data/press_translations.json and
+    the register's details of each source. Returns the weeks, newest first."""
+    out_dir = os.path.join(SITE_DATA, "press")
+    if os.path.isdir(out_dir):
+        shutil.rmtree(out_dir)
+    reg = wa.load_json(os.path.join(wa.DCONFIG, "press_sources.json")) or {}
+    snapshots = sorted(glob.glob(os.path.join(wa.DATA, "press", "*.json")), reverse=True)
+    if not reg or not snapshots:
+        return []
+    os.makedirs(out_dir)
+    titles = (wa.load_json(os.path.join(wa.DATA, "press_translations.json")) or {}).get("titles") or {}
+    race_by_id = dict((str(r["id"]), r) for r in races)
+    weeks = []
+    for path in snapshots:
+        snap = wa.load_json(path) or {}
+        week = os.path.splitext(os.path.basename(path))[0]
+        status = snap.get("sources") or {}
+        sources = []
+        for src in reg.get("sources") or []:
+            row = dict((k, src.get(k)) for k in ("id", "name", "country", "language", "access", "match", "url"))
+            row.update(dict((k, (status.get(src["id"]) or {}).get(k)) for k in ("status", "listed", "new", "newest")))
+            sources.append(row)
+        items, tagged_races = [], {}
+        for it in snap.get("items") or []:
+            item = dict((k, it.get(k)) for k in ("source", "language", "title", "url", "date", "athletes", "races"))
+            en = (titles.get(it.get("url")) or {}).get("en")
+            if en:
+                item["titleEn"] = en
+            items.append(item)
+            for rid in it.get("races") or []:
+                r = race_by_id.get(str(rid))
+                if r:
+                    tagged_races[str(rid)] = {"name": r["name"], "date": r["startDate"]}
+        wa.save_json(os.path.join(out_dir, week + ".json"), {
+            "week": week, "updated": snap.get("updated"), "keep_from": snap.get("keep_from"),
+            "sources": sources, "races": tagged_races, "items": items,
+        })
+        weeks.append(week)
+    return weeks
+
+
 def write_discipline_list():
     """site/data/disciplines.json: every discipline whose site data has been built."""
     base = os.path.dirname(SITE_DATA)
@@ -463,6 +506,8 @@ def main():
         "frozenProfiles": sorted(set(athlete_ids) - set(update_focus.kept_up_to_date())),
         "focus": build_focus(),
         "newsletters": newsletters,
+        # weekly press reviews (site/data/<discipline>/press/<week>.json), newest first
+        "pressWeeks": build_press(races),
         # result rows and top-list rows marked "dq" point into this list
         "integrity": cases,
     })

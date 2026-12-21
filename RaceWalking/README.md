@@ -37,7 +37,7 @@ Every script takes `--discipline race-walking`; without it, it works on road run
 
 ## Weekly run
 
-`/athletics-weekly race-walking` in Claude Code runs the same nine stages as road running,
+`/athletics-weekly race-walking` in Claude Code runs the same ten stages as road running,
 with the prize-money stage skipped (little prize money is published for race walking;
 `prize_money` in its settings is the one switch). The
 weekly cloud routine uses `routine/race_walking_prompt.md`.

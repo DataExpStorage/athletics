@@ -1,6 +1,6 @@
 ---
 name: athletics-fetch
-description: Pipeline stage. Runs scripts/fetch_all.py, which brings in the latest calendar, race results, season top lists, focus lists, the index of World Athletics race reports, exchange rates and the AIU's decision tables (athlete profiles come from the twice-daily batches). One fixed script; no research. Run by the athletics-weekly skill, or alone to refresh the data.
+description: Pipeline stage. Runs scripts/fetch_all.py, which brings in the latest calendar, race results, season top lists, focus lists, the index of World Athletics race reports, the press index (news feeds of the press register), exchange rates and the AIU's decision tables (athlete profiles come from the twice-daily batches). One fixed script; no research. Run by the athletics-weekly skill, or alone to refresh the data.
 argument-hint: "[discipline, default road-running]"
 allowed-tools: Bash(python scripts/fetch_all.py), Bash(python scripts/fetch_all.py --build), Bash(python scripts/fetch_all.py --discipline *), Bash(python scripts/fetch_all.py --build --discipline *)
 ---

@@ -2,6 +2,7 @@
  "_about": "The weekly pipeline: its stages, in order. For each stage: 'paths' are the only files it may create or change; 'checks' are the validations (scripts/validate.py) its output must pass; 'review' says whether the read-only reviewer also looks at it ('strict' sends it to the stricter reviewer); 'needs' are stages that must have passed before it starts; 'work' names the part of the work list (scripts/status.py) the stage must handle, so the gate can tell a stage that did nothing from one that had nothing to do. scripts/check_stage.py enforces all of this. A failed newsletter never holds back the research: publish needs only fetch. The stages are the same for every discipline. Every path is relative to the discipline's folder ('root' in config/disciplines/<discipline>.json: the repository root for road running, RaceWalking/ for race walking); a run works on one discipline and may change nothing outside its folder. 'disciplines' lists stages a discipline does not use: check_stage.py start records them as skipped. The prize-money stage is also off for a discipline whose settings say \"prize_money\": false (race walking).",
  "order": [
   "fetch",
+  "press",
   "news",
   "integrity",
   "reports",
@@ -14,7 +15,7 @@
  "stages": {
   "fetch": {
    "skill": "athletics-fetch",
-   "does": "Runs scripts/fetch_all.py: calendar, results, focus lists, report index, exchange rates, AIU decision tables (profiles come from the twice-daily batches).",
+   "does": "Runs scripts/fetch_all.py: calendar, results, focus lists, report index, press index, exchange rates, AIU decision tables (profiles come from the twice-daily batches).",
    "paths": [
     "data/calendar/*.json",
     "data/results/*.json",
@@ -25,7 +26,9 @@
     "data/integrity/decision_files.json",
     "data/integrity/decisions/*.txt",
     "data/exchange_rates.json",
-    "data/reports_index.json"
+    "data/reports_index.json",
+    "data/press_index.json",
+    "data/press/*.json"
    ],
    "checks": [
     "fetched",
@@ -34,6 +37,23 @@
    ],
    "review": false,
    "needs": []
+  },
+  "press": {
+   "skill": "athletics-press",
+   "does": "Translates into English the titles of press items in the languages the press register names (Japanese, Swahili, Amharic), for the weekly press review page.",
+   "paths": [
+    "data/press_translations.json"
+   ],
+   "checks": [
+    "press"
+   ],
+   "review": true,
+   "needs": [
+    "fetch"
+   ],
+   "work": [
+    "press.to_translate"
+   ]
   },
   "news": {
    "skill": "athletics-news",

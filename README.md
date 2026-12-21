@@ -83,8 +83,8 @@ Needs Python 3.7 or newer; no extra packages.
 
 ## The weekly pipeline
 
-The weekly work runs as nine stages, each a skill in `.claude/skills/` with a checker
-after it: fetch, news, integrity, reports, prize-money, entries, team, newsletter, publish. In
+The weekly work runs as ten stages, each a skill in `.claude/skills/` with a checker
+after it: fetch, press (English titles for the press review), news, integrity, reports, prize-money, entries, team, newsletter, publish. In
 Claude Code, run `/athletics-weekly` in this folder (road running) or
 `/athletics-weekly race-walking`. A single stage can be run alone, for example
 `/athletics-reports 7235563`. A run works on one discipline and may change nothing outside
