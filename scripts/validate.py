@@ -602,6 +602,7 @@ def check_fetched(c):
             if not str(a.get("url", "")).startswith("https://worldathletics.org/") and \
                     not str(a.get("url", "")).startswith("https://www.worldathletics.org/"):
                 c.fail("article %s: url is not a World Athletics page" % a["slug"])
+    check_press(c)
     path = os.path.join(DATA, "integrity", "aiu.json")
     if os.path.exists(path):
         aiu = load(c, path)
@@ -725,6 +726,129 @@ def check_fetched(c):
                 c.fail("representative holds more than name, country and website")
         if re.search(r"[\w.+-]+@[\w-]+\.[\w.-]+", json.dumps(prof)):
             c.fail("contains an e-mail address")
+
+
+PRESS_ACCESS = ("feed", "page", "blocked")
+PRESS_KINDS = ("specialist", "national", "federation", "organiser", "agency")
+PRESS_MATCH = ("names", "running", "all")
+LANGUAGE = re.compile(r"^[a-z]{2}$")
+ISO_WEEK = re.compile(r"^\d{4}-W\d{2}$")
+
+
+def check_press(c):
+    """The press register (config/press_sources.json, edited by hand) and the press index
+    the press reader writes from it (data/press_index.json: untrusted feed text)."""
+    reg_path = os.path.join(wa.DCONFIG, "press_sources.json")
+    ids = set()
+    if os.path.exists(reg_path):
+        c.where = wa.rel(reg_path)
+        reg = load(c, reg_path)
+        sources = reg.get("sources") if isinstance(reg, dict) else None
+        if not isinstance(sources, list) or not sources:
+            c.fail("sources must be a non-empty list")
+            sources = []
+        for s in sources:
+            if not isinstance(s, dict) or not re.match(r"^[a-z0-9_]{2,40}$", str(s.get("id"))):
+                c.fail("a source has no plain id (lower case, digits, _)")
+                continue
+            if s["id"] in ids:
+                c.fail("source %s is listed twice" % s["id"])
+            ids.add(s["id"])
+            c.text(s.get("name"), "source %s name" % s["id"], required=True)
+            if s.get("access") not in PRESS_ACCESS:
+                c.fail("source %s: access must be one of %s" % (s["id"], ", ".join(PRESS_ACCESS)))
+            if s.get("kind") not in PRESS_KINDS:
+                c.fail("source %s: kind must be one of %s" % (s["id"], ", ".join(PRESS_KINDS)))
+            if s.get("grade") not in ("official", "reported"):
+                c.fail("source %s: grade must be official or reported" % s["id"])
+            if not LANGUAGE.match(str(s.get("language"))):
+                c.fail("source %s: language must be a two-letter code" % s["id"])
+            c.url(s.get("url"), "source %s url" % s["id"], required=True)
+            if s.get("access") == "feed":
+                c.url(s.get("feed"), "source %s feed" % s["id"], required=True)
+                if s.get("match") not in PRESS_MATCH:
+                    c.fail("source %s: match must be one of %s" % (s["id"], ", ".join(PRESS_MATCH)))
+        for lang, words in ((reg.get("keywords") or {}) if isinstance(reg, dict) else {}).items():
+            if not LANGUAGE.match(lang) or not isinstance(words, list) or not all(isinstance(w, str) and w for w in words):
+                c.fail("keywords: %r must be a two-letter language with a list of words" % lang)
+        translate = reg.get("translate", []) if isinstance(reg, dict) else []
+        if not isinstance(translate, list) or not all(LANGUAGE.match(str(x)) for x in translate):
+            c.fail("translate must be a list of two-letter languages")
+    known_urls = set()
+    path = os.path.join(DATA, "press_index.json")
+    if os.path.exists(path):
+        c.where = wa.droot_path("data/press_index.json")
+        known_urls |= check_press_items(c, load(c, path), ids)
+    for path in sorted(glob.glob(os.path.join(DATA, "press", "*.json"))):
+        c.where = wa.rel(path)
+        name = os.path.basename(path)[:-5]
+        if not ISO_WEEK.match(name):
+            c.fail("a press review file is named by its ISO week, like 2026-W52.json")
+        snap = load(c, path)
+        if isinstance(snap, dict) and snap.get("week") != name:
+            c.fail("week %r does not match the file name" % snap.get("week"))
+        known_urls |= check_press_items(c, snap, ids)
+    path = os.path.join(DATA, "press_translations.json")
+    if os.path.exists(path):
+        c.where = wa.droot_path("data/press_translations.json")
+        tr = load(c, path)
+        titles = tr.get("titles") if isinstance(tr, dict) else None
+        if not isinstance(titles, dict):
+            c.fail("titles must be an object: item url -> translation")
+            titles = {}
+        for url, t in titles.items():
+            label = "translation of %s" % url[:80]
+            if not URL.match(url):
+                c.fail("%s: the key must be a plain http(s) url" % label)
+            elif url not in known_urls:
+                c.fail("%s: no press item has this url" % label)
+            if not isinstance(t, dict):
+                c.fail("%s must be an object" % label)
+                continue
+            c.text(t.get("en"), label + " (en)", required=True)
+            en = t.get("en") if isinstance(t.get("en"), str) else ""
+            if MARKUP.search(en):
+                c.fail("%s: contains HTML markup" % label)
+            if len(en) > 300:
+                c.fail("%s: longer than 300 characters" % label)
+            if not LANGUAGE.match(str(t.get("language"))):
+                c.fail("%s: language must be a two-letter code" % label)
+            c.date(t.get("translated"), label + " date")
+        skipped = tr.get("skipped", {}) if isinstance(tr, dict) else {}
+        if not isinstance(skipped, dict):
+            c.fail("skipped must be an object: item url -> reason")
+            skipped = {}
+        for url, why in skipped.items():
+            if url not in known_urls:
+                c.fail("skipped %s: no press item has this url" % url[:80])
+            c.text(why, "reason for skipping %s" % url[:80], required=True)
+            if isinstance(why, str) and (MARKUP.search(why) or len(why) > 300):
+                c.fail("reason for skipping %s: markup or longer than 300 characters" % url[:80])
+
+
+def check_press_items(c, idx, ids):
+    """The items of the press index or of a weekly press review; returns their urls."""
+    urls = set()
+    for item in (idx.get("items") or []) if isinstance(idx, dict) else []:
+        if not isinstance(item, dict) or not URL.match(str(item.get("url"))):
+            c.fail("an item has no plain http(s) url")
+            continue
+        urls.add(item["url"])
+        label = "item %s" % item["url"][:80]
+        if ids and item.get("source") not in ids:
+            c.fail("%s: source %r is not in the register" % (label, item.get("source")))
+        c.text(item.get("title"), label + " title", required=True)
+        c.text(item.get("summary"), label + " summary")
+        if MARKUP.search((item.get("title") or "") + " " + (item.get("summary") or "")):
+            c.fail("%s: contains HTML markup" % label)
+        c.date(item.get("date"), label + " date")
+        for a in item.get("athletes") or []:
+            c.digits(str((a or {}).get("id")), label + " athlete id")
+        for r in item.get("races") or []:
+            if not isinstance(r, int) or isinstance(r, bool):
+                c.fail("%s: race ids must be numbers" % label)
+        c.date(item.get("firstSeen"), label + " firstSeen", required=False)
+    return urls
 
 
 def check_links(c):
@@ -995,6 +1119,7 @@ CHECKS = {
     "news": check_news,
     "newsletters": check_newsletters,
     "fetched": check_fetched,
+    "press": check_press,         # also part of "fetched"; on its own for the press stage
     "links": check_links,
     "focus": check_focus,
     "integrity": check_integrity,

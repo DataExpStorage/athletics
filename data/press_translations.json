@@ -1,0 +1,26 @@
+{
+ "_about": "English titles of press items in other languages, keyed by the item's url (data/press_index.json); written by the press stage, shown on the weekly press review page. 'skipped': items not translated, with the reason.",
+ "titles": {
+  "https://www.rikujyokyogi.co.jp/archives/226082": {
+   "en": "Berlin Marathon third-placer Geay runs 1:12:02, 20-year-old Alemayehu wins the women's race / Kolkata 25km",
+   "language": "ja",
+   "translated": "2026-12-21"
+  },
+  "https://www.rikujyokyogi.co.jp/archives/226059": {
+   "en": "Hayato Katsuki wins marathon race walk in 3:00:53, Kazuo Takahashi takes the half race walk too / WA Race Walking Tour",
+   "language": "ja",
+   "translated": "2026-12-21"
+  },
+  "https://www.rikujyokyogi.co.jp/archives/226016": {
+   "en": "Akidoru's fifth straight win! Mizuki Nishimura third as top Japanese with a personal best, Honami Maeda 11th, Rina Sasaki second in the 10km / Sanyo Women's Road Race",
+   "language": "ja",
+   "translated": "2026-12-21"
+  },
+  "https://www.rikujyokyogi.co.jp/archives/225763": {
+   "en": "Race walk on New Year's Day: 2026 MVP Hayato Katsuki, Yukiko Umeno, Ayane Yanai, Maika Yarai and others entered, held 1 Jan on a loop in front of the Picture Gallery, Tokyo",
+   "language": "ja",
+   "translated": "2026-12-21"
+  }
+ },
+ "skipped": {}
+}

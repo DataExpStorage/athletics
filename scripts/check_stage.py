@@ -254,7 +254,9 @@ def work_items(spec, worklist):
 
 
 def item_id(it):
-    return str(it.get("athleteId") if it.get("athleteId") is not None else it.get("id"))
+    if it.get("athleteId") is not None:
+        return str(it["athleteId"])
+    return str(it.get("id") if it.get("id") is not None else it.get("url"))
 
 
 def was_handled(stage, part, it, inside, since):
@@ -271,6 +273,9 @@ def was_handled(stage, part, it, inside, since):
         return wa.droot_path("data/entries/%s.json" % i) in inside
     if stage == "team":
         return wa.droot_path("data/team/%s.json" % i) in inside
+    if stage == "press":
+        doc = wa.load_json(os.path.join(wa.DATA, "press_translations.json")) or {}
+        return i in (doc.get("titles") or {}) or i in (doc.get("skipped") or {})
     if stage == "integrity":
         doc = wa.load_json(os.path.join(wa.DATA, "integrity", "cases.json")) or {}
         cases = [c for c in doc.get("cases") or [] if str(c.get("athleteId")) == i]

@@ -183,6 +183,7 @@ folder for its files (`root` in the settings): the repository root for road runn
 | `scripts/fetch_athletes.py` | Profiles of the athletes in focus → `data/athletes/<athleteId>.json` |
 | `scripts/profile_batch.py` | One scheduled batch of profiles: fetch, check, commit, log |
 | `scripts/fetch_reports.py` | Saves recent World Athletics report texts to the local cache for reading; `--index-only` keeps their titles, dates and addresses (no text) in `data/reports_index.json` |
+| `scripts/fetch_press.py` | The press reader: reads the news feeds in `config/press_sources.json` and keeps 21 days of items about the athletes in focus, races near today and road running in `data/press_index.json` (titles, links, dates, short summaries; no article text), each with the day it was first seen; writes the week's new items to `data/press/<ISO week>.json`, the weekly press review |
 | `scripts/fetch_all.py` | Runs every fetch script in order with one summary; a failed core fetch (calendar, results, focus) fails, an optional one warns |
 | `scripts/publish.py` | The publish stage: gate, build, one commit, rebase on origin/main, push (never forced) |
 | `scripts/integrity_prepare.py` | Copies AIU status changes and filed appeals into `cases.json` before the integrity researcher starts |
@@ -314,7 +315,8 @@ to their page.
 | Athlete | `#/athlete/<id>` | Team (coach, manager, agency, shoe sponsor); season bests or full personal bests; priority races with place, time and prize; known prize money total; how the races went; race plans and withdrawals; season results, bests by season and honours when a profile exists |
 | People | `#/people` | Coaches, managers, agencies and shoe sponsors of the athletes with profiles, with the number of athletes each |
 | Coach, manager, agency, shoe sponsor | `#/coach/<name>`, `#/manager/<name>`, `#/agency/<name>`, `#/shoe/<name>` | The athletes associated with that person, agency or brand, their other team members, and how each link is known |
-| Newsletter | `#/news`, `#/news/<week>` | The latest issue in full, links to the older and newer issue, and a list of every issue by year |
+| Newsletter | `#/news`, `#/news/<week>` | The latest issue in full, links to the older and newer issue, and a list of every issue by year; a link to the week's press review when there is one |
+| Press review | `#/press/<week>` | Reached from the newsletter (road running). The press items first seen that week: the sources table, the items naming athletes in focus or races grouped by race and by athlete (an item under each tag it has), then the other items by source; Japanese, Swahili and Amharic titles with their English translation under them. Each article is in one weekly review only |
 
 Display rules:
 
@@ -378,7 +380,7 @@ Display rules:
 
 ### The weekly pipeline
 
-The weekly work is a pipeline of nine stages. Each stage is a saved skill
+The weekly work is a pipeline of ten stages. Each stage is a saved skill
 (`.claude/skills/athletics-<stage>/`) with only the tools it needs, and each is followed
 by a checker before the next stage may use its output. Whatever a script can decide
 (fetching, counting work, skipping, copying table rows, gathering the newsletter's
@@ -388,7 +390,8 @@ that keeps the quality.
 
 | # | Stage | Skill | Run by | Model / effort | May write |
 |---|---|---|---|---|---|
-| 1 | fetch | `athletics-fetch` | `scripts/fetch_all.py` | script | `data/calendar/`, `results/`, `toplists/`, `focus/`, `integrity/aiu.json`, `integrity/decisions/`, `exchange_rates.json`, `reports_index.json` |
+| 1 | fetch | `athletics-fetch` | `scripts/fetch_all.py` | script | `data/calendar/`, `results/`, `toplists/`, `focus/`, `integrity/aiu.json`, `integrity/decisions/`, `exchange_rates.json`, `reports_index.json`, `press_index.json`, `press/` |
+| 1b | press | `athletics-press` | `athletics-translator` | sonnet / low | `data/press_translations.json` |
 | 2 | news | `athletics-news` | `athletics-researcher` | sonnet / medium | `data/news/<week>.json` |
 | 3 | integrity | `athletics-integrity` | `scripts/integrity_prepare.py`, then `athletics-researcher-deep` | opus / high | `data/integrity/cases.json` |
 | 4 | reports | `athletics-reports` | `athletics-researcher` | sonnet / medium | `data/reports/`, `data/reports_searched.json` |

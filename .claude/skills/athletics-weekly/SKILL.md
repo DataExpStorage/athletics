@@ -1,6 +1,6 @@
 ---
 name: athletics-weekly
-description: Runs the whole weekly Athletics tracker update as a pipeline of stages (fetch, news, integrity decisions, race reports, prize money, entries, athlete teams, newsletter, publish), with a checker after every stage. Use when asked to run the weekly update, the weekly pipeline, or to produce this week's newsletter.
+description: Runs the whole weekly Athletics tracker update as a pipeline of stages (fetch, press titles, news, integrity decisions, race reports, prize money, entries, athlete teams, newsletter, publish), with a checker after every stage. Use when asked to run the weekly update, the weekly pipeline, or to produce this week's newsletter.
 argument-hint: "[discipline, default road-running] [no-fetch]"
 allowed-tools: Bash(python scripts/check_stage.py *), Bash(python scripts/integrity_prepare.py *), Bash(python scripts/newsletter_input.py *), Skill
 model: sonnet
@@ -66,7 +66,7 @@ newsletter; a run works on one discipline only.
    It writes the work list, records "skipped - nothing to do" for stages without work and
    prints the counts. A stage it skipped is done; do not run it.
 
-4. **Research stages**, in this order: `news`, `integrity`, `reports`, `prize-money`,
+4. **Research stages**, in this order: `press`, `news`, `integrity`, `reports`, `prize-money`,
    `entries`, `team`. Before `integrity`, run `python scripts/check_stage.py plan` once
    more (the week's news can add to the integrity work list). For each stage not
    skipped:
@@ -78,7 +78,7 @@ newsletter; a run works on one discipline only.
         with the week.
       - `team`: run the `athletics-team-verify` skill with the week, then the
         `athletics-team` skill with the week (both write the same stage's files).
-      - otherwise the stage's skill (`athletics-news`, `athletics-reports`,
+      - otherwise the stage's skill (`athletics-press`, `athletics-news`, `athletics-reports`,
         `athletics-prize-money`, `athletics-entries`) with the week as argument.
    c. `python scripts/check_stage.py gate <stage>`
       - "PASSED": go to the next stage.

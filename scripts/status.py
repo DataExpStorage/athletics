@@ -30,6 +30,7 @@ REPORT_RETRY_DAYS = 28      # likewise a race whose World Athletics report was s
 ENTRIES_SOON_DAYS = 14      # upcoming races this close are checked for entries every week...
 ENTRIES_RECHECK_DAYS = 14   # ...further ones only when their file was last checked this long ago
 ENTRIES_UPCOMING_PER_RUN = 8
+PRESS_TRANSLATE_PER_RUN = 40  # press titles translated in one run (Japanese, Swahili, Amharic)
 AIU_MAX_AGE_DAYS = 8        # the AIU tables are fetched weekly; older means the fetch is failing
 DOPING_WORDS = ("ban", "doping", "suspen", "annul", "disqualif", "aiu", "integrity", "epo", "anti-doping")
 
@@ -271,6 +272,21 @@ def checks_for_owner():
     return out
 
 
+def press_work():
+    """Press items in a language the register asks to translate (config/press_sources.json
+    'translate') whose title has no English translation yet (data/press_translations.json)."""
+    reg = wa.load_json(os.path.join(wa.DCONFIG, "press_sources.json")) or {}
+    langs = set(reg.get("translate") or [])
+    if not langs:
+        return {"to_translate": []}
+    done = (wa.load_json(os.path.join(wa.DATA, "press_translations.json")) or {}).get("titles") or {}
+    items = (wa.load_json(os.path.join(wa.DATA, "press_index.json")) or {}).get("items") or []
+    todo = [{"url": i["url"], "language": i.get("language"), "source": i.get("source"), "title": i.get("title")}
+            for i in items if i.get("language") in langs and i.get("url") not in done]
+    return {"to_translate": todo[:PRESS_TRANSLATE_PER_RUN],
+            "waiting": max(0, len(todo) - PRESS_TRANSLATE_PER_RUN)}
+
+
 def work_list():
     """What each research stage should look at in this run: this week's items first,
     then a few from the backlog (most important and most recent first)."""
@@ -363,6 +379,7 @@ def work_list():
                  "waiting": max(0, len(no_team) - TEAM_NEW_PER_RUN)},
         "calendar": calendar,
         "integrity": integrity_work(),
+        "press": press_work(),
         "health": health(rows),
     }
 

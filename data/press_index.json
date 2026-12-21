@@ -1,0 +1,1440 @@
+{
+ "updated": "2026-12-21",
+ "register": "config/press_sources.json",
+ "keep_from": "2026-11-30",
+ "sources": {
+  "letsrun": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 6,
+   "newest": "2026-12-18",
+   "checked": "2026-12-21"
+  },
+  "athleticsweekly": {
+   "status": "ok",
+   "listed": 8,
+   "kept": 0,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "runnersworld": {
+   "status": "ok",
+   "listed": 50,
+   "kept": 1,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "runblogrun": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 1,
+   "newest": "2026-12-20",
+   "checked": "2026-12-21"
+  },
+  "tfn": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 2,
+   "newest": "2026-12-18",
+   "checked": "2026-12-21"
+  },
+  "marathonhandbook": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 10,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "canadianrunning": {
+   "status": "ok",
+   "listed": 9,
+   "kept": 3,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "fastrunning": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 2,
+   "newest": "2026-12-06",
+   "checked": "2026-12-21"
+  },
+  "japanrunningnews": {
+   "status": "ok",
+   "listed": 25,
+   "kept": 8,
+   "newest": "2026-12-16",
+   "checked": "2026-12-21"
+  },
+  "athleticskenya": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 5,
+   "newest": "2026-12-19",
+   "checked": "2026-12-21"
+  },
+  "capitalfm": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 7,
+   "newest": "2026-12-08",
+   "checked": "2026-12-21"
+  },
+  "standard": {
+   "status": "ok",
+   "listed": 30,
+   "kept": 1,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "kenyans": {
+   "status": "ok",
+   "listed": 20,
+   "kept": 0,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "taifaleo": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 0,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "ethiopianrun": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 0,
+   "newest": "2026-11-23",
+   "checked": "2026-12-21"
+  },
+  "fana": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 0,
+   "newest": "2026-12-20",
+   "checked": "2026-12-21"
+  },
+  "rikujyokyogi": {
+   "status": "ok",
+   "listed": 50,
+   "kept": 4,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "marca": {
+   "status": "ok",
+   "listed": 50,
+   "kept": 19,
+   "newest": "2026-12-20",
+   "checked": "2026-12-21"
+  },
+  "as": {
+   "status": "ok",
+   "listed": 27,
+   "kept": 9,
+   "newest": "2026-12-20",
+   "checked": "2026-12-21"
+  },
+  "runnersworld_es": {
+   "status": "ok",
+   "listed": 45,
+   "kept": 3,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "corricolari": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 1,
+   "newest": "2026-12-17",
+   "checked": "2026-12-21"
+  },
+  "atleticalive": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 0,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "queenatletica": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 0,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "urun": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 3,
+   "newest": "2026-12-17",
+   "checked": "2026-12-21"
+  },
+  "jogging_intl": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 5,
+   "newest": "2026-12-15",
+   "checked": "2026-12-21"
+  },
+  "leichtathletik": {
+   "status": "ok",
+   "listed": 25,
+   "kept": 1,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "runnersworld_de": {
+   "status": "ok",
+   "listed": 20,
+   "kept": 0,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "contrarelogio": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 4,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  "portugalrunning": {
+   "status": "ok",
+   "listed": 30,
+   "kept": 0,
+   "newest": "2026-12-21",
+   "checked": "2026-12-21"
+  }
+ },
+ "items": [
+  {
+   "source": "standard",
+   "language": "en",
+   "title": "When injuries denied athletics fans thrilling showdowns in 2026",
+   "url": "https://www.standardmedia.co.ke/sports/article/2001564649/when-injuries-denied-athletics-fans-thrilling-showdowns-in-2026",
+   "date": "2026-12-21",
+   "summary": "This year saw big names in track and marathon running battle injuries even when they were expected to attack records.",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "ベルリンマラソン3位・ゲアイが1時間12分02秒、女子は20歳アレマイェフがV／コルカタ25km",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226082",
+   "date": "2026-12-21",
+   "summary": "世界陸連（WA）ロードレース・ゴールドラベルのワールド25Kコルカタが12月20日、インドの同地で開催され、男子はG.G.ゲアイ（タンザニア）が1時間12分02秒で、女子はM.アレマイェフ（エチオピア）が1時間18分58秒で制した。 男子優勝のゲアイはオレゴン世界選手権マラソン7位の30歳。今年のベルリンマラソンでは3位に入っている。女子を制したアレマイェフは現在20歳。今年の世界ロードランニング選手権でハーフマラソン11位となっている。 同じく20日、タイのハーフマラソン大会バンセーン21が行われ、男子はC.キプリモ（ケニア）が1時間2分46秒で制覇。女子はL.チェムング（ケニア）が1時間9分40秒で制した。",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "勝木隼人がマラソン競歩3時間0分53秒でV ハーフ競歩も髙橋和生が制す／WA競歩ツアー",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226059",
+   "date": "2026-12-21",
+   "summary": "世界陸連（WA）競歩ツアー・シルバーの「ダブリン2026」が12月20日、アイルランド・ダブリンで行われ、男子マラソン競歩では 勝木隼人 （自衛隊体育学校）が3時間0分53秒で優勝した。 レースには25年東京世界選手権20km競歩金メダリストのC.ボンフィム（ブラジル）をはじめ実力者がそろうなか、勝木はスタート直後から1人でハイペースを刻む。 5.195km地点を22分30秒で通過した時点でボンフィムとは50秒の差をつけた。その後も、1kmを4分10秒台前後のスプリットを刻み、2位のM.ジュッポーニ（イタリア）に8分05秒差をつけて圧勝した。ボンフィムは3時間10分35秒の3位だった。 また、男子ハーフマラソン競歩にはパリ五輪代表の 髙橋和生 （ADワークスグループ）と東京世界選手権20km7位の 吉川絢斗 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "2026 Running Wrapped: The Records, Results and Numbers That Defined the Year",
+   "url": "https://marathonhandbook.com/2026-running-year-in-review/",
+   "date": "2026-12-21",
+   "summary": "Sabastian Sawe ran the first record-eligible marathon under two hours, New York finished the biggest field in marathon history, and London's ballot passed 1.3 million applications. The post 2026 Running Wrapped: The Records, Results and Numbers That Defined the Year appeared first on Marathon Handbook .",
+   "athletes": [
+    {
+     "id": "14833335",
+     "name": "Sabastian Kimaru SAWE"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Koitatoi Kidali Ran the NCAA Final Inside the Dates of His Steroid Ban",
+   "url": "https://marathonhandbook.com/koitatoi-kidali-steroid-ban-ncaa-oregon/",
+   "date": "2026-12-21",
+   "summary": "Kenya's anti-doping agency dates the Olympian's ban from April 24, 2025, which puts the Penn Relays, the Big Ten meet and the NCAA 800m final for Oregon inside its window. The post Koitatoi Kidali Ran the NCAA Final Inside the Dates of His Steroid Ban appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Seth Clevenger Speaks Out After His Four-Year EPO Ban",
+   "url": "https://marathonhandbook.com/seth-clevenger-statement-epo-teammate/",
+   "date": "2026-12-21",
+   "summary": "The former Rowan runner denies ever using the drug, but the teammate he blames told USADA he saw vials in Clevenger's fridge and heard him admit to using EPO. The post Seth Clevenger Speaks Out After His Four-Year EPO Ban appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Vinny Mauri Will Run the Houston Marathon in January",
+   "url": "https://marathonhandbook.com/vinny-mauri-houston-marathon/",
+   "date": "2026-12-21",
+   "summary": "The 25-year-old was on American record pace through 30K in Chicago in October. Zouhair Talbi made the same Chicago-to-Houston turnaround last winter and ran a course record. The post Vinny Mauri Will Run the Houston Marathon in January appeared first on Marathon Handbook .",
+   "athletes": [
+    {
+     "id": "14577963",
+     "name": "Zouhair TALBI"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "The Berlin Marathon Will Host the 2028 Age Group World Championships",
+   "url": "https://marathonhandbook.com/berlin-marathon-age-group-world-championships/",
+   "date": "2026-12-21",
+   "summary": "Qualifying is already open, and for every runner under 65 the guaranteed times are between 28 and 40 minutes faster than a Boston qualifier. The post The Berlin Marathon Will Host the 2028 Age Group World Championships appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "contrarelogio",
+   "language": "pt",
+   "title": "Bonfim e Gabriela Muniz estabelecem recordes brasileiros em Dublin",
+   "url": "https://contrarelogio.com.br/bonfim-e-gabriela-muniz-estabelecem-recordes-brasileiros-em-dublin/",
+   "date": "2026-12-21",
+   "summary": "Na estreia na maratona, Caio conquista o bronze e estabelece recorde brasileiro. Gabriela também bate sua própria marca na meia maratona, em Dublin",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "アキドル5連覇！西村美月が自己新で日本人トップの3位 前田穂南11位 10kmは佐々木梨七が2位／山陽女子ロード",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226016",
+   "date": "2026-12-20",
+   "summary": "第45回山陽女子ロードは12月20日、岡山市のシティライトスタジアムを発着点とするコースで行われ、ハーフマラソンの部ではM.アキドル（コモディイイダ）が1時間8分05秒で大会5連覇を飾った。日本人トップ争いは西村美月（天満屋グループ）が1時間9分45秒の3位でフィニッシュした。 低温に雨のコンディションでスタートしたレースは、スタート直後からアキドルが1人抜け出す展開に。2位集団を形成したE.ムソニ（ニトリ）とK.パウリン・カベケ（ルートインホテルズ）を挟み、川村楓（岩谷産業）とともに5kmを16分29秒で通過した。 10kmまでに川村を引き離した西村は、2位集団を追いかけるように走り、15km過ぎにはパウリン・カベケを抜いて3位に浮上した。川村も食い下がったが、西村はラストの1.0975kmを3分37秒でまとめ、自己記録（1時間9分49秒）を4秒上回った。 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Congress Passes Bill That Would Limit NCAA Cross Country Teams to Three International Runners",
+   "url": "https://marathonhandbook.com/protect-college-sports-act-passes-congress-international-cap/",
+   "date": "2026-12-20",
+   "summary": "The Senate approved the Protect College Sports Act 71-27 early Sunday with the House's 20 percent cap on international athletes intact. Ted Cruz has promised to fix any unintended consequences, and so far he has pointed to hockey. The post Congress Passes Bill That Would Limit NCAA Cross Country Teams to Three International Runners appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Santa Barbara Half Marathon Records Show Positive Urine Drug Screens",
+   "url": "https://marathonhandbook.com/santa-barbara-half-marathon-records-drug-screens-rhabdomyolysis/",
+   "date": "2026-12-20",
+   "summary": "Hospital blood screens came back negative, and three of the seven urine positives line up with ADHD medications or a sedative given in transport. Two chart summaries also name rhabdomyolysis. The post Santa Barbara Half Marathon Records Show Positive Urine Drug Screens appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Ranking the Fastest Married Couples to Qualify for the Olympic Marathon Trials",
+   "url": "https://marathonhandbook.com/zouhair-elizabeth-talbi-olympic-marathon-trials/",
+   "date": "2026-12-20",
+   "summary": "Elizabeth Talbi's personal best in Valencia brought the couple's combined marathon time to 4:38:18. Ryan and Sara Hall's is 4:25:30. The post Ranking the Fastest Married Couples to Qualify for the Olympic Marathon Trials appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "While Nike Shares Slide, Is Running It’s One Bright Spot?",
+   "url": "https://marathonhandbook.com/nike-sales-fall-performance-sports-flat/",
+   "date": "2026-12-20",
+   "summary": "Performance Sports, the part of Nike that includes running, was flat last quarter, and the company's finance chief said it would have grown without China. The post While Nike Shares Slide, Is Running It’s One Bright Spot? appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "canadianrunning",
+   "language": "en",
+   "title": "Popular Ontario trail race to change hands after 16 years",
+   "url": "https://runningmagazine.ca/trail-running/popular-ontario-trail-race-to-change-hands-after-16-years/",
+   "date": "2026-12-20",
+   "summary": "The founders of the Muskoka Marathon will take over the Limberlost Challenge ahead of its 17th edition in July The post Popular Ontario trail race to change hands after 16 years appeared first on Canadian Running Magazine .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "canadianrunning",
+   "language": "en",
+   "title": "Yomif Kejelcha to target his own 10K world record in Spain",
+   "url": "https://runningmagazine.ca/the-scene/yomif-kejelcha-to-target-his-own-10k-world-record-in-spain/",
+   "date": "2026-12-20",
+   "summary": "The Ethiopian distance runner will return to the Spanish course where he ran 26:31 nearly two years ago The post Yomif Kejelcha to target his own 10K world record in Spain appeared first on Canadian Running Magazine .",
+   "athletes": [
+    {
+     "id": "14594967",
+     "name": "Yomif KEJELCHA"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "元旦競歩に26年MVP勝木隼人、梅野倖子、柳井綾音、 矢来舞香らエントリー！1月1日に東京・絵画館前周回で開催",
+   "url": "https://www.rikujyokyogi.co.jp/archives/225763",
+   "date": "2026-12-19",
+   "summary": "東京陸協は12月19日、毎年1月1日に開催している第75回元旦競歩のエントリーリストを発表した。 男子ハーフマラソン競歩には26年アスリート・オブ・ザ・イヤーに輝いた 勝木隼人 （自衛隊体育学校）が登録。5000m競歩の全日本記録保持者・金子陸（国士大）、4月の世界競歩チーム選手権マラソン競歩9位の 石田昴 （自衛隊体育学校）らも名を連ねた。 女子では、10kmにはアジア大会マラソン競歩銅メダルの 梅野倖子 （LOCOK）、パリ五輪代表の 柳井綾音 （富士通）がエントリーし、ハーフマラソン競歩に名古屋アジア大会マラソン競歩4位の 矢来舞香 （千葉興業銀行）が登録した。 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Rowan University Forfeits NCAA Track Title After Seth Clevenger’s EPO Ban",
+   "url": "https://marathonhandbook.com/rowan-forfeits-ncaa-title-seth-clevenger/",
+   "date": "2026-12-19",
+   "summary": "Clevenger's two wins were worth 20 points at a meet Rowan won by one, and the NCAA has yet to say whether Wisconsin-La Crosse is now the 2026 champion. The post Rowan University Forfeits NCAA Track Title After Seth Clevenger’s EPO Ban appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "TEST: NYC 2026 rehearsal (not public)",
+   "url": "https://marathonhandbook.com/live/test-2026-nyc-rehearsal/",
+   "date": "2026-12-19",
+   "summary": "Internal rehearsal: a replay of the 2026 New York City Marathon to test live splits, the live desk and fantasy scoring. Not a real race page. The post TEST: NYC 2026 rehearsal (not public) appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "athleticskenya",
+   "language": "en",
+   "title": "Amanang’ole, Chepkwony strike Sh5 million at inaugural Sisibo Marathon",
+   "url": "https://www.athleticskenya.or.ke/amanangole-chepkwony-strike-sh5-million-at-inaugural-sisibo-marathon/",
+   "date": "2026-12-19",
+   "summary": "Catherine Amanang’ole and Bernard Chepkwony were crowned champions of the inaugural Sisibo Marathon held in Eldoret City on Saturday morning, each walking away with a whopping Sh5 million in prize money after producing impressive performances to conquer the 42km…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "Kejelcha, listo para batir su propio récord mundial de 10K",
+   "url": "https://as.com/masdeporte/atletismo/kejelcha-listo-para-batir-su-propio-record-mundial-de-10k-f202612-n/",
+   "date": "2026-12-19",
+   "summary": "El etíope, plusmarquista mundial de 10 kilómetros con 26:31, regresará a Castellón tras superar sus problemas físicos con el objetivo de rebajar su propio récord.",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "runblogrun",
+   "language": "en",
+   "title": "Posters and One Pair of Tigers Sell as Six Craig Virgin Lots Stay on Hold",
+   "url": "https://www.runblogrun.com/2026/12/posters-and-one-pair-of-tigers-sell-as-six-craig-virgin-lots-stay-on-hold.html",
+   "date": "2026-12-18",
+   "summary": "The Craig Virgin Collection auction ran from early November until December 15 at 7 PM Eastern Time. The Craig Virgin Collection is a collection of track memorabilia from the beginnings of NIKE and the evolution of Blue Ribbon Sports to NIKE, to some iconic Onitsuka Tiger track spikes, road race shoes, and an amazing letter […]",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Kejelcha volverá a Castellón para buscar batir su propio récord mundial de 10K",
+   "url": "https://www.marca.com/atletismo/2026/12/18/kejelcha-vuelve-castellon-batir-propio-record-mundial-10k.html",
+   "date": "2026-12-18",
+   "summary": "El etíope tiene previsto competir el 14 de febrero en la ciudad en la que estableció en 2025 la plusmarca mundial de la distancia, con 26:31",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Notable Deaths in Running 2026",
+   "url": "https://marathonhandbook.com/notable-deaths-in-running-2026/",
+   "date": "2026-12-18",
+   "summary": "Champions, coaches, builders and members of our community the running world lost in 2026. The post Notable Deaths in Running 2026 appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "canadianrunning",
+   "language": "en",
+   "title": "Meet the Batman of the running world",
+   "url": "https://runningmagazine.ca/the-scene/meet-the-batman-of-the-running-world/",
+   "date": "2026-12-18",
+   "summary": "This computer engineer has set out to catch marathon runners cheating The post Meet the Batman of the running world appeared first on Canadian Running Magazine .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "runnersworld_es",
+   "language": "es",
+   "title": "Cómo fue correr el Maratón de Valencia entre frío, lluvia y charcos",
+   "url": "https://www.runnersworld.com/es/zapatillas-correr-material-deportivo/a74716182/como-fue-correr-maraton-valencia-2026/",
+   "date": "2026-12-17",
+   "summary": "Runner’s World viajó hasta Valencia con Zalando para vivir desde dentro el maratón. Una edición que difícilmente olvidaré por la lluvia y por mi abandono a pocos kilómetros de la meta.",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "“2027 va a ser el gran año del atletismo en Valencia”",
+   "url": "https://www.marca.com/atletismo/2026/12/16/2027-gran-ano-atletismo-valencia.html",
+   "date": "2026-12-16",
+   "summary": "El Europeo 'indoor' y el Meeting, que sube de categoría gracias a la entrada como patrocinador del Maratón de Valencia, serán próximas grandes citas en la ciudad",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "letsrun",
+   "language": "en",
+   "title": "America’s Sub 2:10 Marathon Explosion, Josh Kerr’s Historic Season & World Record or Olympic Gold?",
+   "url": "https://www.letsrun.com/news/2026/12/americas-sub-210-marathon-explosion-podcast-josh-kerrs-historic-season-world-record-or-olympic-gold/",
+   "date": "2026-12-16",
+   "summary": "A record 41 American men broke 2:10 in 2026. We debate super shoes and injury risks, celebrate Danny Mackey's BBC award, examine Josh Kerr's historic season, and discuss a LetsRun Clockwise Mile Challenge. The post America’s Sub 2:10 Marathon Explosion, Josh Kerr’s Historic Season & World Record or Olympic Gold? appeared first on LetsRun.com .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "letsrun",
+   "language": "en",
+   "title": "The Week That Was: Jennifer Davis crawls to an Olympic Trials qualifier, Dawson and Hassan win Brooks, Josh Hoey runs 4:03 and Danny Mackey wins BBC coach of the year",
+   "url": "https://www.letsrun.com/news/2026/12/the-week-that-was-jennifer-davis-crawls-to-an-olympic-trials-qualifier-dawson-and-hassan-win-brooks-josh-hoey-runs-403-and-danny-mackey-wins-bbc-coach-of-the-year/",
+   "date": "2026-12-16",
+   "summary": "There was action all over the globe last week. In Arizona, Jennifer Davis crawled across the finish line to hit the Olympic Trials standard exactly and two men went from dropping out of a marathon a week before to sub-2:10 to cap an unreal year for US men as 41 times they broke 2:10 in 2026 - more than five times from just two years ago. In Hawaii, Josh Hoey finished just 10th in his return at ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Hakone Ekiden Entry Lists and Rankings",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/hakone-ekiden-entry-lists-and-rankings.html",
+   "date": "2026-12-16",
+   "summary": "There are just over 2 weeks left until the biggest race of the year, the Jan. 2-3 Hakone Ekiden, and the 16-member entry lists for all 21 teams are public. We'll publish a full preview closer to race date, but below are the complete entry lists and rankings.The million-dollar question is what Waseda University can pull off. With a team heavy on talented 1st and 2nd-years Waseda far exceeded",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "Maratón surrealista en el Ikea... y con una medalla por montar",
+   "url": "https://as.com/masdeporte/atletismo/maraton-surrealista-en-el-ikea-y-con-una-medalla-por-montar-f202612-n/",
+   "date": "2026-12-16",
+   "summary": "Cerca de 120 atletas afrontaron el desafío de correr por el interior de la tienda Ikea de Londres. Como premio cada participante tuvo que montar su propia medalla.",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Corren un maratón en un IKEA... y reciben en meta una medalla para montar",
+   "url": "https://www.marca.com/atletismo/2026/12/15/corren-maraton-ikea-reciben-meta-medalla-montar.html",
+   "date": "2026-12-15",
+   "summary": "Casi 120 corredores disputaron la singular carrera en una gran tienda de Londres, en la que dieron 34 vueltas entre salones, cocinas y dormitorios en los que pudieron parar a descansar",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "contrarelogio",
+   "language": "pt",
+   "title": "60 maratonas BR que devem ter percurso aferido e valerem para o Ranking CR 2027",
+   "url": "https://contrarelogio.com.br/60-maratonas-br-que-devem-ter-percurso-aferido-de-422-km-e-valerem-para-o-ranking-cr-2027/",
+   "date": "2026-12-15",
+   "summary": "Se é para encarar uma maratona, só tem sentido se for uma prova com percurso aferido oficial (de pelo menos 42,2 km), caso contrário o resultado conseguido não tem valor, porque não se saberá a distância percorrida e, portanto, se foi uma boa ou má performance.Por essa razão, é importante conhecer o calendário de maratonas […]",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "contrarelogio",
+   "language": "pt",
+   "title": "As 8 maratonas brasileiras “mais rápidas” em 2026 e também as 5 “mais lentas”",
+   "url": "https://contrarelogio.com.br/as-8-maratonas-brasileiras-mais-rapidas-em-2026-e-tambem-as-5-mais-lentas/",
+   "date": "2026-12-15",
+   "summary": "Vamos começar um novo ano e os que gostam de encarar os 42 km já estão pensando em qual ou quais maratonas irão participar em 2027. Focando apenas nas nacionais oficiais, ou seja, com percurso aferido, uma excelente referência é o Ranking Brasileiro de Maratonistas, publicado aqui no site CR. Para ingresso em suas listagens […]",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "letsrun",
+   "language": "en",
+   "title": "RRW: Tebello Ramakongoana (2:10:18) and Cynthia Limo (2:30:18) victorious, Molly Seidel runs 2:33:48 at JAL Honolulu Marathon",
+   "url": "https://www.letsrun.com/news/2026/12/rrw-ramakongoana-and-limo-victorious-at-jal-honolulu-marathon/",
+   "date": "2026-12-14",
+   "summary": "Cynthia Limo won the JAL Honolulu Marathon for the third time in four years in 2:30:18, Tebello Ramakongoana took the men's race in 2:10:18 after running the entire second half solo, and Molly Seidel finished third in 2:33:48 in her first marathon finish in over three years. MB: Molly Seidel running Honolulu Marathon today The post RRW: Tebello Ramakongoana (2:10:18) and Cynthia Limo (2:30:18) ...",
+   "athletes": [
+    {
+     "id": "14794838",
+     "name": "Tebello RAMAKONGOANA"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Kise Boys Repeat at National JHS Ekiden",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/kise-boys-repeat-at-national-jhs-ekiden.html",
+   "date": "2026-12-14",
+   "summary": "Last year in their first time at the National Junior High School Ekiden the Kise J.H.S. boys scored the national title. After every practice since then over the last year the team has faced in the direction of Lake Biwa and shouted motivational slogans to unite them in their quest for back-to-back titles.That quest got off with a 12th-place run from 3rd-year Ryota Kimura, 18 seconds behind the",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Kyoyama Girls Win 4th-Straight National JHS Ekiden Title",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/kyoyama-girls-win-4th-straight-national.html",
+   "date": "2026-12-14",
+   "summary": "The Kyoyama J.H.S. pulled off a 4th-straight win at the National Junior High School Ekiden Sunday in 42:06 for the 5-stage, 12.0 km course, only the second school in history to win 4 in a row. It was a performance that relied on true teamwork between the athletes.Running Nationals for the first time, 2nd-year Yume Yamauchi and 3rd-year Ema Nagai handled the First and Second stages. Yamauchi, who",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "corricolari",
+   "language": "es",
+   "title": "R-Trail Nature lleva dos niveles de impermeabilidad al trail de Joma",
+   "url": "https://corricolari.eu/r-trail-nature-lleva-dos-niveles-de-impermeabilidad-al-trail-de-joma/",
+   "date": "2026-12-14",
+   "summary": "Los nuevos chubasqueros 20K y 10K plantean dos opciones frente a la lluvia, testados por el equipo de trail en pruebas de prestigio, como Chamonix. En una salida o competición de trail, la lluvia forma parte de las condiciones que un corredor de trail debe tener en cuenta al preparar su equipamiento. Puede estar presente […]",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "contrarelogio",
+   "language": "pt",
+   "title": "Troféu Cidade de São Paulo abre os 473 anos da capital com 10 km e 6,1 km no Ibirapuera",
+   "url": "https://contrarelogio.com.br/trofeu-cidade-de-sao-paulo-abre-os-473-anos-da-capital-com-10-km-e-61-km-no-ibirapuera/",
+   "date": "2026-12-14",
+   "summary": "Inscrições estão no 3º lote até 31/12, a partir de R$ 115; prova no Obelisco tem limite de 10 mil participantes",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "España se da un baño de plata en el Europeo de cross con Kwizera y los dos equipos absolutos",
+   "url": "https://www.marca.com/atletismo/2026/12/13/espana-da-bano-plata-europeo-cross-kwizera-dos-equipos-absolutos.html",
+   "date": "2026-12-13",
+   "summary": "El equipo nacional alcanza las 101 medallas continentales en la especialidad, con cinco nuevos podios, tres de ellos de plata, entre los que destaca la medalla individual de Rodrigue",
+   "athletes": [
+    {
+     "id": "14786905",
+     "name": "Rodrigue KWIZERA"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "letsrun",
+   "language": "en",
+   "title": "2026 European cross country championships results – Nadia Battocletti wins third straight title, Yann Schrub edges Rodrigue Kwizera in photo finish",
+   "url": "https://www.letsrun.com/news/2026/12/2026-european-cross-country-championships-results-nadia-battocletti-wins-third-straight-title-yann-schrub-edges-rodrigue-kwizera-in-photo-finish/",
+   "date": "2026-12-13",
+   "summary": "Nadia Battocletti won her third straight senior women's title in 25:47 ahead of Megan Keith (25:55), while Yann Schrub edged Rodrigue Kwizera in a photo finish, both timed at 22:42. *MB: European cross country championships The post 2026 European cross country championships results – Nadia Battocletti wins third straight title, Yann Schrub edges Rodrigue Kwizera in photo finish appeared first on ...",
+   "athletes": [
+    {
+     "id": "14528844",
+     "name": "Yann SCHRUB"
+    },
+    {
+     "id": "14700830",
+     "name": "Nadia BATTOCLETTI"
+    },
+    {
+     "id": "14786905",
+     "name": "Rodrigue KWIZERA"
+    },
+    {
+     "id": "14918707",
+     "name": "Megan KEITH"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "jogging_intl",
+   "language": "fr",
+   "title": "Yann Schrub de nouveau champion d’Europe de cross",
+   "url": "https://jogging-international.net/actualites/yann-schrub-de-nouveau-champion-deurope-de-cross/",
+   "date": "2026-12-13",
+   "summary": "Au terme d’un final haletant à Belgrade, Yann Schrub a décroché un deuxième titre de champion d’Europe de cross-country, ce dimanche 13 décembre. Le Français permet aux Bleus de conclure ces championnats en tête du classement des nations, avec neuf médailles, dont quatre en or. Yann Schrub est de nouveau le roi du cross-country européen. […] L’article Yann Schrub de nouveau champion d’Europe de ...",
+   "athletes": [
+    {
+     "id": "14528844",
+     "name": "Yann SCHRUB"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "Rodrigue Kwizera debuta dando dos platas continentales a España",
+   "url": "https://as.com/masdeporte/atletismo/rodrigue-kwizera-debuta-dando-dos-platas-continentales-a-espana-f202612-n/",
+   "date": "2026-12-13",
+   "summary": "El prodigio de 26 años pierde el oro por cm ante el francés Schrub en una mañana en la que los atletas de la RFEA regresan con un botín de cinco metales.",
+   "athletes": [
+    {
+     "id": "14786905",
+     "name": "Rodrigue KWIZERA"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "España se pone en manos del portento",
+   "url": "https://as.com/masdeporte/atletismo/espana-se-pone-en-manos-del-portento-f202612-n/",
+   "date": "2026-12-13",
+   "summary": "Rodrigue Kwizera debuta con una Selección que aspira a superar las ocho medallas de la edición de 2025 con fondistas como Ndikumwenayo, María Forero o Gaitán.",
+   "athletes": [
+    {
+     "id": "14786905",
+     "name": "Rodrigue KWIZERA"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Kwizera y Ndikumwenayo lideran la 'Armada' española en el Europeo de cross",
+   "url": "https://www.marca.com/atletismo/2026/12/12/kwizera-ndikumwenayo-lideran-armada-espanola-europeo-cross.html",
+   "date": "2026-12-12",
+   "summary": "En el debut de Rodrigue con España a nivel internacional, el equipo, de 40 atletas, buscará en Belgrado seguir la estela de éxito de la pasada edición, en la que logró ocho medallas",
+   "athletes": [
+    {
+     "id": "14786905",
+     "name": "Rodrigue KWIZERA"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "letsrun",
+   "language": "en",
+   "title": "Molly Seidel Returns To The Roads At JAL Honolulu Marathon",
+   "url": "https://www.letsrun.com/news/2026/12/molly-seidel-returns-to-the-roads-at-jal-honolulu-marathon/",
+   "date": "2026-12-12",
+   "summary": "Olympic bronze medalist Molly Seidel returns to the roads at Sunday's Honolulu Marathon after a year of racing trail ultras. The 32-year-old explains how ultrarunning helped revive her career and why she's still targeting the 2028 U.S. Olympic Marathon Trials. The post Molly Seidel Returns To The Roads At JAL Honolulu Marathon appeared first on LetsRun.com .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "leichtathletik",
+   "language": "de",
+   "title": "[12.12.2026] Vorschau - Cross-EM: Medaillenjagd in Belgrad",
+   "url": "https://www.leichtathletik.de/aktuelles/news/news-detail/82593-cross-em-medaillenjagd-in-belgrad",
+   "date": "2026-12-12",
+   "summary": "Am Sonntag finden in Serbiens Hauptstadt Belgrad die Crosslauf-Europameisterschaften statt. Mit von der Partie mehr als 600 Athletinnen und Athleten aus 41 Nationen, darunter Laufstars wie Nadia Battocletti. Die deutschen Farben vertreten 17 Läuferinnen und Läufer.",
+   "athletes": [
+    {
+     "id": "14700830",
+     "name": "Nadia BATTOCLETTI"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "University of Tsukuba Banned for 2 Years After Falsification of Hammer Throw Results Uncovered",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/university-of-tsukuba-banned-for-2.html",
+   "date": "2026-12-12",
+   "summary": "On Dec. 11 the Kanto Region University Athletics Federation (KGRR) announced disciplinary action that would be taken against the University of Tsukuba in response to incorrect procedures at meets hosted by the school's track and field team. The university admitted that as far back as 1987, at meets held at the school's track and field stadium the hammer throw had often been staged at an",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "tfn",
+   "language": "en",
+   "title": "USATF Marathon Champs — First-Timers & OT Qualifiers Paradise",
+   "url": "https://trackandfieldnews.com/usatf-marathon-champs-first-timers-and-ot-qualifiers-paradise/",
+   "date": "2026-12-11",
+   "summary": "SACRAMENTO, CALIFORNIA, December 06 — Combine the lure of a USATF championship being held on a fast, downhill course (net... Read More The post USATF Marathon Champs — First-Timers & OT Qualifiers Paradise appeared first on Track & Field News .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "letsrun",
+   "language": "en",
+   "title": "2026 The Marathon Project Results – Josh Izewski (2:08:35) and Natosha Rogers (2:24:16) Win in Chandler",
+   "url": "https://www.letsrun.com/news/2026/12/2026-the-marathon-project-results-and-live-stream/",
+   "date": "2026-12-11",
+   "summary": "Josh Izewski won the men's race in a huge pb of 2:08:35 and Natosha Rogers took the women's in 2:24:16 as 20 men broke the 2:16:00 Olympic Trials standard. The post 2026 The Marathon Project Results – Josh Izewski (2:08:35) and Natosha Rogers (2:24:16) Win in Chandler appeared first on LetsRun.com .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "jogging_intl",
+   "language": "fr",
+   "title": "Insolite : il court un marathon depuis l’espace !",
+   "url": "https://jogging-international.net/actualites/insolite-il-court-un-marathon-depuis-lespace/",
+   "date": "2026-12-11",
+   "summary": "L’astronaute américain Anil Menon a bouclé un marathon en 3 h 47 depuis la Station spatiale internationale (ISS). Une performance un peu particulière, réalisée à plusieurs centaines de kilomètres au-dessus de la Terre. Courir un marathon sans poser le pied sur Terre, c’est le défi relevé par Anil Menon. Le 5 décembre, cet astronaute de […] L’article Insolite : il court un marathon depuis l’espace ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "athleticskenya",
+   "language": "en",
+   "title": "Jebitok, Kipkoech rule the roost as AK Cross Country series winds up in Kisii",
+   "url": "https://www.athleticskenya.or.ke/jebitok-kipkoech-rule-the-roost-as-ak-cross-country-series-winds-up-in-kisii/",
+   "date": "2026-12-11",
+   "summary": "‎Edinah Jebitok and Mathew Kipkoech were in commanding form as they won the senior women’s and men’s titles respectively at the final leg of the Athletics Kenya Cross Country series held at Cardinal Otunga High School grounds in Mosocho,…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "tfn",
+   "language": "en",
+   "title": "Valencia Marathon — Ngetich Debuts On Blustery Day",
+   "url": "https://trackandfieldnews.com/valencia-marathon-ngetich-debuts-on-blustery-day/",
+   "date": "2026-12-10",
+   "summary": "VALENCIA, SPAIN, December 06 — The 2026 Valencia Marathon arrived with great expectations. Despite the injuries that knocked Yomif Kejelcha... Read More The post Valencia Marathon — Ngetich Debuts On Blustery Day appeared first on Track & Field News .",
+   "athletes": [
+    {
+     "id": "14594967",
+     "name": "Yomif KEJELCHA"
+    }
+   ],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "jogging_intl",
+   "language": "fr",
+   "title": "17 nouveaux marathons à découvrir en 2027",
+   "url": "https://jogging-international.net/actualites/15-nouveaux-marathons-a-decouvrir-en-2027/",
+   "date": "2026-12-10",
+   "summary": "Le calendrier français des marathons s’enrichit en 2027 avec l’arrivée de nombreuses nouvelles épreuves. De la Provence à la Bretagne, en passant par la Normandie, la Vendée ou le Jura, sans oublier le retour attendu du Marathon du Mont-Saint-Michel, voici 17 marathons qui feront leurs premiers pas l’année prochaine. Marathon des Saveurs en Terre Roannaise […] L’article 17 nouveaux marathons à ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "AGU Head Coach Susumu Hara to Step Down Post-Hakone",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/agu-head-coach-susumu-hara-to-step-down.html",
+   "date": "2026-12-10",
+   "summary": "Susumu Hara, 59, head coach of 9-time Hakone Ekiden winner and defending champion Aoyama Gakuin University announced on Dec. 10 that he will step down following Hakone's 103rd running on Jan. 2-3 next year. It is his 23rd year as head coach at AGU. Hara made the announcement of his retirement, which will coincide with his 60th birthday on Mar. 8, at a press conference in Tokyo held in conjunction",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "runnersworld_es",
+   "language": "es",
+   "title": "Agnes Ngetich reina en el épico maratón de Valencia: \"He llegado a correr hasta 180 km semanales\"",
+   "url": "https://www.runnersworld.com/es/informacion/a74649913/agnes-ngetich-maraton-valencia-180-km-semanales/",
+   "date": "2026-12-09",
+   "summary": "La lluvia, el frío (y los charcos) pusieron a prueba a los 36.500 corredores inscritos, pero nada frenó a la atleta keniana, que ganó en su debut en la distancia.",
+   "athletes": [
+    {
+     "id": "14758189",
+     "name": "Agnes Jebet NGETICH"
+    }
+   ],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "runnersworld",
+   "language": "en",
+   "title": "He Trains Alone on a Treadmill. Now, He’s the Fastest American Marathoner Ever—But Not Officially",
+   "url": "https://www.runnersworld.com/news/a74642462/yaseen-abdalla-marathon-record-valencia/",
+   "date": "2026-12-09",
+   "summary": "U.S. citizen Yaseen Abdalla ran an impressive 2:03:30 marathon, though his effort won’t be enshrined in the American record books.",
+   "athletes": [
+    {
+     "id": "14969014",
+     "name": "Yaseen ABDALLA"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "jogging_intl",
+   "language": "fr",
+   "title": "Marathon de Manosque : le nouveau rendez-vous phare de la course sur route en Provence",
+   "url": "https://jogging-international.net/actualites/marathon-de-manosque-le-nouveau-rendez-vous-phare-de-la-course-sur-route-en-provence/",
+   "date": "2026-12-09",
+   "summary": "Le 28 mars 2027, Manosque accueillera la première édition de son marathon. Portée par l’équipe expérimentée du Trail de Haute Provence (THP), cette nouvelle épreuve ambitionne de s’installer durablement dans le calendrier des courses sur route en France. Avec un marathon, un semi-marathon et un 10 km, elle entend séduire aussi bien les chasseurs de […] L’article Marathon de Manosque : le nouveau ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "urun",
+   "language": "fr",
+   "title": "Marathon vs trail : lequel demande le plus de récupération ?",
+   "url": "https://www.u-run.fr/114366-marathon-vs-trail-lequel-demande-le-plus-de-recuperation",
+   "date": "2026-12-08",
+   "summary": "Au lendemain du Marathon de Valence, l’heure est à la récupération pour tous ses participants. Et on se demandait une chose. Est-ce que c’est plus dur de récupérer d’un marathon que d’une épreuve de trail d’effort équivalent ? Bien que la course sur route et le trail soient deux disciplines de course à pied, elles présentent […] The post Marathon vs trail : lequel demande le plus de récupération ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Una australiana, primera mujer en completar un maratón arrastrando un coche",
+   "url": "https://www.marca.com/atletismo/2026/12/08/australiana-primera-mujer-completar-maraton-arrastrando-coche.html",
+   "date": "2026-12-08",
+   "summary": "Jess Hill cubrió los 42,195 kilómetros en algo más de 14 horas bajo un calor de 38 °C",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Fukuoka Canceled, Ando Makes Olympic Trials, and More - Bad Weather Weekend Roundup",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/fukuoka-canceled-ando-makes-olympic.html",
+   "date": "2026-12-08",
+   "summary": "We're just back from a wet and windy edition of the Valencia Marathon, but even worse weather hit most of Japan's major races Sunday. In its final edition on its traditional December date the Fukuoka International Marathon was canceled race morning when heavy rain caused flooding on parts of the course. The 20,000+ runner Shonan International Marathon went ahead, but high winds created problems",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "capitalfm",
+   "language": "en",
+   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "url": "https://capitalfm.africa/ethiopian-athlete-frehiwot-gesese-found-killed-at-home/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
+   "date": "2026-12-08",
+   "summary": "ADDIS ABABA, Ethiopia, December 8, 2026 – Ethiopian athlete Frehiwot Gesese has been found dead at her home in the capital Addis Ababa. Police say the main suspect in Gesese’s…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "capitalfm",
+   "language": "en",
+   "title": "Kenyan youngsters shine at Global School Games in Brazil",
+   "url": "https://capitalfm.africa/kenyan-youngsters-shine-at-global-school-games-in-brazil/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
+   "date": "2026-12-08",
+   "summary": "NAIROBI, Kenya, December 8, 2026 – Kenyan school athletes have made an impressive statement at the ongoing International School Sport Federation (ISF) Gymnasiade 2026 in Rio de Janeiro, Brazil, with…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "athleticskenya",
+   "language": "en",
+   "title": "‎Moraa, Manang’oi headline 2km showdown in Kisii",
+   "url": "https://www.athleticskenya.or.ke/moraa-manangoi-headline-2km-showdown-in-kisii/",
+   "date": "2026-12-08",
+   "summary": "‎Former World 800m champion Mary Moraa and 2015 African 1,500m champion George Manang’oi are set to lead the women’s and men’s fields in the 2km loop race at the fourth and final leg of the Athletics Kenya (AK) Cross…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Tesfay acabó el Maratón de Valencia con dolor, temblores y una severa hipotermia",
+   "url": "https://www.marca.com/atletismo/2026/12/07/tesfay-acabo-maraton-valencia-dolor-temblores-severa-hipotermia.html",
+   "date": "2026-12-07",
+   "summary": "La etíope, que buscaba el récord del mundo, no pudo seguir la estrategia que había preparado con Santamadre, una pujante empresa española de nutrición y suplementación deportiva",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "De correr en cinta sin entrenador a ser el maratoniano no nacido en África más rápido de la historia",
+   "url": "https://www.marca.com/atletismo/2026/12/07/correr-cinta-entrenador-maratoniano-nacido-africa-rapido-historia.html",
+   "date": "2026-12-07",
+   "summary": "La increíble historia de Yaseen Abdalla, el sudanés nacido en Estados Unidos que ayer mejoró ocho minutos su mejor marca en una mañana de lluvia y viento en Valencia",
+   "athletes": [
+    {
+     "id": "14969014",
+     "name": "Yaseen ABDALLA"
+    }
+   ],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Martin Fiz aplaude a Ignacio Morón tras batir su récord de España de Maratón de más 55 años: ¡2.27:14!",
+   "url": "https://www.marca.com/atletismo/2026/12/07/martin-fiz-aplaude-ignacio-moron-batir-record-espana-maraton-55-anos-2-27-14.html",
+   "date": "2026-12-07",
+   "summary": "El que fue campeón del mundo de maratón felicitó en redes al atleta aficionado granadino, que rebajó una plusmarca nacional que permanecía vigente desde 2019",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "runnersworld_es",
+   "language": "es",
+   "title": "Tesfaye Deriba y la debutante Agnes Ngetich ganan el Maratón Valencia Trinidad Alfonso Zurich 2026",
+   "url": "https://www.runnersworld.com/es/noticias-running/a74622155/tesfaye-deriba-y-la-debutante-agnes-ngetich-ganan-el-maraton-valencia-trinidad-alfonso-zurich-2026/",
+   "date": "2026-12-06",
+   "summary": "El etíope Tesfaye Deriba y la keniana Agnes Ngetich se han proclamado vencedores de la 46.ª edición del Maratón Valencia Trinidad Alfonso Zurich marcada por la lluvia.",
+   "athletes": [
+    {
+     "id": "14758189",
+     "name": "Agnes Jebet NGETICH"
+    },
+    {
+     "id": "14774179",
+     "name": "Tesfaye DERIBA"
+    }
+   ],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Roig mantiene el millón de euros de premio hasta que haya récord en Valencia: \"Está en el banco\"",
+   "url": "https://www.marca.com/atletismo/2026/12/06/roig-mantiene-millon-premio-haya-record-valencia-banco.html",
+   "date": "2026-12-06",
+   "summary": "El presidente de la Fundación Trinidad Alfonso confirmó que mantendrá el incentivo de un millón de euros para el atleta que consiga batir el récord del mundo en el maratón de Valencia",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Yago Rojo: \"Estás cuatro meses preparándote para una única carrera, te sale un día así y ¿qué haces?\"",
+   "url": "https://www.marca.com/atletismo/2026/12/06/yago-rojo-cuatro-meses-preparandote-unica-carrera-te-sale-dia-asi-haces.html",
+   "date": "2026-12-06",
+   "summary": "Tanto el madrileño como su esposa Laura Luengo, primeros españoles en el Maratón de Valencia 2026, piden a la Federación que reconsidere las mínimas para Pekín y Los Ángeles",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Ngetich gana sin récord del mundo un Maratón de Valencia pasado por agua",
+   "url": "https://www.marca.com/atletismo/2026/12/06/ngetich-gana-record-mundo-maraton-valencia-pasado-agua.html",
+   "date": "2026-12-06",
+   "summary": "La keniana brilla en su debut en la distancia y doblega a la etíope Tesfay, que venía de firmar este mismo año la segunda mejor marca de la historia en Barcelona",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Cheptegei, plusmarquista mundial de 5.000 y 10.000 metros, gana en Shanghái su primer maratón",
+   "url": "https://www.marca.com/atletismo/2026/12/06/cheptegei-plusmarquista-mundial-5-000-10-000-metros-gana-shanghai-primer-maraton.html",
+   "date": "2026-12-06",
+   "summary": "El ugandés de 30 años, rey de la pista durante un lustro, llevaba cuatro intentos sin demasiado éxito",
+   "athletes": [],
+   "races": [
+    7235577
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "fastrunning",
+   "language": "en",
+   "title": "Fast Times in Valencia",
+   "url": "https://fastrunning.com/running-athletics-news/fast-times-in-valencia-2/38731",
+   "date": "2026-12-06",
+   "summary": "Despite sub-optimal weather conditions, there were some excellent performances by British runners at the Valencia Marathon on Sunday 6 December. Valencia has gained a reputation as a city of running. It provides fast courses, fast times and – usually – fine weather. Except, today, one of those three elements was missing – the good weather. […] The post Fast Times in Valencia appeared first on ...",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "capitalfm",
+   "language": "en",
+   "title": "Kenya’s Ngetich triumphs at Valencia Marathon, narrowly misses out on world record",
+   "url": "https://capitalfm.africa/kenyas-ngetich-triumphs-at-valencia-marathon-narrowly-misses-out-on-world-record/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
+   "date": "2026-12-06",
+   "summary": "NAIROBI, Kenya, December 6, 2026 – Kenya’s Agnes Ngetich won the Valencia Marathon on Sunday morning, in what was her debut in the women’s 42km. The world record holder for…",
+   "athletes": [
+    {
+     "id": "14758189",
+     "name": "Agnes Jebet NGETICH"
+    }
+   ],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "athleticskenya",
+   "language": "en",
+   "title": "Ng’etich conquers Valencia on marathon debut",
+   "url": "https://www.athleticskenya.or.ke/ngetich-conquers-valencia-on-marathon-debut/",
+   "date": "2026-12-06",
+   "summary": "World Half Marathon champion Agnes Ng’etich announced her arrival on the marathon stage in emphatic fashion on Sunday, storming to victory on her debut at the Valencia Marathon in Spain. Ng’etich crossed the finish line in 2:15:30 to win…",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "Los maratonianos se ‘rebelan’ contra las mínimas de la RFEA",
+   "url": "https://as.com/masdeporte/atletismo/los-maratonianos-espanoles-se-rebelan-contra-las-minimas-de-la-rfea-f202612-n/",
+   "date": "2026-12-06",
+   "summary": "Yago Rojo y Laura Luengo, los dos mejores atletas españoles en Valencia, piden que se revisen los tiempos pedidos para los Juegos de Los Ángeles 2028.",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "“Mi cerebro se ha desconectado de las piernas, ¡qué sensación!”",
+   "url": "https://as.com/masdeporte/atletismo/mi-cerebro-se-ha-desconectado-de-las-piernas-que-sensacion-f202612-n/",
+   "date": "2026-12-06",
+   "summary": "Adel Mechaal debutó en maratón con un destacado 20º puesto y reveló que lleva “toda la temporada corriendo gratis por un malentendido con mi marca”.",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "Deriba y Ngetich ganan al frío y la lluvia pero sin récords",
+   "url": "https://as.com/masdeporte/atletismo/deriba-y-ngetich-ganan-al-frio-y-la-lluvia-pero-sin-records-f202612-n/",
+   "date": "2026-12-06",
+   "summary": "El etíope y la keniana se imponen en la 46ª edición de la Maratón Valencia Trinidad Alfonso Zúrich. Destacan Yago Rojo, Laura Luengo y Adel Mechaal.",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "El ‘otro’ Ingebrigtsen corre el maratón de Valencia",
+   "url": "https://www.marca.com/atletismo/2026/12/05/ingebrigtsen-corre-maraton-valencia.html",
+   "date": "2026-12-05",
+   "summary": "El hermano mayor de Jakob, que no fue atleta profesional, es uno de los 36.500 populares",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Suzuki and Tanaka Win 10000 m National Titles",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/suzuki-and-tanaka-win-10000-m-national.html",
+   "date": "2026-12-05",
+   "summary": "The top-seeded athletes in the men's and women's 10000 m National Championships fields by a long shot, Mebuki Suzuki (Toyota) and Nozomi Tanaka (Toyota Jidoshokki) easily took this year's titles Saturday in Setagaya, Tokyo. Say what you will about a national championship race with Kenyan pacers and wavelights, but everything was set up to help Japanese athletes maximize their chances of scoring",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "capitalfm",
+   "language": "en",
+   "title": "From the tartan to the ice: Ferdinand Omanyala takes up new career after success in sprints",
+   "url": "https://capitalfm.africa/from-the-tartan-to-the-ice-ferdinand-omanyala-takes-up-new-career-after-success-in-sprints/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
+   "date": "2026-12-05",
+   "summary": "NAIROBI, Kenya, December 5, 2026 – Kenya’s sprints superstar Ferdinand Omanyala has been appointed as president of the Kenya Bobsleigh and Skeleton Federation (KBSF). Accepting his appointment, the 2022 Commonwealth…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "Objetivo Pekín 27 y LA 28 para los maratonianos españoles",
+   "url": "https://as.com/masdeporte/atletismo/objetivo-pekin-27-y-la-28-para-los-maratonianos-espanoles-f202612-n/",
+   "date": "2026-12-05",
+   "summary": "La Maratón Valencia Trinidad Alfonso Zurich ofrece la posibilidad de lograr las mínimas que ya ha hecho públicas las RFEA de cara a Mundiales y Juegos.",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "Jorge González, doble campeón de España: “Para mí, la velocidad es libertad”",
+   "url": "https://as.com/masdeporte/atletismo/jorge-gonzalez-doble-campeon-de-espana-para-mi-la-velocidad-es-libertad-f202612-n/",
+   "date": "2026-12-05",
+   "summary": "Nike se coloca en el epicentro del running con su espacio Garaje Valencia horas antes de una Maratón donde Jorge González pretende volver a conseguir su mejor marca",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Tesfay: \"El calzado y la hidratación son importantes pero nada sustituye el trabajo que hace un atleta\"",
+   "url": "https://www.marca.com/atletismo/2026/12/04/tesfay-calzado-hidratacion-son-importantes-sustituye-trabajo-atleta.html",
+   "date": "2026-12-04",
+   "summary": "La etíope llega al Maratón de Valencia avalada por su espectacular debut en la distancia por las calles de Barcelona, donde logró la segunda mejor marca de la historia",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Ngetich: \"¿Un récord del mundo en Valencia? Creo que todo es posible\"",
+   "url": "https://www.marca.com/atletismo/2026/12/04/ngetich-record-mundo-valencia-creo-posible.html",
+   "date": "2026-12-04",
+   "summary": "La atleta keniana, campeona del mundo de cross y de medio maratón en 2026, quiere coronar un año de ensueño en su esperado debut en un maratón por las calles de Valencia",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "fastrunning",
+   "language": "en",
+   "title": "European Cross Country Championships Team Announced",
+   "url": "https://fastrunning.com/running-athletics-news/great-britain/european-cross-country-championships-team-announced/38729",
+   "date": "2026-12-04",
+   "summary": "A strong British team will compete at the European Cross Country Championships in Belgrade (Serbia) on Sunday 13 December. The Great Britain & Northern Ireland team for the European Cross Country Championships: Senior Women Megan Keith Cari Hughes Amelia Quirk Poppy Tank Kate Axford Lucy Jones Senior Men Tomer Tarragano Jacob Cann James Kingston Jamie […] The post European Cross Country ...",
+   "athletes": [
+    {
+     "id": "14918707",
+     "name": "Megan KEITH"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "capitalfm",
+   "language": "en",
+   "title": "Why Ruto aide wants next Sports CS, PS to be an athlete",
+   "url": "https://capitalfm.africa/why-ruto-aide-wants-next-sports-cs-ps-to-be-an-athlete/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
+   "date": "2026-12-04",
+   "summary": "NAIROBI, Kenya, December 4, 2026 – President William Ruto’s aide Faruk Kibet has suggested that the next Sports Cabinet Secretary or Principal Secretary should be an athlete or footballer. Kibet…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "urun",
+   "language": "fr",
+   "title": "Surfez sur votre prépa marathon pour performer sur 10 km",
+   "url": "https://www.u-run.fr/114318-surfez-sur-votre-prepa-marathon-pour-performer-sur-10-km",
+   "date": "2026-12-03",
+   "summary": "Quelque-soit la distance visée, le pic de forme, parce que c’est bien de cela qu’il s’agit, ne s’atteint pas en quelques semaines. Ce dernier demande une vraie planification avec l’alternance de périodes et de cycles d’entraînement, comme de récupération. Et c’est justement pour cette raison que la préparation pour une compétition peut parfois servir de […] The post Surfez sur votre prépa ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "El maratón Valencia Trinidad Alfonso arranca con la mente puesta en el récord del mundo femenino",
+   "url": "https://www.marca.com/atletismo/2026/12/03/maraton-valencia-trinidad-alfonso-arranca-mente-puesta-record-mundo-femenino.html",
+   "date": "2026-12-03",
+   "summary": "Más de 36.500 corredores invadirán las calles de la ciudad y vivirán de cerca la lucha por el millón de euros entre Tesfay y Ngetich",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "La maratón de París desvela su nuevo recorrido en su 50 aniversario",
+   "url": "https://www.marca.com/atletismo/2026/12/03/maraton-paris-desvela-nuevo-recorrido-50-aniversario.html",
+   "date": "2026-12-03",
+   "summary": "Por primera vez se desarrolla a ambos lados del Sena y estará \"más centrado en el corazón\" de la ciudad",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "jogging_intl",
+   "language": "fr",
+   "title": "Marathon de Paris 2027 : découvrez le nouveau parcours et ses 23 km inédits",
+   "url": "https://jogging-international.net/les-courses/marathon-de-paris-2027-decouvrez-le-nouveau-parcours-et-ses-23-km-inedits/",
+   "date": "2026-12-03",
+   "summary": "Pour sa 50e édition, le Marathon de Paris s’offre un nouveau tracé. Si les deux grands repères de la course restent inchangés, avec un départ sur les Champs-Élysées et une arrivée avenue Foch, le parcours va connaître plusieurs évolutions importantes. Avec une incursion notamment sur la rive gauche de la capitale ! C’était la grande […] L’article Marathon de Paris 2027 : découvrez le nouveau ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Fukuoka, Hofu, Nationals and More - Weekend Preview",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/fukuoka-hofu-nationals-and-more-weekend.html",
+   "date": "2026-12-03",
+   "summary": "We've been on the road the last week and a half, in Thailand for the Amazing Thailand Bangkok Marathon and a few days off, and now in Valencia. In Bangkok, the top Japanese performance came from Ayaka Shimoyamada (TT Runners) in the 10 km, where she made the podium at 5th in 36:43. Yuki Seto (Fujisan GX) had the best male performance in the 10 km at 7th in 30:28, with teammate Kaede Shinohara",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "capitalfm",
+   "language": "en",
+   "title": "Faith to move mountains: Track G.O.A.T Kipyegon ready to hit the road for more glory",
+   "url": "https://capitalfm.africa/faith-to-move-more-mountains-track-g-o-a-t-kipyegon-ready-to-hit-the-road-for-more-glory/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
+   "date": "2026-12-03",
+   "summary": "NAIROBI, Kenya, December 3, 2026 – Having conquered virtually every mountain middle-distance running has to offer, Faith Kipyegon is already looking past the track toward the grueling allure of the…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "capitalfm",
+   "language": "en",
+   "title": "“We are not cheats,” Athletics Kenya respond to Frenchman’s claim over doping cases",
+   "url": "https://capitalfm.africa/we-are-not-cheats-athletics-kenya-respond-to-frenchmans-claim-over-doping-cases/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
+   "date": "2026-12-03",
+   "summary": "NAIROBI, Kenya, December 3, 2026 – Athletics Kenya (AK) have dismissed comments from Frenchman Jimmy Gressier in which the world 10,000m champion claimed that the country’s success in the sport…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "El plusmarquista mundial de maratón tiene fracturas por estrés en ambas tibias y es baja indefinida",
+   "url": "https://www.marca.com/atletismo/2026/12/02/plusmarquista-mundial-maraton-fracturas-estres-ambas-tibias-baja-indefinida.html",
+   "date": "2026-12-02",
+   "summary": "Así lo ha revelado el agente del keniano Sabastian Sawe, que ahora no tiene fecha de regreso tras renunciar hace meses al Maratón de Berlín",
+   "athletes": [
+    {
+     "id": "14833335",
+     "name": "Sabastian Kimaru SAWE"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "urun",
+   "language": "fr",
+   "title": "Surfez sur votre prépa semi pour performer sur 10 km",
+   "url": "https://www.u-run.fr/114308-surfez-sur-votre-prepa-semi-pour-performer-sur-10-km",
+   "date": "2026-12-01",
+   "summary": "Quelque-soit la distance visée, le pic de forme, parce que c’est bien de cela qu’il s’agit, ne s’atteint pas en quelques semaines. Ce dernier demande une vraie planification avec l’alternance de périodes et de cycles d’entraînement, comme de récupération. Et c’est justement pour cette raison que la préparation pour une compétition peut parfois servir de […] The post Surfez sur votre prépa semi ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "athleticskenya",
+   "language": "en",
+   "title": "Strict anti-doping deadlines set for World Championships hopefuls",
+   "url": "https://www.athleticskenya.or.ke/ak-sets-strict-anti-doping-deadlines-for-world-championships-hopefuls/",
+   "date": "2026-11-30",
+   "summary": "‎Kenyan athletes eyeing a place at the 2027 World Athletics Championships in Beijing have been put on a strict anti-doping timetable, with three unannounced out-of-competition tests which should have been completed by August 26, 2027 inorder to earn national…",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-21"
+  }
+ ]
+}

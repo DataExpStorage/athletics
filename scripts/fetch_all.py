@@ -36,10 +36,11 @@ STEPS = (
     ("fetch_toplists.py", [], False, "season top lists"),
     ("update_focus.py", [], True, "lists of athletes in focus"),
     ("fetch_reports.py", ["--index-only"], False, "index of race reports"),
+    ("fetch_press.py", [], False, "press index (news feeds)"),
     ("fetch_rates.py", [], False, "exchange rates"),
     ("fetch_integrity.py", [], False, "AIU decision tables"),
 )
-SUMMARY_PREFIXES = ("Season ", "Results:", "Top lists:", "Focus ", "Profiles kept", "Report index:",
+SUMMARY_PREFIXES = ("Season ", "Results:", "Top lists:", "Focus ", "Profiles kept", "Report index:", "Press index:",
                     "Exchange rates:", "AIU:", "WARNING:", "Could not read", "The first-instance")
 
 

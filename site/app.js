@@ -1179,7 +1179,7 @@
     list.forEach(function (n, k) { if (n.id === id) i = k; });
     var cur = list[i], newer = list[i - 1], older = list[i + 1];
     var html = '<h1>Newsletter</h1><p class="sub">A weekly summary of results, news and what is coming next. Every issue is kept below.</p>';
-    html += '<div class="card news"><p class="muted small" style="margin:0 0 8px">' + esc(cur.id) + (i === 0 ? ' · latest issue' : '') + '</p>' + markdown(cur.text) +
+    html += '<div class="card news"><p class="muted small" style="margin:0 0 8px">' + esc(cur.id) + (i === 0 ? ' · latest issue' : '') + '</p>' + markdown(cur.text) + pressLink(cur) +
       '<p class="issue-nav">' + (older ? '<a href="#/news/' + esc(older.id) + '">← Older: ' + esc(issueTitle(older)) + '</a>' : '<span></span>') +
       (newer ? '<a href="#/news/' + esc(newer.id) + '">Newer: ' + esc(issueTitle(newer)) + ' →</a>' : '<span></span>') + '</p></div>';
     var years = [], byYear = {};
@@ -1194,6 +1194,83 @@
       }).join('') + '</ul>';
     }).join('') + '</div>';
     return html;
+  }
+  /* ---------- weekly press review (site/data/<discipline>/press/<week>.json) ----------
+     Items the press reader first saw that week; web text, so everything goes through esc(). */
+  var LANG = { en: 'English', ja: 'Japanese', sw: 'Swahili', am: 'Amharic', es: 'Spanish', it: 'Italian', fr: 'French', de: 'German', pt: 'Portuguese' };
+  function pressWeeks() { return D.pressWeeks || []; }
+  function pressLink(n) {
+    return pressWeeks().indexOf(n.id) >= 0
+      ? '<p class="small" style="margin:14px 0 0"><a href="#/press/' + esc(n.id) + '">Press review for this week →</a> <span class="muted">what the specialist and national press wrote about our athletes and races</span></p>' : '';
+  }
+  function safeUrl(u) { return /^https?:\/\//.test(u || '') ? u : null; }
+  function viewPress(week) {
+    var weeks = pressWeeks();
+    if (!weeks.length) return Promise.resolve(notFound());
+    var i = week ? weeks.indexOf(week) : 0;
+    if (i < 0) return Promise.resolve(notFound());
+    var id = weeks[i], newer = weeks[i - 1], older = weeks[i + 1];
+    return fetch(DATA_DIR + 'press/' + encodeURIComponent(id) + '.json').then(function (r) { return r.json(); }).then(function (P) {
+      var srcName = {};
+      (P.sources || []).forEach(function (s) { srcName[s.id] = s.name; });
+      function line(it, withSource) {
+        var url = safeUrl(it.url), lang = it.language && it.language !== 'en' ? ' <span class="muted">(' + esc(LANG[it.language] || it.language) + ')</span>' : '';
+        return '<li><span class="muted">' + fmtDate(it.date, true) + '</span>' + (withSource ? ' · ' + esc(srcName[it.source] || it.source) : '') + lang + ': ' +
+          (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.title) + ' ↗</a>' : esc(it.title)) +
+          (it.titleEn ? '<div class="translation">' + esc(it.titleEn) + '</div>' : '') + '</li>';
+      }
+      var items = P.items || [];
+      var html = '<h1>Press review</h1><p class="sub">' + esc(weekLabel(id)) + ' · ' + items.length + ' new item' + (items.length === 1 ? '' : 's') +
+        ' first seen this week in the news feeds of the press sources below (feeds read on ' + fmtDate(P.updated, true) + '). Each article appears in one weekly review only.' +
+        ' Titles in Japanese, Swahili and Amharic have an English translation under them.</p>';
+      html += '<div class="card"><h2>Sources</h2><div class="scroll"><table><thead><tr><th>Source</th><th>Country</th><th>Language</th><th>Access</th>' +
+        '<th class="num">Listed</th><th class="num">New</th><th>Newest</th></tr></thead><tbody>' + (P.sources || []).map(function (s) {
+          var url = safeUrl(s.url);
+          return '<tr><td>' + (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + ' ↗</a>' : esc(s.name)) + '</td><td>' + esc(s.country) +
+            '</td><td>' + esc(LANG[s.language] || s.language) + '</td><td>' + esc(s.access) + (s.access === 'feed' && s.match ? ' <span class="muted">(' + esc(s.match) + ')</span>' : '') +
+            (s.status === 'failed' ? ' <span class="muted">· not read</span>' : '') + '</td><td class="num">' + (s.listed == null ? '' : esc(s.listed)) +
+            '</td><td class="num">' + (s.new == null ? '' : esc(s.new)) + '</td><td>' + (s.newest ? fmtDate(s.newest, true) : '') + '</td></tr>';
+        }).join('') + '</tbody></table></div><p class="muted small">Feed: read by the press reader every week. Page: no feed; read by hand when needed. Blocked: refuses automatic reading. ' +
+        'In brackets: which items of a feed are kept (names: only those naming an athlete in focus or a race; running: also those with a running word; all: every item).</p></div>';
+      // grouped by tag: races first (by date), then athletes (most items first); an item naming several appears under each
+      var raceGroups = {}, athGroups = {}, athName = {};
+      items.forEach(function (it) {
+        (it.races || []).forEach(function (r) { (raceGroups[r] = raceGroups[r] || []).push(it); });
+        (it.athletes || []).forEach(function (a) { athName[a.id] = a.name; (athGroups[a.id] = athGroups[a.id] || []).push(it); });
+      });
+      var races = Object.keys(raceGroups).sort(function (a, b) {
+        var ra = (P.races || {})[a] || {}, rb = (P.races || {})[b] || {};
+        return (ra.date || '').localeCompare(rb.date || '') || a.localeCompare(b);
+      });
+      var people = Object.keys(athGroups).sort(function (a, b) {
+        return athGroups[b].length - athGroups[a].length || String(athName[a]).localeCompare(String(athName[b]));
+      });
+      html += '<div class="card news"><h2 style="margin-top:0">Items naming athletes in focus or races</h2>';
+      if (!races.length && !people.length) html += '<p class="muted">None this week.</p>';
+      races.forEach(function (r) {
+        var info = (P.races || {})[r], known = (D.races || []).some(function (x) { return String(x.id) === r; });
+        html += '<h3>' + (known && info ? '<a href="#/race/' + esc(r) + '">' + esc(info.name) + '</a>' : esc(info ? info.name : 'Race ' + r)) +
+          (info ? ' <span class="muted small">' + fmtDate(info.date, true) + '</span>' : '') + '</h3><ul>' + raceGroups[r].map(function (it) { return line(it, true); }).join('') + '</ul>';
+      });
+      people.forEach(function (a) {
+        html += '<h3>' + athleteLink(a, athName[a]) + '</h3><ul>' + athGroups[a].map(function (it) { return line(it, true); }).join('') + '</ul>';
+      });
+      html += '</div>';
+      var others = items.filter(function (it) { return !(it.races || []).length && !(it.athletes || []).length; });
+      if (others.length) {
+        html += '<div class="card news"><h2 style="margin-top:0">Other items kept</h2><p class="muted small">By running words, or from sources whose every item is kept.</p>';
+        (P.sources || []).forEach(function (s) {
+          var mine = others.filter(function (it) { return it.source === s.id; });
+          if (mine.length) html += '<h3>' + esc(s.name) + '</h3><ul>' + mine.map(function (it) { return line(it, false); }).join('') + '</ul>';
+        });
+        html += '</div>';
+      }
+      var nl = (D.newsletters || []).some(function (n) { return n.id === id; });
+      html += '<p class="issue-nav">' + (older ? '<a href="#/press/' + esc(older) + '">← Older: ' + esc(weekLabel(older)) + '</a>' : '<span></span>') +
+        (nl ? '<a href="#/news/' + esc(id) + '">This week\'s newsletter</a>' : '') +
+        (newer ? '<a href="#/press/' + esc(newer) + '">Newer: ' + esc(weekLabel(newer)) + ' →</a>' : '<span></span>') + '</p>';
+      return html;
+    });
   }
   function notFound() { return '<h1>Not found</h1><p><a href="#/">Back to the overview</a></p>'; }
 
@@ -1212,9 +1289,10 @@
     else if (parts[0] === 'distance') out = viewDistance(parts[1]);
     else if (parts[0] === 'athlete') out = viewAthlete(parts[1]);
     else if (parts[0] === 'news') out = viewNews(parts[1]);
+    else if (parts[0] === 'press') out = viewPress(parts[1]);
     else out = notFound();
     Promise.resolve(out).then(function (html) { app.innerHTML = html; }, function () { app.innerHTML = notFound(); });
-    var key = parts[0] === 'distance' ? h : parts[0] === 'race' ? 'races' : ROLES[parts[0]] ? 'people' : parts[0];
+    var key = parts[0] === 'distance' ? h : parts[0] === 'race' ? 'races' : ROLES[parts[0]] ? 'people' : parts[0] === 'press' ? 'news' : parts[0];
     Array.prototype.forEach.call(document.querySelectorAll('#nav a'), function (a) {
       a.classList.toggle('on', a.getAttribute('data-nav') === (key || ''));
     });

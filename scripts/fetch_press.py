@@ -1,0 +1,304 @@
+"""The press reader: read the news feeds of the press sources in config/press_sources.json
+and list, in data/press_index.json, the recent items that concern the discipline (an
+athlete in focus, a priority race, or a road-running word of the source's language).
+
+No AI and no article text: titles, links, dates and a short plain-text summary only,
+like data/reports_index.json. The news stage opens the items it uses and the 'page'
+sources itself (see docs/plans/newsletter-broader-sources.md).
+
+- Items are kept for 'keep_days' (21) days; each run merges what the feeds list now with
+  what is stored, so a feed that shows only its last 10 items still builds up the window.
+- Athletes are matched by name: every word of the family name and one word of the given
+  name (accents ignored). Races are matched by their name, or by their city with a word
+  for their distance in the title or close to the city (any of the register's languages), for races from
+  21 days back to 30 days ahead.
+- A feed that fails or lists nothing prints a warning and keeps its stored items, and so
+  does a press outlet whose newest item is older than the window; the script fails only
+  when no feed at all could be read.
+- Each item records 'firstSeen', the day the reader first stored it. Every run also
+  writes data/press/<ISO week>.json: the items first seen in that week, which the site
+  shows as that week's press review. An article stays in the index for 21 days but is on
+  one weekly page only; the index remembers it, so it is not new again when a feed lists
+  it once more.
+- A discipline without a register (config/press_sources.json in its folder) has no press
+  reader.
+
+Usage: python scripts/fetch_press.py [--discipline race-walking]
+"""
+import datetime
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+
+import wa
+
+REGISTER = os.path.join(wa.DCONFIG, "press_sources.json")
+INDEX = os.path.join(wa.DATA, "press_index.json")
+WEEKS = os.path.join(wa.DATA, "press")   # one snapshot per ISO week: the weekly press review
+MAX_BYTES = 5 * 1024 * 1024    # a feed larger than this is refused
+MAX_PER_SOURCE = 80            # newest items kept per source
+SUMMARY_CHARS = 400
+RACES_BACK, RACES_AHEAD = 21, 30
+NEAR = 80                      # characters around a city in which its race's distance must be named
+ATOM = "{http://www.w3.org/2005/Atom}"
+# words for a race's distance, folded (no accents); "half" phrases are tested first, and a
+# marathon is recognised only by a marathon word outside them
+HALF = re.compile(r"half[ -]?marathon|halbmarathon|media maraton|medio maraton|mezza maratona|semi[ -]?marathon|"
+                  r"meia[ -]maratona|nusu marathon|ハーフ|ግማሽ ማራቶን|\b21 ?k(m)?\b|\bhalf\b")
+FULL = re.compile(r"marathon|maraton|marato|マラソン|ማራቶን")
+
+
+class _Redirects(urllib.request.HTTPRedirectHandler):
+    """Follow 308 redirects too (urllib before Python 3.11 does not)."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return super().redirect_request(req, fp, 307 if code == 308 else code, msg, headers, newurl)
+
+    http_error_308 = urllib.request.HTTPRedirectHandler.http_error_302
+
+
+_opener = urllib.request.build_opener(_Redirects())
+
+
+def download(url):
+    last = None
+    for attempt in range(2):
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": wa.USER_AGENT,
+                "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5"})
+            with _opener.open(req, timeout=30) as resp:
+                body = resp.read(MAX_BYTES + 1)
+            if len(body) > MAX_BYTES:
+                raise RuntimeError("larger than %d bytes" % MAX_BYTES)
+            return body
+        except urllib.error.HTTPError as e:
+            raise RuntimeError("HTTP %s" % e.code)  # a refusal or a moved feed: no retry
+        except Exception as e:  # noqa: BLE001 - a network error is tried once more
+            last = e
+            time.sleep(3)
+    raise RuntimeError(str(last)[:120])
+
+
+def fold(text):
+    """Lower case, accents removed, for name matching."""
+    text = unicodedata.normalize("NFKD", text or "")
+    return "".join(ch for ch in text if not unicodedata.combining(ch)).lower()
+
+
+def plain(fragment, limit):
+    text = wa.clean(fragment or "")
+    return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + " ..."
+
+
+def item_date(text):
+    text = (text or "").strip()
+    if not text:
+        return None
+    try:
+        if re.match(r"^\d{4}-\d{2}-\d{2}", text):
+            return text[:10]
+        return parsedate_to_datetime(text).date().isoformat()
+    except (TypeError, ValueError, IndexError):
+        return None
+
+
+def parse_feed(body):
+    """RSS 2.0 or Atom -> [{title, url, date, summary}]. Feeds are untrusted: a document
+    type declaration (entity tricks) is refused before parsing."""
+    head = body[:4096].lower()
+    if b"<!doctype" in head or b"<!entity" in body.lower():
+        raise RuntimeError("the feed declares a document type or entities - refused")
+    try:
+        root = ET.fromstring(body.strip())
+    except ET.ParseError as e:
+        raise RuntimeError("not a readable feed (%s)" % e)
+    out = []
+    for it in root.iter("item"):
+        out.append({"title": it.findtext("title"), "url": (it.findtext("link") or "").strip(),
+                    "date": item_date(it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")),
+                    "summary": it.findtext("description")})
+    for it in root.iter(ATOM + "entry"):
+        link = ""
+        for ln in it.findall(ATOM + "link"):
+            if ln.get("rel", "alternate") == "alternate" and ln.get("href"):
+                link = ln.get("href")
+                break
+        out.append({"title": it.findtext(ATOM + "title"), "url": link.strip(),
+                    "date": item_date(it.findtext(ATOM + "published") or it.findtext(ATOM + "updated")),
+                    "summary": it.findtext(ATOM + "summary") or it.findtext(ATOM + "content")})
+    if root.tag not in ("rss", ATOM + "feed") and not out:
+        raise RuntimeError("not an RSS or Atom feed")
+    return out
+
+
+def athletes_to_match():
+    """[(athlete id, WA name, family words, given words)] for the athletes in focus."""
+    people = {}
+    for season in wa.active_seasons():
+        focus = wa.load_json(os.path.join(wa.DATA, "focus", "%s.json" % season)) or {}
+        for aid, a in (focus.get("athletes") or {}).items():
+            people[str(aid)] = a.get("name") or ""
+    out = []
+    for aid, name in sorted(people.items()):
+        words = name.split()
+        family = [fold(w) for w in words if w.isupper() and len(w) > 1]
+        given = [fold(w) for w in words if not w.isupper()]
+        if family and given:
+            out.append((aid, name, family, given))
+    return out
+
+
+def races_to_match():
+    """[(race id, name, folded name, folded city, distance)] for races near today."""
+    today = wa.today_date()
+    lo = (today - datetime.timedelta(days=RACES_BACK)).isoformat()
+    hi = (today + datetime.timedelta(days=RACES_AHEAD)).isoformat()
+    out = []
+    for r in wa.all_races():
+        if lo <= r["startDate"] <= hi:
+            city = re.sub(r"\s*\(.*$", "", r.get("venue") or "").split(",")[0].strip()
+            out.append((r["id"], r["name"], fold(r["name"]), fold(city), r.get("distance")))
+    return out
+
+
+def words_in(text):
+    return set(re.findall(r"[\w'-]+", text))
+
+
+def distance_named(distance, text):
+    """Whether the text names a race of this distance code (marathon, half-marathon, 10km...)."""
+    if distance == "half-marathon":
+        return bool(HALF.search(text))
+    if distance == "marathon":
+        return bool(FULL.search(HALF.sub(" ", text)))
+    m = re.match(r"^(\d+)km$", distance or "")
+    return bool(m and re.search(r"\b%s ?k(m|ms)?\b" % m.group(1), text))
+
+
+def city_with_distance(city, distance, text, title):
+    """The city named, and a word for the race's distance in the title or close to the
+    city ("in Valencia ... the 10 km in Bangkok", deep in a summary, is no 10K Valencia)."""
+    found = False
+    for m in re.finditer(r"\b%s\b" % re.escape(city), text):
+        found = True
+        if distance_named(distance, text[max(0, m.start() - NEAR):m.end() + NEAR]):
+            return True
+    return found and distance_named(distance, title)
+
+
+def tag(item, people, races, keywords):
+    title = fold(item.get("title") or "")
+    text = fold("%s %s" % (item.get("title") or "", item.get("summary") or ""))
+    words = words_in(text)
+    athletes = [{"id": aid, "name": name} for aid, name, family, given in people
+                if all(f in words for f in family) and any(g in words for g in given)]
+    found = [rid for rid, name, fname, city, distance in races
+             if fname in text or (city and len(city) > 3 and city_with_distance(city, distance, text, title))]
+    return athletes, found, any(fold(k) in text for k in keywords)
+
+
+def week_of(day):
+    """'2026-12-21' or a date -> '2026-W52' (ISO week)."""
+    if isinstance(day, str):
+        day = datetime.date.fromisoformat(day[:10])
+    return "%04d-W%02d" % day.isocalendar()[:2]
+
+
+def main():
+    reg = wa.load_json(REGISTER)
+    if not reg:
+        print("Press index: not used for %s (no press_sources.json in its settings folder)." % wa.DISCIPLINE)
+        return 0
+    keep_from = (wa.today_date() - datetime.timedelta(days=reg.get("keep_days", 21))).isoformat()
+    stored = wa.load_json(INDEX) or {}
+    people, races = athletes_to_match(), races_to_match()
+    by_url = {}
+    for it in stored.get("items") or []:
+        if (it.get("date") or "") >= keep_from:
+            by_url[it["url"]] = it
+    status, failed, read = {}, [], 0
+    feeds = [s for s in reg["sources"] if s.get("access") == "feed"]
+    for src in feeds:
+        try:
+            entries = parse_feed(download(src["feed"]))
+        except RuntimeError as e:
+            failed.append(src["id"])
+            status[src["id"]] = {"status": "failed", "error": str(e)[:120], "checked": wa.today()}
+            print("  ! %s: %s - its stored items are kept" % (src["id"], e))
+            continue
+        read += 1
+        keywords = (reg.get("keywords") or {}).get(src.get("language"), [])
+        kept = 0
+        newest = max((e["date"] for e in entries if e["date"]), default=None)
+        for e in sorted(entries, key=lambda e: e["date"] or "", reverse=True):
+            if kept >= MAX_PER_SOURCE or not e["url"].startswith(("http://", "https://")) or not e["title"]:
+                continue
+            item = {"source": src["id"], "language": src.get("language"),
+                    "title": plain(e["title"], 300), "url": e["url"],
+                    "date": e["date"] or wa.today(),  # no date in the feed: the day it was first seen
+                    "summary": plain(e["summary"], SUMMARY_CHARS)}
+            if item["date"] < keep_from:
+                continue
+            athletes, found, running = tag(item, people, races, keywords)
+            mode = src.get("match", "running")
+            if mode == "all" or athletes or found or (mode == "running" and running):
+                item["athletes"], item["races"] = athletes, found
+                item["firstSeen"] = (by_url.get(item["url"]) or {}).get("firstSeen") or wa.today()
+                by_url[item["url"]] = item
+                kept += 1
+        status[src["id"]] = {"status": "ok" if entries else "empty", "listed": len(entries),
+                             "kept": kept, "newest": newest, "checked": wa.today()}
+        if not entries:
+            print("  ! %s: the feed lists no items - check its address in the register" % src["id"])
+        elif newest and newest < keep_from and src.get("kind") in ("specialist", "national"):
+            # press outlets publish every week; organisers and federations may be quiet for months
+            print("  ! %s: newest item %s is older than the %d-day window - is the feed still updated?"
+                  % (src["id"], newest, reg.get("keep_days", 21)))
+        else:
+            print("  %-18s %3d listed, %3d kept, newest %s" % (src["id"], len(entries), kept, newest))
+    # tags are refreshed for stored items too: the focus list and the calendar change
+    for item in by_url.values():
+        item.setdefault("firstSeen", wa.today())   # stored before 'firstSeen' existed
+        kw = (reg.get("keywords") or {}).get(item.get("language"), [])
+        item["athletes"], item["races"], _ = tag(item, people, races, kw)
+    items = sorted(by_url.values(), key=lambda i: (i.get("date") or "", i["source"]), reverse=True)
+    wa.save_json(INDEX, {
+        "updated": wa.today(),
+        "register": wa.rel(REGISTER),
+        "keep_from": keep_from,
+        "sources": status,
+        "items": items,
+    })
+    week = week_of(wa.today_date())
+    new = [i for i in items if week_of(i["firstSeen"]) == week]
+    wa.save_json(os.path.join(WEEKS, week + ".json"), {
+        "week": week,
+        "updated": wa.today(),
+        "register": wa.rel(REGISTER),
+        "keep_from": keep_from,
+        # what each feed listed in the latest run, and how many of this week's new items it gave
+        "sources": dict((sid, dict(st, new=sum(1 for i in new if i["source"] == sid))) for sid, st in status.items()),
+        "items": new,
+    })
+    named = sum(1 for i in items if i["athletes"])
+    print("Press index: %d items from the last %d days (%d naming athletes in focus, %d naming races near today); "
+          "%d of %d feeds read%s; %d new this week (%s)." % (len(items), reg.get("keep_days", 21), named,
+                                      sum(1 for i in items if i["races"]), read, len(feeds),
+                                      ", failed: " + ", ".join(failed) if failed else "", len(new), week))
+    if failed:
+        print("WARNING: %d press feed(s) could not be read: %s" % (len(failed), ", ".join(failed)))
+    if feeds and not read:
+        print("No press feed could be read - the stored index is kept.")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
