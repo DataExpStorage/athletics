@@ -1,0 +1,323 @@
+{
+ "id": "14922144",
+ "givenName": "Weldon",
+ "familyName": "LANGAT",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "1998-02-24",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:55",
+   "venue": "Valencia (ESP)",
+   "date": "15 JAN 2023",
+   "resultScore": 1234,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "26:55",
+   "venue": "Brasov (ROU)",
+   "date": "25 SEP 2022",
+   "resultScore": 1234,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "59:22",
+   "venue": "Valencia (ESP)",
+   "date": "22 OCT 2023",
+   "resultScore": 1212,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "27:24.73",
+   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+   "date": "18 JUN 2021",
+   "resultScore": 1187,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Road",
+   "mark": "13:12",
+   "venue": "Al Khobar (KSA)",
+   "date": "09 DEC 2023",
+   "resultScore": 1166,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:33.86",
+   "venue": "Nyayo National Stadium, Nairobi (KEN)",
+   "date": "29 MAY 2021",
+   "resultScore": 1089,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10,000 Metres",
+   "mark": "28:39.65",
+   "venue": "Nyayo National Stadium, Nairobi (KEN)",
+   "date": "19 JUN 2026",
+   "resultScore": 1072,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Kenyan Championships Cum Trials for Commonwealth Games",
+   "listPosition": "384"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "28:55",
+   "venue": "Beograd (SRB)",
+   "date": "05 SEP 2026",
+   "resultScore": 1049,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "10K Belgrade Nike Run",
+   "listPosition": "477"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:01:13",
+   "venue": "Berlin (GER)",
+   "date": "29 MAR 2026",
+   "resultScore": 1138,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Generali Berliner Halbmarathon",
+   "listPosition": "272"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-12-20",
+    "competition": "Bangsaen21, Chon Buri",
+    "country": "THA",
+    "category": "GL",
+    "race": "F",
+    "place": "3",
+    "mark": "1:04:22",
+    "score": 1017,
+    "competitionId": "7238772"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-09-05",
+    "competition": "10K Belgrade Nike Run, Beograd",
+    "country": "SRB",
+    "category": "F",
+    "race": "F",
+    "place": "3",
+    "mark": "28:55",
+    "score": 1049,
+    "competitionId": "7244711"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-06-19",
+    "competition": "Kenyan Championships Cum Trials for Commonwealth Games, Nyayo National Stadium, Nairobi",
+    "country": "KEN",
+    "category": "B",
+    "race": "F2",
+    "place": "3",
+    "mark": "28:39.65",
+    "score": 1072,
+    "competitionId": "7241942"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-05-21",
+    "competition": "Athletics Kenya National Police Service Track and Field Championships, Ulinzi Sports Complex, Langata, Nairobi",
+    "country": "KEN",
+    "category": "F",
+    "race": "F1",
+    "place": "1",
+    "mark": "28:50.99",
+    "score": 1055,
+    "competitionId": "7241948"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-04-24",
+    "competition": "Kip Keino Classic, Nyayo National Stadium, Nairobi",
+    "country": "KEN",
+    "category": "F",
+    "race": "F",
+    "place": "8",
+    "mark": "29:09.37",
+    "score": 1027,
+    "competitionId": "7233226"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-04-10",
+    "competition": "Trials For World Athletics Relay Championships, Ulinzi Sports Complex, Langata, Nairobi",
+    "country": "KEN",
+    "category": "F",
+    "race": "F",
+    "place": "4",
+    "mark": "29:01.54",
+    "score": 1039,
+    "competitionId": "7237873"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-29",
+    "competition": "Generali Berliner Halbmarathon, Berlin",
+    "country": "GER",
+    "category": "C",
+    "race": "F",
+    "place": "15",
+    "mark": "1:01:13",
+    "score": 1138,
+    "competitionId": "7237042"
+   },
+   {
+    "discipline": "XCC",
+    "date": "2026-02-14",
+    "competition": "Sirikwa Classic Continental Tour Gold, Lobo Village, Eldoret",
+    "country": "KEN",
+    "category": "GL",
+    "race": "F",
+    "place": "12",
+    "mark": "30:19",
+    "score": 0,
+    "competitionId": "7231759"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5 Kilometres Road",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "13:12",
+     "venue": "Al Khobar (KSA)",
+     "date": "09 DEC 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "29:21",
+     "venue": "Eldoret (KEN)",
+     "date": "24 NOV 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "30:16",
+     "venue": "Eldama Ravine (KEN)",
+     "date": "28 NOV 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "27:24",
+     "venue": "Laredo (ESP)",
+     "date": "16 OCT 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "26:55",
+     "venue": "Brasov (ROU)",
+     "date": "25 SEP 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "26:55",
+     "venue": "Valencia (ESP)",
+     "date": "15 JAN 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "27:09",
+     "venue": "Brasov (ROU)",
+     "date": "22 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "29:06",
+     "venue": "Chon Buri (THA)",
+     "date": "25 MAY 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "28:55",
+     "venue": "Beograd (SRB)",
+     "date": "05 SEP 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "1:00:28",
+     "venue": "Valencia (ESP)",
+     "date": "23 OCT 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "59:22",
+     "venue": "Valencia (ESP)",
+     "date": "22 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:00:47",
+     "venue": "Valencia (ESP)",
+     "date": "27 OCT 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:02:11",
+     "venue": "Lisboa (POR)",
+     "date": "09 MAR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:01:13",
+     "venue": "Berlin (GER)",
+     "date": "29 MAR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 10,000m",
+   "place": 324,
+   "rankingScore": 1077
+  },
+  {
+   "eventGroup": "Men's Road Running",
+   "place": 332,
+   "rankingScore": 1088
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 4974,
+   "rankingScore": 1088
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/weldon-langat-14922144"
+}

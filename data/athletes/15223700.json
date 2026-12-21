@@ -1,0 +1,257 @@
+{
+ "id": "15223700",
+ "givenName": "Aklilu Gebremariam",
+ "familyName": "ASFAW",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "2003-10-26",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:27",
+   "venue": "Dubai (UAE)",
+   "date": "08 FEB 2026",
+   "resultScore": 1168,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "3:38.01",
+   "venue": "Estádio 1o de Maio, Braga (POR)",
+   "date": "05 JUL 2023",
+   "resultScore": 1133,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "28:03",
+   "venue": "Gqeberha (RSA)",
+   "date": "13 APR 2025",
+   "resultScore": 1127,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres Short Track",
+   "mark": "3:42.65",
+   "venue": "L'Anneau-Halle d'athlétisme de Metz, Metz (FRA) (i)",
+   "date": "11 FEB 2023",
+   "resultScore": 1120,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "1:50.46",
+   "venue": "Polisportivo Guido Maccan, Brugnera (ITA)",
+   "date": "15 JUL 2023",
+   "resultScore": 1013,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:38.28",
+   "venue": "Ethiopian Sport Academy, Addis Ababa (ETH)",
+   "date": "27 MAR 2026",
+   "resultScore": 876,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:25:07",
+   "venue": "Frankfurt (GER)",
+   "date": "25 OCT 2026",
+   "resultScore": 873,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:38.28",
+   "venue": "Ethiopian Sport Academy, Addis Ababa (ETH)",
+   "date": "27 MAR 2026",
+   "resultScore": 876,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Ethiopian Championships"
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "28:47",
+   "venue": "Macao (MAC)",
+   "date": "15 MAR 2026",
+   "resultScore": 1061,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Sands China Macao International 10K",
+   "listPosition": "409"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:27",
+   "venue": "Dubai (UAE)",
+   "date": "08 FEB 2026",
+   "resultScore": 1168,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Burj2Burj Half Marathon",
+   "listPosition": "111"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:25:07",
+   "venue": "Frankfurt (GER)",
+   "date": "25 OCT 2026",
+   "resultScore": 873,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Mainova Frankfurt Marathon"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-12-20",
+    "competition": "Bangsaen21, Chon Buri",
+    "country": "THA",
+    "category": "GL",
+    "race": "F",
+    "place": "2",
+    "mark": "1:04:04",
+    "score": 1028,
+    "competitionId": "7238772"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-25",
+    "competition": "Mainova Frankfurt Marathon, Frankfurt",
+    "country": "GER",
+    "category": "B",
+    "race": "F",
+    "place": "40",
+    "mark": "2:25:07",
+    "score": 873,
+    "competitionId": "7246125"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-05-17",
+    "competition": "Rimi Riga Half Marathon, Riga",
+    "country": "LAT",
+    "category": "E",
+    "race": "F",
+    "place": "5",
+    "mark": "1:00:32",
+    "score": 1165,
+    "competitionId": "7238050"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-03-27",
+    "competition": "Ethiopian Championships, Ethiopian Sport Academy, Addis Ababa",
+    "country": "ETH",
+    "category": "B",
+    "race": "H3",
+    "place": "7",
+    "mark": "14:38.28",
+    "score": 876,
+    "competitionId": "7234052"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-03-15",
+    "competition": "Sands China Macao International 10K, Macao",
+    "country": "MAC",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "28:47",
+    "score": 1061,
+    "competitionId": "7237364"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-08",
+    "competition": "Burj2Burj Half Marathon, Dubai",
+    "country": "UAE",
+    "category": "B",
+    "race": "F",
+    "place": "6",
+    "mark": "1:00:27",
+    "score": 1168,
+    "competitionId": "7237869"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "28:03",
+     "venue": "Gqeberha (RSA)",
+     "date": "13 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "28:47",
+     "venue": "Macao (MAC)",
+     "date": "15 MAR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:00:27",
+     "venue": "Dubai (UAE)",
+     "date": "08 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:25:07",
+     "venue": "Frankfurt (GER)",
+     "date": "25 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Road Running",
+   "place": 100,
+   "rankingScore": 1151
+  },
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 1132,
+   "rankingScore": 1021
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 2032,
+   "rankingScore": 1151
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/aklilu-gebremariam-asfaw-15223700"
+}

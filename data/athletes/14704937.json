@@ -1,0 +1,237 @@
+{
+ "id": "14704937",
+ "givenName": "Winfridah Moraa",
+ "familyName": "MOSETI",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "1996-02-10",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:16:56",
+   "venue": "Tokyo (JPN)",
+   "date": "02 MAR 2025",
+   "resultScore": 1242,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:05:59",
+   "venue": "Málaga (ESP)",
+   "date": "10 MAR 2024",
+   "resultScore": 1214,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "31:32",
+   "venue": "Karlovac (CRO)",
+   "date": "10 JUN 2022",
+   "resultScore": 1164,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "15:33.12",
+   "venue": "Campo Mauro Ferrari, Prato (ITA)",
+   "date": "29 MAY 2021",
+   "resultScore": 1100,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "mark": "50:49",
+   "venue": "Marina di Camerota (ITA)",
+   "date": "13 MAY 2017",
+   "resultScore": 1069,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:34.37",
+   "venue": "Stadio Zatopek, Campi Bisenzio (ITA)",
+   "date": "22 MAY 2021",
+   "resultScore": 945,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:26:45",
+   "venue": "Taipei City (TPE)",
+   "date": "20 DEC 2026",
+   "resultScore": 1148,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Taipei Marathon",
+   "listPosition": "240"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-20",
+    "competition": "Taipei Marathon, Taipei City",
+    "country": "TPE",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "2:26:45",
+    "score": 1148,
+    "competitionId": "7235584"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "33:00",
+     "venue": "Swansea (GBR)",
+     "date": "18 SEP 2016"
+    },
+    {
+     "season": "2019",
+     "mark": "32:00",
+     "venue": "Villejuif (FRA)",
+     "date": "13 OCT 2019"
+    },
+    {
+     "season": "2022",
+     "mark": "31:32",
+     "venue": "Karlovac (CRO)",
+     "date": "10 JUN 2022"
+    }
+   ]
+  },
+  {
+   "discipline": "15 Kilometres Road",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "50:49",
+     "venue": "Marina di Camerota (ITA)",
+     "date": "13 MAY 2017"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "1:12:57",
+     "venue": "Nottingham (GBR)",
+     "date": "25 SEP 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "1:09:50",
+     "venue": "Cremona (ITA)",
+     "date": "15 OCT 2017"
+    },
+    {
+     "season": "2019",
+     "mark": "1:08:44",
+     "venue": "Arezzo (ITA)",
+     "date": "27 OCT 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:11:14",
+     "venue": "Guadalajara (MEX)",
+     "date": "16 FEB 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:08:22",
+     "venue": "Madrid (ESP)",
+     "date": "14 NOV 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:07:22",
+     "venue": "Madrid (ESP)",
+     "date": "03 APR 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:06:40",
+     "venue": "København (DEN)",
+     "date": "17 SEP 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:05:59",
+     "venue": "Málaga (ESP)",
+     "date": "10 MAR 2024"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "2:27:44",
+     "venue": "Milano (ITA)",
+     "date": "16 MAY 2021"
+    },
+    {
+     "season": "2023",
+     "mark": "2:20:55",
+     "venue": "Frankfurt (GER)",
+     "date": "29 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:18:25",
+     "venue": "Hamburg (GER)",
+     "date": "28 APR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:16:56",
+     "venue": "Tokyo (JPN)",
+     "date": "02 MAR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:26:45",
+     "venue": "Taipei City (TPE)",
+     "date": "20 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Major Marathon",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "Marathon",
+     "competition": "Tokyo Marathon",
+     "mark": "2:16:56",
+     "date": "02 MAR 2025"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/winfridah-moraa-moseti-14704937"
+}

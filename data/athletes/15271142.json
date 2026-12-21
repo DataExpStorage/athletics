@@ -1,0 +1,68 @@
+{
+ "id": "15271142",
+ "givenName": "Canton",
+ "familyName": "KIPLIMO",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:02:46",
+   "venue": "Chon Buri (THA)",
+   "date": "20 DEC 2026",
+   "resultScore": 1078,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:02:46",
+   "venue": "Chon Buri (THA)",
+   "date": "20 DEC 2026",
+   "resultScore": 1078,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Bangsaen21",
+   "listPosition": "798"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-12-20",
+    "competition": "Bangsaen21, Chon Buri",
+    "country": "THA",
+    "category": "GL",
+    "race": "F",
+    "place": "1",
+    "mark": "1:02:46",
+    "score": 1078,
+    "competitionId": "7238772"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:02:46",
+     "venue": "Chon Buri (THA)",
+     "date": "20 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/canton-kiplimo-15271142"
+}

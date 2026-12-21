@@ -1,0 +1,153 @@
+{
+ "id": "14997361",
+ "givenName": "Collins Kipkirui",
+ "familyName": "KIPKORIR",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "2001-06-09",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:06:44",
+   "venue": "Barcelona (ESP)",
+   "date": "10 MAR 2024",
+   "resultScore": 1190,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "25RR",
+   "mark": "1:12:02",
+   "venue": "Kolkata (IND)",
+   "date": "21 DEC 2025",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:23",
+   "venue": "Tallinn (EST)",
+   "date": "07 SEP 2024",
+   "resultScore": 1171,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "30:51.63",
+   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+   "date": "18 SEP 2021",
+   "resultScore": 883,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:09:43",
+   "venue": "Seoul (KOR)",
+   "date": "15 MAR 2026",
+   "resultScore": 1135,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Seoul Marathon",
+   "listPosition": "417"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-20",
+    "competition": "Taipei Marathon, Taipei City",
+    "country": "TPE",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "2:12:46",
+    "score": 1081,
+    "competitionId": "7235584"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-15",
+    "competition": "Seoul Marathon, Seoul",
+    "country": "KOR",
+    "category": "GW",
+    "race": "F",
+    "place": "14",
+    "mark": "2:09:43",
+    "score": 1135,
+    "competitionId": "7235569"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "1:02:04",
+     "venue": "Tallinn (EST)",
+     "date": "09 SEP 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:00:23",
+     "venue": "Tallinn (EST)",
+     "date": "07 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:02:32",
+     "venue": "Shanghai (CHN)",
+     "date": "20 APR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "2:06:44",
+     "venue": "Barcelona (ESP)",
+     "date": "10 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:08:39",
+     "venue": "Ljubljana (SLO)",
+     "date": "19 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:09:43",
+     "venue": "Seoul (KOR)",
+     "date": "15 MAR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 137,
+   "rankingScore": 1194
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 1037,
+   "rankingScore": 1194
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/collins-kipkirui-kipkorir-14997361"
+}

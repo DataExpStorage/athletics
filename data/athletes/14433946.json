@@ -1,0 +1,313 @@
+{
+ "id": "14433946",
+ "givenName": "Alex",
+ "familyName": "KORIO",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "1990-11-20",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "58:51",
+   "venue": "København (DEN)",
+   "date": "17 SEP 2017",
+   "resultScore": 1233,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:08.59",
+   "venue": "Huelva (ESP)",
+   "date": "07 JUN 2012",
+   "resultScore": 1178,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "7:42.67",
+   "venue": "Milano (ITA)",
+   "date": "09 SEP 2010",
+   "resultScore": 1160,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:48",
+   "venue": "Port Gentil (GAB)",
+   "date": "24 JUN 2017",
+   "resultScore": 1150,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "28:19.0h",
+   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+   "date": "03 JUL 2019",
+   "resultScore": 1103,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:12:54",
+   "venue": "Lagos (NGR)",
+   "date": "14 FEB 2026",
+   "resultScore": 1078,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:02:12",
+   "venue": "Independence Square, Accra (GHA)",
+   "date": "12 SEP 2026",
+   "resultScore": 1099,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Millennium Half Marathon",
+   "listPosition": "560"
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:12:54",
+   "venue": "Lagos (NGR)",
+   "date": "14 FEB 2026",
+   "resultScore": 1078,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Access Bank Lagos City Marathon",
+   "listPosition": "778"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-20",
+    "competition": "Taipei Marathon, Taipei City",
+    "country": "TPE",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "2:13:25",
+    "score": 1069,
+    "competitionId": "7235584"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-09-12",
+    "competition": "Millennium Half Marathon, Independence Square, Accra",
+    "country": "GHA",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "1:02:12",
+    "score": 1099,
+    "competitionId": "7246164"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-02-14",
+    "competition": "Access Bank Lagos City Marathon, Lagos",
+    "country": "NGR",
+    "category": "A",
+    "race": "F",
+    "place": "6",
+    "mark": "2:12:54",
+    "score": 1078,
+    "competitionId": "7235572"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2010",
+     "mark": "27:52",
+     "venue": "Rennes (FRA)",
+     "date": "10 OCT 2010"
+    },
+    {
+     "season": "2011",
+     "mark": "28:10",
+     "venue": "Marseille (FRA)",
+     "date": "01 MAY 2011"
+    },
+    {
+     "season": "2012",
+     "mark": "28:15",
+     "venue": "Berlin (GER)",
+     "date": "14 OCT 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "28:07",
+     "venue": "Bengaluru (IND)",
+     "date": "19 MAY 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "28:44",
+     "venue": "Luanda (ANG)",
+     "date": "31 DEC 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "28:45",
+     "venue": "Luanda (ANG)",
+     "date": "31 DEC 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "28:49",
+     "venue": "Bengaluru (IND)",
+     "date": "15 MAY 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "27:48",
+     "venue": "Port Gentil (GAB)",
+     "date": "24 JUN 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "28:44",
+     "venue": "Bengaluru (IND)",
+     "date": "27 MAY 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "29:17",
+     "venue": "Okpekpe (NGR)",
+     "date": "25 MAY 2019"
+    },
+    {
+     "season": "2024",
+     "mark": "29:50",
+     "venue": "Okpekpe (NGR)",
+     "date": "25 MAY 2024"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2013",
+     "mark": "1:01:34",
+     "venue": "Luanda (ANG)",
+     "date": "01 SEP 2013"
+    },
+    {
+     "season": "2014",
+     "mark": "59:58",
+     "venue": "Azpeitia (ESP)",
+     "date": "22 MAR 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "59:28",
+     "venue": "København (DEN)",
+     "date": "13 SEP 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "1:00:33",
+     "venue": "København (DEN)",
+     "date": "18 SEP 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "58:51",
+     "venue": "København (DEN)",
+     "date": "17 SEP 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "1:00:49",
+     "venue": "Houston, TX (USA)",
+     "date": "14 JAN 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:01:11",
+     "venue": "Ras Al Khaimah (UAE)",
+     "date": "08 FEB 2019"
+    },
+    {
+     "season": "2023",
+     "mark": "1:02:37",
+     "venue": "Hong Kong-Zhuhai-Macao Bridge, Hong Kong (HKG)",
+     "date": "19 NOV 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:01:48",
+     "venue": "Zhenning (CHN)",
+     "date": "23 JUN 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:01:46",
+     "venue": "Nanjing (CHN)",
+     "date": "13 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:02:12",
+     "venue": "Independence Square, Accra (GHA)",
+     "date": "12 SEP 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2024",
+     "mark": "2:18:50",
+     "venue": "Bali (INA)",
+     "date": "25 AUG 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:17:43",
+     "venue": "Borobudur (INA)",
+     "date": "16 NOV 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:12:54",
+     "venue": "Lagos (NGR)",
+     "date": "14 FEB 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 633,
+   "rankingScore": 1097
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 4459,
+   "rankingScore": 1097
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-21",
+ "source": "https://www.worldathletics.org/en/athletes/alex-korio-14433946"
+}
