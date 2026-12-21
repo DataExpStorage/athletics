@@ -4263,6 +4263,20 @@
     }
    ]
   },
+  "14825764": {
+   "name": "Il Ryong HAN",
+   "since": "2026-12-20",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235586,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 2,
+     "date": "2026-12-20"
+    }
+   ]
+  },
   "14828354": {
    "name": "Ftaw ZERAY",
    "since": "2026-02-08",
@@ -4697,6 +4711,20 @@
      "event": "Women's Marathon",
      "place": 8,
      "date": "2026-03-01"
+    }
+   ]
+  },
+  "14862215": {
+   "name": "Bazezew ASMARE",
+   "since": "2026-12-20",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235586,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 3,
+     "date": "2026-12-20"
     }
    ]
   },
@@ -6873,6 +6901,20 @@
     }
    ]
   },
+  "15159898": {
+   "name": "Pak Sol GYONG",
+   "since": "2026-12-20",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235586,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 1,
+     "date": "2026-12-20"
+    }
+   ]
+  },
   "15182754": {
    "name": "Brian Kibor AKOTIR",
    "since": "2026-06-28",
@@ -6985,6 +7027,14 @@
      "event": "Men's Marathon",
      "place": 2,
      "date": "2026-11-01"
+    },
+    {
+     "kind": "race",
+     "raceId": 7235586,
+     "level": "gold",
+     "event": "Men's Marathon",
+     "place": 1,
+     "date": "2026-12-20"
     }
    ]
   },
@@ -7437,6 +7487,34 @@
      "event": "Men's Half Marathon",
      "place": 1,
      "date": "2026-12-12"
+    }
+   ]
+  },
+  "15364211": {
+   "name": "HyeSong KIM",
+   "since": "2026-12-20",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235586,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 2,
+     "date": "2026-12-20"
+    }
+   ]
+  },
+  "15364212": {
+   "name": "SuGyong JON",
+   "since": "2026-12-20",
+   "reasons": [
+    {
+     "kind": "race",
+     "raceId": 7235586,
+     "level": "gold",
+     "event": "Women's Marathon",
+     "place": 3,
+     "date": "2026-12-20"
     }
    ]
   }

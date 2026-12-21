@@ -59,17 +59,6 @@
   },
   {
    "date": "2026-11-18",
-   "respondent": "Chioma Ajunwa",
-   "nat": "NGR",
-   "violation": "Presence/Use of a Prohibited Substance (Nandrolone) (Article 2.1 and Article 2.2) (2nd ADRV)",
-   "outcome": "Lifetime ban reduced to time served Note: this decision is rendered in relation to the Athlete’s 2002 ADRV, pursuant to a lex mitior application to reduce her sanction.See decision.",
-   "links": [
-    "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQCRmuvaw-QbS5pQPPvjy2WcAU8d2Kdf5sFf0w3T2_3_sGo?e=xnaptY"
-   ],
-   "status": "AIU decision appealable"
-  },
-  {
-   "date": "2026-11-18",
    "respondent": "Peres Jepchirchir",
    "nat": "KEN",
    "violation": "Presence/Use of a Prohibited Substance (Article 2.1 and Article 2.2) (EPO)",
@@ -2446,7 +2435,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 6,
+   "index": 5,
    "athleteId": "14593938",
    "name": "Peres JEPCHIRCHIR",
    "nat": "KEN",
@@ -2456,7 +2445,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 7,
+   "index": 6,
    "athleteId": "15040766",
    "name": "Veronica LOLEO",
    "nat": "KEN",
@@ -2466,14 +2455,14 @@
   },
   {
    "table": "firstInstance",
-   "index": 14,
+   "index": 13,
    "athleteId": "15198777",
    "name": "Hunde LECHISA",
    "nat": "ETH"
   },
   {
    "table": "firstInstance",
-   "index": 15,
+   "index": 14,
    "athleteId": "14534530",
    "name": "Ruti AGA",
    "nat": "ETH",
@@ -2483,7 +2472,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 17,
+   "index": 16,
    "athleteId": "14862286",
    "name": "Philemon KIPLIMO",
    "nat": "KEN",
@@ -2493,7 +2482,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 19,
+   "index": 18,
    "athleteId": "15001325",
    "name": "Tiruye MESFIN",
    "nat": "ETH",
@@ -2503,7 +2492,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 59,
+   "index": 58,
    "athleteId": "14766298",
    "name": "Ruth CHEPNGETICH",
    "nat": "KEN",
@@ -2513,7 +2502,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 63,
+   "index": 62,
    "athleteId": "14748391",
    "name": "Cornelius Kibet KIPLAGAT",
    "nat": "KEN",
@@ -2523,7 +2512,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 69,
+   "index": 68,
    "athleteId": "15112956",
    "name": "Judy Jelagat KEMBOI",
    "nat": "KEN",
@@ -2533,7 +2522,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 111,
+   "index": 110,
    "athleteId": "15154016",
    "name": "Faith CHEPKOECH",
    "nat": "KEN",
@@ -2543,7 +2532,7 @@
   },
   {
    "table": "firstInstance",
-   "index": 191,
+   "index": 190,
    "athleteId": "15081024",
    "name": "Maria GONZALEZ",
    "nat": "MEX"
