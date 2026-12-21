@@ -8,7 +8,8 @@ Meant to be run on a schedule (twice a day). It only touches the discipline's da
   discipline has its own profiles folder and its own log
 
 A batch is skipped when the project has other uncommitted work (for example a weekly
-pipeline run in progress), so the two never mix. The log is .cache/profile_batches.log.
+pipeline run in progress), so the two never mix. The log is .cache/profile_batches.log
+(.cache/<discipline>/profile_batches.log for disciplines other than road running).
 """
 import datetime
 import os

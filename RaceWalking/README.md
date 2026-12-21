@@ -11,7 +11,7 @@ phased out.
 ## Use it on this PC
 
 ```
-python scripts/update_all.py --discipline race-walking    # fetch and rebuild
+python scripts/fetch_all.py --build --discipline race-walking   # fetch and rebuild
 python scripts/serve.py                                   # then open http://localhost:8765/?d=race-walking
 python scripts/status.py --discipline race-walking        # what is gathered, what is missing
 python scripts/validate.py --discipline race-walking      # check every file
@@ -37,8 +37,9 @@ Every script takes `--discipline race-walking`; without it, it works on road run
 
 ## Weekly run
 
-`/athletics-weekly race-walking` in Claude Code runs the same eight stages as road running,
-with the prize-money stage skipped (little prize money is published for race walking). The
+`/athletics-weekly race-walking` in Claude Code runs the same nine stages as road running,
+with the prize-money stage skipped (little prize money is published for race walking;
+`prize_money` in its settings is the one switch). The
 weekly cloud routine uses `routine/race_walking_prompt.md`.
 
 Announced fields are researched for Championship and Gold races only. World Athletics

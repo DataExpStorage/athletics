@@ -14,7 +14,9 @@ Arguments: `$ARGUMENTS`
 when none is named; `race-walking`). Each discipline keeps its files in its own folder,
 written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
 for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
-Read and write only inside `<root>`; never touch another discipline's files.
+Write only inside `<root>`; never change another discipline's files. Reading the
+discipline's settings (`config/disciplines/<discipline>.json`) and the model files named
+below, wherever they are, is fine.
 
 ## What to do
 
@@ -34,9 +36,14 @@ Read and write only inside `<root>`; never touch another discipline's files.
      redesign (14 Dec 2026) reports sit under
      `https://www.worldathletics.org/en/competitions/<series>/news/<slug>`, where the series
      is `reports_tag` in the discipline's settings (`world-athletics-label-road-races` for
-     road running, `world-athletics-race-walking-tour` for race walking) (older `/news/report/<slug>` addresses no longer open); if that page does not show
-     the text, the same article is at `https://dapi.worldathletics.org/v2/content/en-gb/stories/<slug>`
-     (its `parts`). Use the `/en/competitions/...` address as `source`;
+     road running, `world-athletics-race-walking-tour` for race walking); older
+     `/news/report/<slug>` addresses no longer open. If that page does not show the text,
+     the same article is at `https://dapi.worldathletics.org/v2/content/en-gb/stories/<slug>`
+     (its `parts`). Use the address the article opens at as `source`;
+   - championships (World, area, team championships) are not in that series: the index
+     and its `articles` do not list their reports. Search for them (the championship's own
+     news section on `worldathletics.org`, or the area association's site), and expect
+     the address to sit under the championship's own series, not the one above;
    - a smaller race may only have a short item inside a bigger race's report from the
      same weekend. That is enough for a short summary: say so in `title`.
    If World Athletics published nothing, write no report file for that race; record the

@@ -685,6 +685,11 @@ def check_fetched(c):
         if not re.match(r"^\d{1,12}\.json$", os.path.basename(path)) or str(res.get("id")) != os.path.basename(path)[:-5]:
             c.fail("id does not match the file name")
         c.url(res.get("source"), "source", required=True)
+        md = res.get("missingDays")
+        if md is not None and (not isinstance(md, list) or not md):
+            c.fail("missingDays must be a non-empty list of the days not read yet")
+        for d in md if isinstance(md, list) else []:
+            c.text(d, "missing day")
         for ev in res.get("events") or []:
             if not isinstance(ev, dict) or ev.get("gender") not in ("W", "M", "X"):
                 c.fail("an event has no valid gender")

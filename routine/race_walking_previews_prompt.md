@@ -24,5 +24,5 @@ republishes the website.
 - If the pipeline stops, or a stage fails its checker, do not work around it. Report what
   the checker said and end the run.
 
-If the `athletics-weekly` skill is not available in this environment, stop and say so;
+If the `athletics-previews` skill is not available in this environment, stop and say so;
 do not attempt the work another way.

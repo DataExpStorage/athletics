@@ -17,27 +17,15 @@ RESULTS_PAGE = "/en/competitions/calendar-results/results/%s"
 RECHECK_DAYS = 7  # stored results are read again for this many days after the race
 GENDER = {"m": "M", "w": "W", "x": "X"}
 DAY_ACTION = "getCompetitionResultsView"  # loads one day of a results page in the browser
-ACTION_RE = r'createServerReference\)\("([0-9a-f]{40,48})"[^)]{0,160}"%s"'
 _day_action = {}
 
 
 def day_action(page):
     """The current id of the server action that serves the other days of a results page,
-    read from the page's own scripts (it changes whenever the site is redeployed)."""
+    read from the page's own scripts once per run."""
     if "id" not in _day_action:
-        rx = re.compile(ACTION_RE % DAY_ACTION)
-        found = None
-        for name in sorted(set(re.findall(r'chunks/([A-Za-z0-9_.~-]+\.js)', wa.fetch(page, max_age_hours=12)))):
-            try:
-                m = rx.search(wa.fetch("/en/_next/static/chunks/" + name, max_age_hours=24 * 30))
-            except wa.Refused:
-                raise
-            except RuntimeError:
-                continue
-            if m:
-                found = m.group(1)
-                break
-        _day_action["id"] = found
+        found = wa.find_action(page, DAY_ACTION, max_age_hours=12)
+        _day_action["id"] = found[0] if found else None
     return _day_action["id"]
 
 
@@ -148,7 +136,8 @@ def fetch_race(race, top_n, max_age_hours=0, skipped=None):
     if len(days) > 1:
         # Since the December 2026 redesign the page serves its first day only; the browser
         # loads the other days through a server action, which is called the same way here.
-        # If that fails, only the first day is read (and main() keeps stored other days).
+        # If that fails, only the first day is read: main() keeps stored other days, marks
+        # the file "missingDays" and reads it again on every run until all days are in.
         try:
             for d in days[1:]:
                 other = other_day(race["id"], page, d.get("value"))
@@ -160,6 +149,7 @@ def fetch_race(race, top_n, max_age_hours=0, skipped=None):
             raise
         except Exception as e:  # noqa: BLE001 - the first day is still worth keeping
             views = [view]
+            race["_missingDays"] = [str(d.get("label") or d.get("value")) for d in days[1:]]
             print("  ! %s: %d days, only the first day's results are read (%s)" % (
                 race["name"].encode("ascii", "replace").decode(), len(days), e))
     cfg = wa.config()
@@ -203,7 +193,7 @@ def main():
     force = "--force" in sys.argv
     cfg = wa.config()
     today = wa.today()
-    got = missing = kept = errors = incomplete = 0
+    got = missing = kept = errors = incomplete = partial = 0
     recheck_from = (wa.today_date() - datetime.timedelta(days=RECHECK_DAYS)).isoformat()
     for race in wa.all_races():
         if race.get("endDate", race["startDate"]) >= today:
@@ -212,7 +202,8 @@ def main():
         stored = os.path.exists(path)
         # stored results are read again during the week after the race: late finishers,
         # corrected times and disqualifications reach the results page in those days
-        if stored and not force and race.get("endDate", race["startDate"]) < recheck_from:
+        if stored and not force and race.get("endDate", race["startDate"]) < recheck_from \
+                and not (wa.load_json(path) or {}).get("missingDays"):
             kept += 1
             continue
         skipped = []
@@ -238,6 +229,9 @@ def main():
             # only the first day was read: keep the stored events of the other days
             have = set((e["eventId"], e["gender"]) for e in events)
             events = events + [e for e in old["events"] if (e["eventId"], e["gender"]) not in have]
+        # still missing: only the first day was read, and no complete earlier read covers the rest
+        missing_days = race.get("_missingDays") if race.get("_days", 1) > 1 and (
+            not old or old.get("missingDays")) else None
         if not events and skipped and not stored and race.get("_days", 1) == 1:
             other = sorted(set(re.sub(r"^(Men's|Women's|Mixed) ", "", x or "") for x in skipped))
             wa.save_json(path, {
@@ -249,6 +243,11 @@ def main():
             })
             print("  held without followed events: %s %s (%s)" % (
                 race["startDate"], race["name"].encode("ascii", "replace").decode(), ", ".join(other)))
+            if race.get("tier") in ("Championship", "Gold"):
+                # stored for good: if World Athletics renamed a followed event, every meeting
+                # would end up here, so the important ones are shown for a check by hand
+                print("  ! %s %s is stored as held without followed events: check that no followed "
+                      "event was renamed ('events' in the settings)" % (race.get("tier"), race["id"]))
             got += 1
             continue
         if not events:
@@ -258,20 +257,30 @@ def main():
             missing += 1
             print("  no results yet:", race["startDate"], race["name"].encode("ascii", "replace").decode())
             continue
-        if stored and (wa.load_json(path) or {}).get("events") == events:
+        if missing_days:
+            partial += 1
+        before = (wa.load_json(path) or {}) if stored else {}
+        if stored and before.get("events") == events and before.get("missingDays") == missing_days:
             kept += 1  # re-read, unchanged
             continue
-        wa.save_json(path, {
+        record = {
             "id": race["id"],
             "fetched": today,
             "source": wa.BASE + RESULTS_PAGE % race["id"],
             "events": events,
-        })
+        }
+        if missing_days:
+            record["missingDays"] = missing_days  # read again on every run until they are in
+        wa.save_json(path, record)
         got += 1
-    print("Results: %d new or updated, %d already stored, %d without results%s%s" % (
+    print("Results: %d new or updated, %d already stored, %d without results%s%s%s" % (
         got, kept, missing,
         ", %d incomplete (multi-day, not saved)" % incomplete if incomplete else "",
+        ", %d with the first day only (read again next run)" % partial if partial else "",
         ", %d could not be read" % errors if errors else ""))
+    if partial:
+        print("WARNING: %d multi-day meeting(s) saved with the first day only; the other days are "
+              "read again on every run (\"missingDays\" in the results file)." % partial)
     if errors and not got and not missing:
         # every results page that was tried failed: most likely a layout change
         sys.exit("No results page could be read - stopping so that nothing is committed.")

@@ -86,7 +86,7 @@
   function dqNote(row) {
     var c = caseOf(row);
     return '<p class="dqnote"><b>' + esc(row.name) + '</b>: result annulled (doping: ' + esc(c.violation) + '). ' + decisionWords(c) + ', results disqualified ' + dqPeriod(c) +
-      ', ban of ' + banWords(c) + '. The line is kept as it finished, struck through; the athletes behind move up and the prize money passes to them.' + appealWords(c) + ' ' + decisionLinks(c) +
+      ', ban of ' + banWords(c) + '. The line is kept as it finished, struck through; the athletes behind move up' + (prizeOn() ? ' and the prize money passes to them' : '') + '.' + appealWords(c) + ' ' + decisionLinks(c) +
       (row.restored ? ' <span class="muted">World Athletics has removed this line; it is shown as reported by <a href="' + esc(safeUrl(row.restored)) + '" target="_blank" rel="noopener noreferrer">this source ↗</a>.</span>' : '') + '</p>';
   }
   function banWords(c) {
@@ -291,7 +291,12 @@
   }
   function entriesBody(r, compact) {
     var d = raceEntries(r), show = 6;
-    if (!d || !d.entries.length) return '<p class="muted" style="margin:0">No announced entries recorded yet for this race.</p>';
+    if (!d || !d.entries.length) {
+      // entries are researched only for some tiers in some disciplines (settings: entries_tiers)
+      var researched = !D.entriesTiers || D.entriesTiers.indexOf(r.tier) >= 0;
+      return '<p class="muted" style="margin:0">' + (researched ? 'No announced entries recorded yet for this race.'
+        : 'Announced entries are not followed for ' + esc(r.tier) + ' races.') + '</p>';
+    }
     var html = '';
     [['W', 'Women'], ['M', 'Men']].forEach(function (g) {
       var all = d.entries.filter(function (e) { return e.gender === g[0]; });
@@ -829,7 +834,7 @@
     return '<h1>Races</h1><p class="sub">All priority races of ' + D.season + ' with winners.</p><div class="card">' +
       '<div class="filters">' + seg('tier', X.tierFilter || ['All', 'Majors', 'Platinum', 'Gold', 'Extra', 'Championship'], raceFilter.tier) +
       seg('dist', ['All'].concat(mainDistances(), X.multiEvent ? [] : ['other']), raceFilter.dist) +
-      '<span class="muted">' + rows.length + ' races</span></div><div class="scroll"><table><thead><tr><th>Date</th><th>Race</th><th>Label</th><th>Distance</th><th>Women</th><th>Men</th>' + (pz ? '<th class="num">1st prize</th>' : '') + '</tr></thead><tbody>' +
+      '<span class="muted">' + rows.length + ' races</span></div><div class="scroll"><table><thead><tr><th>Date</th><th>Race</th><th>' + esc(words('tierColumn', 'Label')) + '</th><th>Distance</th><th>Women</th><th>Men</th>' + (pz ? '<th class="num">1st prize</th>' : '') + '</tr></thead><tbody>' +
       rows.map(function (r) {
         var multi = r.distance === 'multi';
         var first = r.prize && r.prize.first ? money(r.prize.first, r.prize.currency) + confGlyph(r.prize.confidence) : '<span class="muted" title="' + esc(prizeUnknownTitle(r)) + '">' + (isRun(r) ? '?' : '') + '</span>';
@@ -1199,7 +1204,7 @@
     if (!h) out = viewOverview();
     else if (parts[0] === 'races') out = viewRaces();
     else if (parts[0] === 'runs') out = viewRuns();
-    else if (parts[0] === 'prize') out = parts[1] === 'projected' ? viewPrizeProjected() : viewPrize();
+    else if (parts[0] === 'prize') out = !prizeOn() ? notFound() : parts[1] === 'projected' ? viewPrizeProjected() : viewPrize();
     else if (parts[0] === 'next') out = viewNext();
     else if (parts[0] === 'people') out = viewPeople();
     else if (ROLES[parts[0]]) out = viewRole(parts[0], parts[1]);

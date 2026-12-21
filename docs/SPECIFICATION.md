@@ -253,7 +253,7 @@ Rules for fetching:
     20 was slower than 2025's.
   - The athlete's page shows why they are in focus ("In focus for 2026: 2nd TCS London
     Marathon; #1 half marathon list").
-- **How profiles are fetched:** in batches of 12, one page every six seconds, most
+- **How profiles are fetched:** in batches of 8 (`athlete_max_per_run`), one page every six seconds, most
   prominent athletes first. Missing profiles come before refreshes; a profile is
   refreshed after 28 days or when the athlete has a new result.
   `scripts/profile_batch.py` runs one batch, checks it, commits it and logs the outcome

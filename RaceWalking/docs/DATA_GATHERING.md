@@ -104,15 +104,14 @@ what changed is recorded in the calendar file (`changes`).
 
 Number of races:
 
-| Season | Total | Championship | Gold | Silver | Bronze | Extra |
-|---|---|---|---|---|---|---|
-| 2026 | 35 | 9 | 6 | 10 | 8 | 2 |
-| 2027 (calendar of 17 Nov 2026) | 23 | 4 | 8 | 5 | 3 | 3 |
+| Season | Total | Championship | Gold | Silver | Bronze | National | Extra |
+|---|---|---|---|---|---|---|---|
+| 2026 | 37 | 9 | 6 | 10 | 8 | 3 | 1 |
+| 2027 (calendar of 21 Dec 2026) | 26 | 4 | 8 | 5 | 6 | 2 | 1 |
 
-These counts are from before 30 November 2026: since then Kobe (2026, 2027) and Nomi's Japanese Marathon RW Championships (2027)
-count as National, not Extra, and 2026 has 2 more National races (China, Russia). Other national
-championships on the tour (Australian, Brazilian and others) keep their tour labels. No 2027 national
-championship was listed on that date.
+Kobe and Nomi's Japanese RW Championships count as National, not Extra (since 30 November
+2026), as do the Chinese and Russian championships. Other national championships on the
+tour (Australian, Brazilian and others) keep their tour levels.
 
 The 2027 championships include the World Championships in Beijing (September) and the
 European RW Team Championships in Serres (May).
@@ -168,7 +167,7 @@ Other rules tried during planning, with their 2026 counts:
 | Area championships top 5 | 164 |
 | This rule, but with top-20 lists | 144 |
 
-Profiles are fetched by GitHub Actions in batches of 12, at 01:00 and 13:00 UTC. Road
+Profiles are fetched by GitHub Actions in batches of 8, at 01:00 and 13:00 UTC. Road
 running uses 07:00 and 19:00.
 
 ## 4. Research specifics

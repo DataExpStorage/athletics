@@ -23,7 +23,8 @@ import sys
 
 import wa
 
-TAG = wa.config().get("reports_tag") or "world-athletics-label-road-races"
+# road running's tag is its default; any other discipline must name its own
+TAG = wa.require("reports_tag") or "world-athletics-label-road-races"
 if not re.match(r"^[a-z0-9-]{1,80}$", TAG):
     raise RuntimeError("Bad reports_tag in the settings: %r" % TAG)
 STORY_PAGE = "/en/competitions/%s/news/%%s" % TAG
@@ -76,6 +77,8 @@ def save_index(found):
                       key=lambda a: (a.get("date") or "", a["slug"]), reverse=True)
     wa.save_json(INDEX, {"source": wa.DAPI + "/stories?tags.slug=" + TAG, "updated": wa.today(), "articles": articles})
     print("Report index: %d articles listed now, %d kept (last %d days)." % (len(found), len(articles), INDEX_KEEP_DAYS))
+    if not found:
+        print("WARNING: no story is listed for the tag %r: the tag may have changed (reports_tag in the settings)." % TAG)
 
 
 def main():

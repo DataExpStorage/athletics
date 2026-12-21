@@ -53,6 +53,9 @@ def needed(prize, races, today):
 
 
 def main():
+    if not wa.prize_on():
+        print("Exchange rates: not used for %s (no prize money in its settings)." % wa.DISCIPLINE)
+        return
     store = wa.load_json(PATH, {})
     rates = store.get("rates") or {}
     currencies = set(store.get("currencies") or [])

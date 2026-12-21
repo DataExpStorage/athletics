@@ -447,7 +447,9 @@ def main():
     wa.save_json(os.path.join(SITE_DATA, "site.json"), {
         "discipline": wa.DISCIPLINE,
         "display": cfg.get("display") or {},
-        "prizeMoney": cfg.get("prize_money", True),
+        "prizeMoney": wa.prize_on(),
+        # tiers whose announced fields are researched (null: every tier)
+        "entriesTiers": cfg.get("entries_tiers"),
         "seasons": [season for season, _ in wa.calendars()],
         "updated": wa.today(),
         "labelRaceCounts": dict((str(season), cal.get("labelRaceCounts")) for season, cal in wa.calendars()),

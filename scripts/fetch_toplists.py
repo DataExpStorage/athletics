@@ -18,8 +18,8 @@ Three things the old pages did for us are done here:
 - Best mark per athlete: all results are read page by page (100 a page) and each
   athlete's first (best) remaining mark kept, until 100 athletes.
 
-A list with fewer than 10 rows ("toplist_min_rows") is not saved (early in a season, or
-for a discipline whose lists are "toplist_optional", it is skipped quietly);
+A list with fewer than 10 rows ("toplist_min_rows") is not saved: before 1 March of its
+season it is skipped quietly, later it counts as a problem and the stored list is kept;
 a list that would shrink below the stored one is refused. Each saved list records what
 was left out ("excluded"), so the weekly summary shows the filter at work.
 
@@ -30,7 +30,6 @@ import datetime
 import glob
 import json
 import os
-import re
 import sys
 
 import wa
@@ -39,7 +38,6 @@ TOP = 100
 PAGE_SIZE = 100
 MAX_PAGES = 10
 SAME_RACE_DAYS = 10  # a race held again within this many days of the same date is the same race
-ACTION_RE = r'createServerReference\)\("([0-9a-f]{40,48})"[^)]{0,160}"%s"'
 
 
 def stored_action():
@@ -54,23 +52,11 @@ def stored_action():
 
 def discover_action(src):
     """Read the current id of the top-lists server action from the page's scripts."""
-    page = wa.fetch(src["page"])
-    names = sorted(set(re.findall(r'chunks/([A-Za-z0-9_.~-]+\.js)', page)))
-    if not names:
-        raise RuntimeError("the top-lists page names no scripts (site changed?)")
-    rx = re.compile(ACTION_RE % re.escape(src["action"]))
-    for name in names:
-        try:
-            js = wa.fetch("/en/_next/static/chunks/" + name, max_age_hours=24 * 30)  # scripts never change
-        except wa.Refused:
-            raise
-        except RuntimeError:
-            continue
-        m = rx.search(js)
-        if m:
-            print("Top lists: server action %s is now %s (found in %s)" % (src["action"], m.group(1), name))
-            return m.group(1)
-    raise RuntimeError("%s not found in the %d scripts of the top-lists page (site changed?)" % (src["action"], len(names)))
+    found = wa.find_action(src["page"], src["action"])
+    if not found:
+        raise RuntimeError("%s not found in the scripts of the top-lists page (site changed?)" % src["action"])
+    print("Top lists: server action %s is now %s (found in %s)" % (src["action"], found[0], found[1]))
+    return found[0]
 
 
 class Lists(object):
@@ -212,8 +198,7 @@ def fetch_season(cfg, lists, season, excluded):
                 continue
             old = (wa.load_json(path) or {}).get("rows") or []
             if len(rows) < cfg.get("toplist_min_rows", 10):
-                # race walking: some lists (10,000 m race walk) are short all year
-                if early or cfg.get("toplist_optional"):
+                if early:
                     print("%s %-14s %-6s only %d rows so far - skipped" % (season, distance, gender, len(rows)))
                 else:
                     print("  ! %s %s %s: only %d rows - stored list kept" % (season, distance, gender, len(rows)))

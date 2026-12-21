@@ -9,7 +9,8 @@ newsletter and weekly run, on the same scripts, pipeline and dashboard:
   "extra" races.
 - **Race walking** (all files under [`RaceWalking/`](RaceWalking/README.md)): World
   Athletics and area championships, the Race Walking Tour and three deep Japanese races;
-  key events Half Marathon and Marathon Race Walk, with 20 km and 10,000 m monitored.
+  key events Half Marathon and Marathon Race Walk, with 10,000 m monitored (20 km is
+  not followed).
 
 The dashboard has a switch between the two; their data never mix.
 
@@ -21,7 +22,7 @@ python scripts/serve.py        # open the dashboard at http://localhost:8765
 ```
 
 Every script works on road running unless given `--discipline race-walking`
-(for example `python scripts/update_all.py --discipline race-walking`).
+(for example `python scripts/fetch_all.py --build --discipline race-walking`).
 
 Needs Python 3.7 or newer; no extra packages.
 
@@ -82,8 +83,8 @@ Needs Python 3.7 or newer; no extra packages.
 
 ## The weekly pipeline
 
-The weekly work runs as eight stages, each a skill in `.claude/skills/` with a checker
-after it: fetch, reports, prize-money, entries, team, news, newsletter, publish. In
+The weekly work runs as nine stages, each a skill in `.claude/skills/` with a checker
+after it: fetch, news, integrity, reports, prize-money, entries, team, newsletter, publish. In
 Claude Code, run `/athletics-weekly` in this folder (road running) or
 `/athletics-weekly race-walking`. A single stage can be run alone, for example
 `/athletics-reports 7235563`. A run works on one discipline and may change nothing outside
@@ -100,7 +101,7 @@ that discipline's folder. See section 9 of `docs/SPECIFICATION.md`.
 3. Schedule a weekly Claude run that follows `routine/newsletter_prompt.md`. Give it
    access to this one repository only, with permission to write contents but **not** to
    change workflows.
-   Schedule it well after the Monday 06:00 UTC data fetch (it runs at 09:00 UTC):
+   Schedule it well after the Monday 04:00 UTC data fetch (it runs at 09:00 UTC):
    GitHub can start scheduled workflows an hour or more late, and the run stops if the
    data was not fetched that day.
 

@@ -21,7 +21,7 @@ import update_focus
 import wa
 
 # events whose progression of season bests is kept ('progression_words' in the settings)
-ROAD_WORDS = tuple(wa.config().get("progression_words") or ("marathon", "kilometres", "road", "mile"))
+ROAD_WORDS = tuple(wa.require("progression_words") or ("marathon", "kilometres", "road", "mile"))
 EXCLUDE_WORDS = tuple(wa.config().get("progression_exclude") or ())
 TABS = ("bests", "results", "progression", "honours", "current_world_ranking")
 KEEP_FILLED = ("personalBests", "roadProgression", "honours")  # never replaced by an empty list

@@ -369,7 +369,7 @@ def save_search_season(cfg, season):
             if "Race Walking" not in (e.get("disciplines") or "") and q.get("needs_discipline", True):
                 continue
             found.setdefault(e["id"], {"event": e, "kinds": set()})["kinds"].add(q["kind"])
-    tour_counts = {}
+    tour_counts, not_followed, no_level = {}, {}, 0
     races = []
     for rid, item in found.items():
         e, kinds = item["event"], item["kinds"]
@@ -377,10 +377,14 @@ def save_search_season(cfg, season):
         sub = levels.get(rid)
         if "tour" in kinds and sub:
             tour_counts[sub] = tour_counts.get(sub, 0) + 1
+            if sub not in cfg["tiers"]:
+                not_followed[sub] = not_followed.get(sub, 0) + 1
+        elif "tour" in kinds:
+            no_level += 1
         area_champ = any(k in group for k in cfg.get("championship_groups", []))
         # an area championship held as a tour meeting (e.g. the Asian Race Walking Championships)
         named = bool(cfg.get("championship_name") and re.search(cfg["championship_name"], e.get("name") or "", re.I))
-        if named or ("championship" in kinds and ("tour" not in kinds or area_champ or e.get("rankingCategory") in ("OW", "GW"))):
+        if named or ("championship" in kinds and ("tour" not in kinds or area_champ or championship_class(cfg, e) == "global")):
             tier, champ = "Championship", championship_class(cfg, e)
         elif "tour" in kinds and sub in cfg["tiers"]:
             tier, champ = sub, None
@@ -470,6 +474,14 @@ def save_search_season(cfg, season):
     for r in races:
         summary[r["tier"]] = summary.get(r["tier"], 0) + 1
     print("Season %s: %d races saved %s; series meetings %s" % (season, len(races), summary, tour_counts))
+    for level, n in sorted(not_followed.items()):
+        # followed only when config "tiers" lists the level; said on every run until settled
+        print("  ! Season %s: Tour level %r (%d meetings) is not followed - add it to 'tiers' to follow it"
+              % (season, level, n))
+    if no_level:
+        print("WARNING: Season %s: %d Tour meeting(s) found by the search have no level in the Tour's own "
+              "calendar%s; they are not in the calendar" % (
+                  season, no_level, " (the Tour has not published this season)" if not levels else ""))
 
 
 def main():

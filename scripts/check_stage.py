@@ -104,8 +104,12 @@ def write_record(week, stage, record):
 
 
 def disabled(cfg):
-    """Stages this discipline does not use (pipeline/stages.json, 'disciplines')."""
-    return set(((cfg.get("disciplines") or {}).get(wa.DISCIPLINE) or {}).get("skip") or [])
+    """Stages this discipline does not use: prize money when its settings switch it off
+    ("prize_money"), and any listed in pipeline/stages.json under 'disciplines'."""
+    skip = set(((cfg.get("disciplines") or {}).get(wa.DISCIPLINE) or {}).get("skip") or [])
+    if not wa.prize_on():
+        skip.add("prize-money")
+    return skip
 
 
 def matches(path, patterns):

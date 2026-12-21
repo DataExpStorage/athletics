@@ -14,7 +14,9 @@ Arguments: `$ARGUMENTS` (the stage name, then the ISO week)
 when none is named; `race-walking`). Each discipline keeps its files in its own folder,
 written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
 for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
-Read and write only inside `<root>`; never touch another discipline's files.
+Write only inside `<root>`; never change another discipline's files. Reading the
+discipline's settings (`config/disciplines/<discipline>.json`) and the model files named
+below, wherever they are, is fine.
 
 1. Read `<root>pipeline/runs/<week>/<stage>.json`. If its `status` is not `awaiting-review`,
    answer `VERDICT: failed` with the problem "stage is not awaiting review". Its `files`

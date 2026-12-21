@@ -14,7 +14,9 @@ Arguments: `$ARGUMENTS` (the ISO week)
 when none is named; `race-walking`). Each discipline keeps its files in its own folder,
 written `<root>` below: the repository root (nothing) for road running, `RaceWalking/`
 for race walking (`root` in `config/disciplines/<discipline>.json` and in the work list).
-Read and write only inside `<root>`; never touch another discipline's files.
+Write only inside `<root>`; never change another discipline's files. Reading the
+discipline's settings (`config/disciplines/<discipline>.json`) and the model files named
+below, wherever they are, is fine.
 
 The reader is a knowledgeable athletics fan who is still learning the discipline's
 scene (road running, or race walking). It is published in the Newsletter section of the dashboard, where every earlier

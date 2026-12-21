@@ -85,17 +85,31 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
       - name: Build site data
+        # one discipline's failed build does not hold back the other's deploy; the job fails
+        # at the end. With no discipline built there is nothing to deploy.
         run: |
-          for item in $DISCIPLINES; do python scripts/build_index.py --discipline "${item%%:*}"; done
+          failed=""; built=0
+          for item in $DISCIPLINES; do
+            d="${item%%:*}"
+            if python scripts/build_index.py --discipline "$d"; then
+              built=$((built + 1))
+            else
+              echo "::error::$d: the site data could not be built; its pages are not published this run"
+              failed="$failed $d"
+            fi
+          done
+          echo "FAILED_BUILDS=$failed" >> "$GITHUB_ENV"
+          [ "$built" -gt 0 ]
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
-      - name: Report failed fetches
+      - name: Report failed disciplines
         # after the deploy, so one discipline's failure does not hold back the other
-        if: env.FETCH == 'true' && env.FAILED_DISCIPLINES != ''
+        if: env.FAILED_DISCIPLINES != '' || env.FAILED_BUILDS != ''
         run: |
-          echo "::error::Not committed this run:$FAILED_DISCIPLINES (see the fetch step)"
+          [ -z "$FAILED_DISCIPLINES" ] || echo "::error::Not committed this run:$FAILED_DISCIPLINES (see the fetch step)"
+          [ -z "$FAILED_BUILDS" ] || echo "::error::Site data not built this run:$FAILED_BUILDS (see the build step)"
           exit 1

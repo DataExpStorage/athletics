@@ -197,6 +197,11 @@ def health(rows):
         w.append("%d past race(s) without results" % len(out["past_races_without_results"]))
     if out["prize_without_rate"]:
         w.append("%d prize table(s) without an exchange rate: left out of USD totals" % len(out["prize_without_rate"]))
+    for r in rows:
+        res = wa.load_json(os.path.join(wa.DATA, "results", r["rid"] + ".json")) or {}
+        if res.get("missingDays"):
+            w.append("results of %s (%s) lack day(s) %s: the results fetch reads them again each run"
+                     % (r["name"], r["rid"], ", ".join(res["missingDays"])))
     return out
 
 
@@ -272,11 +277,12 @@ def work_list():
     today = wa.today_date()
     day = lambda n: (today + datetime.timedelta(days=n)).isoformat()  # noqa: E731
     rows = race_rows()
-    recent = [r for r in rows if r["followed"] and r["startDate"] >= day(-RECENT_DAYS)]
+    # by the last day: a meeting over several days has its results only after it ends
+    recent = [r for r in rows if r["followed"] and r["endDate"] >= day(-RECENT_DAYS)]
 
     def backlog(flag, skip=None, only=lambda r: True):
         older = [r for r in rows if r["followed"] and not r[flag] and not (skip and r[skip])
-                 and r["startDate"] < day(-RECENT_DAYS) and only(r)]
+                 and r["endDate"] < day(-RECENT_DAYS) and only(r)]
         older.sort(key=lambda r: (priority(r), -int(r["startDate"].replace("-", ""))))
         return [brief(r) for r in older[:BACKLOG_PER_RUN]]
 
@@ -313,7 +319,7 @@ def work_list():
         calendar["distance_unknown"] += [{"id": r["id"], "name": r["name"], "startDate": r["startDate"]}
                                          for r in cal.get("races") or [] if r.get("distance") == "other"]
 
-    prize_on = wa.config().get("prize_money", True)
+    prize_on = wa.prize_on()
     return {
         "discipline": wa.DISCIPLINE,
         # every path a stage reads or writes is relative to this folder ("" = repository root)
@@ -391,7 +397,7 @@ def main():
             lines.append("%s  %-8s %-16s %-14s %-44s %s" % (r["startDate"], r["rid"], r["tier"], r["distance"], r["name"][:44],
                                                             "held without followed events"))
             continue
-        if r["run"] and not r["has_prize"] and wa.config().get("prize_money", True):
+        if r["run"] and not r["has_prize"] and wa.prize_on():
             missing.append("prize money" + (" (not found %s)" % r["prize_searched"] if r["prize_searched"] else ""))
         if r["run"] and not r["has_report"]:
             missing.append("race report")

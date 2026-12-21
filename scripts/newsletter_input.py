@@ -53,7 +53,8 @@ def main():
 
     results = []
     for r in races:
-        if not r.get("events") or not (since <= r["startDate"] < today.isoformat()):
+        # by the last day: a meeting over several days has its results only after it ends
+        if not r.get("events") or not (since <= (r.get("endDate") or r["startDate"]) < today.isoformat()):
             continue
         item = dict(head(r), source=r.get("source"), events=[])
         for ev in r["events"]:

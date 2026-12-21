@@ -164,6 +164,28 @@ def rsc_find_all(text, key, items=None):
     return [o for item in (items if items is not None else rsc_items(text)) for o in _walk(item) if key in o]
 
 
+ACTION_RE = r'createServerReference\)\("([0-9a-f]{40,48})"[^)]{0,160}"%s"'
+
+
+def find_action(page, action, max_age_hours=0):
+    """The current id of a server action the page's scripts declare (it changes whenever
+    the site is redeployed), as (id, script name); None when no script declares it."""
+    names = sorted(set(re.findall(r'chunks/([A-Za-z0-9_.~-]+\.js)', fetch(page, max_age_hours=max_age_hours))))
+    if not names:
+        raise RuntimeError("the page %s names no scripts (site changed?)" % page)
+    rx = re.compile(ACTION_RE % re.escape(action))
+    for name in names:
+        try:
+            m = rx.search(fetch("/en/_next/static/chunks/" + name, max_age_hours=24 * 30))  # scripts never change
+        except Refused:
+            raise
+        except RuntimeError:
+            continue
+        if m:
+            return m.group(1), name
+    return None
+
+
 def rsc_texts(text):
     """The visible texts of a WA page in reading order (for data the page only renders,
     such as the athlete header and world ranking cards)."""
@@ -341,6 +363,20 @@ def settings_of(name):
 def config():
     """Settings of the discipline being worked on (config/disciplines/<discipline>.json)."""
     return settings_of(DISCIPLINE)
+
+
+def prize_on():
+    """Whether the discipline follows prize money ("prize_money" in its settings): the one
+    switch for the prize-money stage, the exchange rates and the site's prize pages."""
+    return config().get("prize_money", True) is not False
+
+
+def require(key):
+    """A setting every discipline but road running must give (road running has defaults)."""
+    value = config().get(key)
+    if value in (None, "", [], {}) and DISCIPLINE != "road-running":
+        raise RuntimeError("config/disciplines/%s.json has no %r" % (DISCIPLINE, key))
+    return value
 
 
 # Where the discipline's files live. Road running uses the repository root (its layout
