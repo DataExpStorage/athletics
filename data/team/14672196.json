@@ -1,0 +1,7 @@
+{
+ "athleteId": "14672196",
+ "name": "Dera DIDA",
+ "checked": "2026-12-21",
+ "coach": {"value": null, "note": "No coach named in sources found. She says she trains day to day with her husband Tamirat Tola, which is not recorded as a coach."},
+ "shoe": {"value": "adidas", "reliability": "reported", "source": "https://athletics.africa/news/africa/ethiopia/dida-to-defend-dubai-marathon-crown-in-2024-17795", "note": "Article of 21 December 2023 calls her an adidas runner; older than two years and it does not describe a contract.", "verified": true}
+}

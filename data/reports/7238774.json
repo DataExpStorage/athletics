@@ -1,0 +1,21 @@
+{
+ "raceId": 7238774,
+ "title": "Geay and Alemayehu claim Kolkata 25km crowns",
+ "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/geay-alemayehu-kolkata-world-25km-2026",
+ "published": "2026-12-20",
+ "written": "2026-12-21",
+ "weather": null,
+ "story": {
+  "W": "A two-woman contest between Meselech Alemayehu and Agnes Mwikali Mutuku. Alemayehu steadily raised the pace and pulled away to win by 16 seconds, extending Ethiopia's winning run in the women's race.",
+  "M": "The race began fast. James Kipkogei led briefly at 15 km, but Gabriel Gerald Geay was back in front by 20 km (58:02) and held on, winning by two seconds from the pre-race favourite Isaia Kipkoech Lasoi, with Emmanuel Kibet one second further back."
+ },
+ "performances": [
+  {"name": "Gabriel Gerald GEAY", "gender": "M", "note": "Won in 1:12:02, the first Tanzanian to take the men's title. Stayed in the pack until about 17 km to judge his rivals, then moved to the front. Won the Daegu Marathon in February and was third in Berlin in September."},
+  {"name": "Isaia Kipkoech LASOI", "gender": "M", "note": "Pre-race favourite; second in 1:12:04, two seconds behind."},
+  {"name": "Emmanuel KIBET", "gender": "M", "note": "Third in 1:12:05, one second behind Lasoi."},
+  {"name": "James KIPKOGEI", "gender": "M", "note": "Led briefly at 15 km but faded to sixth in 1:12:24."},
+  {"name": "Meselech ALEMAYEHU", "gender": "W", "note": "Aged 20; won in 1:18:58 after gradually pulling away. Third in Kolkata last year and 11th in the half marathon at the World Road Running Championships in Copenhagen in September."},
+  {"name": "Agnes Mwikali MUTUKU", "gender": "W", "note": "Second in 1:19:14, in a duel with Alemayehu until the Ethiopian pulled clear."}
+ ],
+ "dnf": []
+}

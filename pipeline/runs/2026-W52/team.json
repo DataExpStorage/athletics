@@ -1,0 +1,28 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/team/14605811.json",
+  "data/team/14609456.json",
+  "data/team/14642902.json",
+  "data/team/14643341.json",
+  "data/team/14645612.json",
+  "data/team/14657138.json",
+  "data/team/14672196.json"
+ ],
+ "review": "some sources old or weak but marked unverified or noted",
+ "handled": "7/15",
+ "unhandled": [
+  "new_profiles 14613273",
+  "new_profiles 14615181",
+  "new_profiles 14625896",
+  "new_profiles 14635616",
+  "new_profiles 14639731",
+  "new_profiles 14650107",
+  "new_profiles 14661449",
+  "new_profiles 14663881"
+ ],
+ "stage": "team",
+ "week": "2026-W52",
+ "time": "2026-12-21 09:19 UTC"
+}

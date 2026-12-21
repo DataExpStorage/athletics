@@ -1,0 +1,7 @@
+{
+ "athleteId": "14643341",
+ "name": "Ahmed MUHUMED",
+ "checked": "2026-12-21",
+ "coach": {"value": null, "note": "No source found naming his current coach."},
+ "shoe": {"value": "HOKA", "reliability": "reported", "source": "https://marathonhandbook.com/athletes/ahmed-muhumed/", "note": "Marathon Handbook athlete page lists HOKA as his sponsor; the page gives no date. A search summary says he joined HOKA NAZ Elite in September 2023.", "verified": true}
+}

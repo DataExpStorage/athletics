@@ -1,0 +1,845 @@
+{
+ "week": "2026-W52",
+ "today": "2026-12-21",
+ "window": {
+  "results_from": "2026-12-14",
+  "next_until": "2026-12-31"
+ },
+ "already_written": false,
+ "stages": {
+  "news": {
+   "status": "passed"
+  },
+  "integrity": {
+   "status": "skipped"
+  },
+  "reports": {
+   "status": "passed"
+  },
+  "prize-money": {
+   "status": "passed"
+  },
+  "entries": {
+   "status": "passed",
+   "unhandled": [
+    "upcoming 7250685",
+    "upcoming 7249329",
+    "upcoming 7251205",
+    "upcoming 7250378",
+    "upcoming 7249379",
+    "upcoming 7250716",
+    "upcoming 7249376",
+    "just_run 7238772",
+    "just_run 7235584",
+    "backlog 7235561",
+    "backlog 7236397",
+    "backlog 7244308",
+    "backlog 7241749",
+    "backlog 7235581"
+   ]
+  },
+  "team": {
+   "status": "passed",
+   "unhandled": [
+    "new_profiles 14613273",
+    "new_profiles 14615181",
+    "new_profiles 14625896",
+    "new_profiles 14635616",
+    "new_profiles 14639731",
+    "new_profiles 14650107",
+    "new_profiles 14661449",
+    "new_profiles 14663881"
+   ]
+  }
+ },
+ "results": [
+  {
+   "id": 7238772,
+   "name": "Bangsaen21",
+   "venue": "Chon Buri (THA)",
+   "startDate": "2026-12-20",
+   "tier": "Platinum",
+   "major": false,
+   "distance": "half-marathon",
+   "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7238772",
+   "events": [
+    {
+     "event": "Men's Half Marathon",
+     "gender": "M",
+     "finishers": 9,
+     "top": [
+      {
+       "place": "1",
+       "mark": "1:02:46",
+       "name": "Canton KIPLIMO",
+       "nat": "KEN",
+       "id": "15271142"
+      },
+      {
+       "place": "2",
+       "mark": "1:04:04",
+       "name": "Aklilu Gebremariam ASFAW",
+       "nat": "ETH",
+       "id": "15223700"
+      },
+      {
+       "place": "3",
+       "mark": "1:04:22",
+       "name": "Weldon LANGAT",
+       "nat": "KEN",
+       "id": "14922144"
+      },
+      {
+       "place": "4",
+       "mark": "1:07:00",
+       "name": "Hillary KIPKOECH",
+       "nat": "KEN",
+       "id": "14823019"
+      },
+      {
+       "place": "5",
+       "mark": "1:07:15",
+       "name": "Deogracius MUSOBO",
+       "nat": "UGA",
+       "id": "15255525"
+      }
+     ],
+     "annulled": []
+    },
+    {
+     "event": "Women's Half Marathon",
+     "gender": "W",
+     "finishers": 10,
+     "top": [
+      {
+       "place": "1",
+       "mark": "1:09:40",
+       "name": "Loice CHEMNUNG",
+       "nat": "KEN",
+       "id": "14590680"
+      },
+      {
+       "place": "2",
+       "mark": "1:09:54",
+       "name": "Dolphine Nyaboke OMARE",
+       "nat": "KEN",
+       "id": "14758190"
+      },
+      {
+       "place": "3",
+       "mark": "1:11:58",
+       "name": "Faith CHERONO",
+       "nat": "KEN",
+       "id": "14808815"
+      },
+      {
+       "place": "4",
+       "mark": "1:13:36",
+       "name": "Sheila CHEPKIRUI",
+       "nat": "KEN",
+       "id": "14289156"
+      },
+      {
+       "place": "5",
+       "mark": "1:14:12",
+       "name": "Deborah SAMUM",
+       "nat": "KEN",
+       "id": "14749931"
+      }
+     ],
+     "annulled": []
+    }
+   ],
+   "report": {
+    "title": "Chemnung and Kiplimo win Bangsaen21",
+    "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/chemnung-and-kiplimo-win-bangsaen21",
+    "weather": "Warm and humid conditions.",
+    "story": {
+     "W": "Five women led at 5 km, then Netsanet Desta dropped back before 10 km and Sheila Chepkirui lost touch later. Loice Chemnung and Dolphine Nyaboke Omare broke away after 15 km, and Chemnung passed the defending champion Omare near the end to win by 14 seconds.",
+     "M": "Canton Kiplimo ran alone after an early group of three was whittled down. He pulled clear once the course turned back near 15 km and won by 78 seconds on his Bangsaen21 debut. Aklilu Gebremariam Asfaw overtook Weldon Langat late for second."
+    },
+    "performances": [
+     {
+      "name": "Loice CHEMNUNG",
+      "gender": "W",
+      "note": "Won in 1:09:40 after breaking away with Omare after 15 km and passing her near the finish.",
+      "id": "14590680"
+     },
+     {
+      "name": "Dolphine Nyaboke OMARE",
+      "gender": "W",
+      "note": "Second in 1:09:54 while trying to defend her title; could not respond when Chemnung went past.",
+      "id": "14758190"
+     },
+     {
+      "name": "Sheila CHEPKIRUI",
+      "gender": "W",
+      "note": "Named as the headline entrant in the preview; was with the leaders at 5 km, lost touch later and finished fourth in 1:13:36.",
+      "id": "14289156"
+     },
+     {
+      "name": "Netsanet DESTA",
+      "gender": "W",
+      "note": "Was in the lead group at 5 km but fell back before 10 km; sixth in 1:15:32.",
+      "id": "14805824"
+     },
+     {
+      "name": "Canton KIPLIMO",
+      "gender": "M",
+      "note": "Won in 1:02:46 on debut at the race, running alone and finishing 78 seconds clear.",
+      "id": "15271142"
+     },
+     {
+      "name": "Aklilu Gebremariam ASFAW",
+      "gender": "M",
+      "note": "Second in 1:04:04 after passing Langat late.",
+      "id": "15223700"
+     },
+     {
+      "name": "Weldon LANGAT",
+      "gender": "M",
+      "note": "Was in the early leading group of three; passed late for second place and finished third in 1:04:22.",
+      "id": "14922144"
+     }
+    ]
+   }
+  },
+  {
+   "id": 7235584,
+   "name": "Taipei Marathon",
+   "venue": "Taipei City (TPE)",
+   "startDate": "2026-12-20",
+   "tier": "Gold",
+   "major": false,
+   "distance": "marathon",
+   "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7235584",
+   "events": [
+    {
+     "event": "Men's Marathon",
+     "gender": "M",
+     "finishers": 41,
+     "top": [
+      {
+       "place": "1",
+       "mark": "2:12:46",
+       "name": "Collins Kipkirui KIPKORIR",
+       "nat": "KEN",
+       "id": "14997361"
+      },
+      {
+       "place": "2",
+       "mark": "2:13:25",
+       "name": "Alex KORIO",
+       "nat": "KEN",
+       "id": "14433946"
+      },
+      {
+       "place": "3",
+       "mark": "2:13:38",
+       "name": "Aredom DEGEFA",
+       "nat": "ETH",
+       "id": "14549295"
+      },
+      {
+       "place": "4",
+       "mark": "2:14:50",
+       "name": "Bethwel KIBET",
+       "nat": "KEN",
+       "id": "14918111"
+      },
+      {
+       "place": "5",
+       "mark": "2:14:59",
+       "name": "Benard KIPKORIR",
+       "nat": "KEN",
+       "id": "15048801"
+      }
+     ],
+     "annulled": []
+    },
+    {
+     "event": "Women's Marathon",
+     "gender": "W",
+     "finishers": 24,
+     "top": [
+      {
+       "place": "1",
+       "mark": "2:22:43",
+       "name": "Tigist GASHAW",
+       "nat": "BRN",
+       "id": "14477333"
+      },
+      {
+       "place": "2",
+       "mark": "2:26:45",
+       "name": "Winfridah Moraa MOSETI",
+       "nat": "KEN",
+       "id": "14704937"
+      },
+      {
+       "place": "3",
+       "mark": "2:28:23",
+       "name": "Fridah NDINDA",
+       "nat": "KEN",
+       "id": "15035985"
+      },
+      {
+       "place": "4",
+       "mark": "2:29:12",
+       "name": "Emebet NIGUSE",
+       "nat": "ETH",
+       "id": "15008618"
+      },
+      {
+       "place": "5",
+       "mark": "2:36:17",
+       "name": "Amlak FENTAHUN",
+       "nat": "ETH",
+       "id": "15268880"
+      }
+     ],
+     "annulled": []
+    }
+   ],
+   "prize": {
+    "currency": "USD",
+    "usdRate": 1.0,
+    "rateDate": null,
+    "placesNote": "Overall top ten, the same for women and men, from the organiser's regulations for the 20 December 2026 race. First place is USD 90,000 without an event record (see bonus rules). The top eight pay a 2% World Athletics levy and foreign winners are taxed 20%. Prizes in NTD for Taiwanese runners, the Taiwanese record bonus and airline tickets are excluded.",
+    "bonusRules": "Event record: the winner receives USD 100,000 instead of USD 90,000 for a man under 2:09:18 or a woman under 2:24:17. The 2026 women's winner ran 2:22:43, inside the mark, but no report of the payment was found yet.",
+    "confidence": "high",
+    "checked": "2026-12-21",
+    "sources": [
+     "https://www.taipeicitymarathon.com/REGULATION202612.php"
+    ],
+    "first": 90000,
+    "winners": [
+     {
+      "event": null,
+      "W": 90000,
+      "M": 90000
+     }
+    ]
+   }
+  },
+  {
+   "id": 7238774,
+   "name": "Tata Steel World 25K Kolkata",
+   "venue": "Kolkata (IND)",
+   "startDate": "2026-12-20",
+   "tier": "Gold",
+   "major": false,
+   "distance": "25km",
+   "source": "https://www.worldathletics.org/en/competitions/calendar-results/results/7238774",
+   "events": [
+    {
+     "event": "Men's 25 Kilometres Road",
+     "gender": "M",
+     "finishers": 20,
+     "top": [
+      {
+       "place": "1",
+       "mark": "1:12:02",
+       "name": "Gabriel Gerald GEAY",
+       "nat": "TAN",
+       "id": "14677692"
+      },
+      {
+       "place": "2",
+       "mark": "1:12:04",
+       "name": "Isaia Kipkoech LASOI",
+       "nat": "KEN",
+       "id": "15068854"
+      },
+      {
+       "place": "3",
+       "mark": "1:12:05",
+       "name": "Emmanuel KIBET",
+       "nat": "UGA",
+       "id": "15040957"
+      },
+      {
+       "place": "4",
+       "mark": "1:12:17",
+       "name": "Ataklti KIDANU",
+       "nat": "ETH",
+       "id": "15186298"
+      },
+      {
+       "place": "5",
+       "mark": "1:12:19",
+       "name": "Halefom TESFAY",
+       "nat": "ETH",
+       "id": "15024085"
+      }
+     ],
+     "annulled": []
+    },
+    {
+     "event": "Women's 25 Kilometres Road",
+     "gender": "W",
+     "finishers": 17,
+     "top": [
+      {
+       "place": "1",
+       "mark": "1:18:58",
+       "name": "Meselech ALEMAYEHU",
+       "nat": "ETH",
+       "id": "15024108"
+      },
+      {
+       "place": "2",
+       "mark": "1:19:14",
+       "name": "Agnes Mwikali MUTUKU",
+       "nat": "KEN",
+       "id": "14915503"
+      },
+      {
+       "place": "3",
+       "mark": "1:19:58",
+       "name": "Jackline CHERONO",
+       "nat": "KEN",
+       "id": "14679819"
+      },
+      {
+       "place": "4",
+       "mark": "1:20:42",
+       "name": "Tigist TESEMA",
+       "nat": "ETH",
+       "id": "15253734"
+      },
+      {
+       "place": "5",
+       "mark": "1:20:58",
+       "name": "Pascaline Jelagat KIBIWOT",
+       "nat": "KEN",
+       "id": "15207175"
+      }
+     ],
+     "annulled": []
+    }
+   ],
+   "report": {
+    "title": "Geay and Alemayehu claim Kolkata 25km crowns",
+    "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/geay-alemayehu-kolkata-world-25km-2026",
+    "story": {
+     "W": "A two-woman contest between Meselech Alemayehu and Agnes Mwikali Mutuku. Alemayehu steadily raised the pace and pulled away to win by 16 seconds, extending Ethiopia's winning run in the women's race.",
+     "M": "The race began fast. James Kipkogei led briefly at 15 km, but Gabriel Gerald Geay was back in front by 20 km (58:02) and held on, winning by two seconds from the pre-race favourite Isaia Kipkoech Lasoi, with Emmanuel Kibet one second further back."
+    },
+    "performances": [
+     {
+      "name": "Gabriel Gerald GEAY",
+      "gender": "M",
+      "note": "Won in 1:12:02, the first Tanzanian to take the men's title. Stayed in the pack until about 17 km to judge his rivals, then moved to the front. Won the Daegu Marathon in February and was third in Berlin in September.",
+      "id": "14677692"
+     },
+     {
+      "name": "Isaia Kipkoech LASOI",
+      "gender": "M",
+      "note": "Pre-race favourite; second in 1:12:04, two seconds behind.",
+      "id": "15068854"
+     },
+     {
+      "name": "Emmanuel KIBET",
+      "gender": "M",
+      "note": "Third in 1:12:05, one second behind Lasoi.",
+      "id": "15040957"
+     },
+     {
+      "name": "James KIPKOGEI",
+      "gender": "M",
+      "note": "Led briefly at 15 km but faded to sixth in 1:12:24.",
+      "id": "15150911"
+     },
+     {
+      "name": "Meselech ALEMAYEHU",
+      "gender": "W",
+      "note": "Aged 20; won in 1:18:58 after gradually pulling away. Third in Kolkata last year and 11th in the half marathon at the World Road Running Championships in Copenhagen in September.",
+      "id": "15024108"
+     },
+     {
+      "name": "Agnes Mwikali MUTUKU",
+      "gender": "W",
+      "note": "Second in 1:19:14, in a duel with Alemayehu until the Ethiopian pulled clear.",
+      "id": "14915503"
+     }
+    ]
+   },
+   "prize": {
+    "currency": "USD",
+    "usdRate": 1.0,
+    "rateDate": null,
+    "placesNote": "International elite, the same for women and men, top six, from the organiser's prize page for the 20 December 2026 race. These are the primary-band amounts (men under 1:12:30, women under 1:21:30); slower times pay the secondary band of 12,000 / 8,000 / 5,000 / 3,000 / 2,000 / 1,500. A preview gives the same top-three amounts and a total purse of USD 174,296. Indian elite prizes in rupees are excluded.",
+    "bonusRules": "Event record USD 8,000 (overall champion); time bonus USD 3,000 for men under 1:11:00 and women under 1:19:00; world best time USD 10,000 (overall champion). Indian bonuses in rupees are excluded. The 2026 women's winner ran 1:18:58, inside the time-bonus mark, but no report of the payment was found yet.",
+    "confidence": "high",
+    "checked": "2026-12-21",
+    "sources": [
+     "https://tatasteelworld25k.procam.in/race-categories/world-25k/prize-money",
+     "https://www.mykhel.com/more-sports/tata-steel-world-25k-kolkata-2026-isaia-lasoi-defending-champion-degitu-azimeraw-lead-star-studded-460235.html"
+    ],
+    "first": 15000,
+    "winners": [
+     {
+      "event": null,
+      "W": 15000,
+      "M": 15000
+     }
+    ]
+   }
+  }
+ ],
+ "next": [
+  {
+   "id": 7236801,
+   "name": "Shanghai Elite 10K Race",
+   "venue": "Shanghai (CHN)",
+   "startDate": "2026-12-27",
+   "tier": "Gold",
+   "major": false,
+   "distance": "10km",
+   "field": []
+  }
+ ],
+ "entry_changes": [],
+ "news": [
+  {
+   "headline": "Sydney Marathon reaches platinum sustainability standard",
+   "summary": "World Athletics rated the 2026 TCS Sydney Marathon platinum, its top level for sustainable event delivery, after silver in 2024 and gold in 2025. The event cited free public transport, gel-wrapper recycling and record charity fundraising.",
+   "date": "2026-12-18",
+   "reliability": "official",
+   "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/tcs-sydney-marathon-earns-platinum-recognition-for-sustainable-deliver",
+   "athletes": [],
+   "races": []
+  }
+ ],
+ "integrity": [
+  {
+   "athleteId": "15020081",
+   "name": "Emmanuel WAFULA",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-12-10",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (Testosterone) (Articles 2.1 and 2.2) and Tampering or Attempted Tampering with Doping Control (Article 2.5)",
+   "ban": {
+    "from": "2026-07-22",
+    "years": 8
+   },
+   "dq": {
+    "from": "2026-05-29",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/:b:/r/sites/COMMS/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions%2FAIU%2026%2D254%20%2D%20Emmanuel%20WAFULA%20%2D%20Decision%2Epdf&parent=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions&p=true&share=cQp7eSeUBonoS6ilsg94mIETEgUDyxaH0jG38PHqJDmRExFBQw",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "The AIU gave four years for testosterone and a further four years for tampering during the handling of his positive test, to be served one after the other, for eight years in all. He did not ask for a hearing and was treated as accepting the charge; results since 29 May 2026 are annulled.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2034-07-21",
+   "banEnd": "2034-07-21"
+  },
+  {
+   "athleteId": "15259523",
+   "name": "Vincent KIPTOO",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-11-30",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (Norandrosterone) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-10-16",
+    "years": 3
+   },
+   "dq": {
+    "from": "2026-09-12",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQCaLHwdKZgBQJCDRD-Iw27YAfpaLkgjEgHDrXP8W-CQy0U?e=Rpa9Ci",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "He admitted a norandrosterone violation and accepted a three-year ban. Results on and since 12 September 2026 are annulled; that is the day of his Tallinn half marathon win, a race outside our calendar.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2029-10-15",
+   "banEnd": "2029-10-15"
+  },
+  {
+   "athleteId": "14593938",
+   "name": "Peres JEPCHIRCHIR",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-11-18",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (EPO) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-10-20",
+    "years": 3
+   },
+   "dq": {
+    "from": "2026-07-17",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQCZPEzRhoZRRrmv5_ZR0zzrAWUg3JcFFcpzHiY_BZv5beg?e=jyHjzi",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "The reigning world marathon champion admitted an EPO violation; the four-year ban was cut to three for her early admission. Results since 17 July 2026 are annulled, which takes away her Sydney Marathon win.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2029-10-19",
+   "banEnd": "2029-10-19"
+  },
+  {
+   "athleteId": "15040766",
+   "name": "Veronica LOLEO",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-11-18",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (EPO) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-10-23",
+    "years": 3
+   },
+   "dq": {
+    "from": "2026-09-06",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/:b:/s/COMMS/IQANtqstNz1yRKC39fpyuediAZx9SzPDWFkK1-hXjdzWhs8?e=qthBj6",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "She admitted an EPO violation and received three years after the one-year reduction for early admission. Results since 6 September 2026 are annulled, including her half marathon silver at the Copenhagen road championships. The decision starts the ban on 23 October 2026, one day later than the AIU table states.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2029-10-22",
+   "banEnd": "2029-10-22"
+  },
+  {
+   "athleteId": "15198777",
+   "name": "Hunde LECHISA",
+   "nat": "ETH",
+   "body": "AIU",
+   "decisionDate": "2026-10-26",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (Testosterone) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-08-17",
+    "years": 3
+   },
+   "dq": {
+    "from": "2026-04-26",
+    "until": null
+   },
+   "decision": "https://athleticsintegrity.sharepoint.com/sites/COMMS/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions%2FAIU%2026%2D297%20%2D%20Hunde%20LECHISA%20%2D%20Decision%2Epdf&parent=%2Fsites%2FCOMMS%2FShared%20Documents%2FDecisions&p=true&ga=1",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "No decision text was available, so the values come from the outcome in the AIU table: three years from 17 August 2026 for testosterone, with results since 26 April 2026 annulled. That date is the Hamburg Marathon, where he finished fourth.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2029-08-16",
+   "banEnd": "2029-08-16"
+  },
+  {
+   "athleteId": "14534530",
+   "name": "Ruti AGA",
+   "nat": "ETH",
+   "body": "AIU",
+   "decisionDate": "2026-10-20",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (Methylprednisolone) (Articles 2.1 and 2.2) and Tampering or Attempted Tampering with Doping Control (Article 2.5)",
+   "ban": {
+    "from": "2026-09-10",
+    "years": 6
+   },
+   "dq": {
+    "from": "2026-03-15",
+    "until": null
+   },
+   "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-114-26-252-Ruti-AGA-Decision_Final.pdf",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "The AIU found a methylprednisolone violation (two years) plus a separate tampering violation (four years, served consecutively), for six years in total. She did not request a hearing and was deemed to accept the charge; results on and since 15 March 2026 are annulled.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2032-09-09",
+   "banEnd": "2032-09-09"
+  },
+  {
+   "athleteId": "14862286",
+   "name": "Philemon KIPLIMO",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2026-09-17",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Presence/Use of a Prohibited Substance (Chlortalidone) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2026-09-01",
+    "years": 2
+   },
+   "dq": {
+    "from": "2026-07-19",
+    "until": null
+   },
+   "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-319-Kiplimo-Decision-of-the-Athletics-Integrity-Unit.pdf",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "The AIU names him Philemon Kiplimo Kimaiyo. He admitted a chlortalidone violation that the AIU did not treat as intentional and accepted a two-year ban, with results since 19 July 2026 annulled.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2028-08-31",
+   "banEnd": "2028-08-31"
+  },
+  {
+   "athleteId": "15001325",
+   "name": "Tiruye MESFIN",
+   "nat": "ETH",
+   "body": "AIU",
+   "decisionDate": "2026-09-02",
+   "status": "AIU decision appealable",
+   "final": false,
+   "violation": "Use of a Prohibited Substance/Method (Article 2.2) - ABP case",
+   "ban": {
+    "from": "2026-08-10",
+    "years": 3
+   },
+   "dq": {
+    "from": "2025-06-25",
+    "until": null
+   },
+   "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-26-99-Tiruye-MESFIN-Decision.pdf",
+   "press": "https://www.athleticsintegrity.org/downloads/pdfs/other/AIU-Press-Release-Ethiopian-marathon-runner-Mesfin-banned-for-three-years-for-blood-doping.pdf",
+   "appeal": null,
+   "history": [],
+   "summary": "A biological passport case: she admitted the violation and received three years, reduced by one year for early admission. Results are annulled from 25 June 2025, the date of the first abnormal passport sample.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [
+    {
+     "raceId": 7235569,
+     "event": "Women's Marathon",
+     "place": "5",
+     "mark": "2:20:45",
+     "birthDate": "11 SEP 2002",
+     "source": "https://rrm.com/2026/news/rrw-results-catch-up-march-15-march-21-22/"
+    }
+   ],
+   "dqEnd": "2029-08-09",
+   "banEnd": "2029-08-09"
+  },
+  {
+   "athleteId": "14766298",
+   "name": "Ruth CHEPNGETICH",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2025-10-21",
+   "status": "Final AIU decision",
+   "final": true,
+   "violation": "Presence/Use of a Prohibited Substance (Hydrochlorothiazide) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2025-04-19",
+    "years": 3
+   },
+   "dq": {
+    "from": "2025-03-14",
+    "until": null
+   },
+   "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-059-Ruth-CHEPNGETICH-Decision_FINAL_secured.pdf",
+   "press": "https://www.athleticsintegrity.org/downloads/pdfs/other/Press-Release_Howman-Nobody-Above-the-Rules-–-AIU-Bans-Chepngetich-for-3-Years.pdf",
+   "appeal": null,
+   "history": [],
+   "summary": "The AIU (which writes her name Chepng'etich) judged her use of a diuretic taken without any check to be reckless and so intentional, giving four years cut to three for early admission. Results on and since 14 March 2025 are annulled.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2028-04-18",
+   "banEnd": "2028-04-18"
+  },
+  {
+   "athleteId": "14748391",
+   "name": "Cornelius Kibet KIPLAGAT",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2025-09-26",
+   "status": "Final AIU decision",
+   "final": true,
+   "violation": "Presence/Use of Prohibited Substances (EPO and CERA) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2025-09-11",
+    "years": 5
+   },
+   "dq": {
+    "from": "2025-07-29",
+    "until": null
+   },
+   "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-283-Cornelius-Kibet-KIPLAGAT-Decision21.pdf",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "Two blood-boosting substances counted as an aggravating circumstance, raising the ban to six years; his early admission brought it down to five. Results on and since 29 July 2025 are annulled.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2030-09-10",
+   "banEnd": "2030-09-10"
+  },
+  {
+   "athleteId": "15112956",
+   "name": "Judy Jelagat KEMBOI",
+   "nat": "KEN",
+   "body": "AIU",
+   "decisionDate": "2025-08-11",
+   "status": "Final AIU decision",
+   "final": true,
+   "violation": "Presence/Use of a Prohibited Substance (Hydrochlorothiazide) (Articles 2.1 and 2.2)",
+   "ban": {
+    "from": "2025-08-06",
+    "years": 2
+   },
+   "dq": {
+    "from": "2025-04-08",
+    "until": null
+   },
+   "decision": "https://www.athleticsintegrity.org/downloads/pdfs/disciplinary-process/en/AIU-25-097-Judy-Jelegat-KEMBOI-Decision.pdf",
+   "press": null,
+   "appeal": null,
+   "history": [],
+   "summary": "She admitted a diuretic violation that the AIU did not consider intentional and was banned for two years. Results on and since 8 April 2025 are annulled.",
+   "recorded": "2026-12-15",
+   "updated": "2026-12-15",
+   "checked": "2026-12-15",
+   "restored": [],
+   "dqEnd": "2027-08-05",
+   "banEnd": "2027-08-05"
+  }
+ ]
+}

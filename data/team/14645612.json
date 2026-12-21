@@ -1,0 +1,7 @@
+{
+ "athleteId": "14645612",
+ "name": "Joshua CHEPTEGEI",
+ "checked": "2026-12-21",
+ "coach": {"value": "Addy Ruiter", "reliability": "unconfirmed", "source": "https://www.ugandaonline.net/news/2026-04-25--cheptegei-and-kiplimo-chase-glory-at-london-marathon--436546242497/", "note": "Aggregator page repeating a Daily Monitor (Uganda) preview of 25 April 2026; it calls Ruiter his coach.", "verified": true},
+ "shoe": {"value": "Nike", "reliability": "unconfirmed", "source": "https://about.nike.com/en/magazine/how-nike-created-apex-and-its-next-prototypes-with-elite-athletes", "note": "Nike page of 4 October 2026 shows him testing racing-shoe prototypes with a Nike staff member but does not call Nike his sponsor. A 2024 Pulse article says he raced in Nike shoes. No source found that states the sponsorship.", "verified": false}
+}

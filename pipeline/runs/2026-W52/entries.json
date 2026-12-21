@@ -1,0 +1,32 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/entries/7236801.json",
+  "data/entries/7238774.json"
+ ],
+ "review": "passed",
+ "handled": "2/16",
+ "unhandled": [
+  "upcoming 7250685",
+  "upcoming 7249329",
+  "upcoming 7251205",
+  "upcoming 7250378",
+  "upcoming 7249379",
+  "upcoming 7250716",
+  "upcoming 7249376",
+  "just_run 7238772",
+  "just_run 7235584",
+  "backlog 7235561",
+  "backlog 7236397",
+  "backlog 7244308",
+  "backlog 7241749",
+  "backlog 7235581"
+ ],
+ "notes": [
+  "possible name mismatch for Pascaline Jelagat in Kolkata file"
+ ],
+ "stage": "entries",
+ "week": "2026-W52",
+ "time": "2026-12-21 09:16 UTC"
+}

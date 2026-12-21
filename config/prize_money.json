@@ -632,6 +632,29 @@
    "confidence": "medium",
    "checked": "2026-12-14",
    "sources": ["https://rrm.com/2026/news/rrw-results-catch-up-december-4-6/", "https://m.bendibao.com/show1013620.html"]
+  },
+  "7235584": {
+   "name": "Taipei Marathon",
+   "currency": "USD",
+   "places": [90000, 40000, 20000, 10000, 8000, 6000, 4000, 2000, 333, 167],
+   "places_note": "Overall top ten, the same for women and men, from the organiser's regulations for the 20 December 2026 race. First place is USD 90,000 without an event record (see bonus rules). The top eight pay a 2% World Athletics levy and foreign winners are taxed 20%. Prizes in NTD for Taiwanese runners, the Taiwanese record bonus and airline tickets are excluded.",
+   "bonus_rules": "Event record: the winner receives USD 100,000 instead of USD 90,000 for a man under 2:09:18 or a woman under 2:24:17. The 2026 women's winner ran 2:22:43, inside the mark, but no report of the payment was found yet.",
+   "confidence": "high",
+   "checked": "2026-12-21",
+   "sources": ["https://www.taipeicitymarathon.com/REGULATION202612.php"]
+  },
+  "7238774": {
+   "name": "Tata Steel World 25K Kolkata",
+   "currency": "USD",
+   "places": [15000, 10000, 7000, 4000, 3000, 2000],
+   "places_note": "International elite, the same for women and men, top six, from the organiser's prize page for the 20 December 2026 race. These are the primary-band amounts (men under 1:12:30, women under 1:21:30); slower times pay the secondary band of 12,000 / 8,000 / 5,000 / 3,000 / 2,000 / 1,500. A preview gives the same top-three amounts and a total purse of USD 174,296. Indian elite prizes in rupees are excluded.",
+   "bonus_rules": "Event record USD 8,000 (overall champion); time bonus USD 3,000 for men under 1:11:00 and women under 1:19:00; world best time USD 10,000 (overall champion). Indian bonuses in rupees are excluded. The 2026 women's winner ran 1:18:58, inside the time-bonus mark, but no report of the payment was found yet.",
+   "confidence": "high",
+   "checked": "2026-12-21",
+   "sources": [
+    "https://tatasteelworld25k.procam.in/race-categories/world-25k/prize-money",
+    "https://www.mykhel.com/more-sports/tata-steel-world-25k-kolkata-2026-isaia-lasoi-defending-champion-degitu-azimeraw-lead-star-studded-460235.html"
+   ]
   }
  },
  "searched": {
@@ -1042,6 +1065,67 @@
    "note": "The organiser's regulations page now covers the 24 October 2027 race, but its prize table (article 12.1) is an embedded image that could not be read; no other 2027 source gives amounts.",
    "sources_tried": [
     "https://www.valenciaciudaddelrunning.com/en/half/regulations-21k-2022/"
+   ]
+  },
+  "7238772": {
+   "name": "Bangsaen21",
+   "checked": "2026-12-21",
+   "outcome": "not found",
+   "note": "The organiser's site shows no prize amounts (its awards link leads nowhere and the elite page holds only images), and the World Athletics race report gives results only. Race Results Weekly had not yet published results for 20 December on 21 December 2026.",
+   "sources_tried": [
+    "https://www.bangsaen21.com/",
+    "https://www.bangsaen21.com/thai-fast-runner",
+    "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/chemnung-and-kiplimo-win-bangsaen21",
+    "https://rrm.com/2026-news-archives/"
+   ]
+  },
+  "7236801": {
+   "name": "Shanghai Elite 10K Race",
+   "checked": "2026-12-21",
+   "outcome": "not found",
+   "note": "No 2026 regulations or prize amounts were found; the Shanghai Marathon site could not be reached and an event listing gives no prizes.",
+   "sources_tried": [
+    "https://www.shmarathon.com/",
+    "https://www.finishers.com/en/event/10k-de-shanghai"
+   ]
+  },
+  "7250685": {
+   "name": "10K Valencia Ibercaja by Kiprun",
+   "checked": "2026-12-21",
+   "outcome": "not found",
+   "note": "The organiser's rules page for the 10 January 2027 race could not be reached (in English or Spanish), and no other 2027 source gives prize amounts.",
+   "sources_tried": [
+    "https://10kvalencia.com/en/reglamento-10k/",
+    "https://10kvalencia.com/es/reglamento-10k/"
+   ]
+  },
+  "7249329": {
+   "name": "2027 C&D Xiamen Marathon",
+   "checked": "2026-12-21",
+   "outcome": "not found",
+   "note": "The organiser's site shows no 2027 regulations or prize amounts, and a registration article for the 10 January 2027 race gives dates and fees only.",
+   "sources_tried": [
+    "https://www.xmim.org/",
+    "https://i.ifeng.com/c/8x3L7zAWI72"
+   ]
+  },
+  "7251205": {
+   "name": "Doha Marathon by Ooredoo",
+   "checked": "2026-12-21",
+   "outcome": "not found",
+   "note": "The organiser's terms say prizes are paid in Qatari riyals but give no amounts, and the 2027 launch report mentions prizes for Qatari and Arab runners without figures.",
+   "sources_tried": [
+    "https://dohamarathonooredoo.com/en/race-info/terms-conditions",
+    "https://www.qatar-tribune.com/article/256666/latest-news/doha-marathon-by-ooredoo-to-welcome-25000-runners-for-2027-edition"
+   ]
+  },
+  "7249330": {
+   "name": "Osaka Women's Marathon",
+   "checked": "2026-12-21",
+   "outcome": "not found",
+   "note": "The organiser's regulations for the 31 January 2027 race say awards go to the top eight but give no cash amounts.",
+   "sources_tried": [
+    "https://www.osaka-marathon.jp/english/rules_regulation/"
    ]
   }
  }

@@ -1,0 +1,7 @@
+{
+ "athleteId": "14605811",
+ "name": "Klara LUKAN",
+ "checked": "2026-12-21",
+ "coach": {"value": "Tevž Korent", "reliability": "reported", "source": "https://siol.net/sportal/atletika/klara-lukan-intervju-513959", "note": "Source is an interview of 11 December 2019, so it may be out of date; no newer source found.", "verified": true},
+ "shoe": {"value": null, "note": "No source found naming a shoe sponsor. The 2019 interview says she had no sponsorship contracts then."}
+}

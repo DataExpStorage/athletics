@@ -1,0 +1,11 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "data/news/2026-W52.json"
+ ],
+ "review": "minor unverified details in summary and empty races list",
+ "stage": "news",
+ "week": "2026-W52",
+ "time": "2026-12-21 09:08 UTC"
+}

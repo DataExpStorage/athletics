@@ -1,0 +1,7 @@
+{
+ "athleteId": "14657138",
+ "name": "Leonard LANGAT",
+ "checked": "2026-12-21",
+ "coach": {"value": "Josphat Bett", "reliability": "unconfirmed", "source": "https://mybestruns.com/running-news.php?tag=Leonard+Langat", "note": "News aggregator quoting a Paul Gains article of 10 September 2026: he trains in Keringet in Bett's programme.", "verified": true},
+ "shoe": {"value": null, "note": "No source found naming a shoe sponsor."}
+}

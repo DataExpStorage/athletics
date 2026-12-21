@@ -1,0 +1,22 @@
+{
+ "raceId": 7238772,
+ "title": "Chemnung and Kiplimo win Bangsaen21",
+ "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/chemnung-and-kiplimo-win-bangsaen21",
+ "published": "2026-12-20",
+ "written": "2026-12-21",
+ "weather": "Warm and humid conditions.",
+ "story": {
+  "W": "Five women led at 5 km, then Netsanet Desta dropped back before 10 km and Sheila Chepkirui lost touch later. Loice Chemnung and Dolphine Nyaboke Omare broke away after 15 km, and Chemnung passed the defending champion Omare near the end to win by 14 seconds.",
+  "M": "Canton Kiplimo ran alone after an early group of three was whittled down. He pulled clear once the course turned back near 15 km and won by 78 seconds on his Bangsaen21 debut. Aklilu Gebremariam Asfaw overtook Weldon Langat late for second."
+ },
+ "performances": [
+  {"name": "Loice CHEMNUNG", "gender": "W", "note": "Won in 1:09:40 after breaking away with Omare after 15 km and passing her near the finish."},
+  {"name": "Dolphine Nyaboke OMARE", "gender": "W", "note": "Second in 1:09:54 while trying to defend her title; could not respond when Chemnung went past."},
+  {"name": "Sheila CHEPKIRUI", "gender": "W", "note": "Named as the headline entrant in the preview; was with the leaders at 5 km, lost touch later and finished fourth in 1:13:36."},
+  {"name": "Netsanet DESTA", "gender": "W", "note": "Was in the lead group at 5 km but fell back before 10 km; sixth in 1:15:32."},
+  {"name": "Canton KIPLIMO", "gender": "M", "note": "Won in 1:02:46 on debut at the race, running alone and finishing 78 seconds clear."},
+  {"name": "Aklilu Gebremariam ASFAW", "gender": "M", "note": "Second in 1:04:04 after passing Langat late."},
+  {"name": "Weldon LANGAT", "gender": "M", "note": "Was in the early leading group of three; passed late for second place and finished third in 1:04:22."}
+ ],
+ "dnf": []
+}

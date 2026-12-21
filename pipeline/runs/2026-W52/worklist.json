@@ -1,0 +1,765 @@
+{
+ "today": "2026-12-21",
+ "week": "2026-W52",
+ "seasons": [
+  2026,
+  2027
+ ],
+ "races_last_7_days": [
+  {
+   "id": 7238772,
+   "name": "Bangsaen21",
+   "date": "2026-12-20",
+   "tier": "Platinum",
+   "major": false,
+   "distance": "half-marathon",
+   "venue": "Chon Buri (THA)"
+  },
+  {
+   "id": 7235584,
+   "name": "Taipei Marathon",
+   "date": "2026-12-20",
+   "tier": "Gold",
+   "major": false,
+   "distance": "marathon",
+   "venue": "Taipei City (TPE)"
+  },
+  {
+   "id": 7238774,
+   "name": "Tata Steel World 25K Kolkata",
+   "date": "2026-12-20",
+   "tier": "Gold",
+   "major": false,
+   "distance": "25km",
+   "venue": "Kolkata (IND)"
+  }
+ ],
+ "races_next_10_days": [
+  {
+   "id": 7236801,
+   "name": "Shanghai Elite 10K Race",
+   "date": "2026-12-27",
+   "tier": "Gold",
+   "major": false,
+   "distance": "10km",
+   "venue": "Shanghai (CHN)"
+  }
+ ],
+ "reports": {
+  "this_week": [
+   {
+    "id": 7238772,
+    "name": "Bangsaen21",
+    "date": "2026-12-20",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Chon Buri (THA)",
+    "articles": [
+     {
+      "title": "Geay and Alemayehu claim Kolkata 25km crowns",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/geay-alemayehu-kolkata-world-25km-2026"
+     },
+     {
+      "title": "Chemnung and Kiplimo win Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/chemnung-and-kiplimo-win-bangsaen21"
+     },
+     {
+      "title": "TCS Sydney Marathon earns platinum recognition for sustainable delivery",
+      "kind": "news",
+      "date": "2026-12-18",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/tcs-sydney-marathon-earns-platinum-recognition-for-sustainable-deliver"
+     },
+     {
+      "title": "Chepkirui heads field for Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-17",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/bangsaen21-2026-chepkirui-langat"
+     }
+    ]
+   },
+   {
+    "id": 7235584,
+    "name": "Taipei Marathon",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Taipei City (TPE)",
+    "articles": [
+     {
+      "title": "Geay and Alemayehu claim Kolkata 25km crowns",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/geay-alemayehu-kolkata-world-25km-2026"
+     },
+     {
+      "title": "Chemnung and Kiplimo win Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/chemnung-and-kiplimo-win-bangsaen21"
+     },
+     {
+      "title": "TCS Sydney Marathon earns platinum recognition for sustainable delivery",
+      "kind": "news",
+      "date": "2026-12-18",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/tcs-sydney-marathon-earns-platinum-recognition-for-sustainable-deliver"
+     },
+     {
+      "title": "Chepkirui heads field for Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-17",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/bangsaen21-2026-chepkirui-langat"
+     }
+    ]
+   },
+   {
+    "id": 7238774,
+    "name": "Tata Steel World 25K Kolkata",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "25km",
+    "venue": "Kolkata (IND)",
+    "articles": [
+     {
+      "title": "Geay and Alemayehu claim Kolkata 25km crowns",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/geay-alemayehu-kolkata-world-25km-2026"
+     },
+     {
+      "title": "Chemnung and Kiplimo win Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/chemnung-and-kiplimo-win-bangsaen21"
+     },
+     {
+      "title": "TCS Sydney Marathon earns platinum recognition for sustainable delivery",
+      "kind": "news",
+      "date": "2026-12-18",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/tcs-sydney-marathon-earns-platinum-recognition-for-sustainable-deliver"
+     },
+     {
+      "title": "Chepkirui heads field for Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-17",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/bangsaen21-2026-chepkirui-langat"
+     }
+    ]
+   }
+  ],
+  "backlog": [
+   {
+    "id": 7235587,
+    "name": "ADNOC Abu Dhabi Marathon",
+    "date": "2026-12-12",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Abu Dhabi (UAE)",
+    "articles": [
+     {
+      "title": "Geay and Alemayehu claim Kolkata 25km crowns",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/geay-alemayehu-kolkata-world-25km-2026"
+     },
+     {
+      "title": "Chemnung and Kiplimo win Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/chemnung-and-kiplimo-win-bangsaen21"
+     },
+     {
+      "title": "TCS Sydney Marathon earns platinum recognition for sustainable delivery",
+      "kind": "news",
+      "date": "2026-12-18",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/tcs-sydney-marathon-earns-platinum-recognition-for-sustainable-deliver"
+     },
+     {
+      "title": "Chepkirui heads field for Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-17",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/bangsaen21-2026-chepkirui-langat"
+     },
+     {
+      "title": "Melak and Alemayo triumph in Al Khobar",
+      "kind": "report",
+      "date": "2026-12-12",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/melak-alemayo-sharqiyah-international-race-5km-al-khobar"
+     }
+    ]
+   },
+   {
+    "id": 7243579,
+    "name": "Sharqiyah International Race - Half Marathon",
+    "date": "2026-12-12",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Al Khobar (KSA)",
+    "articles": [
+     {
+      "title": "Geay and Alemayehu claim Kolkata 25km crowns",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/geay-alemayehu-kolkata-world-25km-2026"
+     },
+     {
+      "title": "Chemnung and Kiplimo win Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-20",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/chemnung-and-kiplimo-win-bangsaen21"
+     },
+     {
+      "title": "TCS Sydney Marathon earns platinum recognition for sustainable delivery",
+      "kind": "news",
+      "date": "2026-12-18",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/tcs-sydney-marathon-earns-platinum-recognition-for-sustainable-deliver"
+     },
+     {
+      "title": "Chepkirui heads field for Bangsaen21",
+      "kind": "news",
+      "date": "2026-12-17",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/bangsaen21-2026-chepkirui-langat"
+     },
+     {
+      "title": "Melak and Alemayo triumph in Al Khobar",
+      "kind": "report",
+      "date": "2026-12-12",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/melak-alemayo-sharqiyah-international-race-5km-al-khobar"
+     }
+    ]
+   },
+   {
+    "id": 7235595,
+    "name": "BYD Singapore International Marathon presented by Adidas",
+    "date": "2026-12-06",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Singapore (SGP)",
+    "articles": [
+     {
+      "title": "Melak and Alemayo triumph in Al Khobar",
+      "kind": "report",
+      "date": "2026-12-12",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/melak-alemayo-sharqiyah-international-race-5km-al-khobar"
+     },
+     {
+      "title": "Ngetich wins marathon debut, Deriba takes title in Valencia",
+      "kind": "report",
+      "date": "2026-12-06",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/valencia-marathon-2026-ngetich-deriba"
+     },
+     {
+      "title": "Cheptegei and Tele win Shanghai Marathon",
+      "kind": "report",
+      "date": "2026-12-06",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/shanghai-marathon-2026-cheptegei-tele"
+     },
+     {
+      "title": "Kosgei and Cheptegei lead Shanghai Marathon fields",
+      "kind": "preview",
+      "date": "2026-12-04",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/kosgei-cheptegei-2026-shanghai-marathon"
+     },
+     {
+      "title": "Ngetich, Tesfay and Jepkosgei set for Valencia Marathon clash",
+      "kind": "preview",
+      "date": "2026-12-03",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/ngetich-tesfay-jepkosgei-korir-bekele-valencia-marathon-2026"
+     }
+    ]
+   },
+   {
+    "id": 7235585,
+    "name": "Shenzhen Marathon",
+    "date": "2026-12-06",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Shenzhen (CHN)",
+    "articles": [
+     {
+      "title": "Melak and Alemayo triumph in Al Khobar",
+      "kind": "report",
+      "date": "2026-12-12",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/melak-alemayo-sharqiyah-international-race-5km-al-khobar"
+     },
+     {
+      "title": "Ngetich wins marathon debut, Deriba takes title in Valencia",
+      "kind": "report",
+      "date": "2026-12-06",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/valencia-marathon-2026-ngetich-deriba"
+     },
+     {
+      "title": "Cheptegei and Tele win Shanghai Marathon",
+      "kind": "report",
+      "date": "2026-12-06",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/shanghai-marathon-2026-cheptegei-tele"
+     },
+     {
+      "title": "Kosgei and Cheptegei lead Shanghai Marathon fields",
+      "kind": "preview",
+      "date": "2026-12-04",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/kosgei-cheptegei-2026-shanghai-marathon"
+     },
+     {
+      "title": "Ngetich, Tesfay and Jepkosgei set for Valencia Marathon clash",
+      "kind": "preview",
+      "date": "2026-12-03",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/ngetich-tesfay-jepkosgei-korir-bekele-valencia-marathon-2026"
+     }
+    ]
+   },
+   {
+    "id": 7235594,
+    "name": "Hangzhou Marathon",
+    "date": "2026-11-01",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Hangzhou (CHN)",
+    "articles": [
+     {
+      "title": "Almgren wins on marathon debut, Chepkirui regains title in New York",
+      "kind": "report",
+      "date": "2026-11-02",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/new-york-city-marathon-2026-almgren-chepkirui"
+     },
+     {
+      "title": "Defending champions Obiri and Kipruto head strong New York City Marathon fields",
+      "kind": "preview",
+      "date": "2026-10-29",
+      "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/new-york-city-marathon-2026-preview-obiri-kipruto"
+     }
+    ]
+   }
+  ]
+ },
+ "prize-money": {
+  "this_week": [
+   {
+    "id": 7238772,
+    "name": "Bangsaen21",
+    "date": "2026-12-20",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Chon Buri (THA)"
+   },
+   {
+    "id": 7235584,
+    "name": "Taipei Marathon",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Taipei City (TPE)"
+   },
+   {
+    "id": 7238774,
+    "name": "Tata Steel World 25K Kolkata",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "25km",
+    "venue": "Kolkata (IND)"
+   }
+  ],
+  "upcoming": [
+   {
+    "id": 7236801,
+    "name": "Shanghai Elite 10K Race",
+    "date": "2026-12-27",
+    "tier": "Gold",
+    "major": false,
+    "distance": "10km",
+    "venue": "Shanghai (CHN)"
+   },
+   {
+    "id": 7250685,
+    "name": "10K Valencia Ibercaja by Kiprun",
+    "date": "2027-01-10",
+    "tier": "Extra",
+    "major": false,
+    "distance": "10km",
+    "venue": "Valencia (ESP)"
+   },
+   {
+    "id": 7249329,
+    "name": "2027 C&D Xiamen Marathon",
+    "date": "2027-01-10",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Xiamen (CHN)"
+   },
+   {
+    "id": 7251205,
+    "name": "Doha Marathon by Ooredoo",
+    "date": "2027-01-15",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Doha (QAT)"
+   },
+   {
+    "id": 7249330,
+    "name": "Osaka Women's Marathon",
+    "date": "2027-01-31",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Osaka (JPN)"
+   }
+  ],
+  "backlog": []
+ },
+ "entries": {
+  "upcoming": [
+   {
+    "id": 7236801,
+    "name": "Shanghai Elite 10K Race",
+    "date": "2026-12-27",
+    "tier": "Gold",
+    "major": false,
+    "distance": "10km",
+    "venue": "Shanghai (CHN)",
+    "has_file": true
+   },
+   {
+    "id": 7250685,
+    "name": "10K Valencia Ibercaja by Kiprun",
+    "date": "2027-01-10",
+    "tier": "Extra",
+    "major": false,
+    "distance": "10km",
+    "venue": "Valencia (ESP)",
+    "has_file": false
+   },
+   {
+    "id": 7249329,
+    "name": "2027 C&D Xiamen Marathon",
+    "date": "2027-01-10",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Xiamen (CHN)",
+    "has_file": false
+   },
+   {
+    "id": 7251205,
+    "name": "Doha Marathon by Ooredoo",
+    "date": "2027-01-15",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Doha (QAT)",
+    "has_file": false
+   },
+   {
+    "id": 7250378,
+    "name": "Aramco Houston Half Marathon",
+    "date": "2027-01-17",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Houston, TX (USA)",
+    "has_file": false
+   },
+   {
+    "id": 7249379,
+    "name": "Standard Chartered Hong Kong Half Marathon",
+    "date": "2027-01-17",
+    "tier": "Gold",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Hong Kong (HKG)",
+    "has_file": false
+   },
+   {
+    "id": 7250716,
+    "name": "Standard Chartered Hong Kong Marathon",
+    "date": "2027-01-17",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Hong Kong (HKG)",
+    "has_file": false
+   },
+   {
+    "id": 7249376,
+    "name": "Tata Mumbai Marathon",
+    "date": "2027-01-17",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Mumbai (IND)",
+    "has_file": false
+   }
+  ],
+  "just_run": [
+   {
+    "id": 7238772,
+    "name": "Bangsaen21",
+    "date": "2026-12-20",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Chon Buri (THA)",
+    "announced_not_finished": []
+   },
+   {
+    "id": 7235584,
+    "name": "Taipei Marathon",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Taipei City (TPE)",
+    "announced_not_finished": []
+   },
+   {
+    "id": 7238774,
+    "name": "Tata Steel World 25K Kolkata",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "25km",
+    "venue": "Kolkata (IND)",
+    "announced_not_finished": [
+     {
+      "name": "Brian Kibor AKOTIR",
+      "gender": "M",
+      "athleteId": "15182754"
+     },
+     {
+      "name": "Stephen KISSA",
+      "gender": "M",
+      "athleteId": null
+     },
+     {
+      "name": "Timothy KIPLAGAT",
+      "gender": "M",
+      "athleteId": null
+     },
+     {
+      "name": "Asbel RUTTO",
+      "gender": "M",
+      "athleteId": null
+     },
+     {
+      "name": "Evaline CHIRCHIR",
+      "gender": "W",
+      "athleteId": null
+     },
+     {
+      "name": "Degitu AZIMERAW",
+      "gender": "W",
+      "athleteId": "14785042"
+     },
+     {
+      "name": "Stella CHESANG",
+      "gender": "W",
+      "athleteId": null
+     },
+     {
+      "name": "Tekan BERHE",
+      "gender": "W",
+      "athleteId": null
+     },
+     {
+      "name": "Pascaline JELAGAT",
+      "gender": "W",
+      "athleteId": null
+     }
+    ]
+   }
+  ],
+  "backlog": [
+   {
+    "id": 7235561,
+    "name": "Boston Marathon",
+    "date": "2026-04-20",
+    "tier": "Platinum",
+    "major": true,
+    "distance": "marathon",
+    "venue": "Boston, MA (USA)"
+   },
+   {
+    "id": 7236397,
+    "name": "Tokyo Marathon",
+    "date": "2026-03-01",
+    "tier": "Platinum",
+    "major": true,
+    "distance": "marathon",
+    "venue": "Tokyo (JPN)"
+   },
+   {
+    "id": 7244308,
+    "name": "Sharqiyah International Race - 5km",
+    "date": "2026-12-12",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "5km",
+    "venue": "Al Khobar (KSA)"
+   },
+   {
+    "id": 7241749,
+    "name": "Bank of China Hong Kong-Zhuhai-Macao Bridge Half Marathon",
+    "date": "2026-11-15",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "half-marathon",
+    "venue": "Hong Kong (HKG)"
+   },
+   {
+    "id": 7235581,
+    "name": "TCS Amsterdam Marathon",
+    "date": "2026-10-18",
+    "tier": "Platinum",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Amsterdam (NED)"
+   }
+  ]
+ },
+ "team": {
+  "new_profiles": [
+   {
+    "athleteId": "14605811",
+    "name": "Klara LUKAN",
+    "country": "SLO"
+   },
+   {
+    "athleteId": "14609456",
+    "name": "Christian PACHECO",
+    "country": "PER"
+   },
+   {
+    "athleteId": "14613273",
+    "name": "Yeshi Kalayu CHEKOLE",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14615181",
+    "name": "Asbel KIPLIMO",
+    "country": "KEN"
+   },
+   {
+    "athleteId": "14625896",
+    "name": "Merhawi KESETE",
+    "country": "ERI"
+   },
+   {
+    "athleteId": "14635616",
+    "name": "Getaneh MOLLA",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14639731",
+    "name": "Lemi BERHANU",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14642902",
+    "name": "Mahamed MAHAMED",
+    "country": "GBR"
+   },
+   {
+    "athleteId": "14643341",
+    "name": "Ahmed MUHUMED",
+    "country": "USA"
+   },
+   {
+    "athleteId": "14645612",
+    "name": "Joshua CHEPTEGEI",
+    "country": "UGA"
+   },
+   {
+    "athleteId": "14650107",
+    "name": "Chala REGASA",
+    "country": "ETH"
+   },
+   {
+    "athleteId": "14657138",
+    "name": "Leonard LANGAT",
+    "country": "KEN"
+   },
+   {
+    "athleteId": "14661449",
+    "name": "Thierry NDIKUMWENAYO",
+    "country": "ESP"
+   },
+   {
+    "athleteId": "14663881",
+    "name": "Cuomu CIREN",
+    "country": "CHN"
+   },
+   {
+    "athleteId": "14672196",
+    "name": "Dera DIDA",
+    "country": "ETH"
+   }
+  ],
+  "to_verify": [],
+  "to_research": [],
+  "waiting": 259
+ },
+ "calendar": {
+  "changes": [
+   {
+    "date": "2026-12-21",
+    "season": 2027,
+    "change": "added",
+    "id": 7251205,
+    "name": "Doha Marathon by Ooredoo",
+    "detail": "Platinum marathon on 2027-01-15"
+   }
+  ],
+  "unknown_levels": {},
+  "distance_unknown": []
+ },
+ "integrity": {
+  "new": [],
+  "changed": [],
+  "appealed": [],
+  "appeal_decided": [],
+  "reported": []
+ },
+ "health": {
+  "aiu_fetched": "2026-12-21",
+  "aiu_age_days": 0,
+  "calendar_updated": {
+   "2026": "2026-12-21",
+   "2027": "2026-12-21"
+  },
+  "last_profile_fetched": "2026-12-20",
+  "past_races_without_results": [
+   {
+    "id": 7235586,
+    "name": "Guangzhou Marathon",
+    "date": "2026-12-20",
+    "tier": "Gold",
+    "major": false,
+    "distance": "marathon",
+    "venue": "Guangzhou (CHN)"
+   }
+  ],
+  "prize_without_rate": [],
+  "toplists_updated": {
+   "2026": "2026-12-21",
+   "2025": "2026-11-17"
+  },
+  "warnings": [
+   "1 past race(s) without results"
+  ]
+ }
+}

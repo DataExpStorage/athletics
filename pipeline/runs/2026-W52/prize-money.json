@@ -1,0 +1,12 @@
+{
+ "status": "passed",
+ "problems": [],
+ "files": [
+  "config/prize_money.json"
+ ],
+ "review": "passed",
+ "handled": "8/8",
+ "stage": "prize-money",
+ "week": "2026-W52",
+ "time": "2026-12-21 09:16 UTC"
+}
