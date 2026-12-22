@@ -1,0 +1,344 @@
+{
+ "id": "14679819",
+ "givenName": "Jackline",
+ "familyName": "CHERONO",
+ "country": "KEN",
+ "countryName": "Kenya",
+ "birthDate": "1998-06-25",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "25 Kilometres Road",
+   "mark": "1:19:58",
+   "venue": "Kolkata (IND)",
+   "date": "20 DEC 2026",
+   "resultScore": 1204,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon",
+   "mark": "2:21:14",
+   "venue": "Rotterdam (NED)",
+   "date": "13 APR 2025",
+   "resultScore": 1200,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:07:16",
+   "venue": "Paris (FRA)",
+   "date": "09 MAR 2025",
+   "resultScore": 1187,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Steeplechase",
+   "mark": "9:54.60",
+   "venue": "Nairobi (KEN)",
+   "date": "09 JUL 2015",
+   "resultScore": 1108,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "2000 Metres Steeplechase",
+   "mark": "6:37.07",
+   "venue": "National Stadium, Gaborone (BOT)",
+   "date": "29 MAY 2014",
+   "resultScore": 1040,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "33:59",
+   "venue": "Tel Aviv (ISR)",
+   "date": "24 FEB 2023",
+   "resultScore": 1036,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "34:38.7h",
+   "venue": "Sports Complex, Mumias (KEN)",
+   "date": "25 MAY 2019",
+   "resultScore": 1003,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1500 Metres",
+   "mark": "4:35.29",
+   "venue": "Gulf Shores, AL (USA)",
+   "date": "25 MAY 2019",
+   "resultScore": 938,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "17:11.02",
+   "venue": "Nyayo National Stadium, Nairobi (KEN)",
+   "date": "05 MAR 2022",
+   "resultScore": 923,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres",
+   "mark": "10:01.0h",
+   "venue": "Kisii (KEN)",
+   "date": "09 MAY 2015",
+   "resultScore": 910,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "800 Metres",
+   "mark": "2:15.30",
+   "venue": "Lubbock, TX (USA)",
+   "date": "04 MAY 2019",
+   "resultScore": 905,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres",
+   "mark": "3:00.60",
+   "venue": "Sports Performance Center, Lubbock, TX (USA) (i)",
+   "date": "17 JAN 2020",
+   "resultScore": 886,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "1000 Metres Short Track",
+   "mark": "3:00.60",
+   "venue": "Sports Performance Center, Lubbock, TX (USA) (i)",
+   "date": "17 JAN 2020",
+   "resultScore": 886,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile",
+   "mark": "5:12.87",
+   "venue": "Sports Performance Center, Lubbock, TX (USA) (i)",
+   "date": "18 JAN 2020",
+   "resultScore": 857,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "Mile Short Track",
+   "mark": "5:12.87",
+   "venue": "Sports Performance Center, Lubbock, TX (USA) (i)",
+   "date": "18 JAN 2020",
+   "resultScore": 857,
+   "indoor": true,
+   "notLegal": false
+  },
+  {
+   "discipline": "3000 Metres Short Track",
+   "mark": "10:25.21",
+   "venue": "Lubbock, TX (USA) (i)",
+   "date": "18 JAN 2019",
+   "resultScore": 855,
+   "indoor": true,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:08:26",
+   "venue": "Paris (FRA)",
+   "date": "08 MAR 2026",
+   "resultScore": 1162,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "HOKA Semi de Paris",
+   "listPosition": "112"
+  },
+  {
+   "discipline": "25 Kilometres Road",
+   "mark": "1:19:58",
+   "venue": "Kolkata (IND)",
+   "date": "20 DEC 2026",
+   "resultScore": 1204,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Tata Steel World 25K Kolkata"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "25 Kilometres Road",
+    "date": "2026-12-20",
+    "competition": "Tata Steel World 25K Kolkata, Kolkata",
+    "country": "IND",
+    "category": "B",
+    "race": "F",
+    "place": "3",
+    "mark": "1:19:58",
+    "score": 1204,
+    "competitionId": "7238774"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-03-08",
+    "competition": "HOKA Semi de Paris, Paris",
+    "country": "FRA",
+    "category": "E",
+    "race": "F",
+    "place": "4",
+    "mark": "1:08:26",
+    "score": 1162,
+    "competitionId": "7236007"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-08",
+    "competition": "Burj2Burj Half Marathon, Dubai",
+    "country": "UAE",
+    "category": "B",
+    "race": "F",
+    "place": "4",
+    "mark": "1:09:11",
+    "score": 1146,
+    "competitionId": "7237869"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "Mile",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "5:20.30",
+     "venue": "Frisco, TX (USA)",
+     "date": "09 FEB 2017"
+    },
+    {
+     "season": "2020",
+     "mark": "5:12.87",
+     "venue": "Sports Performance Center, Lubbock, TX (USA)",
+     "date": "18 JAN 2020"
+    }
+   ]
+  },
+  {
+   "discipline": "Mile Short Track",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "5:20.30",
+     "venue": "Frisco, TX (USA)",
+     "date": "09 FEB 2017"
+    },
+    {
+     "season": "2020",
+     "mark": "5:12.87",
+     "venue": "Sports Performance Center, Lubbock, TX (USA)",
+     "date": "18 JAN 2020"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "34:34",
+     "venue": "Lille (FRA)",
+     "date": "06 NOV 2021"
+    },
+    {
+     "season": "2023",
+     "mark": "33:59",
+     "venue": "Tel Aviv (ISR)",
+     "date": "24 FEB 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "1:07:16",
+     "venue": "Paris (FRA)",
+     "date": "09 MAR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "1:08:26",
+     "venue": "Paris (FRA)",
+     "date": "08 MAR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "25 Kilometres Road",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:19:58",
+     "venue": "Kolkata (IND)",
+     "date": "20 DEC 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2023",
+     "mark": "2:24:43",
+     "venue": "Košice (SVK)",
+     "date": "01 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:21:40",
+     "venue": "Hamburg (GER)",
+     "date": "28 APR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:21:14",
+     "venue": "Rotterdam (NED)",
+     "date": "13 APR 2025"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's Road Running",
+   "place": 171,
+   "rankingScore": 1133
+  },
+  {
+   "eventGroup": "Women's Marathon",
+   "place": 340,
+   "rankingScore": 1134
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 2012,
+   "rankingScore": 1134
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/jackline-cherono-14679819"
+}

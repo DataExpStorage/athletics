@@ -1,0 +1,56 @@
+{
+ "id": "15364211",
+ "givenName": "HyeSong",
+ "familyName": "KIM",
+ "country": "PRK",
+ "countryName": "DPR of Korea",
+ "birthDate": "2003-04-18",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:26:30",
+   "venue": "Guangzhou (CHN)",
+   "date": "20 DEC 2026",
+   "resultScore": 1150,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-20",
+    "competition": "Guangzhou Marathon, Guangzhou",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "2:26:30",
+    "score": 1150,
+    "competitionId": "7235586"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "2:26:30",
+     "venue": "Guangzhou (CHN)",
+     "date": "20 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/hyesong-kim-15364211"
+}

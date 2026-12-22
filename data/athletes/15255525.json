@@ -1,0 +1,194 @@
+{
+ "id": "15255525",
+ "givenName": "Deogracius",
+ "familyName": "MUSOBO",
+ "country": "UGA",
+ "countryName": "Uganda",
+ "birthDate": "1997-03-30",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:34",
+   "venue": "Bilbao (ESP)",
+   "date": "17 OCT 2026",
+   "resultScore": 1158,
+   "indoor": false,
+   "notLegal": true
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:49",
+   "venue": "Langueux (FRA)",
+   "date": "13 JUN 2026",
+   "resultScore": 1149,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "13:53.38",
+   "venue": "Mandela National Stadium, Kampala (UGA)",
+   "date": "24 JUL 2025",
+   "resultScore": 1022,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "29:36.7h",
+   "venue": "Mandela National Stadium, Kampala (UGA)",
+   "date": "27 JUN 2024",
+   "resultScore": 988,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:07:15",
+   "venue": "Chon Buri (THA)",
+   "date": "20 DEC 2026",
+   "resultScore": 913,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "27:49",
+   "venue": "Langueux (FRA)",
+   "date": "13 JUN 2026",
+   "resultScore": 1149,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Corrida International de Langueux",
+   "listPosition": "96"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:34",
+   "venue": "Bilbao (ESP)",
+   "date": "17 OCT 2026",
+   "resultScore": 1158,
+   "indoor": false,
+   "notLegal": true,
+   "competition": "Bilbao Night Half Marathon"
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:07:15",
+   "venue": "Chon Buri (THA)",
+   "date": "20 DEC 2026",
+   "resultScore": 913,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Bangsaen21"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-12-20",
+    "competition": "Bangsaen21, Chon Buri",
+    "country": "THA",
+    "category": "GL",
+    "race": "F",
+    "place": "5",
+    "mark": "1:07:15",
+    "score": 913,
+    "competitionId": "7238772"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-17",
+    "competition": "Bilbao Night Half Marathon, Bilbao",
+    "country": "ESP",
+    "category": "E",
+    "race": "F",
+    "place": "1",
+    "mark": "1:00:34",
+    "score": 1158,
+    "competitionId": "7236025"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-08-09",
+    "competition": "La Carrera del Pacifico Cali 10K, Cali",
+    "country": "COL",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "28:57",
+    "score": 1046,
+    "competitionId": "7240155"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-06-13",
+    "competition": "Corrida International de Langueux, Langueux",
+    "country": "FRA",
+    "category": "E",
+    "race": "F",
+    "place": "5",
+    "mark": "27:49",
+    "score": 1149,
+    "competitionId": "7236021"
+   },
+   {
+    "discipline": "Cross Country Senior Race",
+    "date": "2026-01-10",
+    "competition": "World Athletics Cross Country Championships Tallahasse 2026, Tallahassee, FL",
+    "country": "USA",
+    "category": "GW",
+    "race": "F",
+    "place": "41",
+    "mark": "30:41",
+    "score": 0,
+    "competitionId": "7206650"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "27:49",
+     "venue": "Langueux (FRA)",
+     "date": "13 JUN 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:00:34",
+     "venue": "Bilbao (ESP)",
+     "date": "17 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Road Running",
+   "place": 176,
+   "rankingScore": 1122
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 3127,
+   "rankingScore": 1122
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/deogracius-musobo-15255525"
+}

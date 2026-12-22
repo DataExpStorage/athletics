@@ -1,0 +1,171 @@
+{
+ "id": "14862215",
+ "givenName": "Bazezew",
+ "familyName": "ASMARE",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "1996-09-11",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:04:57",
+   "venue": "Amsterdam (NED)",
+   "date": "16 OCT 2022",
+   "resultScore": 1223,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:01:53",
+   "venue": "Hawassa (ETH)",
+   "date": "13 FEB 2022",
+   "resultScore": 1112,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:07:06",
+   "venue": "Amsterdam (NED)",
+   "date": "18 OCT 2026",
+   "resultScore": 1183,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "TCS Amsterdam Marathon",
+   "listPosition": "162"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-20",
+    "competition": "Guangzhou Marathon, Guangzhou",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "3",
+    "mark": "2:10:11",
+    "score": 1127,
+    "competitionId": "7235586"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-10-18",
+    "competition": "TCS Amsterdam Marathon, Amsterdam",
+    "country": "NED",
+    "category": "GW",
+    "race": "F",
+    "place": "17",
+    "mark": "2:07:06",
+    "score": 1183,
+    "competitionId": "7235581"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-06-14",
+    "competition": "Kigali International Peace Marathon, Kigali",
+    "country": "RWA",
+    "category": "B",
+    "race": "F",
+    "place": "4",
+    "mark": "2:16:33",
+    "score": 1015,
+    "competitionId": "7239888"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "1:01:53",
+     "venue": "Hawassa (ETH)",
+     "date": "13 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:03:02",
+     "venue": "Lisboa (POR)",
+     "date": "12 MAR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:05:17",
+     "venue": "Chon Buri (THA)",
+     "date": "15 DEC 2024"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "2:15:37",
+     "venue": "Shanghai (CHN)",
+     "date": "18 NOV 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "2:10:51",
+     "venue": "Amsterdam (NED)",
+     "date": "20 OCT 2019"
+    },
+    {
+     "season": "2022",
+     "mark": "2:04:57",
+     "venue": "Amsterdam (NED)",
+     "date": "16 OCT 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:06:34",
+     "venue": "Amsterdam (NED)",
+     "date": "15 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:06:51",
+     "venue": "Berlin (GER)",
+     "date": "29 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:05:17",
+     "venue": "Amsterdam (NED)",
+     "date": "19 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:07:06",
+     "venue": "Amsterdam (NED)",
+     "date": "18 OCT 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 80,
+   "rankingScore": 1226
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 605,
+   "rankingScore": 1226
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/bazezew-asmare-14862215"
+}

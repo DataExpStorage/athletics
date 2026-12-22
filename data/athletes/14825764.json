@@ -1,0 +1,176 @@
+{
+ "id": "14825764",
+ "givenName": "Il Ryong",
+ "familyName": "HAN",
+ "country": "PRK",
+ "countryName": "DPR of Korea",
+ "birthDate": "2000-04-29",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:09:42",
+   "venue": "Wuxi (CHN)",
+   "date": "24 MAR 2024",
+   "resultScore": 1136,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres",
+   "mark": "29:59.4h",
+   "venue": "Pyongyang (PRK)",
+   "date": "19 APR 2018",
+   "resultScore": 955,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "14:34.46",
+   "venue": "Taipei Municipal Stadium, Taipei City (TPE)",
+   "date": "08 JUN 2025",
+   "resultScore": 888,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:10:02",
+   "venue": "Guangzhou (CHN)",
+   "date": "20 DEC 2026",
+   "resultScore": 1130,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Guangzhou Marathon"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-20",
+    "competition": "Guangzhou Marathon, Guangzhou",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "2:10:02",
+    "score": 1130,
+    "competitionId": "7235586"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-09-26",
+    "competition": "20th Asian Games, Municipal Mizuho Stadium, Nagoya",
+    "country": "JPN",
+    "category": "A",
+    "race": "F",
+    "place": "4",
+    "mark": "2:12:21",
+    "score": 1088,
+    "competitionId": "7176091"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-01-18",
+    "competition": "Standard Chartered Hong Kong Marathon, Hong Kong",
+    "country": "HKG",
+    "category": "A",
+    "race": "F",
+    "place": "6",
+    "mark": "2:10:39",
+    "score": 1118,
+    "competitionId": "7235568"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2019",
+     "mark": "2:11:37",
+     "venue": "Beijing (CHN)",
+     "date": "03 NOV 2019"
+    },
+    {
+     "season": "2023",
+     "mark": "2:13:27",
+     "venue": "Qiantang River Green Belt, Hangzhou (CHN)",
+     "date": "05 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:09:42",
+     "venue": "Wuxi (CHN)",
+     "date": "24 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:09:47",
+     "venue": "Beijing (CHN)",
+     "date": "02 NOV 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:10:02",
+     "venue": "Guangzhou (CHN)",
+     "date": "20 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Asian Games",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "Marathon",
+     "competition": "19th Asian Games",
+     "mark": "2:13:27",
+     "date": "05 OCT 2023"
+    },
+    {
+     "place": "4.",
+     "discipline": "Marathon",
+     "competition": "20th Asian Games",
+     "mark": "2:12:21",
+     "date": "26 SEP 2026"
+    }
+   ]
+  },
+  {
+   "category": "Asian Marathon Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Marathon",
+     "competition": "20th Asian Marathon Championships",
+     "mark": "2:11:18",
+     "date": "30 MAR 2025"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's Marathon",
+   "place": 311,
+   "rankingScore": 1152
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 2017,
+   "rankingScore": 1152
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/il-ryong-han-14825764"
+}

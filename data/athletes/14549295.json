@@ -1,0 +1,144 @@
+{
+ "id": "14549295",
+ "givenName": "Aredom",
+ "familyName": "DEGEFA",
+ "country": "ETH",
+ "countryName": "Ethiopia",
+ "birthDate": "1993-11-21",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:08:33",
+   "venue": "Daegu (KOR)",
+   "date": "07 APR 2024",
+   "resultScore": 1157,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:03:31",
+   "venue": "Quanzhou (CHN)",
+   "date": "03 DEC 2016",
+   "resultScore": 1049,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Road",
+   "mark": "29:29",
+   "venue": "Addis Ababa (ETH)",
+   "date": "18 NOV 2018",
+   "resultScore": 1000,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Marathon",
+   "mark": "2:13:38",
+   "venue": "Taipei City (TPE)",
+   "date": "20 DEC 2026",
+   "resultScore": 1065,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Taipei Marathon",
+   "listPosition": "869"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-12-20",
+    "competition": "Taipei Marathon, Taipei City",
+    "country": "TPE",
+    "category": "A",
+    "race": "F",
+    "place": "3",
+    "mark": "2:13:38",
+    "score": 1065,
+    "competitionId": "7235584"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "10 Kilometres Road",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "29:29",
+     "venue": "Addis Ababa (ETH)",
+     "date": "18 NOV 2018"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "1:03:31",
+     "venue": "Quanzhou (CHN)",
+     "date": "03 DEC 2016"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon",
+   "results": [
+    {
+     "season": "2012",
+     "mark": "2:21:35",
+     "venue": "Rennes (FRA)",
+     "date": "04 NOV 2012"
+    },
+    {
+     "season": "2013",
+     "mark": "2:12:17",
+     "venue": "Barcelona (ESP)",
+     "date": "17 MAR 2013"
+    },
+    {
+     "season": "2018",
+     "mark": "2:14:54",
+     "venue": "Taipei City (TPE)",
+     "date": "18 MAR 2018"
+    },
+    {
+     "season": "2023",
+     "mark": "2:11:06",
+     "venue": "Chengdu (CHN)",
+     "date": "29 OCT 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:08:33",
+     "venue": "Daegu (KOR)",
+     "date": "07 APR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:10:36",
+     "venue": "Rabat (MAR)",
+     "date": "27 APR 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:13:38",
+     "venue": "Taipei City (TPE)",
+     "date": "20 DEC 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [],
+ "worldRankings": [],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/aredom-degefa-14549295"
+}
