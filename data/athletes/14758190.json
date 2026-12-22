@@ -8,11 +8,20 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "3000 Metres",
-   "mark": "8:54.47",
-   "venue": "Municipal Stadium, Kitami (JPN)",
-   "date": "14 JUL 2021",
-   "resultScore": 1124,
+   "discipline": "10,000 Metres",
+   "mark": "30:34.96",
+   "venue": "Aoba Park Athletic Field, Chitose (JPN)",
+   "date": "05 JUL 2026",
+   "resultScore": 1215,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:06:05",
+   "venue": "Marugame (JPN)",
+   "date": "02 FEB 2025",
+   "resultScore": 1212,
    "indoor": false,
    "notLegal": false
   },
@@ -26,11 +35,11 @@
    "notLegal": false
   },
   {
-   "discipline": "10,000 Metres",
-   "mark": "30:34.96",
-   "venue": "Aoba Park Athletic Field, Chitose (JPN)",
-   "date": "05 JUL 2026",
-   "resultScore": 1215,
+   "discipline": "3000 Metres",
+   "mark": "8:54.47",
+   "venue": "Municipal Stadium, Kitami (JPN)",
+   "date": "14 JUL 2021",
+   "resultScore": 1124,
    "indoor": false,
    "notLegal": false
   },
@@ -40,15 +49,6 @@
    "venue": "Fukuoka (JPN)",
    "date": "11 NOV 2023",
    "resultScore": 1087,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
-   "discipline": "Half Marathon",
-   "mark": "1:06:05",
-   "venue": "Marugame (JPN)",
-   "date": "02 FEB 2025",
-   "resultScore": 1212,
    "indoor": false,
    "notLegal": false
   }
@@ -63,7 +63,7 @@
    "indoor": false,
    "notLegal": false,
    "competition": "HOKUREN Distance Challenge in SHIBETSU",
-   "listPosition": "57"
+   "listPosition": "58"
   },
   {
    "discipline": "10,000 Metres",
@@ -88,117 +88,142 @@
    "listPosition": "31"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-11",
-   "competition": "Hyundai Half Marathon, Lisboa",
-   "country": "POR",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "1:07:25",
-   "score": 1183,
-   "competitionId": "7236104"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-09-26",
-   "competition": "Yogibo Athletics Challenge Cup, Denka Big Swan Stadium, Niigata",
-   "country": "JPN",
-   "category": "D",
-   "race": "F",
-   "place": "OC",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7243724"
-  },
-  {
-   "discipline": "5000 Metres",
-   "date": "2026-07-18",
-   "competition": "HOKUREN Distance Challenge in SHIBETSU, Athletics Stadium, Shibetsu",
-   "country": "JPN",
-   "category": "F",
-   "race": "F1",
-   "place": "1",
-   "mark": "14:56.70",
-   "score": 1169,
-   "competitionId": "7243629"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-07-05",
-   "competition": "74th Japan Corporate Teams Athletics Championships 10000m, Aoba Park Athletic Field, Chitose",
-   "country": "JPN",
-   "category": "F",
-   "race": "F2",
-   "place": "3",
-   "mark": "30:34.96",
-   "score": 1215,
-   "competitionId": "7243923"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-05-15",
-   "competition": "68th East Japan Corporate Athletics Championships, ND Soft Stadium, Tendo",
-   "country": "JPN",
-   "category": "E",
-   "race": "F",
-   "place": "2",
-   "mark": "31:05.52",
-   "score": 1188,
-   "competitionId": "7239747"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-04-26",
-   "competition": "Gifu Half Marathon, Gifu",
-   "country": "JPN",
-   "category": "B",
-   "race": "F",
-   "place": "1",
-   "mark": "1:07:04",
-   "score": 1191,
-   "competitionId": "7236081"
-  },
-  {
-   "discipline": "10,000 Metres",
-   "date": "2026-04-11",
-   "competition": "34rd Kanakuri Memorial Middle and Long Distance Invitational Meet, Egao Kenko Stadium, Kumamoto",
-   "country": "JPN",
-   "category": "F",
-   "race": "F",
-   "place": "1",
-   "mark": "30:56.46",
-   "score": 1196,
-   "competitionId": "7238868"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-08",
-   "competition": "Nagoya Women's Marathon, Nagoya",
-   "country": "JPN",
-   "category": "GW",
-   "race": "F",
-   "place": "",
-   "mark": "DNF",
-   "score": 0,
-   "competitionId": "7236072"
-  },
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-02-01",
-   "competition": "78th Kagawa Marugame International Half Marathon, Marugame",
-   "country": "JPN",
-   "category": "C",
-   "race": "F",
-   "place": "1",
-   "mark": "1:06:15",
-   "score": 1208,
-   "competitionId": "7236069"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-12-20",
+    "competition": "Bangsaen21, Chon Buri",
+    "country": "THA",
+    "category": "GL",
+    "race": "F",
+    "place": "2",
+    "mark": "1:09:54",
+    "score": 1132,
+    "competitionId": "7238772"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-12-05",
+    "competition": "110th JAAF Athletics Championships 10,000m, Athletics Stadium, Setagaya, Tokyo",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "OC",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7240809"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-11",
+    "competition": "Hyundai Half Marathon, Lisboa",
+    "country": "POR",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "1:07:25",
+    "score": 1183,
+    "competitionId": "7236104"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-09-26",
+    "competition": "Yogibo Athletics Challenge Cup, Denka Big Swan Stadium, Niigata",
+    "country": "JPN",
+    "category": "D",
+    "race": "F",
+    "place": "OC",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7243724"
+   },
+   {
+    "discipline": "5000 Metres",
+    "date": "2026-07-18",
+    "competition": "HOKUREN Distance Challenge in SHIBETSU, Athletics Stadium, Shibetsu",
+    "country": "JPN",
+    "category": "F",
+    "race": "F1",
+    "place": "1",
+    "mark": "14:56.70",
+    "score": 1169,
+    "competitionId": "7243629"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-07-05",
+    "competition": "74th Japan Corporate Teams Athletics Championships 10000m, Aoba Park Athletic Field, Chitose",
+    "country": "JPN",
+    "category": "F",
+    "race": "F2",
+    "place": "3",
+    "mark": "30:34.96",
+    "score": 1215,
+    "competitionId": "7243923"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-05-15",
+    "competition": "68th East Japan Corporate Athletics Championships, ND Soft Stadium, Tendo",
+    "country": "JPN",
+    "category": "E",
+    "race": "F",
+    "place": "2",
+    "mark": "31:05.52",
+    "score": 1188,
+    "competitionId": "7239747"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-04-26",
+    "competition": "Gifu Half Marathon, Gifu",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:07:04",
+    "score": 1191,
+    "competitionId": "7236081"
+   },
+   {
+    "discipline": "10,000 Metres",
+    "date": "2026-04-11",
+    "competition": "34rd Kanakuri Memorial Middle and Long Distance Invitational Meet, Egao Kenko Stadium, Kumamoto",
+    "country": "JPN",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "30:56.46",
+    "score": 1196,
+    "competitionId": "7238868"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-08",
+    "competition": "Nagoya Women's Marathon, Nagoya",
+    "country": "JPN",
+    "category": "GW",
+    "race": "F",
+    "place": "",
+    "mark": "DNF",
+    "score": 0,
+    "competitionId": "7236072"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-02-01",
+    "competition": "78th Kagawa Marugame International Half Marathon, Marugame",
+    "country": "JPN",
+    "category": "C",
+    "race": "F",
+    "place": "1",
+    "mark": "1:06:15",
+    "score": 1208,
+    "competitionId": "7236069"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "5 Kilometres Road",
@@ -270,7 +295,7 @@
  "worldRankings": [
   {
    "eventGroup": "Women's 10,000m",
-   "place": 25,
+   "place": 21,
    "rankingScore": 1210
   },
   {
@@ -280,7 +305,7 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 364,
+   "place": 367,
    "rankingScore": 1240
   }
  ],
@@ -289,6 +314,7 @@
   "country": "Japan",
   "website": null
  },
- "fetched": "2026-11-21",
- "source": "https://worldathletics.org/athletes/kenya/dolphine-nyaboke-omare-14758190"
+ "representativeAsOf": "2026-11-21",
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/dolphine-nyaboke-omare-14758190"
 }

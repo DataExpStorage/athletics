@@ -26,6 +26,15 @@
    "notLegal": false
   },
   {
+   "discipline": "25RR",
+   "mark": "1:12:04",
+   "venue": "Kolkata (IND)",
+   "date": "20 DEC 2026",
+   "resultScore": 1188,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "10 Kilometres Road",
    "mark": "27:43",
    "venue": "Atlanta Track Club Indoor Facility, Atlanta, GA (USA)",
@@ -66,6 +75,16 @@
    "listPosition": "11"
   },
   {
+   "discipline": "25RR",
+   "mark": "1:12:04",
+   "venue": "Kolkata (IND)",
+   "date": "20 DEC 2026",
+   "resultScore": 1188,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Tata Steel World 25K Kolkata"
+  },
+  {
    "discipline": "Marathon",
    "mark": "2:04:57",
    "venue": "Amsterdam (NED)",
@@ -79,6 +98,18 @@
  ],
  "resultsBySeason": {
   "2026": [
+   {
+    "discipline": "25RR",
+    "date": "2026-12-20",
+    "competition": "Tata Steel World 25K Kolkata, Kolkata",
+    "country": "IND",
+    "category": "B",
+    "race": "F",
+    "place": "2",
+    "mark": "1:12:04",
+    "score": 1188,
+    "competitionId": "7238774"
+   },
    {
     "discipline": "Marathon",
     "date": "2026-10-18",
@@ -200,6 +231,6 @@
   "website": null
  },
  "representativeAsOf": "2026-11-18",
- "fetched": "2026-12-19",
+ "fetched": "2026-12-22",
  "source": "https://www.worldathletics.org/en/athletes/isaia-kipkoech-lasoi-15068854"
 }

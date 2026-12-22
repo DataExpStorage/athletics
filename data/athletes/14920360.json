@@ -8,20 +8,20 @@
  "male": true,
  "personalBests": [
   {
-   "discipline": "Half Marathon",
-   "mark": "1:00:26",
-   "venue": "Porto (POR)",
-   "date": "15 SEP 2024",
-   "resultScore": 1169,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "Marathon",
    "mark": "2:04:31",
    "venue": "Seoul (KOR)",
    "date": "15 MAR 2026",
    "resultScore": 1231,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon",
+   "mark": "1:00:26",
+   "venue": "Porto (POR)",
+   "date": "15 SEP 2024",
+   "resultScore": 1169,
    "indoor": false,
    "notLegal": false
   }
@@ -36,36 +36,49 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Seoul Marathon",
-   "listPosition": "33"
+   "listPosition": "34"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Marathon",
-   "date": "2026-08-30",
-   "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
-   "country": "AUS",
-   "category": "GW",
-   "race": "F",
-   "place": "10",
-   "mark": "2:07:13",
-   "score": 1170,
-   "competitionId": "7235579"
-  },
-  {
-   "discipline": "Marathon",
-   "date": "2026-03-15",
-   "competition": "Seoul Marathon, Seoul",
-   "country": "KOR",
-   "category": "GW",
-   "race": "F",
-   "place": "3",
-   "mark": "2:04:31",
-   "score": 1231,
-   "competitionId": "7235569"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon",
+    "date": "2026-11-22",
+    "competition": "Incheon Marathon, Incheon",
+    "country": "KOR",
+    "category": "F",
+    "race": "F",
+    "place": "3",
+    "mark": "2:09:44",
+    "score": 1135,
+    "competitionId": "7248973"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-08-30",
+    "competition": "TCS Sydney Marathon Presented by ASICS, Sydney",
+    "country": "AUS",
+    "category": "GW",
+    "race": "F",
+    "place": "10",
+    "mark": "2:07:13",
+    "score": 1170,
+    "competitionId": "7235579"
+   },
+   {
+    "discipline": "Marathon",
+    "date": "2026-03-15",
+    "competition": "Seoul Marathon, Seoul",
+    "country": "KOR",
+    "category": "GW",
+    "race": "F",
+    "place": "3",
+    "mark": "2:04:31",
+    "score": 1231,
+    "competitionId": "7235569"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "Half Marathon",
@@ -118,7 +131,7 @@
  "worldRankings": [
   {
    "eventGroup": "Men's Marathon",
-   "place": 51,
+   "place": 54,
    "rankingScore": 1253
   },
   {
@@ -132,6 +145,7 @@
   "country": "Spain",
   "website": "https://www.pinedasport.com/"
  },
- "fetched": "2026-11-19",
- "source": "https://worldathletics.org/athletes/kenya/gilbert-kibet-14920360"
+ "representativeAsOf": "2026-11-19",
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/gilbert-kibet-14920360"
 }

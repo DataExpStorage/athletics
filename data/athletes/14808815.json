@@ -8,15 +8,6 @@
  "male": false,
  "personalBests": [
   {
-   "discipline": "5000 Metres",
-   "mark": "17:20.6h",
-   "venue": "Nakuru (KEN)",
-   "date": "02 JUN 2017",
-   "resultScore": 906,
-   "indoor": false,
-   "notLegal": false
-  },
-  {
    "discipline": "10 Kilometres Road",
    "mark": "30:06",
    "venue": "Valencia (ESP)",
@@ -31,6 +22,15 @@
    "venue": "Valencia (ESP)",
    "date": "25 OCT 2026",
    "resultScore": 1209,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres",
+   "mark": "17:20.6h",
+   "venue": "Nakuru (KEN)",
+   "date": "02 JUN 2017",
+   "resultScore": 906,
    "indoor": false,
    "notLegal": false
   }
@@ -59,69 +59,82 @@
    "listPosition": "30"
   }
  ],
- "seasonYear": 2026,
- "seasonResults": [
-  {
-   "discipline": "Half Marathon",
-   "date": "2026-10-25",
-   "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
-   "country": "ESP",
-   "category": "B",
-   "race": "F",
-   "place": "12",
-   "mark": "1:06:13",
-   "score": 1209,
-   "competitionId": "7236005"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-08-09",
-   "competition": "Totalsports Women's Race Series 2, Green Point Stadium, Cape Town",
-   "country": "RSA",
-   "category": "F",
-   "race": "F",
-   "place": "2",
-   "mark": "31:32",
-   "score": 1164,
-   "competitionId": "7245043"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-03-01",
-   "competition": "ABSA Run Yor City 10K, Marine Park, Gqeberha",
-   "country": "RSA",
-   "category": "F",
-   "race": "F",
-   "place": "2",
-   "mark": "30:44",
-   "score": 1207,
-   "competitionId": "7237188"
-  },
-  {
-   "discipline": "Cross Country",
-   "date": "2026-02-14",
-   "competition": "Sirikwa Classic Continental Tour Gold, Lobo Village, Eldoret - XC 10.0km",
-   "country": "KEN",
-   "category": "GL",
-   "race": "F",
-   "place": "5",
-   "mark": "34:21",
-   "score": 0,
-   "competitionId": "7231759"
-  },
-  {
-   "discipline": "10 Kilometres Road",
-   "date": "2026-01-11",
-   "competition": "10K Valencia Ibercaja by Kiprun, Valencia",
-   "country": "ESP",
-   "category": "E",
-   "race": "F",
-   "place": "6",
-   "mark": "30:06",
-   "score": 1242,
-   "competitionId": "7235984"
-  }
- ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-12-20",
+    "competition": "Bangsaen21, Chon Buri",
+    "country": "THA",
+    "category": "GL",
+    "race": "F",
+    "place": "3",
+    "mark": "1:11:58",
+    "score": 1090,
+    "competitionId": "7238772"
+   },
+   {
+    "discipline": "Half Marathon",
+    "date": "2026-10-25",
+    "competition": "Medio Marathon Valencia Trinidad Alfonso Zurich, Valencia",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "12",
+    "mark": "1:06:13",
+    "score": 1209,
+    "competitionId": "7236005"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-08-09",
+    "competition": "Totalsports Women's Race Series 2, Green Point Stadium, Cape Town",
+    "country": "RSA",
+    "category": "F",
+    "race": "F",
+    "place": "2",
+    "mark": "31:32",
+    "score": 1164,
+    "competitionId": "7245043"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-03-01",
+    "competition": "ABSA Run Yor City 10K, Marine Park, Gqeberha",
+    "country": "RSA",
+    "category": "F",
+    "race": "F",
+    "place": "2",
+    "mark": "30:44",
+    "score": 1207,
+    "competitionId": "7237188"
+   },
+   {
+    "discipline": "Cross Country",
+    "date": "2026-02-14",
+    "competition": "Sirikwa Classic Continental Tour Gold, Lobo Village, Eldoret",
+    "country": "KEN",
+    "category": "GL",
+    "race": "F",
+    "place": "5",
+    "mark": "34:21",
+    "score": 0,
+    "competitionId": "7231759"
+   },
+   {
+    "discipline": "10 Kilometres Road",
+    "date": "2026-01-11",
+    "competition": "10K Valencia Ibercaja by Kiprun, Valencia",
+    "country": "ESP",
+    "category": "E",
+    "race": "F",
+    "place": "6",
+    "mark": "30:06",
+    "score": 1242,
+    "competitionId": "7235984"
+   }
+  ]
+ },
  "roadProgression": [
   {
    "discipline": "10 Kilometres Road",
@@ -173,7 +186,7 @@
   },
   {
    "eventGroup": "Women's Overall Ranking",
-   "place": 508,
+   "place": 510,
    "rankingScore": 1220
   }
  ],
@@ -182,6 +195,7 @@
   "country": "Serbia",
   "website": "www.ikaikasports.com"
  },
- "fetched": "2026-11-29",
- "source": "https://worldathletics.org/athletes/kenya/faith-cherono-14808815"
+ "representativeAsOf": "2026-11-29",
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/faith-cherono-14808815"
 }

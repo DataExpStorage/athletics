@@ -148,6 +148,18 @@
  "resultsBySeason": {
   "2026": [
    {
+    "discipline": "Half Marathon",
+    "date": "2026-12-20",
+    "competition": "Bangsaen21, Chon Buri",
+    "country": "THA",
+    "category": "GL",
+    "race": "F",
+    "place": "1",
+    "mark": "1:09:40",
+    "score": 1136,
+    "competitionId": "7238772"
+   },
+   {
     "discipline": "Marathon",
     "date": "2026-10-11",
     "competition": "Bank of America Chicago Marathon, Chicago, IL",
@@ -409,7 +421,7 @@
   },
   {
    "eventGroup": "Women's 10,000m",
-   "place": 28,
+   "place": 23,
    "rankingScore": 1207
   },
   {
@@ -424,6 +436,6 @@
   "website": "http://www.mezzomanagement.com/"
  },
  "representativeAsOf": "2026-11-17",
- "fetched": "2026-12-16",
+ "fetched": "2026-12-22",
  "source": "https://www.worldathletics.org/en/athletes/loice-chemnung-14590680"
 }

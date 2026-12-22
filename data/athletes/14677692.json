@@ -26,6 +26,15 @@
    "notLegal": false
   },
   {
+   "discipline": "25RR",
+   "mark": "1:12:02",
+   "venue": "Kolkata (IND)",
+   "date": "20 DEC 2026",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
    "discipline": "15 Kilometres Road",
    "mark": "42:04",
    "venue": "Nijmegen (NED)",
@@ -102,7 +111,6 @@
    "mark": "22:43",
    "venue": "Kingsport, TN (USA)",
    "date": "14 JUL 2018",
-   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   },
@@ -111,7 +119,6 @@
    "mark": "34:31",
    "venue": "Spokane, WA (USA)",
    "date": "07 MAY 2017",
-   "resultScore": 0,
    "indoor": false,
    "notLegal": false
   }
@@ -148,7 +155,17 @@
    "indoor": false,
    "notLegal": false,
    "competition": "Rimi Riga Half Marathon",
-   "listPosition": "320"
+   "listPosition": "322"
+  },
+  {
+   "discipline": "25RR",
+   "mark": "1:12:02",
+   "venue": "Kolkata (IND)",
+   "date": "20 DEC 2026",
+   "resultScore": 1189,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Tata Steel World 25K Kolkata"
   },
   {
    "discipline": "Marathon",
@@ -164,6 +181,18 @@
  ],
  "resultsBySeason": {
   "2026": [
+   {
+    "discipline": "25RR",
+    "date": "2026-12-20",
+    "competition": "Tata Steel World 25K Kolkata, Kolkata",
+    "country": "IND",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:12:02",
+    "score": 1189,
+    "competitionId": "7238774"
+   },
    {
     "discipline": "15 Kilometres Road",
     "date": "2026-11-15",
@@ -568,6 +597,6 @@
   "website": "http://www.possosports.com"
  },
  "representativeAsOf": "2026-11-17",
- "fetched": "2026-12-16",
+ "fetched": "2026-12-22",
  "source": "https://www.worldathletics.org/en/athletes/gabriel-gerald-geay-14677692"
 }
