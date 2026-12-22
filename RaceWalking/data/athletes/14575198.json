@@ -1,0 +1,347 @@
+{
+ "id": "14575198",
+ "givenName": "Liujing",
+ "familyName": "YANG",
+ "country": "CHN",
+ "countryName": "PR of China",
+ "birthDate": "1998-08-22",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:25:59",
+   "venue": "Huangshan (CHN)",
+   "date": "20 MAR 2021",
+   "resultScore": 1209,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:32:08",
+   "venue": "Taicang (CHN)",
+   "date": "01 MAR 2026",
+   "resultScore": 1196,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "43:22",
+   "venue": "Hangzhou (CHN)",
+   "date": "17 APR 2022",
+   "resultScore": 1144,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "22:31",
+   "venue": "Beijing (CHN)",
+   "date": "20 MAR 2015",
+   "resultScore": 1038,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "46:25.37",
+   "venue": "Fuzhou (CHN)",
+   "date": "24 OCT 2015",
+   "resultScore": 1037,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:32:08",
+   "venue": "Taicang (CHN)",
+   "date": "01 MAR 2026",
+   "resultScore": 1196,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Chinese Race Walking Grand Prix",
+   "listPosition": "8"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-09-23",
+    "competition": "20th Asian Games, Municipal Mizuho Stadium, Nagoya",
+    "country": "JPN",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "1:33:40",
+    "score": 1170,
+    "competitionId": "7176091"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-06-13",
+    "competition": "National Race Walking Grand Prix 3, Hanzhong",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "1:37:09",
+    "score": 1113,
+    "competitionId": "7242041"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-23",
+    "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "5",
+    "mark": "1:33:22",
+    "score": 1175,
+    "competitionId": "7231428"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-03-01",
+    "competition": "Chinese Race Walking Grand Prix, Taicang",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "1:32:08",
+    "score": 1196,
+    "competitionId": "7232206"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2013",
+     "mark": "23:13",
+     "venue": "Taicang (CHN)",
+     "date": "01 MAR 2013"
+    },
+    {
+     "season": "2015",
+     "mark": "22:31",
+     "venue": "Beijing (CHN)",
+     "date": "20 MAR 2015"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2015",
+     "mark": "46:25.37",
+     "venue": "Fuzhou (CHN)",
+     "date": "24 OCT 2015"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2014",
+     "mark": "47:42",
+     "venue": "Huangshan (CHN)",
+     "date": "27 FEB 2014"
+    },
+    {
+     "season": "2015",
+     "mark": "47:30",
+     "venue": "Changbaishan (CHN)",
+     "date": "05 SEP 2015"
+    },
+    {
+     "season": "2016",
+     "mark": "44:49",
+     "venue": "Huangshan (CHN)",
+     "date": "05 MAR 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "43:40",
+     "venue": "Huangshan (CHN)",
+     "date": "04 MAR 2017"
+    },
+    {
+     "season": "2022",
+     "mark": "43:22",
+     "venue": "Hangzhou (CHN)",
+     "date": "17 APR 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "45:37",
+     "venue": "Madrid (ESP)",
+     "date": "30 APR 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "44:56",
+     "venue": "Madrid (ESP)",
+     "date": "01 JUN 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "1:29:31",
+     "venue": "Xi'an (CHN)",
+     "date": "07 SEP 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:27:15",
+     "venue": "Huangshan (CHN)",
+     "date": "10 MAR 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:31:00",
+     "venue": "Taian (CHN)",
+     "date": "20 SEP 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:25:59",
+     "venue": "Huangshan (CHN)",
+     "date": "20 MAR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:28:12",
+     "venue": "Xi'an (CHN)",
+     "date": "24 SEP 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:28:51",
+     "venue": "Huangshan (CHN)",
+     "date": "05 MAR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:29:20",
+     "venue": "Taicang (CHN)",
+     "date": "03 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:29:30",
+     "venue": "Taicang (CHN)",
+     "date": "01 MAR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:32:08",
+     "venue": "Taicang (CHN)",
+     "date": "01 MAR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "IAAF World Championships in Athletics",
+     "mark": "1:33:17",
+     "date": "29 SEP 2019"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "7.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Muscat 2022",
+     "mark": "1:34:59",
+     "date": "04 MAR 2022"
+    }
+   ]
+  },
+  {
+   "category": "Asian Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Asian Athletics Championships",
+     "mark": "1:32:37",
+     "date": "16 JUL 2023"
+    }
+   ]
+  },
+  {
+   "category": "Asian Games",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "20th Asian Games",
+     "mark": "1:33:40",
+     "date": "23 SEP 2026"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Marathon Race Walk Mixed Relay",
+     "competition": "Chinese Race Walking Championships",
+     "mark": "3:06:16",
+     "date": "19 MAY 2024"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Chinese Race Walking Championships",
+     "mark": "1:32:18",
+     "date": "18 MAY 2024"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 20km Race Walking",
+   "place": 7,
+   "rankingScore": 1225
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 465,
+   "rankingScore": 1225
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/liujing-yang-14575198"
+}

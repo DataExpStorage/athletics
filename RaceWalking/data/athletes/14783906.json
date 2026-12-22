@@ -1,0 +1,546 @@
+{
+ "id": "14783906",
+ "givenName": "Paul",
+ "familyName": "MCGRATH",
+ "country": "ESP",
+ "countryName": "Spain",
+ "birthDate": "2002-03-07",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:17:55",
+   "venue": "Zaragoza (ESP)",
+   "date": "25 FEB 2024",
+   "resultScore": 1236,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:23:23",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "38:23.52",
+   "venue": "Estadio Ciudad de Málaga, Málaga (ESP)",
+   "date": "24 JUL 2026",
+   "resultScore": 1198,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "18:22.02",
+   "venue": "Estadi Joan Serrahima, Barcelona (ESP)",
+   "date": "25 MAY 2024",
+   "resultScore": 1192,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "39:09",
+   "venue": "Madrid (ESP)",
+   "date": "30 APR 2023",
+   "resultScore": 1165,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "23:30",
+   "venue": "Valverde (ESP)",
+   "date": "04 MAR 2017",
+   "resultScore": 777,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "19:30.57",
+   "venue": "Stade Philippides, Montpellier (FRA)",
+   "date": "17 MAY 2026",
+   "resultScore": 1092,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Championnat de France des clubs N1A Poule 3",
+   "listPosition": "63"
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "38:23.52",
+   "venue": "Estadio Ciudad de Málaga, Málaga (ESP)",
+   "date": "24 JUL 2026",
+   "resultScore": 1198,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Spanish Championships",
+   "listPosition": "8"
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "39:23",
+   "venue": "Gran Via, Madrid (ESP)",
+   "date": "31 MAY 2026",
+   "resultScore": 1154,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "V GPI Madrid Marcha Silbo Telecom",
+   "listPosition": "2"
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:23:23",
+   "venue": "Alexander Stadium, Birmingham (GBR)",
+   "date": "15 AUG 2026",
+   "resultScore": 1228,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "European Athletics Championships",
+   "listPosition": "20"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-08-15",
+    "competition": "European Athletics Championships, Alexander Stadium, Birmingham",
+    "country": "GBR",
+    "category": "GL",
+    "race": "F",
+    "place": "1",
+    "mark": "1:23:23",
+    "score": 1228,
+    "competitionId": "7192415"
+   },
+   {
+    "discipline": "10,000 Metres Race Walk",
+    "date": "2026-07-24",
+    "competition": "Spanish Championships, Estadio Ciudad de Málaga, Málaga",
+    "country": "ESP",
+    "category": "D",
+    "race": "F",
+    "place": "1",
+    "mark": "38:23.52",
+    "score": 1198,
+    "competitionId": "7239429"
+   },
+   {
+    "discipline": "10 Kilometres Race Walk",
+    "date": "2026-05-31",
+    "competition": "V GPI Madrid Marcha Silbo Telecom, Gran Via, Madrid",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "2",
+    "mark": "39:23",
+    "score": 1154,
+    "competitionId": "7231210"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-23",
+    "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "12",
+    "mark": "1:25:20",
+    "score": 1188,
+    "competitionId": "7231428"
+   },
+   {
+    "discipline": "5000 Metres Race Walk",
+    "date": "2026-05-17",
+    "competition": "Championnat de France des clubs N1A Poule 3, Stade Philippides, Montpellier",
+    "country": "FRA",
+    "category": "F",
+    "race": "F",
+    "place": "1",
+    "mark": "19:30.57",
+    "score": 1092,
+    "competitionId": "7235646"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-12",
+    "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026, Brasilia",
+    "country": "BRA",
+    "category": "GW",
+    "race": "F",
+    "place": "20",
+    "mark": "1:30:34",
+    "score": 1085,
+    "competitionId": "7226164"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-03-08",
+    "competition": "Spanish Half Marathon Race Walking Championships, Cieza",
+    "country": "ESP",
+    "category": "B",
+    "race": "F",
+    "place": "4",
+    "mark": "1:27:48",
+    "score": 1139,
+    "competitionId": "7238409"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "22:26.48",
+     "venue": "Murcia (ESP)",
+     "date": "01 JUL 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "21:37.92",
+     "venue": "Barcelona (ESP)",
+     "date": "12 MAY 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "20:53.24",
+     "venue": "Barcelona (ESP)",
+     "date": "14 JUL 2019"
+    },
+    {
+     "season": "2021",
+     "mark": "20:04.35",
+     "venue": "Monzón (ESP)",
+     "date": "25 APR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "18:55.61",
+     "venue": "Estadi Olímpic Camilo Cano, La Nucia (ESP)",
+     "date": "12 JUN 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "19:37.34",
+     "venue": "Estadio Vallehermoso, Madrid (ESP)",
+     "date": "10 JUN 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "18:22.02",
+     "venue": "Estadi Joan Serrahima, Barcelona (ESP)",
+     "date": "25 MAY 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "19:39.18",
+     "venue": "Estadio Corona de Aragón, Zaragoza (ESP)",
+     "date": "14 JUN 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "19:30.57",
+     "venue": "Stade Philippides, Montpellier (FRA)",
+     "date": "17 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "23:30",
+     "venue": "Valverde (ESP)",
+     "date": "04 MAR 2017"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "45:48.14",
+     "venue": "Gijón (ESP)",
+     "date": "23 JUN 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "43:21.38",
+     "venue": "Barcelona (ESP)",
+     "date": "12 JUN 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "46:27.7h",
+     "venue": "El Prat de Llobregat (ESP)",
+     "date": "01 MAR 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "42:26.11",
+     "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+     "date": "21 AUG 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "39:50.38",
+     "venue": "Santander (ESP)",
+     "date": "10 JUL 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "40:16.51",
+     "venue": "Estadi Natalia Rodríguez, Tarragona (ESP)",
+     "date": "02 JUL 2023"
+    },
+    {
+     "season": "2025",
+     "mark": "38:49.76",
+     "venue": "Estadi Natalia Rodríguez, Tarragona (ESP)",
+     "date": "01 AUG 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "38:23.52",
+     "venue": "Estadio Ciudad de Málaga, Málaga (ESP)",
+     "date": "24 JUL 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "46:00",
+     "venue": "El Vendrell (ESP)",
+     "date": "04 FEB 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "45:54",
+     "venue": "El Vendrell (ESP)",
+     "date": "10 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "42:48",
+     "venue": "Torrevieja (ESP)",
+     "date": "16 FEB 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "41:39",
+     "venue": "Sevilla (ESP)",
+     "date": "14 FEB 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "39:30",
+     "venue": "Madrid (ESP)",
+     "date": "16 MAY 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "39:09",
+     "venue": "Madrid (ESP)",
+     "date": "30 APR 2023"
+    },
+    {
+     "season": "2026",
+     "mark": "39:23",
+     "venue": "Gran Via, Madrid (ESP)",
+     "date": "31 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "1:21:43",
+     "venue": "Pamplona (ESP)",
+     "date": "13 FEB 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:21:03",
+     "venue": "Leppävaaran Stadion, Espoo (FIN)",
+     "date": "12 JUL 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:17:55",
+     "venue": "Zaragoza (ESP)",
+     "date": "25 FEB 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:18:05",
+     "venue": "Lázeňský Park, Poděbrady (CZE)",
+     "date": "18 MAY 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:23:23",
+     "venue": "Alexander Stadium, Birmingham (GBR)",
+     "date": "15 AUG 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "1:18:45",
+     "date": "20 SEP 2025"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Antalya 2024",
+     "mark": "1:19:14",
+     "date": "21 APR 2024"
+    }
+   ]
+  },
+  {
+   "category": "World U20 Championships",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "World Athletics U20 Championships Nairobi 2021",
+     "mark": "42:26.11",
+     "date": "21 AUG 2021"
+    }
+   ]
+  },
+  {
+   "category": "European Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:23:23",
+     "date": "15 AUG 2026"
+    },
+    {
+     "place": "2.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Athletics Championships",
+     "mark": "1:19:31",
+     "date": "08 JUN 2024"
+    }
+   ]
+  },
+  {
+   "category": "European Cup Race Walking",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Race Walking Team Championships",
+     "mark": "1:18:05",
+     "date": "18 MAY 2025"
+    }
+   ]
+  },
+  {
+   "category": "European U23 Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "European Athletics U23 Championships",
+     "mark": "1:21:03",
+     "date": "12 JUL 2023"
+    }
+   ]
+  },
+  {
+   "category": "European U20 Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "European Athletics U20 Championships",
+     "mark": "42:32.19",
+     "date": "17 JUL 2021"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "38:23.52",
+     "date": "24 JUL 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "10,000 Metres Race Walk",
+     "competition": "Spanish Championships",
+     "mark": "38:49.76",
+     "date": "01 AUG 2025"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Spanish Open 20km Championships",
+     "mark": "1:17:55",
+     "date": "25 FEB 2024"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 20km Race Walking",
+   "place": 3,
+   "rankingScore": 1294
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 216,
+   "rankingScore": 1294
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/paul-mcgrath-14783906"
+}

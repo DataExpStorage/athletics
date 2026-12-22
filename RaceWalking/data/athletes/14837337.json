@@ -1,0 +1,267 @@
+{
+ "id": "14837337",
+ "givenName": "Quzong",
+ "familyName": "DANZENG",
+ "country": "CHN",
+ "countryName": "PR of China",
+ "birthDate": "2002-09-10",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:26:09",
+   "venue": "Municipal Mizuho Stadium, Nagoya (JPN)",
+   "date": "27 SEP 2026",
+   "resultScore": 1182,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "44:05",
+   "venue": "Huangshan (CHN)",
+   "date": "20 MAR 2021",
+   "resultScore": 1118,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:31:36",
+   "venue": "Xi'an (CHN)",
+   "date": "24 SEP 2021",
+   "resultScore": 1109,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:39:06",
+   "venue": "Huangshan (CHN)",
+   "date": "11 APR 2026",
+   "resultScore": 1081,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "24:13",
+   "venue": "Huangshan (CHN)",
+   "date": "10 MAR 2019",
+   "resultScore": 923,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:39:06",
+   "venue": "Huangshan (CHN)",
+   "date": "11 APR 2026",
+   "resultScore": 1081,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "National Race Walking Grand Prix 2",
+   "listPosition": "92"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:26:09",
+   "venue": "Municipal Mizuho Stadium, Nagoya (JPN)",
+   "date": "27 SEP 2026",
+   "resultScore": 1182,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "20th Asian Games",
+   "listPosition": "13"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-09-27",
+    "competition": "20th Asian Games, Municipal Mizuho Stadium, Nagoya",
+    "country": "JPN",
+    "category": "A",
+    "race": "F",
+    "place": "1",
+    "mark": "3:26:09",
+    "score": 1182,
+    "competitionId": "7176091"
+   },
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-05-16",
+    "competition": "Chinese National Race Walking Meeting, Yuanbo Avenue, Hefei",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "2",
+    "mark": "3:27:13",
+    "score": 1174,
+    "competitionId": "7243263"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-04-11",
+    "competition": "National Race Walking Grand Prix 2, Huangshan",
+    "country": "CHN",
+    "category": "F",
+    "race": "F",
+    "place": "3",
+    "mark": "1:39:06",
+    "score": 1081,
+    "competitionId": "7237504"
+   },
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-03-02",
+    "competition": "Chinese Race Walking Grand Prix, Taicang",
+    "country": "CHN",
+    "category": "A",
+    "race": "F",
+    "place": "8",
+    "mark": "3:29:04",
+    "score": 1161,
+    "competitionId": "7232206"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "26:58",
+     "venue": "Huangshan (CHN)",
+     "date": "03 MAR 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "24:13",
+     "venue": "Huangshan (CHN)",
+     "date": "10 MAR 2019"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "56:07",
+     "venue": "Xi'an (CHN)",
+     "date": "08 SEP 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "53:05",
+     "venue": "Leshan (CHN)",
+     "date": "06 SEP 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "48:23",
+     "venue": "Taian (CHN)",
+     "date": "19 SEP 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "44:05",
+     "venue": "Huangshan (CHN)",
+     "date": "20 MAR 2021"
+    },
+    {
+     "season": "2023",
+     "mark": "46:45",
+     "venue": "Huangshan (CHN)",
+     "date": "04 MAR 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "1:31:36",
+     "venue": "Xi'an (CHN)",
+     "date": "24 SEP 2021"
+    },
+    {
+     "season": "2023",
+     "mark": "1:40:21",
+     "venue": "Taicang (CHN)",
+     "date": "08 APR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:36:59",
+     "venue": "Taian (CHN)",
+     "date": "07 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:35:41",
+     "venue": "Taicang (CHN)",
+     "date": "01 MAR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:39:06",
+     "venue": "Huangshan (CHN)",
+     "date": "11 APR 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "3:26:09",
+     "venue": "Municipal Mizuho Stadium, Nagoya (JPN)",
+     "date": "27 SEP 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Asian Games",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Marathon Race Walk",
+     "competition": "20th Asian Games",
+     "mark": "3:26:09",
+     "date": "27 SEP 2026"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 35km Race Walking",
+   "place": 8,
+   "rankingScore": 1202
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 691,
+   "rankingScore": 1202
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/quzong-danzeng-14837337"
+}

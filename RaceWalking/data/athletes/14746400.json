@@ -1,0 +1,463 @@
+{
+ "id": "14746400",
+ "givenName": "Paula Milena",
+ "familyName": "TORRES",
+ "country": "ECU",
+ "countryName": "Ecuador",
+ "birthDate": "2000-10-17",
+ "male": false,
+ "personalBests": [
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:42:44",
+   "venue": "National Stadium, Tokyo (JPN)",
+   "date": "13 SEP 2025",
+   "resultScore": 1211,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:26:18",
+   "venue": "National Stadium, Tokyo (JPN)",
+   "date": "20 SEP 2025",
+   "resultScore": 1203,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:24:37",
+   "venue": "Brasilia (BRA)",
+   "date": "12 APR 2026",
+   "resultScore": 1193,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:33:31",
+   "venue": "La Coruña (ESP)",
+   "date": "23 MAY 2026",
+   "resultScore": 1173,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20,000 Metres Race Walk",
+   "mark": "1:33:06.1h",
+   "venue": "COTP Stadium, São Paulo (BRA)",
+   "date": "29 JUL 2023",
+   "resultScore": 1084,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "mark": "21:59",
+   "venue": "Sucúa (ECU)",
+   "date": "15 APR 2017",
+   "resultScore": 1076,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "45:56",
+   "venue": "Sucúa (ECU)",
+   "date": "09 MAR 2019",
+   "resultScore": 1053,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "47:53.17",
+   "venue": "Ratinan Stadion, Tampere (FIN)",
+   "date": "14 JUL 2018",
+   "resultScore": 987,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "24:15.31",
+   "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+   "date": "15 JUL 2017",
+   "resultScore": 921,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:33:31",
+   "venue": "La Coruña (ESP)",
+   "date": "23 MAY 2026",
+   "resultScore": 1173,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha",
+   "listPosition": "20"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "3:24:37",
+   "venue": "Brasilia (BRA)",
+   "date": "12 APR 2026",
+   "resultScore": 1193,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026",
+   "listPosition": "6"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-23",
+    "competition": "XXXIX Gran Premio Cantones de A Coruña de Marcha, La Coruña",
+    "country": "ESP",
+    "category": "A",
+    "race": "F",
+    "place": "8",
+    "mark": "1:33:31",
+    "score": 1173,
+    "competitionId": "7231428"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-05-08",
+    "competition": "94th Poděbrady Walking, Kolonáda, Poděbrady",
+    "country": "CZE",
+    "category": "A",
+    "race": "F",
+    "place": "",
+    "mark": "DQ",
+    "score": 0,
+    "competitionId": "7228658"
+   },
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-04-12",
+    "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026, Brasilia",
+    "country": "BRA",
+    "category": "GW",
+    "race": "F1",
+    "place": "1",
+    "mark": "3:24:37",
+    "score": 1193,
+    "competitionId": "7226164"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-03-07",
+    "competition": "45th Dudinska 50, Dudince",
+    "country": "SVK",
+    "category": "A",
+    "race": "F",
+    "place": "4",
+    "mark": "1:36:18",
+    "score": 1126,
+    "competitionId": "7228072"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-02-07",
+    "competition": "Ecuadorean Race Walking Championships, Zoila Ugarte Park, Machala",
+    "country": "ECU",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "1:42:50",
+    "score": 1022,
+    "competitionId": "7235729"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "24:51.63",
+     "venue": "Cuenca (ECU)",
+     "date": "20 NOV 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "24:15.31",
+     "venue": "Moi International Sports Centre, Kasarani, Nairobi (KEN)",
+     "date": "15 JUL 2017"
+    }
+   ]
+  },
+  {
+   "discipline": "5 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2016",
+     "mark": "26:21",
+     "venue": "Sucúa (ECU)",
+     "date": "05 MAR 2016"
+    },
+    {
+     "season": "2017",
+     "mark": "21:59",
+     "venue": "Sucúa (ECU)",
+     "date": "15 APR 2017"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "50:31.86",
+     "venue": "Cuenca (ECU)",
+     "date": "21 MAY 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "47:53.17",
+     "venue": "Ratinan Stadion, Tampere (FIN)",
+     "date": "14 JUL 2018"
+    },
+    {
+     "season": "2022",
+     "mark": "48:03.28",
+     "venue": "Quito (ECU)",
+     "date": "28 AUG 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "51:58.7h",
+     "venue": "La Vicentina, Quito (ECU)",
+     "date": "10 DEC 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2017",
+     "mark": "49:09",
+     "venue": "Lima (PER)",
+     "date": "13 MAY 2017"
+    },
+    {
+     "season": "2018",
+     "mark": "47:53",
+     "venue": "Taicang (CHN)",
+     "date": "06 MAY 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "45:56",
+     "venue": "Sucúa (ECU)",
+     "date": "09 MAR 2019"
+    }
+   ]
+  },
+  {
+   "discipline": "20,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "1:36:54.22",
+     "venue": "Guayaquil (ECU)",
+     "date": "17 OCT 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:34:52.0h",
+     "venue": "Cascavel (BRA)",
+     "date": "30 SEP 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:33:06.1h",
+     "venue": "COTP Stadium, São Paulo (BRA)",
+     "date": "29 JUL 2023"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2021",
+     "mark": "1:34:17",
+     "venue": "Macas (ECU)",
+     "date": "13 MAR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:41:06",
+     "venue": "Machala (ECU)",
+     "date": "08 JAN 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:30:34",
+     "venue": "Machala (ECU)",
+     "date": "25 FEB 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:28:48",
+     "venue": "Stade de France, Paris (FRA)",
+     "date": "01 AUG 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:26:18",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "20 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:33:31",
+     "venue": "La Coruña (ESP)",
+     "date": "23 MAY 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "2:42:44",
+     "venue": "National Stadium, Tokyo (JPN)",
+     "date": "13 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "3:24:37",
+     "venue": "Brasilia (BRA)",
+     "date": "12 APR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "World Championships",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "35 Kilometres Race Walk",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "2:42:44",
+     "date": "13 SEP 2025"
+    },
+    {
+     "place": "4.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Championships Tokyo 2025",
+     "mark": "1:26:18",
+     "date": "20 SEP 2025"
+    }
+   ]
+  },
+  {
+   "category": "World Race Walking Cup",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Marathon Race Walk",
+     "competition": "Caixa World Athletics Race Walking Team Championships Brasilia 2026",
+     "mark": "3:24:37",
+     "date": "12 APR 2026"
+    },
+    {
+     "place": "5.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "World Athletics Race Walking Team Championships Antalya 2024",
+     "mark": "1:29:47",
+     "date": "21 APR 2024"
+    }
+   ]
+  },
+  {
+   "category": "South American Championships",
+   "results": [
+    {
+     "place": "2.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "South American Athletics Championships",
+     "mark": "1:33:06.1h",
+     "date": "29 JUL 2023"
+    }
+   ]
+  },
+  {
+   "category": "South American U23 Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "20,000 Metres Race Walk",
+     "competition": "South American Athletics U23 Championships",
+     "mark": "1:34:52.0h",
+     "date": "30 SEP 2022"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "Half Marathon Race Walk",
+     "competition": "Ecuadorean Race Walking Championships",
+     "mark": "1:42:50",
+     "date": "07 FEB 2026"
+    },
+    {
+     "place": "1.",
+     "discipline": "20 Kilometres Race Walk",
+     "competition": "Ecuadorian Race Walking Championships Memorial Luis Chocho Sanmartin",
+     "mark": "1:32:47",
+     "date": "03 FEB 2024"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Women's 35km Race Walking",
+   "place": 2,
+   "rankingScore": 1283
+  },
+  {
+   "eventGroup": "Women's 20km Race Walking",
+   "place": 5,
+   "rankingScore": 1234
+  },
+  {
+   "eventGroup": "Women's Overall Ranking",
+   "place": 127,
+   "rankingScore": 1311
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/paula-milena-torres-14746400"
+}

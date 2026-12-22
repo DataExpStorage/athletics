@@ -1,0 +1,355 @@
+{
+ "id": "14823283",
+ "givenName": "Motofumi",
+ "familyName": "SUWA",
+ "country": "JPN",
+ "countryName": "Japan",
+ "birthDate": "1999-10-22",
+ "male": true,
+ "personalBests": [
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "2:58:21",
+   "venue": "Nomi (JPN)",
+   "date": "15 MAR 2026",
+   "resultScore": 1238,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:23:29",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1226,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "mark": "1:18:42",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "16 FEB 2025",
+   "resultScore": 1219,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "mark": "2:28:56",
+   "venue": "Nomi (JPN)",
+   "date": "16 MAR 2025",
+   "resultScore": 1180,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "mark": "38:58.19",
+   "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+   "date": "27 SEP 2025",
+   "resultScore": 1172,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "mark": "40:36",
+   "venue": "Wajima (JPN)",
+   "date": "13 APR 2019",
+   "resultScore": 1102,
+   "indoor": false,
+   "notLegal": false
+  },
+  {
+   "discipline": "5000 Metres Race Walk",
+   "mark": "20:11.86",
+   "venue": "Prefectural Stadium, Kumagaya (JPN)",
+   "date": "19 SEP 2020",
+   "resultScore": 1034,
+   "indoor": false,
+   "notLegal": false
+  }
+ ],
+ "seasonBests": [
+  {
+   "discipline": "Half Marathon Race Walk",
+   "mark": "1:23:29",
+   "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+   "date": "15 FEB 2026",
+   "resultScore": 1226,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Japanese Half Marathon Race Walking Championships",
+   "listPosition": "27"
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "mark": "2:58:21",
+   "venue": "Nomi (JPN)",
+   "date": "15 MAR 2026",
+   "resultScore": 1238,
+   "indoor": false,
+   "notLegal": false,
+   "competition": "Asian Race Walking Championships",
+   "listPosition": "8"
+  }
+ ],
+ "resultsBySeason": {
+  "2026": [
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-09-27",
+    "competition": "20th Asian Games, Municipal Mizuho Stadium, Nagoya",
+    "country": "JPN",
+    "category": "A",
+    "race": "F",
+    "place": "3",
+    "mark": "3:08:57",
+    "score": 1156,
+    "competitionId": "7176091"
+   },
+   {
+    "discipline": "Marathon Race Walk",
+    "date": "2026-03-15",
+    "competition": "Asian Race Walking Championships, Nomi",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "1",
+    "mark": "2:58:21",
+    "score": 1238,
+    "competitionId": "7233121"
+   },
+   {
+    "discipline": "Half Marathon Race Walk",
+    "date": "2026-02-15",
+    "competition": "Japanese Half Marathon Race Walking Championships, Rokko Island Konan Univ. West side, Kobe",
+    "country": "JPN",
+    "category": "B",
+    "race": "F",
+    "place": "13",
+    "mark": "1:23:29",
+    "score": 1226,
+    "competitionId": "7233322"
+   }
+  ]
+ },
+ "roadProgression": [
+  {
+   "discipline": "5000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2020",
+     "mark": "20:11.86",
+     "venue": "Prefectural Stadium, Kumagaya (JPN)",
+     "date": "19 SEP 2020"
+    }
+   ]
+  },
+  {
+   "discipline": "10,000 Metres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "41:19.21",
+     "venue": "Osaka (JPN)",
+     "date": "22 SEP 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "41:14.67",
+     "venue": "Yanmar Stadium Nagai, Osaka (JPN)",
+     "date": "21 SEP 2019"
+    },
+    {
+     "season": "2022",
+     "mark": "40:00.71",
+     "venue": "Nagaragawa Stadium, Gifu (JPN)",
+     "date": "24 SEP 2022"
+    },
+    {
+     "season": "2024",
+     "mark": "39:03.92",
+     "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+     "date": "22 SEP 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "38:58.19",
+     "venue": "Ishin Me-Life Stadium, Yamaguchi (JPN)",
+     "date": "27 SEP 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "10 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "40:46",
+     "venue": "Wajima (JPN)",
+     "date": "14 APR 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "40:36",
+     "venue": "Wajima (JPN)",
+     "date": "13 APR 2019"
+    }
+   ]
+  },
+  {
+   "discipline": "20 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2018",
+     "mark": "1:24:30",
+     "venue": "Takahata (JPN)",
+     "date": "28 OCT 2018"
+    },
+    {
+     "season": "2019",
+     "mark": "1:22:08",
+     "venue": "Kobe (JPN)",
+     "date": "17 FEB 2019"
+    },
+    {
+     "season": "2020",
+     "mark": "1:20:49",
+     "venue": "Tokyo (JPN)",
+     "date": "01 JAN 2020"
+    },
+    {
+     "season": "2021",
+     "mark": "1:23:19",
+     "venue": "Nomi (JPN)",
+     "date": "21 MAR 2021"
+    },
+    {
+     "season": "2022",
+     "mark": "1:21:12",
+     "venue": "Tokyo (JPN)",
+     "date": "01 JAN 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "1:20:37",
+     "venue": "Nomi (JPN)",
+     "date": "19 MAR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "1:19:45",
+     "venue": "Nomi (JPN)",
+     "date": "17 MAR 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "1:18:42",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "16 FEB 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Half Marathon Race Walk",
+   "results": [
+    {
+     "season": "2026",
+     "mark": "1:23:29",
+     "venue": "Rokko Island Konan Univ. West side, Kobe (JPN)",
+     "date": "15 FEB 2026"
+    }
+   ]
+  },
+  {
+   "discipline": "35 Kilometres Race Walk",
+   "results": [
+    {
+     "season": "2022",
+     "mark": "2:40:23",
+     "venue": "Takahata (JPN)",
+     "date": "23 OCT 2022"
+    },
+    {
+     "season": "2023",
+     "mark": "2:32:39",
+     "venue": "Wajima Race Walk Course, Wajima (JPN)",
+     "date": "16 APR 2023"
+    },
+    {
+     "season": "2024",
+     "mark": "2:30:12",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "27 OCT 2024"
+    },
+    {
+     "season": "2025",
+     "mark": "2:28:56",
+     "venue": "Nomi (JPN)",
+     "date": "16 MAR 2025"
+    }
+   ]
+  },
+  {
+   "discipline": "Marathon Race Walk",
+   "results": [
+    {
+     "season": "2025",
+     "mark": "3:04:37",
+     "venue": "Takahata Race Walk Course, Takahata (JPN)",
+     "date": "26 OCT 2025"
+    },
+    {
+     "season": "2026",
+     "mark": "2:58:21",
+     "venue": "Nomi (JPN)",
+     "date": "15 MAR 2026"
+    }
+   ]
+  }
+ ],
+ "honours": [
+  {
+   "category": "Asian Games",
+   "results": [
+    {
+     "place": "3.",
+     "discipline": "Marathon Race Walk",
+     "competition": "20th Asian Games",
+     "mark": "3:08:57",
+     "date": "27 SEP 2026"
+    }
+   ]
+  },
+  {
+   "category": "National Championships",
+   "results": [
+    {
+     "place": "1.",
+     "discipline": "10 Kilometres Race Walk",
+     "competition": "Japanese 50km Race Walking Championships",
+     "mark": "40:36",
+     "date": "13 APR 2019"
+    }
+   ]
+  }
+ ],
+ "worldRankings": [
+  {
+   "eventGroup": "Men's 35km Race Walking",
+   "place": 8,
+   "rankingScore": 1235
+  },
+  {
+   "eventGroup": "Men's Overall Ranking",
+   "place": 528,
+   "rankingScore": 1235
+  }
+ ],
+ "representative": null,
+ "representativeAsOf": null,
+ "fetched": "2026-12-22",
+ "source": "https://www.worldathletics.org/en/athletes/motofumi-suwa-14823283"
+}
