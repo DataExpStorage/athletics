@@ -16,7 +16,7 @@ The dashboard has a switch between the two; their data never mix.
 
 ## Use it on this PC
 
-**Every Monday, around 10:00 Madrid time** (before the weekly cloud routine at 11:00 UTC):
+**Every Monday, around 10:00 Madrid time** (before the weekly cloud routine at 12:00 Madrid time):
 with Chrome open and the Claude extension connected, open Claude Code in this folder and
 type
 
@@ -132,9 +132,9 @@ that discipline's folder. See section 9 of `docs/SPECIFICATION.md`.
 3. Schedule a weekly Claude run that follows `routine/newsletter_prompt.md`. Give it
    access to this one repository only, with permission to write contents but **not** to
    change workflows.
-   Schedule it well after the Monday 04:00 UTC data fetch (it runs at 09:00 UTC):
-   GitHub can start scheduled workflows an hour or more late, and the run stops if the
-   data was not fetched that day.
+   Schedule it after the owner's Monday browser run (it runs at 12:00 Madrid time,
+   `CRON_TZ=Europe/Paris 0 12 * * 1`): the run stops if the World Athletics data was not
+   pushed that day.
 
 ## Safety of the automation
 
