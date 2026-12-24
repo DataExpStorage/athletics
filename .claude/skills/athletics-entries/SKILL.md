@@ -22,9 +22,9 @@ below, wherever they are, is fine.
 
 1. Find your work list. If the arguments name race ids, do those. If they also say
    `preview` (the midweek preview run), the races start in the next few days: look first
-   for the World Athletics preview of each (on worldathletics.org, published about three
-   days before the race) and the organisers' or World Athletics' entry list, record who
-   they name, and do nothing else. Otherwise read
+   for the organisers' elite field announcement or entry list of each (and the press's
+   previews), record who they name, and do nothing else. World Athletics pages are not
+   opened (see the researcher's rules). Otherwise read
    `<root>pipeline/runs/<week>/worklist.json`: `entries.upcoming` (races in the next six weeks,
    nearest first), `entries.just_run` (races run this week that have an entry list) and
    `entries.backlog` (races of the season already run whose announced field was never
@@ -33,9 +33,9 @@ below, wherever they are, is fine.
    are researched (`entries_tiers` in the settings; race walking: Championship and Gold);
    do not research the races in `entries.not_researched`.
 2. For each upcoming race, find who is announced and who has withdrawn. Look at the race's
-   official website and press releases first, then World Athletics previews (recent ones
-   are saved under `.cache/reports/` (`.cache/<discipline>/reports/` for disciplines other than road running)), the athlete's own verified social media for
-   withdrawals, then major or specialist press.
+   official website and press releases first, then the athlete's own verified social media
+   for withdrawals, then major or specialist press. World Athletics previews are no
+   longer read (the site blocks automated access since 22 Dec 2026).
 3. Update `<root>data/entries/<raceId>.json`, creating it if it does not exist. The model is
    `data/entries/7235578.json` (a road running file; the format is the same in every discipline); the full rules are in section 3 of
    `docs/DATA_GATHERING.md`.

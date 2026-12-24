@@ -21,6 +21,7 @@ import collections
 import datetime
 import os
 import re
+import sys
 import unicodedata
 
 import wa
@@ -504,4 +505,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except wa.NeedBrowser as e:  # browser mode: the calendar has not been collected yet
+        sys.exit("Calendar: %s" % e)
