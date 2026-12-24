@@ -351,7 +351,7 @@ def show(r):
                                      " - " + x["detail"][:120] if x.get("detail") else ""))
     else:
         out("Top lists: not read")
-    out("Saved: %s" % ("yes, committed" if r["committed"] else "no - " + r["note"]))
+    out("Data: %s" % ("checked and kept" if r["committed"] else "not kept - " + r["note"]))
 
 
 def cmd_report():

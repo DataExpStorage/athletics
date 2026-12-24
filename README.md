@@ -25,7 +25,9 @@ type
 /athletics-browser-fetch race-walking
 ```
 
-one after the other (wait for the first one's report). Each reads the World Athletics
+one after the other (wait for the first one's report). Chrome must be allowed to download
+several files from www.worldathletics.org (chrome://settings/content/automaticDownloads;
+set once). Each reads the World Athletics
 calendar, results and top lists in a Chrome tab, checks and pushes them, and reports what
 was and was not obtained ("10 priority races due this week, results for 5; missing: ...").
 The report is kept in `data/browser_fetch/<week>.json` (race walking: under

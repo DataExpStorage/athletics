@@ -59,8 +59,11 @@ needs the road-running run to have pushed by then.
       minute). Then wait 5 seconds for the download to finish.
    e. `python scripts/browser_fetch.py import --discipline <d>`
       - If it says the download is not there yet, wait 15 seconds and try once more.
-        If Chrome showed a "Save as" dialog or asked about downloads, tell the owner and
-        let them handle it; do not click it.
+        If Chrome showed a "Save as" dialog or blocked the download (it blocks a site's
+        second automatic download unless www.worldathletics.org is allowed under
+        chrome://settings/content/automaticDownloads, which the owner set on 24 Dec
+        2026), tell the owner and let them handle it; do not click it or change Chrome
+        settings. Then run the same round again (steps b-e) once.
       - If it still fails, go to step 4.
    f. Back to a.
 
