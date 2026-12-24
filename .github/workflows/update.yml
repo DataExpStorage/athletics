@@ -2,7 +2,7 @@ name: Update data and publish dashboard
 
 on:
   schedule:
-    - cron: "0 4 * * 1"   # Mondays 04:00 UTC: before the owner's browser run (about 10:00 Madrid time) and the weekly Claude routine (12:00 Madrid time)
+    - cron: "0 4 * * 1"   # Mondays 04:00 UTC: before the owner's browser run (about 10:00 Madrid time) and the weekly Claude routine (13:00 Madrid time)
   workflow_dispatch:
     inputs:
       mode:

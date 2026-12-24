@@ -509,8 +509,8 @@ settings file and fetch support for its pages, not new stages.
 |---|---|---|---|
 | Data update | GitHub Actions `update.yml` | Mondays 04:00 UTC, on demand (`mode`: fetch or deploy), and on every push except docs, skills, routine and pipeline records | Fetches both disciplines one after the other with `scripts/fetch_all.py --discipline <d>` and checks each with `validate.py` (scheduled and manual fetch runs only; failures of optional fetches show as warnings on the run). A discipline whose core fetch or checks fail is not committed; the other one is, and the job fails at the end. Commits `data/` and `RaceWalking/data/` after `git pull --rebase`, builds `site/data/<discipline>/` for both, publishes to GitHub Pages |
 | Athlete profiles | GitHub Actions `profiles.yml` | Road running 07:00 and 19:00 UTC, race walking 01:00 and 13:00 UTC | Fetches a batch of athlete profiles for that discipline, commits and pushes them, then starts a deploy-only run of `update.yml`; a rebase conflict fails the job |
-| Research and newsletter, road running | Claude routine "Athletics weekly update", which invokes the `athletics-weekly` skill with `no-fetch` (`routine/newsletter_prompt.md`) | Mondays 12:00 Madrid time (Europe/Paris), after the owner's browser run | Checks the World Athletics data was pushed today, then the pipeline above: research, newsletter, publish |
-| Research and newsletter, race walking | Claude routine with `routine/race_walking_prompt.md` (`athletics-weekly race-walking no-fetch`) | Mondays, after the road running run (planned 13:00 Madrid time) | The same pipeline for race walking |
+| Research and newsletter, road running | Claude routine "Athletics weekly update", which invokes the `athletics-weekly` skill with `no-fetch` (`routine/newsletter_prompt.md`) | Mondays 13:00 Madrid time (Europe/Paris), after the owner's browser run | Checks the World Athletics data was pushed today, then the pipeline above: research, newsletter, publish |
+| Research and newsletter, race walking | Claude routine with `routine/race_walking_prompt.md` (`athletics-weekly race-walking no-fetch`) | Mondays, after the road running run (planned 14:00 Madrid time) | The same pipeline for race walking |
 | Preview run, race walking | Claude routine with `routine/race_walking_previews_prompt.md` (`athletics-previews race-walking`) | Midweek (planned Thursday 15:00 UTC) | Entries only, for Championship and Gold races of the next few days; usually nothing to do |
 
 GitHub starts scheduled workflows late when it is busy (the 06:00 run of 23 Nov 2026
@@ -553,7 +553,7 @@ Known risks and open points:
 - **Automated access blocked (since 22 Dec 2026).** World Athletics shows a bot check to
   every automated request, from GitHub's servers and from home alike. The calendar,
   results and top lists now depend on the owner's Monday browser run; if it does not
-  happen, the weekly cloud routine (Monday 12:00 Madrid time) stops at its freshness check. The
+  happen, the weekly cloud routine (Monday 13:00 Madrid time) stops at its freshness check. The
   browser run is still automated reading of a site that blocks it: it stays small and
   slow and stops at the first refusal. If World Athletics blocks the browser too, its
   data stays frozen.

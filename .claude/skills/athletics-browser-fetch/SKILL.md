@@ -1,6 +1,6 @@
 ---
 name: athletics-browser-fetch
-description: The Monday World Athletics fetch, read in the owner's Chrome. Since 22 Dec 2026 World Athletics shows a bot check to automated requests, so the calendar, race results and top lists of one discipline are read in a Chrome tab, a few requests a few seconds apart, imported, checked, reported (what was and was not obtained) and pushed. Run by the owner on the PC on Monday morning, once per discipline - "/athletics-browser-fetch road-running", then "/athletics-browser-fetch race-walking" - before the weekly cloud routine (12:00 Madrid time).
+description: The Monday World Athletics fetch, read in the owner's Chrome. Since 22 Dec 2026 World Athletics shows a bot check to automated requests, so the calendar, race results and top lists of one discipline are read in a Chrome tab, a few requests a few seconds apart, imported, checked, reported (what was and was not obtained) and pushed. Run by the owner on the PC on Monday morning, once per discipline - "/athletics-browser-fetch road-running", then "/athletics-browser-fetch race-walking" - before the weekly cloud routine (13:00 Madrid time).
 argument-hint: "<road-running | race-walking>"
 allowed-tools: Bash(python scripts/browser_fetch.py *), Read
 ---
@@ -13,7 +13,7 @@ Arguments: `$ARGUMENTS`, the discipline (`road-running` or `race-walking`; defau
 **How the owner starts it** (Monday, around 10:00 Madrid time): Chrome open with the
 Claude extension connected; Claude Code open in the project folder; type
 `/athletics-browser-fetch road-running`, wait for its report, then
-`/athletics-browser-fetch race-walking`. The weekly cloud routine starts at 12:00 Madrid time and
+`/athletics-browser-fetch race-walking`. The weekly cloud routine starts at 13:00 Madrid time and
 needs the road-running run to have pushed by then.
 
 ## Rules
