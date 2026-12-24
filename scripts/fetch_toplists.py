@@ -38,6 +38,13 @@ TOP = 100
 PAGE_SIZE = 100
 MAX_PAGES = 10
 SAME_RACE_DAYS = 10  # a race held again within this many days of the same date is the same race
+# what happened to each list this run, for the browser run's report (not committed)
+STATUS_FILE = os.path.join(wa.CACHE, "toplists_status.json")
+STATUS = []
+
+
+def note(season, distance, gender, state, detail=""):
+    STATUS.append({"season": season, "distance": distance, "gender": gender, "status": state, "detail": detail})
 
 
 def stored_action():
@@ -190,23 +197,30 @@ def fetch_season(cfg, lists, season, excluded):
             path = os.path.join(wa.DATA, "toplists", str(season), "%s-%s.json" % (distance, gender))
             try:
                 rows, left_out, read, pages = build_list(lists, ev[gender], ev["discipline"], season, excluded)
-            except wa.Refused:
+            except wa.Refused as e:
+                note(season, distance, gender, "refused", str(e))
                 raise
             except Exception as e:  # noqa: BLE001 - one list failing does not stop the others
                 print("  ! %s %s %s: %s - stored list kept" % (season, distance, gender, e))
+                note(season, distance, gender,
+                     "not collected" if isinstance(e, wa.NeedBrowser) else "not read", str(e))
                 problems += 1
                 continue
             old = (wa.load_json(path) or {}).get("rows") or []
             if len(rows) < cfg.get("toplist_min_rows", 10):
                 if early:
                     print("%s %-14s %-6s only %d rows so far - skipped" % (season, distance, gender, len(rows)))
+                    note(season, distance, gender, "too early", "%d rows so far" % len(rows))
                 else:
                     print("  ! %s %s %s: only %d rows - stored list kept" % (season, distance, gender, len(rows)))
+                    note(season, distance, gender, "not read", "only %d rows; stored list kept" % len(rows))
                     problems += 1
                 continue
             if len(rows) < len(old):
                 print("  ! %s %s %s: %d rows, fewer than the %d stored - stored list kept"
                       % (season, distance, gender, len(rows), len(old)))
+                note(season, distance, gender, "not read", "%d rows, fewer than the %d stored; stored list kept"
+                     % (len(rows), len(old)))
                 problems += 1
                 continue
             changed = [(r["athleteId"], r["mark"]) for r in rows] != [(r["athleteId"], r["mark"]) for r in old]
@@ -217,6 +231,7 @@ def fetch_season(cfg, lists, season, excluded):
                 "rows": rows,
             })
             saved += 1
+            note(season, distance, gender, "updated" if changed else "unchanged", "%d rows" % len(rows))
             lead = rows[0]
             print("%s %-14s %-6s %3d rows (%d read, %d page(s), %d not-legal left out)%s, leader %s %s" % (
                 season, distance, gender, len(rows), read, pages, sum(left_out.values()),
@@ -244,6 +259,7 @@ def main():
             print("Fetching the %d lists once, for the %d thresholds" % (prev, season))
             s, p = fetch_season(cfg, lists, prev, excluded)
             saved, problems = saved + s, problems + p
+    wa.save_json(STATUS_FILE, {"date": wa.today(), "lists": STATUS})
     print("Top lists: %d saved, %d kept because of a problem (seasons %s)%s." % (
         saved, problems, ", ".join(map(str, seasons)), "; server action id re-read" if lists.rediscovered else ""))
     if problems and not saved:

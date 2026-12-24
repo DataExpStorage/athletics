@@ -97,8 +97,14 @@ def main():
     for stage in ("news", "integrity", "reports", "prize-money", "entries", "team"):
         rec = wa.load_json(os.path.join(wa.ROOT, wa.RUNS_REL, week, stage + ".json")) or {}
         stages[stage] = dict((k, rec.get(k)) for k in ("status", "rejected", "unhandled") if rec.get(k)) or {"status": "not run"}
+    # the Monday browser run's report: races whose results it could not obtain
+    browser = wa.load_json(os.path.join(wa.DATA, "browser_fetch", week + ".json")) or {}
+    obtained = ("new", "updated", "unchanged", "held without followed events")
+    missing = [dict((k, x.get(k)) for k in ("id", "name", "endDate", "tier", "status"))
+               for x in (browser.get("results") or {}).get("races") or [] if x.get("status") not in obtained]
     out = {
         "week": week, "today": today.isoformat(), "window": {"results_from": since, "next_until": until},
+        "results_missing": missing if browser else None,
         "already_written": os.path.exists(os.path.join(wa.NEWSLETTERS, week + ".md")),
         "stages": stages, "results": results, "next": upcoming, "entry_changes": changes,
         "news": (wa.load_json(os.path.join(wa.DATA, "news", week + ".json")) or {}).get("items") or [],

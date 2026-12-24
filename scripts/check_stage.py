@@ -105,11 +105,18 @@ def write_record(week, stage, record):
 
 def disabled(cfg):
     """Stages this discipline does not use: prize money when its settings switch it off
-    ("prize_money"), and any listed in pipeline/stages.json under 'disciplines'."""
+    ("prize_money"), any listed in pipeline/stages.json under 'disciplines', and the stages
+    paused for every discipline ('paused')."""
     skip = set(((cfg.get("disciplines") or {}).get(wa.DISCIPLINE) or {}).get("skip") or [])
+    skip.update(paused(cfg))
     if not wa.prize_on():
         skip.add("prize-money")
     return skip
+
+
+def paused(cfg):
+    """Stages paused for every discipline: {stage: reason} ('paused' in pipeline/stages.json)."""
+    return dict((k, v) for k, v in (cfg.get("paused") or {}).items() if not k.startswith("_"))
 
 
 def matches(path, patterns):
@@ -225,9 +232,11 @@ def cmd_start(cfg, week):
     out("Discipline folder (root): %s" % (wa.DROOT_REL + "/" if wa.DROOT_REL else "the repository root"))
     for stage in cfg["order"]:
         if stage in disabled(cfg):
+            why = paused(cfg).get(stage)
             write_record(week, stage, {"status": "skipped", "problems": [], "files": [],
-                                       "note": "not used for %s" % wa.DISCIPLINE})
-            out("  %s is not used for %s: recorded as skipped." % (stage, wa.DISCIPLINE))
+                                       "note": "paused: %s" % why if why else "not used for %s" % wa.DISCIPLINE})
+            out("  %s is %s: recorded as skipped." % (stage, "paused (%s)" % why if why else
+                                                      "not used for %s" % wa.DISCIPLINE))
     return 0
 
 
@@ -395,7 +404,9 @@ def cmd_note(cfg, week, stage, text):
 
 def cmd_can_start(cfg, week, stage):
     if stage in disabled(cfg):
-        out("%s is not used for %s (recorded as skipped); go on." % (stage, wa.DISCIPLINE))
+        why = paused(cfg).get(stage)
+        out("%s is %s (recorded as skipped); go on." % (stage, "paused: %s" % why if why else
+                                                        "not used for %s" % wa.DISCIPLINE))
         return 1
     missing = unmet(cfg, week, stage)
     if missing:

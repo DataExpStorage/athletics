@@ -1,9 +1,12 @@
 # Weekly update
 
 Run the `athletics-weekly` skill in this repository with the argument `no-fetch`, and
-follow it exactly. (GitHub Actions fetches the World Athletics data earlier the same
-morning; do not fetch it again. The skill checks that this fetch has happened and stops
-if it has not.)
+follow it exactly. (The data is fetched earlier the same morning: the press feeds,
+exchange rates and AIU tables by GitHub Actions, and the World Athletics calendar,
+results and top lists by the owner's browser run on their PC; do not fetch them again.
+The skill checks that the World Athletics data was pushed today and stops if it was not.
+Do not open worldathletics.org pages: the site blocks automated access since
+22 Dec 2026.)
 
 That skill coordinates the weekly work as a pipeline of stages, each with its own skill
 in `.claude/skills/` and its own checker (`scripts/check_stage.py` and the

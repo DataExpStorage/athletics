@@ -31,6 +31,11 @@ and if the content is wrong the whole stage is, so precision matters more than v
 
 ## Research rules
 
+- Do not open pages on worldathletics.org (www. or dapi.): since 22 Dec 2026 World
+  Athletics blocks automated access, and its calendar, results and top lists reach the
+  project through the owner's Monday browser run. Use organisers, federations, the AIU,
+  brands, agencies and the press instead; World Athletics news quoted by them may be used,
+  credited to the page you opened.
 - Record only what a source states. Never fill a gap from memory, from an earlier year or
   by estimate. Missing is recorded as missing.
 - A search-result summary is not a source: open the page before you rely on it. Where the

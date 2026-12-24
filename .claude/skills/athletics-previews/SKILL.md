@@ -1,6 +1,6 @@
 ---
 name: athletics-previews
-description: Midweek limited run of the pipeline. Researches the announced fields (World Athletics previews, entry lists) of Championship and Gold races starting in the next few days, which come out after the Monday weekly run, then checks and publishes them. Does nothing when no such race is near. Use when asked to run the preview run, or by the midweek cloud routine.
+description: Midweek limited run of the pipeline. Researches the announced fields (organisers' announcements and entry lists, press previews) of Championship and Gold races starting in the next few days, which come out after the Monday weekly run, then checks and publishes them. Does nothing when no such race is near. Use when asked to run the preview run, or by the midweek cloud routine.
 argument-hint: "<discipline, e.g. race-walking>"
 allowed-tools: Bash(python scripts/check_stage.py *), Bash(python scripts/status.py *), Skill, Read
 ---

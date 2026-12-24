@@ -16,9 +16,27 @@ The dashboard has a switch between the two; their data never mix.
 
 ## Use it on this PC
 
+**Every Monday, around 10:00 Madrid time** (before the weekly cloud routine at 13:00 Madrid time):
+with Chrome open and the Claude extension connected, open Claude Code in this folder and
+type
+
 ```
-python scripts/fetch_all.py --build   # fetch new data and rebuild the site data
-python scripts/serve.py        # open the dashboard at http://localhost:8765
+/athletics-browser-fetch road-running
+/athletics-browser-fetch race-walking
+```
+
+one after the other (wait for the first one's report). Chrome must be allowed to download
+several files from www.worldathletics.org (chrome://settings/content/automaticDownloads;
+set once). Each reads the World Athletics
+calendar, results and top lists in a Chrome tab, checks and pushes them, and reports what
+was and was not obtained ("10 priority races due this week, results for 5; missing: ...").
+The report is kept in `data/browser_fetch/<week>.json` (race walking: under
+`RaceWalking/`). Why: since 22 Dec 2026 World Athletics shows a bot check to automated
+requests (see "Things to know").
+
+```
+python scripts/fetch_all.py --no-wa --build   # press feeds, rates, AIU; rebuild the site data
+python scripts/serve.py                       # open the dashboard at http://localhost:8765
 ```
 
 Every script works on road running unless given `--discipline race-walking`
@@ -53,11 +71,22 @@ Needs Python 3.7 or newer; no extra packages.
   (the last one read is kept, shown as reported); to be reviewed once WA finishes its
   rollout. Fetches that do not add up (a calendar that lost races, a profile page without
   its table, a multi-day race without its main distance) are refused rather than saved.
-- Since 22 Dec 2026 World Athletics answers automated requests with a bot check
-  ("Challenge Validation" page). The scripts treat it as a refusal and stop; the profile
-  batches are paused, and the weekly fetch then updates only the press feeds, exchange
-  rates and AIU tables (`python scripts/fetch_all.py --no-wa`).
-- The site refuses bulk requests for athlete profiles. Profiles are collected in small
+- **Downscaled since 22 Dec 2026.** World Athletics answers every automated request with
+  a bot check ("Challenge Validation" page), and asking for access is not an option. So:
+  - the calendar, race results and top lists are read in the owner's Chrome on Monday
+    (`scripts/browser_fetch.py`, `scripts/browser/collect.js`, skill
+    `athletics-browser-fetch`): a few dozen requests a week, five seconds apart, within
+    the caps `browser_max_requests` and `browser_max_rounds` in the discipline settings;
+    it stops at the first refusal and never interacts with the check;
+  - the GitHub Monday run fetches only the press feeds, exchange rates and AIU tables
+    (`fetch_all.py --no-wa`);
+  - athlete profiles are no longer fetched: the stored ones are kept as they are, with
+    the date they were read (`profiles.yml` is disabled). Rebuilding profiles from race
+    results and other sources is a later project;
+  - World Athletics race reports and news are no longer read: the reports stage is paused
+    (`paused` in `pipeline/stages.json`) and the research agents do not open World
+    Athletics pages.
+- Before 22 Dec 2026 the site already refused bulk requests for athlete profiles. Profiles are collected in small
   batches (8 athletes, 40 pages, twice a day) for the **athletes in focus**: a yearly list of top finishers
   of the priority races and leaders of the season lists who beat last year's 20th mark
   (`data/focus/<season>.json`, built by `scripts/update_focus.py`). The list grows during
@@ -105,9 +134,9 @@ that discipline's folder. See section 9 of `docs/SPECIFICATION.md`.
 3. Schedule a weekly Claude run that follows `routine/newsletter_prompt.md`. Give it
    access to this one repository only, with permission to write contents but **not** to
    change workflows.
-   Schedule it well after the Monday 04:00 UTC data fetch (it runs at 09:00 UTC):
-   GitHub can start scheduled workflows an hour or more late, and the run stops if the
-   data was not fetched that day.
+   Schedule it after the owner's Monday browser run (it runs at 13:00 Madrid time,
+   `CRON_TZ=Europe/Paris 0 13 * * 1`): the run stops if the World Athletics data was not
+   pushed that day.
 
 ## Safety of the automation
 

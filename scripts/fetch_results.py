@@ -189,12 +189,16 @@ def fetch_race(race, top_n, max_age_hours=0, skipped=None):
     return events
 
 
-def main():
-    force = "--force" in sys.argv
-    cfg = wa.config()
+STATUS_FILE = os.path.join(wa.CACHE, "results_status.json")
+
+
+def races_to_read(force=False):
+    """The races whose results page is read this run: [(race, results path, stored?)].
+    Races that ended before today, without stored results, or re-read in the week after
+    the race, or still missing days of a multi-day meeting."""
     today = wa.today()
-    got = missing = kept = errors = incomplete = partial = 0
     recheck_from = (wa.today_date() - datetime.timedelta(days=RECHECK_DAYS)).isoformat()
+    out = []
     for race in wa.all_races():
         if race.get("endDate", race["startDate"]) >= today:
             continue  # results are read the day after the race ends, never on race day
@@ -204,15 +208,46 @@ def main():
         # corrected times and disqualifications reach the results page in those days
         if stored and not force and race.get("endDate", race["startDate"]) < recheck_from \
                 and not (wa.load_json(path) or {}).get("missingDays"):
-            kept += 1
             continue
+        out.append((race, path, stored))
+    return out
+
+
+def main():
+    force = "--force" in sys.argv
+    cfg = wa.config()
+    today = wa.today()
+    got = missing = kept = errors = incomplete = partial = not_collected = 0
+    # what happened to each race read this run, for the browser run's report
+    # (scripts/browser_fetch.py); not committed
+    status = []
+
+    def note(race, state, detail=""):
+        status.append({"id": race["id"], "name": race["name"], "startDate": race["startDate"],
+                       "endDate": race.get("endDate", race["startDate"]), "tier": race.get("tier", ""),
+                       "status": state, "detail": detail})
+    todo = races_to_read(force)
+    # stored results of races that are not read again
+    kept = len([r for r in wa.all_races() if r.get("endDate", r["startDate"]) < today
+                and os.path.exists(os.path.join(wa.DATA, "results", "%s.json" % r["id"]))]) \
+        - len([t for t in todo if t[2]])
+    for race, path, stored in todo:
         skipped = []
         try:
             events = fetch_race(race, cfg["results_top_n"], skipped=skipped)
-        except wa.Refused:
+        except wa.Refused as e:
+            note(race, "refused", str(e))
+            save_status(status)
             raise
+        except wa.NeedBrowser as e:
+            # browser mode: the page has not been collected in the browser (yet)
+            print("  - %s: %s" % (race["name"].encode("ascii", "replace").decode(), e))
+            note(race, "not collected", str(e))
+            not_collected += 1
+            continue
         except Exception as e:
             print("  ! %s: %s" % (race["name"].encode("ascii", "replace").decode(), e))
+            note(race, "could not be read", str(e))
             errors += 1
             continue
         if (race.get("_days", 1) > 1 and events and race.get("distance") != "multi"
@@ -222,6 +257,7 @@ def main():
             # its main result for good, since stored races are not fetched again.
             print("  ! %s: the %s is not on the first day's page - not saved, read by hand"
                   % (race["name"].encode("ascii", "replace").decode(), race.get("distance")))
+            note(race, "incomplete", "the %s is not on the first day's page" % race.get("distance"))
             incomplete += 1
             continue
         old = wa.load_json(path) if race.get("_days", 1) > 1 else None
@@ -248,12 +284,15 @@ def main():
                 # would end up here, so the important ones are shown for a check by hand
                 print("  ! %s %s is stored as held without followed events: check that no followed "
                       "event was renamed ('events' in the settings)" % (race.get("tier"), race["id"]))
+            note(race, "held without followed events", ", ".join(other))
             got += 1
             continue
         if not events:
             if stored:
+                note(race, "unchanged", "re-read found nothing; stored results kept")
                 kept += 1  # a re-read that found nothing keeps what is stored
                 continue
+            note(race, "no results yet")
             missing += 1
             print("  no results yet:", race["startDate"], race["name"].encode("ascii", "replace").decode())
             continue
@@ -261,6 +300,7 @@ def main():
             partial += 1
         before = (wa.load_json(path) or {}) if stored else {}
         if stored and before.get("events") == events and before.get("missingDays") == missing_days:
+            note(race, "unchanged")
             kept += 1  # re-read, unchanged
             continue
         record = {
@@ -272,9 +312,13 @@ def main():
         if missing_days:
             record["missingDays"] = missing_days  # read again on every run until they are in
         wa.save_json(path, record)
+        note(race, "updated" if stored else "new",
+             "first day only; missing: %s" % ", ".join(missing_days) if missing_days else "")
         got += 1
-    print("Results: %d new or updated, %d already stored, %d without results%s%s%s" % (
+    save_status(status)
+    print("Results: %d new or updated, %d already stored, %d without results%s%s%s%s" % (
         got, kept, missing,
+        ", %d not collected in the browser" % not_collected if not_collected else "",
         ", %d incomplete (multi-day, not saved)" % incomplete if incomplete else "",
         ", %d with the first day only (read again next run)" % partial if partial else "",
         ", %d could not be read" % errors if errors else ""))
@@ -284,6 +328,10 @@ def main():
     if errors and not got and not missing:
         # every results page that was tried failed: most likely a layout change
         sys.exit("No results page could be read - stopping so that nothing is committed.")
+
+
+def save_status(status):
+    wa.save_json(STATUS_FILE, {"date": wa.today(), "races": status})
 
 
 if __name__ == "__main__":

@@ -30,7 +30,8 @@ below, wherever they are, is fine.
    - records and notable results at races that are **not** in the priority calendar;
    - announcements about the races of the next 10 days that are not about who is entered
      (course changes, prize money, broadcast, weather forecasts from the organiser).
-   Prefer primary and specialist sources: World Athletics, race organisers, the AIU,
+   Prefer primary and specialist sources (not World Athletics pages, which are blocked to
+   automated access since 22 Dec 2026): race organisers, the AIU,
    national federations, then the specialist press listed as `news_sources` in the
    discipline's settings (road running: LetsRun, Athletics Weekly, Runner's World,
    Citius Mag).

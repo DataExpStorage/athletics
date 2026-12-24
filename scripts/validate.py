@@ -603,6 +603,7 @@ def check_fetched(c):
                     not str(a.get("url", "")).startswith("https://www.worldathletics.org/"):
                 c.fail("article %s: url is not a World Athletics page" % a["slug"])
     check_press(c)
+    check_browser_reports(c)
     path = os.path.join(DATA, "integrity", "aiu.json")
     if os.path.exists(path):
         aiu = load(c, path)
@@ -733,6 +734,58 @@ PRESS_KINDS = ("specialist", "national", "federation", "organiser", "agency")
 PRESS_MATCH = ("names", "running", "all")
 LANGUAGE = re.compile(r"^[a-z]{2}$")
 ISO_WEEK = re.compile(r"^\d{4}-W\d{2}$")
+
+
+BROWSER_RACE_STATUS = ("new", "updated", "unchanged", "held without followed events", "no results yet",
+                       "not collected", "could not be read", "incomplete", "refused")
+BROWSER_LIST_STATUS = ("updated", "unchanged", "too early", "not read", "not collected", "refused")
+
+
+def check_browser_reports(c):
+    """The weekly report of the browser run (scripts/browser_fetch.py):
+    data/browser_fetch/<ISO week>.json. Plain text and known values only."""
+    folder = os.path.join(DATA, "browser_fetch")
+    for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        path = os.path.join(folder, name)
+        if not re.match(r"^\d{4}-W\d{2}\.json$", name):
+            c.where = wa.rel(path)
+            c.fail("not a weekly report name (YYYY-Www.json)")
+            continue
+        r = load(c, path)
+        if not isinstance(r, dict):
+            c.fail("is not a report object")
+            continue
+        if r.get("week") != name[:-5] or r.get("discipline") != wa.DISCIPLINE:
+            c.fail("week or discipline does not match the file")
+        c.date(r.get("date"), "date")
+        if not isinstance(r.get("committed"), bool):
+            c.fail("committed must be true or false")
+        c.text(r.get("note"), "note")
+        rq = r.get("requests") if isinstance(r.get("requests"), dict) else {}
+        for k in ("made", "cap", "rounds", "roundCap", "notRequested"):
+            if not isinstance(rq.get(k), int) or isinstance(rq.get(k), bool) or rq.get(k) < 0:
+                c.fail("requests.%s must be a whole number" % k)
+        c.text(rq.get("stopped"), "requests.stopped")
+        cal = r.get("calendar") if isinstance(r.get("calendar"), dict) else {}
+        c.choice(cal.get("status"), ("updated", "not updated"), "calendar.status")
+        res = r.get("results") if isinstance(r.get("results"), dict) else {}
+        races = res.get("races") if isinstance(res.get("races"), list) else []
+        if not isinstance(res.get("races"), list):
+            c.fail("results.races must be a list")
+        for race in races:
+            if not isinstance(race, dict):
+                c.fail("a race entry is not an object")
+                continue
+            c.digits(race.get("id"), "race id")
+            c.text(race.get("name"), "race %s name" % race.get("id"), required=True)
+            c.date(race.get("endDate"), "race %s endDate" % race.get("id"))
+            c.choice(race.get("status"), BROWSER_RACE_STATUS, "race %s status" % race.get("id"))
+            c.text(race.get("detail"), "race %s detail" % race.get("id"))
+        for x in r.get("toplists") if isinstance(r.get("toplists"), list) else []:
+            if not isinstance(x, dict):
+                c.fail("a top-list entry is not an object")
+                continue
+            c.choice(x.get("status"), BROWSER_LIST_STATUS, "top list %s %s status" % (x.get("distance"), x.get("gender")))
 
 
 def check_press(c):

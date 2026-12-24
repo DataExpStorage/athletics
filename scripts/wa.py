@@ -45,6 +45,55 @@ def challenge_refusal(url):
     return Refused("World Athletics declined the request with a bot check (Challenge Validation page) for %s" % url)
 
 
+# Browser mode (ATHLETICS_WA_SOURCE=browser, set by scripts/browser_fetch.py): since the bot
+# check, World Athletics pages are read in the owner's Chrome by scripts/browser/collect.js
+# and imported into a local store. In this mode fetch() and post_action() never use the
+# network: they answer from the store, and a request not in it is noted in wanted.json
+# for the next browser round and raises NeedBrowser.
+WA_SOURCE = os.environ.get("ATHLETICS_WA_SOURCE", "web")
+
+
+class NeedBrowser(RuntimeError):
+    """Browser mode: this request has not been collected in the browser (yet)."""
+
+
+def request_key(method, url, action=None, body=None):
+    """The store's key of one request (collect.js returns it with the answer)."""
+    return hashlib.sha1(json.dumps([method, url, action, body]).encode("utf-8")).hexdigest()
+
+
+def browser_dir():
+    return os.path.join(CACHE, "browser")
+
+
+def _browser_answer(method, url, action=None, body=None):
+    """(status, text) of a request collected in the browser, or NeedBrowser."""
+    key = request_key(method, url, action, body)
+    path = os.path.join(browser_dir(), "store", key + ".json")
+    answer = load_json(path)
+    if answer is not None:
+        if is_challenge(answer.get("text") or ""):
+            raise challenge_refusal(url)
+        return answer.get("status"), answer.get("text") or ""
+    wanted_file = os.path.join(browser_dir(), "wanted.json")
+    wanted = load_json(wanted_file, [])
+    if key not in [w["key"] for w in wanted]:
+        wanted.append({"key": key, "method": method, "url": url, "action": action, "body": body})
+        save_json(wanted_file, wanted)
+    raise NeedBrowser("not collected in the browser yet: %s %s" % (method, url))
+
+
+def _browser_fetch(url, cache_file):
+    status, text = _browser_answer("GET", url)
+    if status == 404:
+        raise RuntimeError("Could not fetch %s: page not found (404)" % url)
+    if status != 200 or not text.strip():
+        raise Refused("World Athletics declined the request (status %s) for %s" % (status, url))
+    with open(cache_file, "w", encoding="utf-8") as f:  # e.g. page scripts, kept for 30 days
+        f.write(text)
+    return text
+
+
 def fetch(path, max_age_hours=0):
     """Return the text of a WA page. Uses the on-disk cache when fresh enough."""
     url = path if path.startswith("http") else BASE + path
@@ -57,6 +106,8 @@ def fetch(path, max_age_hours=0):
                 text = f.read()
             if not is_challenge(text):  # a check page cached by an older version is not used
                 return text
+    if WA_SOURCE == "browser":
+        return _browser_fetch(url, cache_file)
     last_error = None
     for attempt in range(4):
         wait = MIN_INTERVAL - (time.time() - _last_request[0])
@@ -100,6 +151,16 @@ def post_action(path, action_id, args):
     in the browser) and return the action's result: the JSON on the stream's "1:" line.
     Same politeness and refusal rules as fetch(); never cached."""
     url = path if path.startswith("http") else BASE + path
+    if WA_SOURCE == "browser":
+        status, text = _browser_answer("POST", url, action_id, json.dumps(args))
+        if status == 404:
+            raise ActionGone("server action %s is unknown to the site (redeployed?)" % action_id)
+        if status != 200 or not text.strip():
+            raise Refused("World Athletics declined the request (status %s) for %s" % (status, url))
+        for line in text.splitlines():
+            if line.startswith("1:"):
+                return json.loads(line[2:])
+        raise RuntimeError("the action's answer has no result line (site changed?)")
     body = json.dumps(args).encode("utf-8")
     last_error = None
     for attempt in range(4):

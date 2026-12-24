@@ -234,13 +234,32 @@ Rules for fetching:
   it answered with empty pages (before the redesign). The fetcher treats an empty page,
   a 403/429 or the site's bot-check page ("Challenge Validation", see below) as a
   refusal, stops the run, and never retries, caches or disguises itself.
-- **Bot check since 22 Dec 2026.** World Athletics answers every automated request (pages
-  and its calendar API, from GitHub's servers and from a home connection) with a small
-  "Challenge Validation" page that a browser has to solve. The profile batches are paused
-  (`profiles.yml` disabled) and the weekly fetch's World Athletics part fails. The update
-  workflow then discards that download and runs `fetch_all.py --no-wa`, which brings in
-  only the press feeds, exchange rates and AIU tables, so those stay current. The check
-  is not worked around; see the known risks.
+- **Bot check since 22 Dec 2026; the browser run.** World Athletics answers every
+  automated request (pages, its calendar API and the content API, from GitHub's servers
+  and from a home connection) with a small "Challenge Validation" page that a browser has
+  to solve. The project was downscaled:
+  - *Calendar, results, top lists* are read in the owner's Chrome on Monday morning,
+    one discipline per run (skill `athletics-browser-fetch`). `scripts/browser_fetch.py`
+    runs the unchanged fetch scripts (`fetch_all.py --wa-only`) with
+    `ATHLETICS_WA_SOURCE=browser`: `wa.fetch()` and `wa.post_action()` then answer from a
+    local store (`.cache[/<discipline>]/browser/store/`) and note what they lack in
+    `wanted.json`, raising `NeedBrowser`. Each round, `scripts/browser/collect.js` makes the
+    wanted requests in a World Athletics tab, one every five seconds, as same-origin
+    requests of the tab, and saves the answers as one download; `browser_fetch.py import`
+    accepts only answers it asked for, on www.worldathletics.org, and stops the run at a
+    bot-check page or any refusal. Caps per discipline: `browser_max_requests`
+    (road running 60, race walking 40) and `browser_max_rounds` (8).
+    `browser_fetch.py finish` fetches from the store, validates, writes the run report
+    `data/browser_fetch/<week>.json` (calendar status and changes; priority races due
+    and which ones have results, each missing one with its reason; each top list's
+    status; requests and rounds used) and commits and pushes.
+  - *Press feeds, exchange rates, AIU tables*: the GitHub Monday run
+    (`fetch_all.py --no-wa`).
+  - *Not fetched any more*: athlete profiles (`profiles.yml` disabled; stored profiles
+    kept, frozen; a later project rebuilds them from results and other sources) and the
+    race report index (`fetch_reports.py`, kept but unused; the reports stage is paused).
+  - Non-legal courses in the top lists are recognised from the frozen profiles' flags and
+    `toplist_source.not_legal`; a new course has to be added there by hand.
 - **Who gets a profile: the yearly lists of athletes in focus** (`data/focus/<season>.json`,
   built by `scripts/update_focus.py` in the weekly fetch; criteria in `profile_rule` in the
   discipline settings). An athlete is in focus for season Y if, in Y, they finish in the
@@ -490,8 +509,8 @@ settings file and fetch support for its pages, not new stages.
 |---|---|---|---|
 | Data update | GitHub Actions `update.yml` | Mondays 04:00 UTC, on demand (`mode`: fetch or deploy), and on every push except docs, skills, routine and pipeline records | Fetches both disciplines one after the other with `scripts/fetch_all.py --discipline <d>` and checks each with `validate.py` (scheduled and manual fetch runs only; failures of optional fetches show as warnings on the run). A discipline whose core fetch or checks fail is not committed; the other one is, and the job fails at the end. Commits `data/` and `RaceWalking/data/` after `git pull --rebase`, builds `site/data/<discipline>/` for both, publishes to GitHub Pages |
 | Athlete profiles | GitHub Actions `profiles.yml` | Road running 07:00 and 19:00 UTC, race walking 01:00 and 13:00 UTC | Fetches a batch of athlete profiles for that discipline, commits and pushes them, then starts a deploy-only run of `update.yml`; a rebase conflict fails the job |
-| Research and newsletter, road running | Claude routine "Athletics weekly update", which invokes the `athletics-weekly` skill with `no-fetch` (`routine/newsletter_prompt.md`) | Mondays 09:00 UTC | Checks the data was fetched today, then the pipeline above: research, newsletter, publish |
-| Research and newsletter, race walking | Claude routine with `routine/race_walking_prompt.md` (`athletics-weekly race-walking no-fetch`) | Mondays, after the road running run (planned 10:00 UTC) | The same pipeline for race walking |
+| Research and newsletter, road running | Claude routine "Athletics weekly update", which invokes the `athletics-weekly` skill with `no-fetch` (`routine/newsletter_prompt.md`) | Mondays 13:00 Madrid time (Europe/Paris), after the owner's browser run | Checks the World Athletics data was pushed today, then the pipeline above: research, newsletter, publish |
+| Research and newsletter, race walking | Claude routine with `routine/race_walking_prompt.md` (`athletics-weekly race-walking no-fetch`) | Mondays, after the road running run (planned 14:00 Madrid time) | The same pipeline for race walking |
 | Preview run, race walking | Claude routine with `routine/race_walking_previews_prompt.md` (`athletics-previews race-walking`) | Midweek (planned Thursday 15:00 UTC) | Entries only, for Championship and Gold races of the next few days; usually nothing to do |
 
 GitHub starts scheduled workflows late when it is busy (the 06:00 run of 23 Nov 2026
@@ -532,11 +551,12 @@ Known risks and open points:
 - **Unofficial source.** World Athletics can change its pages or tighten its limits at
   any time. All parsing is in `scripts/wa.py`.
 - **Automated access blocked (since 22 Dec 2026).** World Athletics shows a bot check to
-  every automated request, from GitHub's servers and from home alike. While it lasts, no
-  calendar, results, top lists, report index or profiles are fetched, and the weekly
-  cloud routine stops at its freshness check. Re-test from time to time; if it stays,
-  World Athletics data needs another route (for example asking World Athletics for
-  access).
+  every automated request, from GitHub's servers and from home alike. The calendar,
+  results and top lists now depend on the owner's Monday browser run; if it does not
+  happen, the weekly cloud routine (Monday 13:00 Madrid time) stops at its freshness check. The
+  browser run is still automated reading of a site that blocks it: it stays small and
+  slow and stops at the first refusal. If World Athletics blocks the browser too, its
+  data stays frozen.
 - **Routine limits untested.** Third-party sources say Claude Pro allows about five
   scheduled runs a day; one a week is needed. Whether a routine can push to GitHub and
   search the web has to be confirmed when it is created.

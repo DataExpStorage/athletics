@@ -53,12 +53,13 @@ newsletter; a run works on one discipline only.
 1. **Start.** `python scripts/check_stage.py start`
    If it says it cannot start, stop and report its message: a person has to act.
 
-2. **Fetch.** If the arguments contain `no-fetch` (the weekly cloud routine: GitHub
-   Actions fetches the data earlier the same morning), run
-   `python scripts/check_stage.py fresh`. If it fails, run
-   `python scripts/check_stage.py summary` and stop, reporting that the GitHub Actions
-   fetch has not run yet. If it passes, record
-   `python scripts/check_stage.py skip fetch fetched by GitHub Actions`.
+2. **Fetch.** If the arguments contain `no-fetch` (the weekly cloud routine: the data is
+   fetched earlier the same morning - press feeds, rates and AIU tables by GitHub
+   Actions, the World Athletics calendar, results and top lists by the owner's browser
+   run, skill `athletics-browser-fetch`), run `python scripts/check_stage.py fresh`. If
+   it fails, run `python scripts/check_stage.py summary` and stop, reporting that the
+   Monday browser run has not pushed today's World Athletics data yet. If it passes,
+   record `python scripts/check_stage.py skip fetch fetched by GitHub Actions and the browser run`.
    Otherwise run the `athletics-fetch` skill, then `python scripts/check_stage.py gate fetch`.
    If the fetch gate fails, run the summary and stop.
 
@@ -67,7 +68,9 @@ newsletter; a run works on one discipline only.
    prints the counts. A stage it skipped is done; do not run it.
 
 4. **Research stages**, in this order: `press`, `news`, `integrity`, `reports`, `prize-money`,
-   `entries`, `team`. Before `integrity`, run `python scripts/check_stage.py plan` once
+   `entries`, `team`. Stages paused in `pipeline/stages.json` (`reports`, since World
+   Athletics race reports cannot be read) are recorded as skipped by the start step; do
+   not run them. Before `integrity`, run `python scripts/check_stage.py plan` once
    more (the week's news can add to the integrity work list). For each stage not
    skipped:
    a. `python scripts/check_stage.py can-start <stage>`. If it cannot start, go on.

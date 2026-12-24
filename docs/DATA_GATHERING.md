@@ -16,6 +16,12 @@ this document; if a skill and this document disagree, this document is right and
 skill should be corrected. Every stage's output is checked by `scripts/check_stage.py`
 and the `athletics-check` reviewer before the next stage uses it.
 
+**Since 22 Dec 2026** World Athletics blocks automated access with a bot check. The
+research stages no longer open worldathletics.org pages (rule in the researcher agents),
+the race reports stage (section 4) is paused, and athlete profiles are no longer fetched
+(the stored ones are frozen; section 5 works from them). The calendar, results and top
+lists come from the owner's Monday browser run (SPECIFICATION.md, "the browser run").
+
 ## 1. Principles for all four
 
 1. **Only what a source states.** Never fill a gap from memory, from an earlier year, or
@@ -188,9 +194,9 @@ For each priority race from six weeks before race day until the results are in:
 
 1. The race's official website and press releases (elite field announcements usually
    come in two or three waves, with a final start list in race week).
-2. World Athletics previews.
-3. The athlete's own verified social media for withdrawals.
-4. Major or specialist press.
+2. The athlete's own verified social media for withdrawals.
+3. Major or specialist press. (World Athletics previews were read until 22 Dec 2026;
+   the site now blocks automated access.)
 
 ### Format: `data/entries/<raceId>.json`
 
@@ -268,6 +274,10 @@ shown for a starter is the best grade among the events since their last withdraw
 - The other eleven upcoming races have no file yet.
 
 ## 4. Race reports
+
+*Paused since 22 Dec 2026: World Athletics race reports cannot be read (bot check). The
+stage is listed under `paused` in `pipeline/stages.json`; stored reports stay on the
+dashboard. Remove that line to bring the stage back.*
 
 ### What to collect
 

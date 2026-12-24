@@ -2,7 +2,7 @@ name: Update data and publish dashboard
 
 on:
   schedule:
-    - cron: "0 4 * * 1"   # Mondays 04:00 UTC: hours before the weekly Claude routines (09:00 UTC road running, then race walking)
+    - cron: "0 4 * * 1"   # Mondays 04:00 UTC: before the owner's browser run (about 10:00 Madrid time) and the weekly Claude routine (13:00 Madrid time)
   workflow_dispatch:
     inputs:
       mode:
@@ -45,33 +45,26 @@ jobs:
         # AIU decision PDFs of athletes in our data are stored as text
         if: env.FETCH == 'true'
         run: sudo apt-get install -y -qq poppler-utils > /dev/null || echo "::warning::poppler-utils not installed; AIU decision texts are not read"
-      - name: Fetch and check World Athletics, AIU and exchange-rate data
-        # scripts/fetch_all.py per discipline: a failed core fetch (calendar, results, focus
-        # lists) or a download that fails the project's checks discards that discipline's
-        # download (its stored data stays) and then fetches only the data from other sites
-        # (fetch_all.py --no-wa); the other discipline is still committed. A failed
-        # optional fetch (rates, AIU, report index) shows as a warning.
+      - name: Fetch and check the press feeds, AIU and exchange-rate data
+        # Since 22 Dec 2026 World Athletics shows a bot check to automated requests: its
+        # calendar, results and top lists are read in the owner's Chrome on Monday morning
+        # (scripts/browser_fetch.py, skill athletics-browser-fetch), so this run fetches
+        # only the data from other sites (fetch_all.py --no-wa), per discipline. A download
+        # that fails the project's checks is discarded (the stored data stays); the other
+        # discipline is still committed. A failed optional fetch shows as a warning.
         if: env.FETCH == 'true'
         run: |
           failed=""
           for item in $DISCIPLINES; do
             d="${item%%:*}"; dir="${item#*:}"
             echo "################ $d"
-            if python scripts/fetch_all.py --discipline "$d" && python scripts/validate.py --discipline "$d"; then
+            if python scripts/fetch_all.py --discipline "$d" --no-wa && python scripts/validate.py --discipline "$d"; then
               echo "$d: fetched and checked"
             else
               echo "::error::$d: the fetch or its checks failed; this discipline's download is not committed"
               git checkout -- "$dir"
               git clean -fdq -- "$dir"
               failed="$failed $d"
-              # the data from other sites (press feeds, exchange rates, AIU tables) is
-              # still brought in, e.g. while World Athletics refuses automated requests
-              if python scripts/fetch_all.py --discipline "$d" --no-wa && python scripts/validate.py --discipline "$d"; then
-                echo "::warning::$d: only the press feeds, exchange rates and AIU tables were updated"
-              else
-                git checkout -- "$dir"
-                git clean -fdq -- "$dir"
-              fi
             fi
           done
           echo "FAILED_DISCIPLINES=$failed" >> "$GITHUB_ENV"

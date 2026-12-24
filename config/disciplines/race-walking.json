@@ -382,5 +382,8 @@
    "next": "Walking next",
    "tierColumn": "Level"
   }
- }
+ },
+ "browser_max_requests": 40,
+ "browser_max_rounds": 8,
+ "_browser_about": "Since the World Athletics bot check of 22 Dec 2026 the calendar, results and top lists are read in the owner's Chrome (scripts/browser_fetch.py): at most browser_max_requests requests and browser_max_rounds rounds a week; adjust after a few weeks."
 }
