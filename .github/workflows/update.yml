@@ -48,8 +48,9 @@ jobs:
       - name: Fetch and check World Athletics, AIU and exchange-rate data
         # scripts/fetch_all.py per discipline: a failed core fetch (calendar, results, focus
         # lists) or a download that fails the project's checks discards that discipline's
-        # download (its stored data stays); the other discipline is still committed. A
-        # failed optional fetch (rates, AIU, report index) shows as a warning.
+        # download (its stored data stays) and then fetches only the data from other sites
+        # (fetch_all.py --no-wa); the other discipline is still committed. A failed
+        # optional fetch (rates, AIU, report index) shows as a warning.
         if: env.FETCH == 'true'
         run: |
           failed=""
@@ -63,6 +64,14 @@ jobs:
               git checkout -- "$dir"
               git clean -fdq -- "$dir"
               failed="$failed $d"
+              # the data from other sites (press feeds, exchange rates, AIU tables) is
+              # still brought in, e.g. while World Athletics refuses automated requests
+              if python scripts/fetch_all.py --discipline "$d" --no-wa && python scripts/validate.py --discipline "$d"; then
+                echo "::warning::$d: only the press feeds, exchange rates and AIU tables were updated"
+              else
+                git checkout -- "$dir"
+                git clean -fdq -- "$dir"
+              fi
             fi
           done
           echo "FAILED_DISCIPLINES=$failed" >> "$GITHUB_ENV"

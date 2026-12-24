@@ -231,8 +231,16 @@ Rules for fetching:
 - At most one request per second; athlete profile pages one every six seconds (8 athletes,
   40 pages, per batch).
 - **World Athletics refuses bulk requests.** After about 15 profile pages in a short time
-  it answered with empty pages (before the redesign). The fetcher treats an empty page or
-  a 403/429 as a refusal, stops the run, and never retries or disguises itself.
+  it answered with empty pages (before the redesign). The fetcher treats an empty page,
+  a 403/429 or the site's bot-check page ("Challenge Validation", see below) as a
+  refusal, stops the run, and never retries, caches or disguises itself.
+- **Bot check since 22 Dec 2026.** World Athletics answers every automated request (pages
+  and its calendar API, from GitHub's servers and from a home connection) with a small
+  "Challenge Validation" page that a browser has to solve. The profile batches are paused
+  (`profiles.yml` disabled) and the weekly fetch's World Athletics part fails. The update
+  workflow then discards that download and runs `fetch_all.py --no-wa`, which brings in
+  only the press feeds, exchange rates and AIU tables, so those stay current. The check
+  is not worked around; see the known risks.
 - **Who gets a profile: the yearly lists of athletes in focus** (`data/focus/<season>.json`,
   built by `scripts/update_focus.py` in the weekly fetch; criteria in `profile_rule` in the
   discipline settings). An athlete is in focus for season Y if, in Y, they finish in the
@@ -523,8 +531,12 @@ Known risks and open points:
 
 - **Unofficial source.** World Athletics can change its pages or tighten its limits at
   any time. All parsing is in `scripts/wa.py`.
-- **Cloud access untested.** The site may refuse requests from GitHub's servers more
-  readily than from a home connection.
+- **Automated access blocked (since 22 Dec 2026).** World Athletics shows a bot check to
+  every automated request, from GitHub's servers and from home alike. While it lasts, no
+  calendar, results, top lists, report index or profiles are fetched, and the weekly
+  cloud routine stops at its freshness check. Re-test from time to time; if it stays,
+  World Athletics data needs another route (for example asking World Athletics for
+  access).
 - **Routine limits untested.** Third-party sources say Claude Pro allows about five
   scheduled runs a day; one a week is needed. Whether a routine can push to GitHub and
   search the web has to be confirmed when it is created.

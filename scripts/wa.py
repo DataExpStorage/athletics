@@ -30,6 +30,21 @@ class Refused(RuntimeError):
     """The site asked us to stop (rate limit or bot check)."""
 
 
+# Since 22 Dec 2026 the site may answer an automated request with status 200 and a small
+# "Challenge Validation" page (a bot check a browser has to solve) instead of the page.
+# That is a refusal, like a 403 or 429: it is never cached, retried or worked around.
+CHALLENGE_RE = re.compile(r"<title>\s*Challenge Validation\s*</title>", re.I)
+
+
+def is_challenge(text):
+    """Whether a WA answer is the site's bot-check page rather than the page asked for."""
+    return bool(CHALLENGE_RE.search(text[:4000]))
+
+
+def challenge_refusal(url):
+    return Refused("World Athletics declined the request with a bot check (Challenge Validation page) for %s" % url)
+
+
 def fetch(path, max_age_hours=0):
     """Return the text of a WA page. Uses the on-disk cache when fresh enough."""
     url = path if path.startswith("http") else BASE + path
@@ -39,7 +54,9 @@ def fetch(path, max_age_hours=0):
         age = (time.time() - os.path.getmtime(cache_file)) / 3600.0
         if age < max_age_hours:
             with open(cache_file, encoding="utf-8") as f:
-                return f.read()
+                text = f.read()
+            if not is_challenge(text):  # a check page cached by an older version is not used
+                return text
     last_error = None
     for attempt in range(4):
         wait = MIN_INTERVAL - (time.time() - _last_request[0])
@@ -55,6 +72,8 @@ def fetch(path, max_age_hours=0):
                 # The site answers 202 with an empty page when it wants automated
                 # requests to stop. Respect that: no retry, the caller ends the run.
                 raise Refused("World Athletics declined the request (status %s) for %s" % (status, url))
+            if is_challenge(text):
+                raise challenge_refusal(url)
             with open(cache_file, "w", encoding="utf-8") as f:
                 f.write(text)
             return text
@@ -97,6 +116,8 @@ def post_action(path, action_id, args):
                 text = resp.read().decode("utf-8", errors="replace")
             if status != 200 or not text.strip():
                 raise Refused("World Athletics declined the request (status %s) for %s" % (status, url))
+            if is_challenge(text):
+                raise challenge_refusal(url)
             for line in text.splitlines():
                 if line.startswith("1:"):
                     return json.loads(line[2:])

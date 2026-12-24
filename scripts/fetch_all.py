@@ -5,6 +5,8 @@ profiles are not fetched here: the twice-daily profile batches (profiles.yml) do
 
   python scripts/fetch_all.py           fetch everything
   python scripts/fetch_all.py --build   ... then rebuild the dashboard data
+  python scripts/fetch_all.py --no-wa   only the fetches that do not use World Athletics
+                                        (press feeds, exchange rates, AIU tables)
   add --discipline race-walking for another discipline (default road running)
 
 Each script runs on its own; its output is shown as it comes. Afterwards one summary
@@ -15,6 +17,11 @@ run's page, so a failing optional fetch no longer passes unnoticed.
 Exit codes: 0 all core fetches worked (optional ones may have failed: see the warnings),
 1 a core fetch failed - nothing should be committed. The core fetches are the calendar,
 the results and the focus lists; a calendar refused as a bad download is a core failure.
+
+--no-wa is for GitHub Actions after a failed core fetch (for example when World Athletics
+refuses automated requests): the download is discarded, then this run brings in only the
+data from other sites, so the press review, rates and AIU tables stay current. Its summary
+goes to fetch_summary_no_wa.json, so the failed run's summary is kept.
 """
 import json
 import os
@@ -26,19 +33,20 @@ sys.path.insert(0, HERE)
 import wa  # noqa: E402 - reads --discipline; the scripts started here work on the same
 
 ROOT = os.path.dirname(HERE)
-SUMMARY = os.path.join(wa.CACHE, "fetch_summary.json")
+NO_WA = "--no-wa" in sys.argv
+SUMMARY = os.path.join(wa.CACHE, "fetch_summary_no_wa.json" if NO_WA else "fetch_summary.json")
 ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
-# (script, arguments, core?, what it brings in)
+# (script, arguments, core?, what it brings in, World Athletics data?)
 STEPS = (
-    ("fetch_calendar.py", [], True, "World Athletics calendar"),
-    ("fetch_results.py", [], True, "race results"),
-    ("fetch_toplists.py", [], False, "season top lists"),
-    ("update_focus.py", [], True, "lists of athletes in focus"),
-    ("fetch_reports.py", ["--index-only"], False, "index of race reports"),
-    ("fetch_press.py", [], False, "press index (news feeds)"),
-    ("fetch_rates.py", [], False, "exchange rates"),
-    ("fetch_integrity.py", [], False, "AIU decision tables"),
+    ("fetch_calendar.py", [], True, "World Athletics calendar", True),
+    ("fetch_results.py", [], True, "race results", True),
+    ("fetch_toplists.py", [], False, "season top lists", True),
+    ("update_focus.py", [], True, "lists of athletes in focus", True),
+    ("fetch_reports.py", ["--index-only"], False, "index of race reports", True),
+    ("fetch_press.py", [], False, "press index (news feeds)", False),
+    ("fetch_rates.py", [], False, "exchange rates", False),
+    ("fetch_integrity.py", [], False, "AIU decision tables", False),
 )
 SUMMARY_PREFIXES = ("Season ", "Results:", "Top lists:", "Focus ", "Profiles kept", "Report index:", "Press index:",
                     "Exchange rates:", "AIU:", "WARNING:", "Could not read", "The first-instance")
@@ -50,8 +58,11 @@ def annotate(kind, text):
 
 
 def run(script, args):
+    # UTF-8 output whatever the console: on Windows a piped child would print in the
+    # system code page and stop at the first athlete name it cannot encode
+    env = dict(os.environ, PYTHONIOENCODING="utf-8")
     proc = subprocess.Popen([sys.executable, "-u", os.path.join(HERE, script)] + args, cwd=ROOT,
-                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+                            stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env)
     lines = []
     for raw in proc.stdout:
         line = raw.decode("utf-8", "replace").rstrip()
@@ -64,7 +75,9 @@ def run(script, args):
 def main():
     build = "--build" in sys.argv
     results, core_failed = [], []
-    for script, args, core, what in STEPS:
+    for script, args, core, what, from_wa in STEPS:
+        if NO_WA and from_wa:
+            continue
         print("== %s %s" % (script, " ".join(args)), flush=True)
         code, lines = run(script, args)
         text = "\n".join(lines)
@@ -87,8 +100,8 @@ def main():
             break
     os.makedirs(os.path.dirname(SUMMARY), exist_ok=True)
     with open(SUMMARY, "w", encoding="utf-8", newline="\n") as f:
-        json.dump({"steps": results, "core_failed": core_failed}, f, ensure_ascii=False, indent=1)
-    print("\n== Fetch summary (%s)" % wa.DISCIPLINE)
+        json.dump({"steps": results, "core_failed": core_failed, "no_wa": NO_WA}, f, ensure_ascii=False, indent=1)
+    print("\n== Fetch summary (%s%s)" % (wa.DISCIPLINE, ", World Athletics not used" if NO_WA else ""))
     for e in results:
         state = "FAILED" if e["exit"] else ("refused" if e["refused"] else "ok")
         print("  %-20s %-7s %s" % (e["script"], state, (e["summary"] or [""])[-1]))
