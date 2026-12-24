@@ -102,6 +102,10 @@ def main():
     if stats["fetched"] and os.environ.get("GITHUB_ACTIONS") != "true":
         # a local run rebuilds the dashboard data; in GitHub Actions the deploy run does
         build_index.main()
+    if stats["refused"] and not stats["fetched"]:
+        # the site refused at once (rate limit or bot check): fail the job so it shows
+        log("failed: World Athletics refused the requests; nothing fetched")
+        return 1
     if stats["failed"] and not stats["fetched"]:
         # every profile tried failed: likely a page layout change; fail the job so it shows
         log("failed: no profile could be read (layout change?)")

@@ -53,6 +53,10 @@ Needs Python 3.7 or newer; no extra packages.
   (the last one read is kept, shown as reported); to be reviewed once WA finishes its
   rollout. Fetches that do not add up (a calendar that lost races, a profile page without
   its table, a multi-day race without its main distance) are refused rather than saved.
+- Since 22 Dec 2026 World Athletics answers automated requests with a bot check
+  ("Challenge Validation" page). The scripts treat it as a refusal and stop; the profile
+  batches are paused, and the weekly fetch then updates only the press feeds, exchange
+  rates and AIU tables (`python scripts/fetch_all.py --no-wa`).
 - The site refuses bulk requests for athlete profiles. Profiles are collected in small
   batches (8 athletes, 40 pages, twice a day) for the **athletes in focus**: a yearly list of top finishers
   of the priority races and leaders of the season lists who beat last year's 20th mark
