@@ -77,6 +77,12 @@ class _Redirects(urllib.request.HTTPRedirectHandler):
 _opener = urllib.request.build_opener(_Redirects())
 
 
+def error_text(e):
+    """An error as stored in a data file. Python writes network errors as "<urlopen error
+    ...>", which the checks take for HTML and reject together with the whole download."""
+    return re.sub(r"\s+", " ", re.sub(r"[<>]", " ", str(e))).strip()[:120] or type(e).__name__
+
+
 def download(url):
     last = None
     for attempt in range(2):
@@ -334,7 +340,7 @@ def main():
             entries = parse_feed(download(src["feed"]))
         except Exception as e:  # noqa: BLE001 - whatever is wrong with one feed, the others are read
             failed.append(src["id"])
-            status[src["id"]] = {"status": "failed", "error": str(e)[:120], "checked": wa.today()}
+            status[src["id"]] = {"status": "failed", "error": error_text(e), "checked": wa.today()}
             print("  ! %s: %s - its stored items are kept" % (src["id"], e))
             continue
         read += 1

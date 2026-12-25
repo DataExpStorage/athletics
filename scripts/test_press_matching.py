@@ -14,6 +14,7 @@ import sys
 
 import fetch_press as fp
 import status
+import validate
 import wa
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -139,10 +140,18 @@ def translation_cases():
     ]
 
 
+def error_cases():
+    """The text of a failed download must pass the project's own check for HTML."""
+    text = fp.error_text(RuntimeError("<urlopen error [Errno -2] Name or service not known>"))
+    return [("network error text is not HTML", bool(validate.MARKUP.search(text)), False),
+            ("network error text is kept", text, "urlopen error [Errno -2] Name or service not known"),
+            ("an error without text", fp.error_text(ValueError()), "ValueError")]
+
+
 def main():
     failed = (run("config/press_sources.json", ROAD, ROAD_CASES)
               + run("RaceWalking/config/press_sources.json", WALK, WALK_CASES))
-    articles = article_cases() + translation_cases()
+    articles = article_cases() + translation_cases() + error_cases()
     for label, got, expected in articles:
         if got != expected:
             failed += 1
