@@ -587,7 +587,14 @@ it is `docs/plans/newsletter-broader-sources.md`.
 
 `race_aliases` in the register gives the other names of a race's city, in other languages
 and scripts or as the race is known (Bangsaen for Chon Buri, コルカタ for Kolkata). Add a
-name there when a race was reported but not recognised.
+name there when a race was reported but not recognised. `generic_names` lists race names
+that do not say which race it is ("World Race Walking Tour"): those races are matched by
+city only. `word_cities` lists cities whose name is an ordinary word in a language (Nomi,
+Italian for "names"): there only the capitalised name inside a sentence counts.
+
+`scripts/test_press_matching.py` tests the matching with genuine and lookalike titles on
+every GitHub run; a failure marks the run as failed but holds back no data. When an article
+is matched to the wrong race, add it there as a case, then fix the register or the script.
 
 **The press reader** (`scripts/fetch_press.py`, part of `fetch_all.py`, optional) keeps 21
 days of items in `data/press_index.json`: source, title, link, date, a short plain-text

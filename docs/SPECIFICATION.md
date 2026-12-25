@@ -184,6 +184,7 @@ folder for its files (`root` in the settings): the repository root for road runn
 | `scripts/profile_batch.py` | One scheduled batch of profiles: fetch, check, commit, log |
 | `scripts/fetch_reports.py` | Saves recent World Athletics report texts to the local cache for reading; `--index-only` keeps their titles, dates and addresses (no text) in `data/reports_index.json` |
 | `scripts/fetch_press.py` | The press reader: reads the news feeds in `config/press_sources.json` and keeps 21 days of items about the athletes in focus, races near today and road running in `data/press_index.json` (titles, links, dates, short summaries; no article text), each with the day it was first seen; writes the week's new items to `data/press/<ISO week>.json`, the weekly press review |
+| `scripts/test_press_matching.py` | Tests the press reader's race matching with genuine and lookalike titles; run by GitHub Actions on every run |
 | `scripts/fetch_all.py` | Runs every fetch script in order with one summary; a failed core fetch (calendar, results, focus) fails, an optional one warns |
 | `scripts/publish.py` | The publish stage: gate, build, one commit, rebase on origin/main, push (never forced) |
 | `scripts/integrity_prepare.py` | Copies AIU status changes and filed appeals into `cases.json` before the integrity researcher starts |

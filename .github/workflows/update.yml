@@ -41,6 +41,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test the race matching of the press reader
+        # a failure marks the run as failed at the end; it does not hold back data or deploy
+        run: python scripts/test_press_matching.py || echo "FAILED_TESTS=press matching" >> "$GITHUB_ENV"
       - name: Install pdftotext
         # AIU decision PDFs of athletes in our data are stored as text
         if: env.FETCH == 'true'
@@ -110,8 +113,9 @@ jobs:
         uses: actions/deploy-pages@v4
       - name: Report failed disciplines
         # after the deploy, so one discipline's failure does not hold back the other
-        if: env.FAILED_DISCIPLINES != '' || env.FAILED_BUILDS != ''
+        if: env.FAILED_DISCIPLINES != '' || env.FAILED_BUILDS != '' || env.FAILED_TESTS != ''
         run: |
           [ -z "$FAILED_DISCIPLINES" ] || echo "::error::Not committed this run:$FAILED_DISCIPLINES (see the fetch step)"
           [ -z "$FAILED_BUILDS" ] || echo "::error::Site data not built this run:$FAILED_BUILDS (see the build step)"
+          [ -z "$FAILED_TESTS" ] || echo "::error::Test failed: $FAILED_TESTS (scripts/test_press_matching.py)"
           exit 1

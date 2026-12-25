@@ -55,6 +55,7 @@ MAX_FRAGMENT = 20000           # characters of a title or summary that are clean
 MAX_URL = 2000                 # a longer link would fail validate.py
 MARKUP = re.compile(r"<\s*[A-Za-z/!]")           # what validate.py refuses as markup
 PLAIN_URL = re.compile(r"^https?://[^\s<>\"']+$")  # what it accepts as a link
+VOICING = "\u3099\u309a"
 NEAR = 80                      # characters around a city in which its race's distance must be named
 ATOM = "{http://www.w3.org/2005/Atom}"
 # words for a race's distance, folded (no accents); "half" phrases are tested first, and a
@@ -106,9 +107,11 @@ def download(url):
 
 
 def fold(text):
-    """Lower case, accents removed, for name matching."""
+    """Lower case, accents removed, for name matching. The Japanese voicing marks stay:
+    they are not accents but make other letters (Bali and Paris differ by nothing else)."""
     text = unicodedata.normalize("NFKD", text or "")
-    return "".join(ch for ch in text if not unicodedata.combining(ch)).lower()
+    text = "".join(ch for ch in text if ch in VOICING or not unicodedata.combining(ch))
+    return unicodedata.normalize("NFC", text).lower()
 
 
 def plain(fragment, limit):
@@ -199,8 +202,10 @@ def city_of(venue):
     return parts[-1] if parts else ""
 
 
-def races_to_match(aliases=None):
-    """[(race id, name, folded name, [folded city names], distance)] for races near today."""
+def races_to_match(aliases=None, generic=()):
+    """[(race id, name, folded name, [folded city names], distance)] for races near today.
+    A name in 'generic' says nothing about which race it is: it is left empty, so only
+    the city counts."""
     today = wa.today_date()
     lo = (today - datetime.timedelta(days=RACES_BACK)).isoformat()
     hi = (today + datetime.timedelta(days=RACES_AHEAD)).isoformat()
@@ -209,7 +214,7 @@ def races_to_match(aliases=None):
         if lo <= r["startDate"] <= hi:
             city = city_of(r.get("venue"))
             cities = [fold(c) for c in [city] + list((aliases or {}).get(city) or []) if c]
-            out.append((r["id"], r["name"], fold(r["name"]), cities, r.get("distance")))
+            out.append((r["id"], r["name"], "" if r["name"] in generic else fold(r["name"]), cities, r.get("distance")))
     return out
 
 
@@ -219,13 +224,14 @@ def words_in(text):
 
 def distance_named(distance, text):
     """Whether the text names a race of this distance code (marathon, half-marathon, 10km...).
-    Digits may follow a Japanese word directly, so only another digit may not precede them."""
+    Japanese words may stand directly before and after it, so only another digit may not
+    precede it and only a Latin letter or a digit may not follow."""
     if distance == "half-marathon":
         return bool(HALF.search(text))
     if distance == "marathon":
         return bool(FULL.search(HALF.sub(" ", text)))
     m = re.match(r"^(\d+)km$", distance or "")
-    return bool(m and re.search(r"(?<!\d)%s ?k(m|ms)?\b" % m.group(1), text))
+    return bool(m and re.search(r"(?<!\d)%s ?k(m|ms)?(?![a-z0-9])" % m.group(1), text))
 
 
 def city_with_distance(city, named, text, title):
@@ -242,12 +248,25 @@ def city_with_distance(city, named, text, title):
     return found and named(title)
 
 
-def tag(item, people, races, keywords, subject=(), dedicated=False):
+def without_words(text, cities):
+    """The text without the cities' names where they are ordinary words of its language
+    (Italian "i nomi": the names). A place is capitalised inside a sentence ("a Nomi")."""
+    for city in cities:
+        text = re.sub(r"(^\s*|[.!?:;|\u2013\u2014-]\s*)?\b(%s)\b" % re.escape(city),
+                      lambda m: m.group(0) if m.group(1) is None and m.group(2) == city else " ",
+                      text or "", flags=re.IGNORECASE)
+    return text or ""
+
+
+def tag(item, people, races, keywords, subject=(), dedicated=False, word_cities=None):
     """The athletes and races an item names, and whether it has a keyword of its language.
     'subject': the discipline's keywords in every language, asked of 'multi' meetings
-    unless the source covers nothing but the discipline ('dedicated')."""
-    title = fold(item.get("title") or "")
-    text = fold("%s %s" % (item.get("title") or "", item.get("summary") or ""))
+    unless the source covers nothing but the discipline ('dedicated').
+    'word_cities': city -> languages in which its name is an ordinary word."""
+    ordinary = [c for c, langs in (word_cities or {}).items() if item.get("language") in langs]
+    title = without_words(item.get("title"), ordinary)
+    text = fold("%s %s" % (title, without_words(item.get("summary"), ordinary)))
+    title = fold(title)
     words = words_in(text)
     athletes = [{"id": aid, "name": name} for aid, name, family, given in people
                 if all(f in words for f in family) and any(g in words for g in given)]
@@ -260,7 +279,7 @@ def tag(item, people, races, keywords, subject=(), dedicated=False):
     for rid, name, fname, cities, distance in races:
         multi = distance == "multi"
         named = on_subject if multi else (lambda t, d=distance: distance_named(d, t))
-        if (fname in text and (not multi or on_subject(text))) or any(
+        if (fname and fname in text and (not multi or on_subject(text))) or any(
                 (len(c) > 3 or not c.isascii()) and city_with_distance(c, named, text, title) for c in cities):
             found.append(rid)
     return athletes, found, any(fold(k) in text for k in keywords)
@@ -290,7 +309,7 @@ def main():
         return 0
     keep_from = (wa.today_date() - datetime.timedelta(days=reg.get("keep_days", 21))).isoformat()
     stored = wa.load_json(INDEX) or {}
-    people, races = athletes_to_match(), races_to_match(reg.get("race_aliases"))
+    people, races = athletes_to_match(), races_to_match(reg.get("race_aliases"), reg.get("generic_names") or ())
     subject = sorted(set(fold(k) for words in (reg.get("keywords") or {}).values() for k in words))
     dedicated = set(s["id"] for s in reg["sources"] if s.get("match") == "all")
     by_url = {}
@@ -328,7 +347,8 @@ def main():
                     "summary": plain(e["summary"], SUMMARY_CHARS)}
             if item["date"] < keep_from:
                 continue
-            athletes, found, running = tag(item, people, races, keywords, subject, src["id"] in dedicated)
+            athletes, found, running = tag(item, people, races, keywords, subject, src["id"] in dedicated,
+                                         reg.get("word_cities"))
             mode = src.get("match", "running")
             if mode == "all" or athletes or found or (mode == "running" and running):
                 item["athletes"], item["races"] = athletes, found
@@ -355,7 +375,8 @@ def main():
     for item in by_url.values():
         item.setdefault("firstSeen", wa.today())   # stored before 'firstSeen' existed
         kw = (reg.get("keywords") or {}).get(item.get("language"), [])
-        item["athletes"], item["races"], _ = tag(item, people, races, kw, subject, item["source"] in dedicated)
+        item["athletes"], item["races"], _ = tag(item, people, races, kw, subject, item["source"] in dedicated,
+                                                reg.get("word_cities"))
     items = sorted(by_url.values(), key=lambda i: (i.get("date") or "", i["source"]), reverse=True)
     wa.save_json(INDEX, {
         "updated": wa.today(),

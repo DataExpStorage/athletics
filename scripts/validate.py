@@ -847,6 +847,13 @@ def check_press(c):
         if not isinstance(aliases, dict) or not all(
                 isinstance(v, list) and v and all(isinstance(x, str) and x.strip() for x in v) for v in aliases.values()):
             c.fail("race_aliases must be an object: city -> list of its other names")
+        generic = reg.get("generic_names", []) if isinstance(reg, dict) else []
+        if not isinstance(generic, list) or not all(isinstance(x, str) and x.strip() for x in generic):
+            c.fail("generic_names must be a list of race names")
+        ordinary = reg.get("word_cities", {}) if isinstance(reg, dict) else {}
+        if not isinstance(ordinary, dict) or not all(
+                isinstance(v, list) and v and all(LANGUAGE.match(str(x)) for x in v) for v in ordinary.values()):
+            c.fail("word_cities must be an object: city -> list of two-letter languages")
         translate = reg.get("translate", []) if isinstance(reg, dict) else []
         if not isinstance(translate, list) or not all(LANGUAGE.match(str(x)) for x in translate):
             c.fail("translate must be a list of two-letter languages")
