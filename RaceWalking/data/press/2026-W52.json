@@ -1,0 +1,244 @@
+{
+ "week": "2026-W52",
+ "updated": "2026-12-25",
+ "register": "RaceWalking/config/press_sources.json",
+ "keep_from": "2026-12-04",
+ "sources": {
+  "marciadalmondo": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 2,
+   "newest": "2026-12-20",
+   "checked": "2026-12-25",
+   "new": 2
+  },
+  "fidal": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 0,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25",
+   "new": 0
+  },
+  "marca": {
+   "status": "ok",
+   "listed": 50,
+   "kept": 2,
+   "newest": "2026-12-23",
+   "checked": "2026-12-25",
+   "new": 2
+  },
+  "as": {
+   "status": "ok",
+   "listed": 27,
+   "kept": 3,
+   "newest": "2026-12-23",
+   "checked": "2026-12-25",
+   "new": 3
+  },
+  "atleticalive": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 1,
+   "newest": "2026-12-25",
+   "checked": "2026-12-25",
+   "new": 1
+  },
+  "queenatletica": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 0,
+   "newest": "2026-12-25",
+   "checked": "2026-12-25",
+   "new": 0
+  },
+  "leichtathletik": {
+   "status": "ok",
+   "listed": 25,
+   "kept": 0,
+   "newest": "2026-12-25",
+   "checked": "2026-12-25",
+   "new": 0
+  },
+  "contrarelogio": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 1,
+   "newest": "2026-12-23",
+   "checked": "2026-12-25",
+   "new": 1
+  },
+  "japanrunningnews": {
+   "status": "ok",
+   "listed": 25,
+   "kept": 0,
+   "newest": "2026-12-22",
+   "checked": "2026-12-25",
+   "new": 0
+  },
+  "rikujyokyogi": {
+   "status": "ok",
+   "listed": 50,
+   "kept": 1,
+   "newest": "2026-12-25",
+   "checked": "2026-12-25",
+   "new": 1
+  }
+ },
+ "items": [
+  {
+   "source": "atleticalive",
+   "language": "it",
+   "title": "Da eroina nazionale a squalificata per 8 anni: torna alle gare Lupita González, la stella caduta della marcia messicana",
+   "url": "https://www.atleticalive.it/da-eroina-nazionale-a-squalificata-per-8-anni-torna-alle-gare-lupita-gonzalez-la-stella-caduta-della-marcia-messicana/",
+   "date": "2026-12-24",
+   "summary": "DUBLINO – Otto anni dopo, María Guadalupe González Romero, per tutti Lupita, è tornata a gareggiare. A 37",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "勝木隼人がマラソン競歩3時間0分53秒でV ハーフ競歩も髙橋和生が制す／WA競歩ツアー",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226059",
+   "date": "2026-12-21",
+   "summary": "世界陸連（WA）競歩ツアー・シルバーの「ダブリン2026」が12月20日、アイルランド・ダブリンで行われ、男子マラソン競歩では 勝木隼人 （自衛隊体育学校）が3時間0分53秒で優勝した。 レースには25年東京世界選手権20km競歩金メダリストのC.ボンフィム（ブラジル）をはじめ実力者がそろうなか、勝木はスタート直後から1人でハイペースを刻む。 5.195km地点を22分30秒で通過した時点でボンフィムとは50秒の差をつけた。その後も、1kmを4分10秒台前後のスプリットを刻み、2位のM.ジュッポーニ（イタリア）に8分05秒差をつけて圧勝した。ボンフィムは3時間10分35秒の3位だった。 また、男子ハーフマラソン競歩にはパリ五輪代表の 髙橋和生 （ADワークスグループ）と東京世界選手権20km7位の 吉川絢斗 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "contrarelogio",
+   "language": "pt",
+   "title": "Bonfim e Gabriela Muniz estabelecem recordes brasileiros em Dublin",
+   "url": "https://contrarelogio.com.br/bonfim-e-gabriela-muniz-estabelecem-recordes-brasileiros-em-dublin/",
+   "date": "2026-12-21",
+   "summary": "Na estreia na maratona, Caio conquista o bronze e estabelece recorde brasileiro. Gabriela também bate sua própria marca na meia maratona, em Dublin",
+   "athletes": [
+    {
+     "id": "14175843",
+     "name": "Caio BONFIM"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marciadalmondo",
+   "language": "en",
+   "title": "Raheny, Dublin 2026 – World Athletics Race Walking Tour Silver Label including Irish Championships",
+   "url": "https://marciadalmondo.com/results/2026/raheny-dublin-2026-world-athletics-race-walking-tour-silver-label-including-irish-championships/",
+   "date": "2026-12-20",
+   "summary": "The World Race Walking Tour returns to St. Anne’s Park, Raheny, Dublin, on Sunday 20 December 2026. In effect, for race walking, this marks the start of the 2027 season in the Northern Hemisphere. The programme includes the Irish 35km race walk championship and the Irish U20 and Masters 10km race walk championships. For […]",
+   "athletes": [],
+   "races": [
+    7236472
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "“He tenido crisis de ansiedad muy fuertes”",
+   "url": "https://as.com/masdeporte/atletismo/he-tenido-crisis-de-ansiedad-muy-fuertes-f202612-n/",
+   "date": "2026-12-20",
+   "summary": "María Pérez desgrana su presente y futuro, el de la marcha, y muestra su enfado con la RFEA por no estar en la entrega del Premio AS: “Es una falta de respeto”.",
+   "athletes": [
+    {
+     "id": "14470735",
+     "name": "María PÉREZ"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "María Pérez: \"No reconozco valores olímpicos en deportes que están metiendo en los Juegos\"",
+   "url": "https://www.marca.com/atletismo/2026/12/16/maria-perez-reconozco-valores-olimpicos-deportes-estan-metiendo-juegos.html",
+   "date": "2026-12-16",
+   "summary": "La marchadora española habla de sus planes de futuro, con los Juegos de Los Ángeles como gran objetivo antes de afrontar su maternidad",
+   "athletes": [
+    {
+     "id": "14470735",
+     "name": "María PÉREZ"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "María Pérez: “No reconozco valores olímpicos en deportes que están metiendo en los Juegos”",
+   "url": "https://as.com/masdeporte/atletismo/maria-perez-no-reconozco-valores-olimpicos-en-deportes-que-estan-metiendo-en-los-juegos-f202612-n/",
+   "date": "2026-12-16",
+   "summary": "La marchadora española, campeona del mundo y olímpica, concedió una entrevista a EFE donde repasó su temporada y las novedades de cara a futuros Juegos Olímpicos.",
+   "athletes": [
+    {
+     "id": "14470735",
+     "name": "María PÉREZ"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "as",
+   "language": "es",
+   "title": "La marcha jamás defrauda: “El nivel en España es una pasada”",
+   "url": "https://as.com/masdeporte/atletismo/la-marcha-jamas-defrauda-el-nivel-en-espana-es-una-pasada-f202612-n/",
+   "date": "2026-12-14",
+   "summary": "María Pérez, Paul McGrath, Miguel Ángel López y Raquel González reciben el reconocimiento en nombre de la modalidad que más medallas da al atletismo español.",
+   "athletes": [
+    {
+     "id": "14165989",
+     "name": "Miguel Ángel LÓPEZ"
+    },
+    {
+     "id": "14261420",
+     "name": "Raquel GONZÁLEZ"
+    },
+    {
+     "id": "14470735",
+     "name": "María PÉREZ"
+    },
+    {
+     "id": "14783906",
+     "name": "Paul MCGRATH"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marciadalmondo",
+   "language": "en",
+   "title": "Stylida (GRE): Greek Marathon Race Walk national championships – Victories of Giorgos Kelepouris (3:28:11) and Panagiota Tsinopoulou (3:51:12)",
+   "url": "https://marciadalmondo.com/results/2026/stylida-gre-greek-marathon-race-walk-national-championships-victories-of-giorgos-kelepouris-32811-and-panagiota-tsinopoulou-35112/",
+   "date": "2026-12-06",
+   "summary": "On Sunday, December 6, the Greek National Marathon Race Walking Championship took place along the picturesque waterfront of Stylida, a coastal town located approximately 200 kilometers north of Athens. The bitter cold and sleet prevented the athletes from delivering the performances they had hoped for. Nevertheless, despite the challenging weather conditions, they persevered and […]",
+   "athletes": [
+    {
+     "id": "14280966",
+     "name": "Panagiota TSINOPOULOU"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "Laura García-Caro anuncia su retirada: \"Este viaje ha merecido absolutamente la pena\"",
+   "url": "https://www.marca.com/atletismo/2026/12/04/laura-garcia-caro-anuncia-retirada-viaje-merecido-absolutamente-pena.html",
+   "date": "2026-12-04",
+   "summary": "La marchadora dice adiós al deporte de élite a sus 31 años",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "raceId": 7192415,
+ "title": "European Championships – 2026: Birmingham (GBR) – Half Marathon Race Walk victories of McGrath and Perez",
+ "source": "https://marciadalmondo.com/results/2026/european-championships-2026-birmingham-grb/",
+ "publisher": "Marcia dal Mondo",
+ "reliability": "reported",
+ "other_sources": [
+  "https://www.dawn.com/news/2023091",
+  "https://en.ilsole24ore.com/art/european-athletics-championships-massimo-stano-wins-gold-in-the-marathon-walk-AJNMR4m",
+  "https://www.bluewin.ch/www.bluewin.ch/en/sport/european-championship-titles-for-mcgrath-and-perez-li.3564097"
+ ],
+ "published": "2026-08-15",
+ "written": "2026-12-25",
+ "weather": "About 15°C and close to ideal (Keystone-SDA), on a hilly city-centre circuit. Men's marathon winner Massimo Stano called the course very demanding.",
+ "story": {
+  "W": "Half marathon: María Pérez pushed on after 12 km, led Antonella Palmisano by about 37 seconds at 15 km and won in 1:30:06, 58 seconds ahead of Alexandrina Mihai, with Lyudmila Olyanovska third. Marathon: Sofia Fiorini made her decisive move with less than 10 km left and won in 3:15:11, more than four and a half minutes ahead of Katarzyna Zdziebło, who had stayed with her for much of the race; Raquel González was third.",
+  "M": "Half marathon: Paul McGrath raised the pace at 11 km, was clear by 15 km and held off Francesco Fortunato and Andrea Cosi to win in 1:23:23, 13 seconds ahead of Fortunato. Marathon: Massimo Stano won in 2:56:49, a European record, eight seconds ahead of Miguel Ángel López, with Aurélien Quinion third."
+ },
+ "performances": [
+  {"name": "María PÉREZ", "gender": "W", "note": "Half marathon winner in 1:30:06, reported as a world record."},
+  {"name": "Alexandrina MIHAI", "gender": "W", "note": "Half marathon silver in 1:31:04; broke away from Olyanovska over the last 6 km."},
+  {"name": "Lyudmila OLYANOVSKA", "gender": "W", "note": "Half marathon bronze in 1:31:07, a national record."},
+  {"name": "Pauline STEY", "gender": "W", "note": "Fourth in the half marathon in 1:31:12 after passing Palmisano late on."},
+  {"name": "Antonella PALMISANO", "gender": "W", "note": "Led the half marathon chase at 15 km, had a difficult spell soon after and finished fifth."},
+  {"name": "Sofia FIORINI", "gender": "W", "note": "Marathon winner in 3:15:11, reported as a world record; lapped most of the field."},
+  {"name": "Katarzyna ZDZIEBŁO", "gender": "W", "note": "Marathon silver in 3:19:50."},
+  {"name": "Paul MCGRATH", "gender": "M", "note": "Half marathon winner in 1:23:23, a personal best."},
+  {"name": "Francesco FORTUNATO", "gender": "M", "note": "Among the early leaders; half marathon silver in 1:23:36."},
+  {"name": "Andrea COSI", "gender": "M", "note": "Half marathon bronze in 1:23:49, a personal best."},
+  {"name": "Mukola RUSHCHAK", "gender": "M", "note": "Fourth in the half marathon with a national record."},
+  {"name": "Massimo STANO", "gender": "M", "note": "Marathon winner in 2:56:49, a European record."},
+  {"name": "Miguel Ángel LÓPEZ", "gender": "M", "note": "Marathon silver in 2:56:57."},
+  {"name": "Aurélien QUINION", "gender": "M", "note": "Marathon bronze in 2:59:29; needed medical attention after finishing."}
+ ],
+ "dnf": []
+}

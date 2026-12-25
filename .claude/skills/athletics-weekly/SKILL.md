@@ -68,8 +68,7 @@ newsletter; a run works on one discipline only.
    prints the counts. A stage it skipped is done; do not run it.
 
 4. **Research stages**, in this order: `press`, `news`, `integrity`, `reports`, `prize-money`,
-   `entries`, `team`. Stages paused in `pipeline/stages.json` (`reports`, since World
-   Athletics race reports cannot be read) are recorded as skipped by the start step; do
+   `entries`, `team`. Stages paused in `pipeline/stages.json` (with the reason) are recorded as skipped by the start step; do
    not run them. Before `integrity`, run `python scripts/check_stage.py plan` once
    more (the week's news can add to the integrity work list). For each stage not
    skipped:

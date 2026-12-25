@@ -18,7 +18,7 @@ and the `athletics-check` reviewer before the next stage uses it.
 
 **Since 22 Dec 2026** World Athletics blocks automated access with a bot check. The
 research stages no longer open worldathletics.org pages (rule in the researcher agents),
-the race reports stage (section 4) is paused, and athlete profiles are no longer fetched
+the race reports stage (section 4) works from organisers and the press, and athlete profiles are no longer fetched
 (the stored ones are frozen; section 5 works from them). The calendar, results and top
 lists come from the owner's Monday browser run (SPECIFICATION.md, "the browser run").
 
@@ -275,13 +275,14 @@ shown for a starter is the best grade among the events since their last withdraw
 
 ## 4. Race reports
 
-*Paused since 22 Dec 2026: World Athletics race reports cannot be read (bot check). The
-stage is listed under `paused` in `pipeline/stages.json`; stored reports stay on the
-dashboard. Remove that line to bring the stage back.*
+*Since 22 Dec 2026 World Athletics race reports cannot be read (bot check). From 25 Dec
+2026 the summaries come from organisers and the press. The stage stays listed under
+`paused` in `pipeline/stages.json` until the owner has accepted the pilot reports; removing
+that line restarts it. Stored World Athletics summaries stay on the dashboard.*
 
 ### What to collect
 
-From the World Athletics race report for each priority race:
+From a report of each priority race:
 
 - **weather and conditions** as stated (temperature, humidity, wind, rain, course
   difficulty);
@@ -293,27 +294,31 @@ From the World Athletics race report for each priority race:
 
 ### Where to look
 
-1. `python scripts/fetch_reports.py` lists the label road race stories among the site's
-   latest 100 stories and saves their text under `.cache/reports/` (not committed: the
-   text is World Athletics' copyright).
-2. For older races, search worldathletics.org for the report. Since the redesign of
-   14 Dec 2026 reports sit under
-   `https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/<slug>`
-   (older `/news/report/<slug>` addresses no longer open); the text is also at
-   `https://dapi.worldathletics.org/v2/content/en-gb/stories/<slug>`.
-3. Smaller races often get only a short item inside a bigger race's report from the same
-   weekend. That is enough for a short summary; say so in `title`.
-4. If World Athletics published nothing, write no file. Organiser or press reports may be
-   used instead only if the file's `title` and `source` make clear it is not a World
-   Athletics report.
+1. The press reader's items about the race (section 5c), which the work list gives as
+   `articles`: published from race day to ten days after, best grade first.
+2. One search per race, in English and where useful in the country's language: the
+   organiser's site, then specialist press (Race Results Weekly, German Road Races, AIMS,
+   LetsRun, Japan Running News; Marcia dal Mondo for race walking), then national press.
+3. An aggregator (FatMarathoner) only when nothing better opens, graded Unconfirmed.
+4. Bare results are not a report. If nothing tells how a race went, write no file and
+   record the search in `data/reports_searched.json` with `"scope": "press"`; the race is
+   offered again after 28 days. Entries without `scope` are searches of World Athletics
+   only, made before the block; they do not hold a race back.
+
+What to expect, from a test of 25 Dec 2026: the Majors and most Platinum races in Europe,
+America and Japan have full reports; many Chinese, Indian, African and Gulf races have
+podiums only, one aggregator, or nothing readable.
 
 ### Format: `data/reports/<raceId>.json`
 
 ```json
 {
  "raceId": 7235563,
- "title": "Feysa and Kipruto triumph in swift Chicago races",
- "source": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/...",
+ "title": "the report's headline",
+ "source": "https://...",
+ "publisher": "AIMS",
+ "reliability": "reported",
+ "other_sources": ["https://..."],
  "published": "2026-10-11",
  "written": "2026-11-16",
  "weather": null,
@@ -329,6 +334,10 @@ From the World Athletics race report for each priority race:
 
 ### Rules
 
+- `publisher` (whose page `source` is) and `reliability` (section 1) are required for every
+  source other than World Athletics; files without them are World Athletics summaries
+  written before the block. `other_sources` is optional: further pages a fact came from.
+- A page that names other winners than the stored results is not used.
 - `weather` is `null` when the report says nothing. Do not add weather from other
   sources unless a separate field is introduced for it (see section 7).
 - An athlete who finished but dropped out of contention goes in `performances`, not
@@ -566,15 +575,20 @@ tables.
 ## 5c. Press register and press index
 
 The sources the news stage reads beyond World Athletics, organisers and the AIU are listed
-in `config/press_sources.json` (road running; race walking has none yet). The plan behind
+in `config/press_sources.json` (road running) and
+`RaceWalking/config/press_sources.json` (race walking, since 25 Dec 2026). The plan behind
 it is `docs/plans/newsletter-broader-sources.md`.
 
 | Field | Meaning |
 |---|---|
 | `access` | `feed`: read every week by `scripts/fetch_press.py`. `page`: no usable feed; the news stage opens the page itself. `blocked`: could not be read on the date in the note; not tried |
-| `kind`, `grade` | specialist, national, federation, organiser or agency; graded official or reported as in section 1 |
+| `kind`, `grade` | specialist, national, federation, organiser or agency; graded official, reported or (aggregators) unconfirmed as in section 1 |
 | `language` | two-letter code; titles in the register's `translate` languages get an English title (see the weekly press review below) |
 | `match` | which feed items are kept: `names` (only those naming an athlete in focus or a race near today), `running` (also those with a road-running word of the language, from `keywords`), `all` |
+
+`race_aliases` in the register gives the other names of a race's city, in other languages
+and scripts or as the race is known (Bangsaen for Chon Buri, コルカタ for Kolkata). Add a
+name there when a race was reported but not recognised.
 
 **The press reader** (`scripts/fetch_press.py`, part of `fetch_all.py`, optional) keeps 21
 days of items in `data/press_index.json`: source, title, link, date, a short plain-text
@@ -582,7 +596,11 @@ summary, the athletes in focus and the races it names. It never stores article t
 - Athletes are matched by every word of the family name and one word of the given name,
   accents ignored. Amharic and Japanese sources write names in their own scripts, so they
   are kept by their running words and scanned by the news stage.
-- Races are matched by name, or by city together with a word for their distance.
+- Races are matched by name, or by city (or one of its `race_aliases`) together with a word
+  for their distance. Meetings with several events (race walking) need a race walking word
+  instead, unless the source covers nothing else.
+- Each run prints the race coverage: which races of the last 21 days have an item from race
+  day on, and which have none.
 - Tags are hints for the news stage, which opens the article before using anything from
   it (principle 2). An item from a site the agents cannot open (see the register's
   notes) cannot be cited.
@@ -595,6 +613,10 @@ State on 21 December 2026:
   login, so they are not in the register; athletes' posts reach the tracker only when the
   press quotes them. Agency sites have little dated news and serve the team stage
   instead.
+
+Changed on 25 December 2026: German Road Races, Race Results Weekly, AIMS, Khaleej Times,
+The National and FatMarathoner added; Watch Athletics and Daily Sabah recorded as blocked.
+Of the 11 races of 6-20 December, the reader now recognises an item for 6 (2 before).
 
 To add a source, test its feed with the reader and record what you found in `note`, with
 the date. A feed that fails, or a press outlet with nothing in the window, prints a

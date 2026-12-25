@@ -11,7 +11,11 @@ sources itself (see docs/plans/newsletter-broader-sources.md).
 - Athletes are matched by name: every word of the family name and one word of the given
   name (accents ignored). Races are matched by their name, or by their city with a word
   for their distance in the title or close to the city (any of the register's languages), for races from
-  21 days back to 30 days ahead.
+  21 days back to 30 days ahead. The register's 'race_aliases' gives a city's other names
+  (another language or script, or the name the race goes by: Bangsaen for Chon Buri).
+  A meeting with several events (distance 'multi': race walking, championships) counts
+  only with one of the discipline's keywords, unless the source covers nothing else
+  (match 'all').
 - A feed that fails or lists nothing prints a warning and keeps its stored items, and so
   does a press outlet whose newest item is older than the window; the script fails only
   when no feed at all could be read.
@@ -50,7 +54,7 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 # words for a race's distance, folded (no accents); "half" phrases are tested first, and a
 # marathon is recognised only by a marathon word outside them
 HALF = re.compile(r"half[ -]?marathon|halbmarathon|media maraton|medio maraton|mezza maratona|semi[ -]?marathon|"
-                  r"meia[ -]maratona|nusu marathon|ハーフ|ግማሽ ማራቶን|\b21 ?k(m)?\b|\bhalf\b")
+                  r"meia[ -]maratona|nusu marathon|ハーフ|ግማሽ ማራቶን|(?<!\d)21 ?k(m)?\b|\bhalf\b")
 FULL = re.compile(r"marathon|maraton|marato|マラソン|ማራቶን")
 
 
@@ -155,16 +159,25 @@ def athletes_to_match():
     return out
 
 
-def races_to_match():
-    """[(race id, name, folded name, folded city, distance)] for races near today."""
+def city_of(venue):
+    """'Boston, MA (USA)' -> 'Boston'; 'Alexander Stadium, Birmingham (GBR)' -> 'Birmingham'."""
+    parts = [p.strip() for p in re.sub(r"\s*\(.*$", "", venue or "").split(",") if p.strip()]
+    if len(parts) > 1 and re.match(r"^[A-Z]{2}$", parts[-1]):
+        parts.pop()  # a US state
+    return parts[-1] if parts else ""
+
+
+def races_to_match(aliases=None):
+    """[(race id, name, folded name, [folded city names], distance)] for races near today."""
     today = wa.today_date()
     lo = (today - datetime.timedelta(days=RACES_BACK)).isoformat()
     hi = (today + datetime.timedelta(days=RACES_AHEAD)).isoformat()
     out = []
     for r in wa.all_races():
         if lo <= r["startDate"] <= hi:
-            city = re.sub(r"\s*\(.*$", "", r.get("venue") or "").split(",")[0].strip()
-            out.append((r["id"], r["name"], fold(r["name"]), fold(city), r.get("distance")))
+            city = city_of(r.get("venue"))
+            cities = [fold(c) for c in [city] + list((aliases or {}).get(city) or []) if c]
+            out.append((r["id"], r["name"], fold(r["name"]), cities, r.get("distance")))
     return out
 
 
@@ -173,34 +186,51 @@ def words_in(text):
 
 
 def distance_named(distance, text):
-    """Whether the text names a race of this distance code (marathon, half-marathon, 10km...)."""
+    """Whether the text names a race of this distance code (marathon, half-marathon, 10km...).
+    Digits may follow a Japanese word directly, so only another digit may not precede them."""
     if distance == "half-marathon":
         return bool(HALF.search(text))
     if distance == "marathon":
         return bool(FULL.search(HALF.sub(" ", text)))
     m = re.match(r"^(\d+)km$", distance or "")
-    return bool(m and re.search(r"\b%s ?k(m|ms)?\b" % m.group(1), text))
+    return bool(m and re.search(r"(?<!\d)%s ?k(m|ms)?\b" % m.group(1), text))
 
 
-def city_with_distance(city, distance, text, title):
+def city_with_distance(city, named, text, title):
     """The city named, and a word for the race's distance in the title or close to the
-    city ("in Valencia ... the 10 km in Bangkok", deep in a summary, is no 10K Valencia)."""
+    city ("in Valencia ... the 10 km in Bangkok", deep in a summary, is no 10K Valencia).
+    'named' tests a text for the race's distance."""
+    # scripts without spaces between words (Japanese, Amharic prefixes) have no word edges
+    pattern = r"\b%s\b" % re.escape(city) if city.isascii() else re.escape(city)
     found = False
-    for m in re.finditer(r"\b%s\b" % re.escape(city), text):
+    for m in re.finditer(pattern, text):
         found = True
-        if distance_named(distance, text[max(0, m.start() - NEAR):m.end() + NEAR]):
+        if named(text[max(0, m.start() - NEAR):m.end() + NEAR]):
             return True
-    return found and distance_named(distance, title)
+    return found and named(title)
 
 
-def tag(item, people, races, keywords):
+def tag(item, people, races, keywords, subject=(), dedicated=False):
+    """The athletes and races an item names, and whether it has a keyword of its language.
+    'subject': the discipline's keywords in every language, asked of 'multi' meetings
+    unless the source covers nothing but the discipline ('dedicated')."""
     title = fold(item.get("title") or "")
     text = fold("%s %s" % (item.get("title") or "", item.get("summary") or ""))
     words = words_in(text)
     athletes = [{"id": aid, "name": name} for aid, name, family, given in people
                 if all(f in words for f in family) and any(g in words for g in given)]
-    found = [rid for rid, name, fname, city, distance in races
-             if fname in text or (city and len(city) > 3 and city_with_distance(city, distance, text, title))]
+
+
+    def on_subject(t):
+        return dedicated or any(k in t for k in subject)
+
+    found = []
+    for rid, name, fname, cities, distance in races:
+        multi = distance == "multi"
+        named = on_subject if multi else (lambda t, d=distance: distance_named(d, t))
+        if (fname in text and (not multi or on_subject(text))) or any(
+                (len(c) > 3 or not c.isascii()) and city_with_distance(c, named, text, title) for c in cities):
+            found.append(rid)
     return athletes, found, any(fold(k) in text for k in keywords)
 
 
@@ -211,6 +241,16 @@ def week_of(day):
     return "%04d-W%02d" % day.isocalendar()[:2]
 
 
+def coverage(items):
+    """Print which races of the window have a press item from race day on (a possible report)."""
+    lo = (wa.today_date() - datetime.timedelta(days=RACES_BACK)).isoformat()
+    run = [r for r in wa.all_races() if lo <= r["startDate"] and r["endDate"] <= wa.today()]
+    without = [r["name"] for r in run
+               if not any(r["id"] in (i.get("races") or []) and i["date"] >= r["endDate"] for i in items)]
+    print("Race coverage: %d of %d races run in the last %d days have a press item%s" % (
+        len(run) - len(without), len(run), RACES_BACK, "; none for: " + ", ".join(without) if without else ""))
+
+
 def main():
     reg = wa.load_json(REGISTER)
     if not reg:
@@ -218,7 +258,9 @@ def main():
         return 0
     keep_from = (wa.today_date() - datetime.timedelta(days=reg.get("keep_days", 21))).isoformat()
     stored = wa.load_json(INDEX) or {}
-    people, races = athletes_to_match(), races_to_match()
+    people, races = athletes_to_match(), races_to_match(reg.get("race_aliases"))
+    subject = sorted(set(fold(k) for words in (reg.get("keywords") or {}).values() for k in words))
+    dedicated = set(s["id"] for s in reg["sources"] if s.get("match") == "all")
     by_url = {}
     for it in stored.get("items") or []:
         if (it.get("date") or "") >= keep_from:
@@ -246,7 +288,7 @@ def main():
                     "summary": plain(e["summary"], SUMMARY_CHARS)}
             if item["date"] < keep_from:
                 continue
-            athletes, found, running = tag(item, people, races, keywords)
+            athletes, found, running = tag(item, people, races, keywords, subject, src["id"] in dedicated)
             mode = src.get("match", "running")
             if mode == "all" or athletes or found or (mode == "running" and running):
                 item["athletes"], item["races"] = athletes, found
@@ -267,7 +309,7 @@ def main():
     for item in by_url.values():
         item.setdefault("firstSeen", wa.today())   # stored before 'firstSeen' existed
         kw = (reg.get("keywords") or {}).get(item.get("language"), [])
-        item["athletes"], item["races"], _ = tag(item, people, races, kw)
+        item["athletes"], item["races"], _ = tag(item, people, races, kw, subject, item["source"] in dedicated)
     items = sorted(by_url.values(), key=lambda i: (i.get("date") or "", i["source"]), reverse=True)
     wa.save_json(INDEX, {
         "updated": wa.today(),
@@ -287,6 +329,7 @@ def main():
         "sources": dict((sid, dict(st, new=sum(1 for i in new if i["source"] == sid))) for sid, st in status.items()),
         "items": new,
     })
+    coverage(items)
     named = sum(1 for i in items if i["athletes"])
     print("Press index: %d items from the last %d days (%d naming athletes in focus, %d naming races near today); "
           "%d of %d feeds read%s; %d new this week (%s)." % (len(items), reg.get("keep_days", 21), named,

@@ -173,8 +173,10 @@ running uses 07:00 and 19:00.
 ## 4. Research specifics
 
 - **Race reports.**
-  - World Athletics covers Gold meetings and championships; the Race Walking Tour's stories
-    (content-API tag `reports_tag`) are listed in `RaceWalking/data/reports_index.json`.
+  - World Athletics' own reports cannot be read since 22 Dec 2026. Reports come from Marcia
+    dal Mondo, federations (USATF, RFEA, FIDAL), championship organisers and national
+    press, found through the press reader (`RaceWalking/config/press_sources.json`) and one
+    search per race.
   - Smaller meetings often have none. Write no file then.
   - Times at a meeting with several events: give each event in `story` (women and men),
     half marathon and marathon first.

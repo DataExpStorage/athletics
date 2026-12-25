@@ -1,0 +1,29 @@
+{
+ "raceId": 7231428,
+ "title": "XXXIX Gran Premio Internacional de Marcha Cantones de A Coruña – La Coruna",
+ "source": "https://marciadalmondo.com/results/2026/xxxix-gran-premio-internacional-de-marcha-cantones-de-a-coruna-la-coruna/",
+ "publisher": "Marcia dal Mondo (reprinting World Athletics)",
+ "reliability": "reported",
+ "other_sources": ["https://www.record.com.mx/historia/alegna-gonzalez-confirma-su-dominio-con-oro-en-la-coruna-2026052415381536533"],
+ "published": "2026-05-23",
+ "written": "2026-12-25",
+ "weather": "Windless, according to women's winner Alegna González.",
+ "story": {
+  "W": "Half marathon: Antía Chamosa went out alone and led by 22 seconds at 5 km (22:07) before the chasing favourites caught her at about 50:45. Alegna González then raised the pace from lap 15, a 4:14 lap dropped María Pérez and Alejandra Ortega, and Sofia Fiorini held on until about 1.4 km from the finish. González closed with a 4:06 kilometre and won in 1:32:24, 12 seconds ahead of Fiorini, with Pérez third.",
+  "M": "Half marathon: after a steady start, Paul McGrath and then Haifeng QIAN each had a spell in front, and the leaders passed 10 km in 39:59. Shengji SHI attacked with a 3:48 15th lap followed by a 3:46, which only Chenjie LI and Keisuke HARA could answer at first. Shi broke clear of Li at around 1:06:30 and won in 1:23:23, two seconds ahead, with Hara third."
+ },
+ "performances": [
+  {"name": "Alegna GONZÁLEZ", "gender": "W", "note": "Won in 1:32:24, her first Cantones title after several podiums there, a week after winning in Rio Maior."},
+  {"name": "Sofia FIORINI", "gender": "W", "note": "Second in 1:32:36; the last to stay with González."},
+  {"name": "María PÉREZ", "gender": "W", "note": "Third in 1:32:51 on her competitive half marathon debut; dropped when González accelerated."},
+  {"name": "Antia CHAMOSA", "gender": "W", "note": "Led alone for much of the first part of the race and finished 11th."},
+  {"name": "Shengji SHI", "gender": "M", "note": "Won in 1:23:23 at 19; the first Chinese winner in A Coruña since 2016."},
+  {"name": "Chenjie LI", "gender": "M", "note": "Second in 1:23:25 after staying with Shi through the decisive surge."},
+  {"name": "Keisuke HARA", "gender": "M", "note": "Third in 1:23:52."},
+  {"name": "Caio BONFIM", "gender": "M", "note": "The world 20 km champion dropped back soon after 3 km, then held a steady pace and moved up late to fourth in 1:24:08."},
+  {"name": "Paul MCGRATH", "gender": "M", "note": "Took the lead about 25 minutes in and opened a small gap for a couple of laps before being caught; finished 12th."}
+ ],
+ "dnf": [
+  {"name": "Julio César SALAZAR", "gender": "M", "note": "Did not finish, as reported by Récord; no reason given."}
+ ]
+}

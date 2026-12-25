@@ -236,6 +236,9 @@ def build_reports(index):
     out = {}
     for f in sorted(glob.glob(os.path.join(wa.DATA, "reports", "*.json"))):
         d = wa.load_json(f)
+        # reports written before 22 Dec 2026 all summarise World Athletics' own
+        d.setdefault("publisher", "World Athletics")
+        d.setdefault("reliability", "official")
         for key in ("performances", "dnf"):
             for p in d.get(key, []):
                 p["id"] = p.get("athleteId") or find_athlete(index, p.get("gender"), p["name"])

@@ -65,7 +65,7 @@ def main():
                                    "annulled": [x for x in rows if x.get("dq")]})
         rep = reports.get(str(r["id"]))
         if rep:
-            item["report"] = dict((k, rep.get(k)) for k in ("title", "source", "weather", "story", "performances", "dnf")
+            item["report"] = dict((k, rep.get(k)) for k in ("title", "publisher", "reliability", "source", "weather", "story", "performances", "dnf")
                                   if rep.get(k))
         if r.get("prize"):
             item["prize"] = r["prize"]

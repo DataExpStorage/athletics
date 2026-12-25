@@ -33,9 +33,10 @@ below, wherever they are, is fine.
 4. Stage-specific judgement:
    - `reports`: winners, places and times named in `story` and `performances` agree with
      `<root>data/results/<raceId>.json` (a report's different figure may follow in brackets;
-     an unmarked difference is a note, a wrong winner is a failure). `source` is a
-     worldathletics.org address unless `title` says the summary is not from a World
-     Athletics report. An entry in `<root>data/reports_searched.json` lists what was looked at.
+     an unmarked difference is a note, a wrong winner is a failure). `publisher` fits the
+     address in `source`; `reliability` is `official` only for the organiser or a
+     federation about its own race, and `unconfirmed` for an aggregator. The summary tells
+     more than the results alone. An entry in `<root>data/reports_searched.json` lists what was looked at.
    - `prize-money`: amounts are in the race's own currency, not converted; the source
      plausibly is the race's own table for this year. A `searched` entry holds no
      amounts, and its `note` agrees with its `outcome`.

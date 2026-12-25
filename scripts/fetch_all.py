@@ -53,7 +53,7 @@ STEPS = (
     ("fetch_rates.py", [], False, "exchange rates", False),
     ("fetch_integrity.py", [], False, "AIU decision tables", False),
 )
-SUMMARY_PREFIXES = ("Season ", "Results:", "Top lists:", "Focus ", "Profiles kept", "Report index:", "Press index:",
+SUMMARY_PREFIXES = ("Season ", "Results:", "Top lists:", "Focus ", "Profiles kept", "Report index:", "Press index:", "Race coverage:",
                     "Exchange rates:", "AIU:", "WARNING:", "Could not read", "The first-instance")
 
 

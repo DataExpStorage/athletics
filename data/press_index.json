@@ -1,213 +1,555 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-25",
  "register": "config/press_sources.json",
- "keep_from": "2026-11-30",
+ "keep_from": "2026-12-04",
  "sources": {
   "letsrun": {
    "status": "ok",
    "listed": 10,
-   "kept": 6,
-   "newest": "2026-12-18",
-   "checked": "2026-12-21"
+   "kept": 5,
+   "newest": "2026-12-23",
+   "checked": "2026-12-25"
   },
   "athleticsweekly": {
    "status": "ok",
    "listed": 8,
-   "kept": 0,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "kept": 1,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   },
   "runnersworld": {
    "status": "ok",
    "listed": 50,
-   "kept": 1,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "kept": 0,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   },
   "runblogrun": {
    "status": "ok",
    "listed": 10,
-   "kept": 1,
-   "newest": "2026-12-20",
-   "checked": "2026-12-21"
+   "kept": 3,
+   "newest": "2026-12-25",
+   "checked": "2026-12-25"
   },
   "tfn": {
    "status": "ok",
    "listed": 10,
    "kept": 2,
-   "newest": "2026-12-18",
-   "checked": "2026-12-21"
+   "newest": "2026-12-23",
+   "checked": "2026-12-25"
   },
   "marathonhandbook": {
    "status": "ok",
    "listed": 10,
-   "kept": 10,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "kept": 9,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   },
   "canadianrunning": {
    "status": "ok",
    "listed": 9,
-   "kept": 3,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "kept": 0,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   },
   "fastrunning": {
    "status": "ok",
    "listed": 10,
    "kept": 2,
    "newest": "2026-12-06",
-   "checked": "2026-12-21"
+   "checked": "2026-12-25"
   },
   "japanrunningnews": {
    "status": "ok",
    "listed": 25,
-   "kept": 8,
-   "newest": "2026-12-16",
-   "checked": "2026-12-21"
+   "kept": 10,
+   "newest": "2026-12-22",
+   "checked": "2026-12-25"
   },
   "athleticskenya": {
-   "status": "ok",
-   "listed": 10,
-   "kept": 5,
-   "newest": "2026-12-19",
-   "checked": "2026-12-21"
+   "status": "failed",
+   "error": "the feed declares a document type or entities - refused",
+   "checked": "2026-12-25"
   },
   "capitalfm": {
    "status": "ok",
    "listed": 10,
-   "kept": 7,
+   "kept": 5,
    "newest": "2026-12-08",
-   "checked": "2026-12-21"
+   "checked": "2026-12-25"
   },
   "standard": {
    "status": "ok",
    "listed": 30,
-   "kept": 1,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "kept": 2,
+   "newest": "2026-12-25",
+   "checked": "2026-12-25"
   },
   "kenyans": {
    "status": "ok",
    "listed": 20,
    "kept": 0,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   },
   "taifaleo": {
    "status": "ok",
    "listed": 10,
    "kept": 0,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "newest": "2026-12-25",
+   "checked": "2026-12-25"
   },
   "ethiopianrun": {
    "status": "ok",
    "listed": 10,
-   "kept": 0,
-   "newest": "2026-11-23",
-   "checked": "2026-12-21"
+   "kept": 1,
+   "newest": "2026-12-22",
+   "checked": "2026-12-25"
   },
   "fana": {
    "status": "ok",
    "listed": 10,
-   "kept": 0,
-   "newest": "2026-12-20",
-   "checked": "2026-12-21"
+   "kept": 1,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   },
   "rikujyokyogi": {
    "status": "ok",
    "listed": 50,
-   "kept": 4,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "kept": 8,
+   "newest": "2026-12-25",
+   "checked": "2026-12-25"
   },
   "marca": {
    "status": "ok",
    "listed": 50,
-   "kept": 19,
-   "newest": "2026-12-20",
-   "checked": "2026-12-21"
+   "kept": 17,
+   "newest": "2026-12-23",
+   "checked": "2026-12-25"
   },
   "as": {
    "status": "ok",
    "listed": 27,
-   "kept": 9,
-   "newest": "2026-12-20",
-   "checked": "2026-12-21"
+   "kept": 7,
+   "newest": "2026-12-23",
+   "checked": "2026-12-25"
   },
   "runnersworld_es": {
    "status": "ok",
    "listed": 45,
    "kept": 3,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   },
   "corricolari": {
    "status": "ok",
    "listed": 10,
-   "kept": 1,
-   "newest": "2026-12-17",
-   "checked": "2026-12-21"
+   "kept": 0,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   },
   "atleticalive": {
    "status": "ok",
    "listed": 10,
-   "kept": 0,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "kept": 1,
+   "newest": "2026-12-25",
+   "checked": "2026-12-25"
   },
   "queenatletica": {
    "status": "ok",
    "listed": 10,
    "kept": 0,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "newest": "2026-12-25",
+   "checked": "2026-12-25"
   },
   "urun": {
    "status": "ok",
    "listed": 10,
-   "kept": 3,
-   "newest": "2026-12-17",
-   "checked": "2026-12-21"
+   "kept": 1,
+   "newest": "2026-12-22",
+   "checked": "2026-12-25"
   },
   "jogging_intl": {
    "status": "ok",
    "listed": 10,
-   "kept": 5,
+   "kept": 4,
    "newest": "2026-12-15",
-   "checked": "2026-12-21"
+   "checked": "2026-12-25"
   },
   "leichtathletik": {
    "status": "ok",
    "listed": 25,
    "kept": 1,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "newest": "2026-12-25",
+   "checked": "2026-12-25"
   },
   "runnersworld_de": {
    "status": "ok",
    "listed": 20,
    "kept": 0,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "newest": "2026-12-23",
+   "checked": "2026-12-25"
   },
   "contrarelogio": {
    "status": "ok",
    "listed": 10,
-   "kept": 4,
-   "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "kept": 2,
+   "newest": "2026-12-23",
+   "checked": "2026-12-25"
   },
   "portugalrunning": {
    "status": "ok",
    "listed": 30,
    "kept": 0,
    "newest": "2026-12-21",
-   "checked": "2026-12-21"
+   "checked": "2026-12-25"
+  },
+  "germanroadraces": {
+   "status": "ok",
+   "listed": 20,
+   "kept": 5,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
+  },
+  "rrw": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 1,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
+  },
+  "fatmarathoner": {
+   "status": "ok",
+   "listed": 10,
+   "kept": 4,
+   "newest": "2026-12-24",
+   "checked": "2026-12-25"
   }
  },
  "items": [
+  {
+   "source": "standard",
+   "language": "en",
+   "title": "How Sabastian Sawe's historic sub-two hour record redefined marathon running in 2026",
+   "url": "https://www.standardmedia.co.ke/sports/article/2001564801/how-sabastian-sawe-s-historic-sub-two-hour-record-redefined-marathon-running-in-2026",
+   "date": "2026-12-24",
+   "summary": "Sabastian Sawe powered to a marathon World Record of 1:59:30, which was the first sub-two-hour triumph in a legal competition.",
+   "athletes": [
+    {
+     "id": "14833335",
+     "name": "Sabastian Kimaru SAWE"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "今江勇人、菊地駿弥、小池莉希らがエントリー 女子は髙橋優菜、中野円花らが出場予定／大阪ハーフ",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226290",
+   "date": "2026-12-24",
+   "summary": "大阪ハーフマラソンの主催者が12月24日、来年1月31日に行われる「2027大阪ハーフマラソン」のエントリー選手を発表した。 招待選手には男女200人以上がエントリー。男子では、23年アジア選手権代表の 今江勇人 （GMOインターネットグループ）をはじめ、1時間0分台のベストを持つ菊地駿弥（中国電力）や、ベテランの鎧坂哲哉（旭化成）、 坂東悠汰 （富士通）、前回2位の秋山清仁（愛知製鋼）が登録した。 学生では創価大から小池莉希、織橋巧、榎木凜太朗らが出場を予定する。 女子では世界ロードラニング選手権ハーフ代表の髙橋優菜（しまむら）やドーハ世界選手権出場の 中野円花 （岩谷産業）といった代表経験者に、西出優月（ダイハツ）、平島美来（天満屋グループ）、渡邉桃子（天満屋）らが名を連ねた。 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "大阪国際女子マラソンに前田穂南、矢田みくにがエントリー!! ペースメーカーは田中希実＆山本有真が担当",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226282",
+   "date": "2026-12-24",
+   "summary": "大阪国際女子マラソンの主催者は12月24日、第46回大阪国際女子マラソン（27年1月31日）のエントリー選手を発表した。 招待選手は国内外のトップ選手11名が登録され、24年大会で2時間18分59秒の日本記録を樹立した 前田穂南 （天満屋グループ）がエントリーした。前田は、25年のベルリンでは2時間24分36秒をマーク。26年の名古屋ウィメンズでは強風などの悪コンディションに力を発揮できず2時間31分21秒で21位に止まっている。3年ぶりとなる大阪で再起を誓う。 前回大会で2時間19分57秒の日本歴代6位、初マラソン日本最高記録をマークした 矢田みくに （エディオン）は2年連続の出場。銅メダルを獲得した9月の名古屋アジア大会以来のレースに臨む。 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Spanish Olympian Breaks His Back When Nearly 400 Pounds Fall on Him in the Gym",
+   "url": "https://marathonhandbook.com/adrian-ben-spinal-fracture-gym-accident/",
+   "date": "2026-12-24",
+   "summary": "Adrián Ben, the 2023 European indoor 800m champion, expects to be unable to run for two to three months and will miss the whole indoor season, including a home European Indoor Championships in Valencia. The post Spanish Olympian Breaks His Back When Nearly 400 Pounds Fall on Him in the Gym appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Athletics South Africa Will Put the 100th Comrades Marathon on Its National Calendar",
+   "url": "https://marathonhandbook.com/comrades-marathon-athletics-south-africa/",
+   "date": "2026-12-24",
+   "summary": "Four months after refusing to sanction the June 13 centenary, the federation has opened talks with the race and says no runner, club or official will lose out for taking part. The post Athletics South Africa Will Put the 100th Comrades Marathon on Its National Calendar appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Taipei Marathon Bans Korean Fitness Influencer Who Claimed a Sub-3 Finish",
+   "url": "https://marathonhandbook.com/taipei-marathon-influencer-sub-3-badge-ban/",
+   "date": "2026-12-24",
+   "summary": "His chip registered only at the start and the finish of a run that showed 2:39 on the race clock and 1:59:20 on the timing system. Organizers have cancelled his result and want his medal back. The post Taipei Marathon Bans Korean Fitness Influencer Who Claimed a Sub-3 Finish appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [
+    7235584
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "How Deirdre Keane Ran 8 Marathons While Pregnant",
+   "url": "https://marathonhandbook.com/how-deirdre-keane-ran-8-marathons-while-pregnant/",
+   "date": "2026-12-24",
+   "summary": "Deirdre Keane ran eight marathons in 2026 while pregnant. That was never the plan. Keane was 37 when she married fellow marathoner Brian Innes in November 2025. An experienced and accomplished runner who had won the 2023 World Marathon Challenge (7 marathons, 7 continents, 7 days), Keane wanted to complete all 7 World Marathon Majors ... Read more The post How Deirdre Keane Ran 8 Marathons While ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "How Long Should a Marathon Training Plan Be?",
+   "url": "https://marathonhandbook.com/how-long-should-a-marathon-training-plan-be/",
+   "date": "2026-12-24",
+   "summary": "Watch or listen to the latest episode of the Marathon Handbook Podcast below. More From The Marathon Handbook Podcast The post How Long Should a Marathon Training Plan Be? appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Ciara Mageean Will Be Honored With a Memorial 1,500m in Boston",
+   "url": "https://marathonhandbook.com/ciara-mageean-memorial-1500m-boston/",
+   "date": "2026-12-24",
+   "summary": "The women's 1,500m at the New Balance Indoor Grand Prix on Feb. 6 will carry the name of the Irish runner, who signed with New Balance at 18 and set two Irish indoor records at the meet. The post Ciara Mageean Will Be Honored With a Memorial 1,500m in Boston appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "The NCAA Cross Country Programs With the Most to Lose Under the International Athlete Cap",
+   "url": "https://marathonhandbook.com/ncaa-cross-country-international-cap-teams-affected/",
+   "date": "2026-12-24",
+   "summary": "Twenty-five of the 64 teams at this fall's NCAA Championships raced more international runners than a full roster could carry from 2029. Marathon Handbook checked the hometown of all 446 runners to find them. The post The NCAA Cross Country Programs With the Most to Lose Under the International Athlete Cap appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "Ryan Montgomery Breaks the American 100-Mile Track Record in a 24-Hour World Record Attempt",
+   "url": "https://marathonhandbook.com/ryan-montgomery-100-mile-american-track-record/",
+   "date": "2026-12-24",
+   "summary": "The 32-year-old ran 11:23:44 in Phoenix on Saturday, taking 17 minutes off Zach Bitter's mark from 2015, and was 41 minutes ahead of world record pace when he reached 100 miles. The post Ryan Montgomery Breaks the American 100-Mile Track Record in a 24-Hour World Record Attempt appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "germanroadraces",
+   "language": "en",
+   "title": "Battocletti läuft beim 52. BOclassic Südtirol 2026 um den vierten Sieg in Serie – Hannes Kröss",
+   "url": "https://news.germanroadraces.de/battocletti-laeuft-beim-52-boclassic-suedtirol-2026-um-den-vierten-sieg-in-serie-hannes-kroess/",
+   "date": "2026-12-24",
+   "summary": "Bozen, 23. Dezember 2026 – Nadia Battocletti startet am Donnerstag, 31. Dezember, beim BOclassic Südtirol. Die 26-jährige Trentinerin hat die vergangenen drei Ausgaben gewonnen und kann beim 50. Frauen-Eliterennen gleich doppelt Geschichte schreiben. Mit einem weiteren Sieg würde sie den Rekord der Äthiopierin Berhane Adere einstellen und als erste Läuferin viermal in Folge in Bozen gewinnen. ...",
+   "athletes": [
+    {
+     "id": "14700830",
+     "name": "Nadia BATTOCLETTI"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "fana",
+   "language": "am",
+   "title": "ትዕግስት አሰፋ የ2026 የአፍሪካ የዓመቱ ምርጥ አትሌት በመሆን በቀዳሚነት ተቀመጠች",
+   "url": "https://www.fanamc.com/archives/328500?utm_source=rss&utm_medium=rss&utm_campaign=%25e1%2589%25b5%25e1%258b%2595%25e1%258c%258d%25e1%2588%25b5%25e1%2589%25b5-%25e1%258a%25a0%25e1%2588%25b0%25e1%258d%258b-%25e1%258b%25a82026-%25e1%258b%25a8%25e1%258a%25a0%25e1%258d%258d%25e1%2588%25aa%25e1%258a%25ab-%25e1%258b%25a8%25e1%258b%2593%25e1%2588%2598%25e1%2589%25b1-%25e1%2588%259d%25e1%2588%25ad%25e1%258c%25a5",
+   "date": "2026-12-24",
+   "summary": "አዲስአበባ፣ ታህሳስ 15፣ 2019 (ኤፍ ኤም ሲ) በ2026 የአፍሪካ አትሌቲክስ ኢትዮጵያውያን ከፍተኛ ውጤት በማስመዝገብ የዓመቱ ምርጥ አትሌቶችና አሰልጣኞች ዘርፍ ቀዳሚ ደረጃን አግኝተዋል። በዚህም ትዕግስት አሰፋ በሴት አትሌቶች ዘርፍ የ2026 የአፍሪካ የዓመቱ ምርጥ አትሌት በመሆን በቀዳሚነት ተቀምጣለች። አትሌቷ በለንደን ማራቶን 2:15:41 በሆነ ሰዓት በሴቶች የዓለም ክብረወሰንን ከማሻሻል በተጨማሪ በበርሊን ማራቶንም 2:11:04 በሆነ ጊዜ ባለ ድል እንደሆነች […] The post ትዕግስት አሰፋ የ2026 የአፍሪካ የዓመቱ ምርጥ አትሌት በመሆን በቀዳሚነት ተቀመጠች appeared first on Welcome to Fana ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "atleticalive",
+   "language": "it",
+   "title": "BOclassic: Nadia Battocletti a Bolzano per un poker da record",
+   "url": "https://www.atleticalive.it/boclassic-nadia-battocletti-a-bolzano-per-un-poker-da-record/",
+   "date": "2026-12-24",
+   "summary": "di Alberto Bertolotto – Nadia Battocletti vuole scrivere un’altra pagina di storia. Stavolta non in occasione di una",
+   "athletes": [
+    {
+     "id": "14700830",
+     "name": "Nadia BATTOCLETTI"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "runblogrun",
+   "language": "en",
+   "title": "From 58:06 in Copenhagen to Central Park Gold: How Andreas Almgren Conquered 2026",
+   "url": "https://www.runblogrun.com/2026/12/andreas-almgren-2026-copenhagen-to-nyc-marathon.html",
+   "date": "2026-12-23",
+   "summary": "Editor’s notes: Andreas Almgren has had a fantastic 2026. This writer has been following Andreas since he burst onto the scene in 2018 as an 800m runner. In 2025, while I was in Apeldoorn for the European Indoors, I watched Andreas run the 3,000 meters. His 2024 season was impressive, with a sub-27-minute 10,000 meters […]",
+   "athletes": [
+    {
+     "id": "14460738",
+     "name": "Andreas ALMGREN"
+    }
+   ],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "runblogrun",
+   "language": "en",
+   "title": "Jess McClain’s Remarkable 2026: From Boston American Record to NYC Marathon Runner-Up",
+   "url": "https://www.runblogrun.com/2026/12/jess-mcclain-2026-boston-record-nyc-marathon-runner-up.html",
+   "date": "2026-12-23",
+   "summary": "Editor’s notes: Jess McClain captured the attention of many athletic fans with her brilliant 4th-place finish at the 2024 U.S. Olympic Trials. Unsponsored, Brooks, her former sponsor, quickly and nimbly moved to pick this amazing athlete back up as a brand ambassador. Jess McClain is the real thing. I believe it now, and I’ll keep […]",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "runblogrun",
+   "language": "en",
+   "title": "From Naples to New York: How Yemane Crippa Built a Landmark 2026",
+   "url": "https://www.runblogrun.com/2026/12/yemane-crippa-2026-naples-to-new-york.html",
+   "date": "2026-12-23",
+   "summary": "Editor’s notes: This writer met Yemane Crippa in 2019 at the Milan Marathon in April 2019. I worked with the race organizers to promote the race worldwide. Yemane was at the finish, and we met. I complimented him on his great performances in Europe, and he told me he planned to move to the marathon. […]",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "rrw",
+   "language": "en",
+   "title": "Senior Account Manager, Partnerships at the San Francisco Marathon",
+   "url": "https://rrm.com/2026/jobs/senior-account-manager-partnerships-at-the-san-francisco-marathon/",
+   "date": "2026-12-23",
+   "summary": "The San Francisco Marathon Seeks Senior Account Manager, Partnerships December 16, 2026 The San Francisco Marathon Employment: Full-time, permanent, year-round Location: Remote-first, within driving distance of San Francisco Salary: $125,000 annually + benefits package Help shape the next chapter of an iconic San Francisco event. We’re looking for an experienced, relationship-driven professional ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marathonhandbook",
+   "language": "en",
+   "title": "2026 Mailbag: How to Get Your Partner Into Running?",
+   "url": "https://marathonhandbook.com/2026-mailbag-how-to-get-your-partner-into-running/",
+   "date": "2026-12-23",
+   "summary": "Watch or listen to the latest episode of For Better Or For Worse below. More From For Better Or For Worse The post 2026 Mailbag: How to Get Your Partner Into Running? appeared first on Marathon Handbook .",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "fatmarathoner",
+   "language": "en",
+   "title": "Beatrice Chebet Is Coming to Mumbai in the Middle of Her Comeback",
+   "url": "https://fatmarathoner.com/beatrice-chebet-mumbai-marathon-ambassador/",
+   "date": "2026-12-23",
+   "summary": "Photo: Erik van Leeuwen (bron: Wikipedia), GFDL, via Wikimedia Commons Beatrice Chebet, the Olympic and world champion at 5,000m and 10,000m, is the international event ambassador for the Tata Mumbai Marathon on 17 January 2027. Mumbai gets her at an interesting moment. Her son was born in June, she sat out the whole 2026 season ... Read more This article originally appeared on FatMarathoner — ...",
+   "athletes": [],
+   "races": [
+    7249376
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "athleticsweekly",
+   "language": "en",
+   "title": "Alfie Manthorpe: \"You've got to live like a 2:04 runner to run 2:04\"",
+   "url": "https://athleticsweekly.com/news/alfie-manthorpe-youve-got-to-live-like-a-204-runner-to-run-204-1040014587/",
+   "date": "2026-12-23",
+   "summary": "The British distance runner discusses his 2:09:57 marathon in Valencia, insights into his training block and why he wants to […]",
+   "athletes": [],
+   "races": [
+    7235578
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "マラソン・吉田祐也が結婚を発表「これからも感謝の気持ちを忘れず」",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226233",
+   "date": "2026-12-22",
+   "summary": "東京世界選手権男子マラソン代表の 吉田祐也 （GMOインターネットグループ）が12月22日、自身のインスタグラムで結婚したことを報告した。 吉田は埼玉県出身の29歳。青学大時代には箱根駅伝で区間新記録を樹立するなど活躍した。卒業後は競技を続けず、一般企業への就職が決まっていたが、卒業前の20年別府大分毎日マラソンで2時間8分30秒をマークして3位（日本人トップ）に入ったことを機に進路を変更。GMOインターネットグループに入社し、競技を続けることになった。 24年福岡国際マラソンでは2時間5分16秒の当時日本歴代3位となる好タイムで優勝。翌年の世界選手権代表に内定した。26年2月の別府大分毎日マラソンでも日本人トップとなり、名古屋アジア大会にも出場している。 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "箱根駅伝Stories／創価大・山口翔輝「今の力だと区間新が求められる」 小学生からの“武器”で好走連発",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226154",
+   "date": "2026-12-22",
+   "summary": "全日本大学駅伝でアンカーを担った山口翔輝。創価大史上最高の3位に貢献した 新春の風物詩・第103回箱根駅伝に挑む選手やチームにフォーカスする「箱根駅伝Stories」。学生三大駅伝最終決戦に向かうそれぞれの歩みや思いを紹介する。 少年野球で気がついた才能 創価大・山口翔輝（3年）が飛躍のシーズンを送っている。11月の全日本大学駅伝ではアンカーを担い、駒大と青学大を抜き去って、チーム史上最高の3位に大きく貢献。上尾ハーフでは日本人学生歴代6位の1時間0分29秒で2位に入った。 快進撃を支えているのが、大学2年時から取り組んでいるマラソンだ。今季はハーフマラソンで好走を連発。チーム随一のスタミナを誇る男は、3度目の箱根駅伝で「区間新記録」も視野に入れている。 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "rikujyokyogi",
+   "language": "ja",
+   "title": "中島佑気ジョセフ、福部真子、丸山優真ら参戦！大晦日オールスター体育祭に陸上から多数",
+   "url": "https://www.rikujyokyogi.co.jp/archives/226204",
+   "date": "2026-12-22",
+   "summary": "TBSは12月31日（木）に放送する「大晦日オールスター体育祭」の見どころを公開し、陸上からも多数出演することが明らかになった。 今年3年連続の放送となる同番組。競技を問わず世界で活躍するアスリートや海外からのゲストも参加し、同局の人気コンテンツ「SASUKE」や「モンスターボックス」、さらには「赤坂5丁目ミニマラソン」など、さまざまなスポーツ企画に挑戦する。 今年もNBAの八村塁（デンバー・ナゲッツ）が2年連続での参戦が決定するなど、国内外のアスリート、レジェンド選手など総勢59名が出演する。 陸上界からは、男子400m日本記録保持者の 中島佑気ジョセフ （富士通）、女子100mハードルの 福部真子 （長谷川体育施設）、男子十種競技の 丸山優真 （住友電工）、女子棒高跳の 諸田実咲 ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "marca",
+   "language": "es",
+   "title": "La 'Armada' española se apunta a la Vallecana, con Ramos, Rojo, Carro y Las Heras",
+   "url": "https://www.marca.com/atletismo/san-silvestre-vallecana/2026/12/22/armada-espanola-apunta-vallecana-ramos-rojo-carro-ben-heras.html",
+   "date": "2026-12-22",
+   "summary": "Jesús Ramos y Aarón Las Heras defenderán los puestos de podio logrados en la pasada edición de la prueba Internacional, el mejor 10K del mundo",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Saitama Sakae Boys Win National School Ekiden in Last 100 m for First Title in 39 Years",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/saitama-sakae-boys-win-national-school.html",
+   "date": "2026-12-22",
+   "summary": "Saitama Sakae H.S. overtook Saku Chosei H.S. at the very end of the anchor stage to win the National High School Boys Ekiden for the first time in 39 years, only its 2nd national title in the event's 77-year history.Running inside the top 3 the entire way, Saitama Sakae moved into 1st when 3rd-year Naoki Yanagimoto dropped a stage-winning run on the 6th of the race's 7 stages. Starting 22 seconds",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "ethiopianrun",
+   "language": "en",
+   "title": "GREAT ETHIOPIAN RUN LAUNCHES THE 2027 DISCOVER ETHIOPIA CLASSICS SERIES UNDER THE THEME “SHERSHIR BERUCHA” (RUNNING GETAWAY)",
+   "url": "https://ethiopianrun.org/2026/12/22/great-ethiopian-run-launches-the-2027-discover-ethiopia-classics-series-under-the-theme-shershir-berucha-running-getaway/",
+   "date": "2026-12-22",
+   "summary": "Addis Ababa, Ethiopia — December 22, 2026: Great Ethiopian Run today officially launched its 2027 Discover Ethiopia Classics running series, bringing together sport, tourism, and community celebration across six cities nationwide. Held under the theme Shershir Berucha (Running Getaway), this year’s season is organized in close partnership with the Ministry of Youth and Sports and […] The post ...",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
   {
    "source": "standard",
    "language": "en",
@@ -227,7 +569,9 @@
    "date": "2026-12-21",
    "summary": "世界陸連（WA）ロードレース・ゴールドラベルのワールド25Kコルカタが12月20日、インドの同地で開催され、男子はG.G.ゲアイ（タンザニア）が1時間12分02秒で、女子はM.アレマイェフ（エチオピア）が1時間18分58秒で制した。 男子優勝のゲアイはオレゴン世界選手権マラソン7位の30歳。今年のベルリンマラソンでは3位に入っている。女子を制したアレマイェフは現在20歳。今年の世界ロードランニング選手権でハーフマラソン11位となっている。 同じく20日、タイのハーフマラソン大会バンセーン21が行われ、男子はC.キプリモ（ケニア）が1時間2分46秒で制覇。女子はL.チェムング（ケニア）が1時間9分40秒で制した。",
    "athletes": [],
-   "races": [],
+   "races": [
+    7238774
+   ],
    "firstSeen": "2026-12-21"
   },
   {
@@ -307,6 +651,39 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Nagano Higashi Girls Break 30-Year-Old CR to Win 3rd-Straight National High School Ekiden",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/nagano-higashi-girls-break-30-year-old.html",
+   "date": "2026-12-21",
+   "summary": "The Nagano Higashi H.S. girls won Sunday's National High School Ekiden in Kyoto, running 1:05:57 for the 5-stage, 21.0975 km course. With their win Nagano Higashi became only the second team in history to three-peat, following a triple title by Saitama Sakae H.S. in 1995-1997. Nagano Higashi took the lead right from the start and led the entire way to the finish, a first in National High School",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "japanrunningnews",
+   "language": "en",
+   "title": "Akidor Wins 5th-Straight Sanyo Ladies Half, Njeri Wins 10 km",
+   "url": "https://japanrunningnews.blogspot.com/2026/12/akidor-wins-5th-straight-sanyo-ladies.html",
+   "date": "2026-12-21",
+   "summary": "The 45th Sanyo Ladies Road Race took place Sunday in Okayama on a course starting and finishing at City Light Stadium. In the half marathon, Margaret Akidor (Comodi Iida) won for the 5th year in a row, 20 seconds off her own course record from 2 years ago in 1:08:05. Mizuki Nishimura (Tenmaya) was the top Japanese finisher at 3rd in 1:09:45. In the 10 km, Tabitha Kamau Njeri (Mitsui Sumitomo",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "germanroadraces",
+   "language": "en",
+   "title": "Run Rome The Marathon 2027: Ausverkauft mit einer Rekordzahl von 50.000 Läufern",
+   "url": "https://news.germanroadraces.de/run-rome-the-marathon-2027-ausverkauft-mit-einer-rekordzahl-von-50-000-laeufern/",
+   "date": "2026-12-21",
+   "summary": "Die Strecke bietet erneut eine einzigartige Freiluftbühne: Vom Start an den Kaiserforen bis zum Ziel am Circus Maximus passieren die Läufer ikonische Sehenswürdigkeiten wie die Piazza Venezia, die Cestius-Pyramide, die Tiberufer, die Engelsburg, die Via della Conciliazione mit Blick auf den Petersdom.",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
    "source": "contrarelogio",
    "language": "pt",
    "title": "Bonfim e Gabriela Muniz estabelecem recordes brasileiros em Dublin",
@@ -316,6 +693,17 @@
    "athletes": [],
    "races": [],
    "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "contrarelogio",
+   "language": "pt",
+   "title": "Circuito CAIXA em Brasília tem inscrições na reta final",
+   "url": "https://contrarelogio.com.br/circuito-caixa-em-brasilia-tem-inscricoes-na-reta-final/",
+   "date": "2026-12-21",
+   "summary": "Prova será realizada em 10 de janeiro de 2027, na Esplanada dos Ministérios, com percursos de 5 km e 10 km. Vagas podem se esgotar antes do prazo previsto",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
   },
   {
    "source": "rikujyokyogi",
@@ -373,6 +761,91 @@
    "athletes": [],
    "races": [],
    "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "germanroadraces",
+   "language": "en",
+   "title": "44. schauinsland-reisen Rhein-Ruhr-Marathon am 2. Mai 2027 in Duisburg – Die Zeit läuft: Noch bis Silvester bei der Meldegebühr sparen",
+   "url": "https://news.germanroadraces.de/44-schauinsland-reisen-rhein-ruhr-marathon-am-2-mai-2027-in-duisburg-die-zeit-laeuft-noch-bis-silvester-bei-der-meldegebuehr-sparen/",
+   "date": "2026-12-20",
+   "summary": "Der schauinsland-reisen Rhein-Ruhr-Marathon wird vom Stadtsportbund Duisburg gemeinsam mit dem LC Duisburg veranstaltet. Haupt- und Titelsponsor des Duisburg-Laufs ist das gleichnamige Reiseunternehmen schauinsland-reisen.",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "fatmarathoner",
+   "language": "en",
+   "title": "Guangzhou Marathon 2026 Results: Woliyi Wins by One Second",
+   "url": "https://fatmarathoner.com/guangzhou-marathon-2026-results/",
+   "date": "2026-12-20",
+   "summary": "The coldest Guangzhou Marathon on record was settled by a single second. Ethiopia’s Sufaro Woliyi won the men’s race in 2:10:01, just ahead of North Korea’s Han Il Ryong, while Pak Sol Gyong led a North Korean podium sweep in the women’s race in 2:25:22. The 13th edition ran on Sunday 20 December 2026. Race: ... Read more This article originally appeared on FatMarathoner — India's running, ...",
+   "athletes": [
+    {
+     "id": "14825764",
+     "name": "Il Ryong HAN"
+    },
+    {
+     "id": "15159898",
+     "name": "Pak Sol GYONG"
+    },
+    {
+     "id": "15193094",
+     "name": "Sufaro WOLIYI"
+    }
+   ],
+   "races": [
+    7235586
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "fatmarathoner",
+   "language": "en",
+   "title": "Taipei Marathon 2026 Results: Belay Breaks Course Record in the Rain",
+   "url": "https://fatmarathoner.com/taipei-marathon-2026-results/",
+   "date": "2026-12-20",
+   "summary": "The 2026 Taipei Marathon was meant to be another fast morning on a flat Gold Label course. A cold front brought rain instead, and the women’s course record still fell. Tigist Gashaw Belay of Bahrain won in 2:22:43, beating the mark Gadise Mulu Demissie set a year ago, while Kenya’s Collins Kipkorir took the men’s ... Read more This article originally appeared on FatMarathoner — India's running, ...",
+   "athletes": [
+    {
+     "id": "14477333",
+     "name": "Tigist GASHAW"
+    },
+    {
+     "id": "14997361",
+     "name": "Collins Kipkirui KIPKORIR"
+    }
+   ],
+   "races": [
+    7235584
+   ],
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "source": "fatmarathoner",
+   "language": "en",
+   "title": "Bangsaen21 2026 Results: Kiplimo and Chemnung Win in Chon Buri",
+   "url": "https://fatmarathoner.com/bangsaen21-half-marathon-results-2026/",
+   "date": "2026-12-20",
+   "summary": "Race: Bangsaen21 Half Marathon, Chon Buri, Thailand (World Athletics Platinum Label road race) Date: Sunday 20 December 2026, 4:00 AM local start Men’s winner: Canton Kiplimo (KEN) 1:02:46 Women’s winner: Loice Chemnung (KEN) 1:09:39 Full results: RaceResult official results page Dolphine Omare ran faster than she did when she won Bangsaen21 last year, and she ... Read more This article ...",
+   "athletes": [
+    {
+     "id": "14590680",
+     "name": "Loice CHEMNUNG"
+    },
+    {
+     "id": "14758190",
+     "name": "Dolphine Nyaboke OMARE"
+    },
+    {
+     "id": "15271142",
+     "name": "Canton KIPLIMO"
+    }
+   ],
+   "races": [
+    7238772
+   ],
+   "firstSeen": "2026-12-25"
   },
   {
    "source": "canadianrunning",
@@ -435,6 +908,17 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "source": "germanroadraces",
+   "language": "en",
+   "title": "Domenika Mayer geht in Hannover 2027 auf Rekordjagd",
+   "url": "https://news.germanroadraces.de/domenika-mayer-geht-in-hannover-2027-auf-rekordjagd/",
+   "date": "2026-12-19",
+   "summary": "Für das größte Laufevent Niedersachsens liegen aktuell insgesamt schon knapp 29.000 Anmeldungen vor; wobei der Halbmarathon mit 14.000 Aktiven und der enercity Staffel-Marathon (900) bereits seit Wochen restlos ausgebucht sind.",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
+  },
+  {
    "source": "athleticskenya",
    "language": "en",
    "title": "Amanang’ole, Chepkwony strike Sh5 million at inaugural Sisibo Marathon",
@@ -488,6 +972,17 @@
    "athletes": [],
    "races": [],
    "firstSeen": "2026-12-21"
+  },
+  {
+   "source": "germanroadraces",
+   "language": "en",
+   "title": "53. Königsforst-Marathon am 14. März 2027 – nur noch wenige Startplätze – RUN GREEN – RUN HAPPY – Jochen Baumhof + Georg Husemann",
+   "url": "https://news.germanroadraces.de/53-koenigsforst-marathon-am-14-maerz-2027-nur-noch-wenige-startplaetze-run-green-run-happy/",
+   "date": "2026-12-18",
+   "summary": "Der Königsforst-Marathon bietet kurze Wege und eine Organisation von Läufern für Läufer, mit dem besonderen RUN GREEN - RUN HAPPY Nachhaltigkeitskonzept.",
+   "athletes": [],
+   "races": [],
+   "firstSeen": "2026-12-25"
   },
   {
    "source": "canadianrunning",
@@ -1313,125 +1808,6 @@
    "url": "https://capitalfm.africa/why-ruto-aide-wants-next-sports-cs-ps-to-be-an-athlete/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
    "date": "2026-12-04",
    "summary": "NAIROBI, Kenya, December 4, 2026 – President William Ruto’s aide Faruk Kibet has suggested that the next Sports Cabinet Secretary or Principal Secretary should be an athlete or footballer. Kibet…",
-   "athletes": [],
-   "races": [],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "urun",
-   "language": "fr",
-   "title": "Surfez sur votre prépa marathon pour performer sur 10 km",
-   "url": "https://www.u-run.fr/114318-surfez-sur-votre-prepa-marathon-pour-performer-sur-10-km",
-   "date": "2026-12-03",
-   "summary": "Quelque-soit la distance visée, le pic de forme, parce que c’est bien de cela qu’il s’agit, ne s’atteint pas en quelques semaines. Ce dernier demande une vraie planification avec l’alternance de périodes et de cycles d’entraînement, comme de récupération. Et c’est justement pour cette raison que la préparation pour une compétition peut parfois servir de […] The post Surfez sur votre prépa ...",
-   "athletes": [],
-   "races": [],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "marca",
-   "language": "es",
-   "title": "El maratón Valencia Trinidad Alfonso arranca con la mente puesta en el récord del mundo femenino",
-   "url": "https://www.marca.com/atletismo/2026/12/03/maraton-valencia-trinidad-alfonso-arranca-mente-puesta-record-mundo-femenino.html",
-   "date": "2026-12-03",
-   "summary": "Más de 36.500 corredores invadirán las calles de la ciudad y vivirán de cerca la lucha por el millón de euros entre Tesfay y Ngetich",
-   "athletes": [],
-   "races": [
-    7235578
-   ],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "marca",
-   "language": "es",
-   "title": "La maratón de París desvela su nuevo recorrido en su 50 aniversario",
-   "url": "https://www.marca.com/atletismo/2026/12/03/maraton-paris-desvela-nuevo-recorrido-50-aniversario.html",
-   "date": "2026-12-03",
-   "summary": "Por primera vez se desarrolla a ambos lados del Sena y estará \"más centrado en el corazón\" de la ciudad",
-   "athletes": [],
-   "races": [],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "jogging_intl",
-   "language": "fr",
-   "title": "Marathon de Paris 2027 : découvrez le nouveau parcours et ses 23 km inédits",
-   "url": "https://jogging-international.net/les-courses/marathon-de-paris-2027-decouvrez-le-nouveau-parcours-et-ses-23-km-inedits/",
-   "date": "2026-12-03",
-   "summary": "Pour sa 50e édition, le Marathon de Paris s’offre un nouveau tracé. Si les deux grands repères de la course restent inchangés, avec un départ sur les Champs-Élysées et une arrivée avenue Foch, le parcours va connaître plusieurs évolutions importantes. Avec une incursion notamment sur la rive gauche de la capitale ! C’était la grande […] L’article Marathon de Paris 2027 : découvrez le nouveau ...",
-   "athletes": [],
-   "races": [],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "japanrunningnews",
-   "language": "en",
-   "title": "Fukuoka, Hofu, Nationals and More - Weekend Preview",
-   "url": "https://japanrunningnews.blogspot.com/2026/12/fukuoka-hofu-nationals-and-more-weekend.html",
-   "date": "2026-12-03",
-   "summary": "We've been on the road the last week and a half, in Thailand for the Amazing Thailand Bangkok Marathon and a few days off, and now in Valencia. In Bangkok, the top Japanese performance came from Ayaka Shimoyamada (TT Runners) in the 10 km, where she made the podium at 5th in 36:43. Yuki Seto (Fujisan GX) had the best male performance in the 10 km at 7th in 30:28, with teammate Kaede Shinohara",
-   "athletes": [],
-   "races": [
-    7235578
-   ],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "capitalfm",
-   "language": "en",
-   "title": "Faith to move mountains: Track G.O.A.T Kipyegon ready to hit the road for more glory",
-   "url": "https://capitalfm.africa/faith-to-move-more-mountains-track-g-o-a-t-kipyegon-ready-to-hit-the-road-for-more-glory/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
-   "date": "2026-12-03",
-   "summary": "NAIROBI, Kenya, December 3, 2026 – Having conquered virtually every mountain middle-distance running has to offer, Faith Kipyegon is already looking past the track toward the grueling allure of the…",
-   "athletes": [],
-   "races": [],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "capitalfm",
-   "language": "en",
-   "title": "“We are not cheats,” Athletics Kenya respond to Frenchman’s claim over doping cases",
-   "url": "https://capitalfm.africa/we-are-not-cheats-athletics-kenya-respond-to-frenchmans-claim-over-doping-cases/?utm_source=rss&utm_medium=feed&utm_campaign=feed-athletics",
-   "date": "2026-12-03",
-   "summary": "NAIROBI, Kenya, December 3, 2026 – Athletics Kenya (AK) have dismissed comments from Frenchman Jimmy Gressier in which the world 10,000m champion claimed that the country’s success in the sport…",
-   "athletes": [],
-   "races": [],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "marca",
-   "language": "es",
-   "title": "El plusmarquista mundial de maratón tiene fracturas por estrés en ambas tibias y es baja indefinida",
-   "url": "https://www.marca.com/atletismo/2026/12/02/plusmarquista-mundial-maraton-fracturas-estres-ambas-tibias-baja-indefinida.html",
-   "date": "2026-12-02",
-   "summary": "Así lo ha revelado el agente del keniano Sabastian Sawe, que ahora no tiene fecha de regreso tras renunciar hace meses al Maratón de Berlín",
-   "athletes": [
-    {
-     "id": "14833335",
-     "name": "Sabastian Kimaru SAWE"
-    }
-   ],
-   "races": [],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "urun",
-   "language": "fr",
-   "title": "Surfez sur votre prépa semi pour performer sur 10 km",
-   "url": "https://www.u-run.fr/114308-surfez-sur-votre-prepa-semi-pour-performer-sur-10-km",
-   "date": "2026-12-01",
-   "summary": "Quelque-soit la distance visée, le pic de forme, parce que c’est bien de cela qu’il s’agit, ne s’atteint pas en quelques semaines. Ce dernier demande une vraie planification avec l’alternance de périodes et de cycles d’entraînement, comme de récupération. Et c’est justement pour cette raison que la préparation pour une compétition peut parfois servir de […] The post Surfez sur votre prépa semi ...",
-   "athletes": [],
-   "races": [],
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "source": "athleticskenya",
-   "language": "en",
-   "title": "Strict anti-doping deadlines set for World Championships hopefuls",
-   "url": "https://www.athleticskenya.or.ke/ak-sets-strict-anti-doping-deadlines-for-world-championships-hopefuls/",
-   "date": "2026-11-30",
-   "summary": "‎Kenyan athletes eyeing a place at the 2027 World Athletics Championships in Beijing have been put on a strict anti-doping timetable, with three unannounced out-of-competition tests which should have been completed by August 26, 2027 inorder to earn national…",
    "athletes": [],
    "races": [],
    "firstSeen": "2026-12-21"

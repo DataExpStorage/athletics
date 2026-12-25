@@ -1,0 +1,27 @@
+{
+ "raceId": 7241782,
+ "title": "Brillian Kipkoech sets new course record in Hamburg",
+ "source": "https://aims-worldrunning.org/articles/3014-brillian-kipkoech-sets-new-course-record-in-hamburg.html",
+ "publisher": "AIMS",
+ "reliability": "reported",
+ "other_sources": ["https://news.germanroadraces.de/?p=250448"],
+ "published": "2026-04-28",
+ "written": "2026-12-25",
+ "weather": "Described as perfect conditions.",
+ "story": {
+  "W": "A lead group of six formed, and by halfway (68:42) Brillian Kipkoech, Rebbeca Tanui and Marion Kibor had dropped their Ethiopian rivals. Kipkoech broke away shortly afterwards, kept extending her lead and won by 80 seconds in 2:17:05, 18 seconds under the course record.",
+  "M": "After a slow opening 5 km (15:00) the pace rose sharply, with about 20 men together at halfway (62:04) and at 30 km (1:28:35). Hunde Lechisa surged about 7 km from the finish but was caught and passed; Othmane El Goumri pulled clear with about 2 km left and won by 21 seconds, while Samuel Fitwi took the fight for second."
+ },
+ "performances": [
+  {"name": "Brillian Jepkorir KIPKOECH", "gender": "W", "note": "Won in 2:17:05, a course record and a personal best by almost seven minutes."},
+  {"name": "Rebbeca Sirwanei TANUI", "gender": "W", "note": "Second in 2:18:25 after going with Kipkoech until shortly after halfway."},
+  {"name": "Kasanesh BAZE", "gender": "W", "note": "Called Kasanesh Ayenew in the report. Third in 2:19:39.", "athleteId": "15049168"},
+  {"name": "Othmane EL GOUMRI", "gender": "M", "note": "Won in 2:04:24, a Moroccan record and the first Moroccan victory in the race's history."},
+  {"name": "Samuel FITWI SIBHATU", "gender": "M", "note": "Second in a personal best of 2:04:45."},
+  {"name": "Kennedy KIMUTAI", "gender": "M", "note": "Third in 2:04:56."},
+  {"name": "Hunde LECHISA", "gender": "M", "note": "Made the first big move about 7 km out; finished fourth in 2:05:01."},
+  {"name": "Bernard Kiprop KOECH", "gender": "M", "note": "Two-time Hamburg winner; lost the lead group with hamstring trouble and finished 15th in 2:08:10."},
+  {"name": "Davor Aaron BIENENFELD", "gender": "M", "note": "His 2:08:47 was reported as the fastest marathon debut by a German."}
+ ],
+ "dnf": []
+}

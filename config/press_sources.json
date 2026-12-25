@@ -1,7 +1,11 @@
 {
- "_about": "Press sources the news stage reads for road running (scripts/fetch_press.py reads every 'feed' source into data/press_index.json; the news stage reads 'page' sources itself; 'blocked' ones could not be read on the date in their note and are not tried). 'match' says which feed items are kept: 'names' only those naming an athlete in focus or a priority race, 'running' also those with a road-running word of their language ('keywords'), 'all' every item. 'grade' follows docs/DATA_GATHERING.md section 1. Social networks (Instagram, X, Facebook, TikTok, Strava, YouTube) cannot be read without a login (tested 21 Dec 2026) and are not listed. Plan: docs/plans/newsletter-broader-sources.md.",
+ "_about": "Press sources the news stage reads for road running (scripts/fetch_press.py reads every 'feed' source into data/press_index.json; the news stage reads 'page' sources itself; 'blocked' ones could not be read on the date in their note and are not tried). 'match' says which feed items are kept: 'names' only those naming an athlete in focus or a priority race, 'running' also those with a road-running word of their language ('keywords'), 'all' every item. 'grade' follows docs/DATA_GATHERING.md section 1 (aggregators: unconfirmed). 'race_aliases' gives the other names of a race's city, as other languages write it or as the race is known, so that items are recognised as being about it. Social networks (Instagram, X, Facebook, TikTok, Strava, YouTube) cannot be read without a login (tested 21 Dec 2026) and are not listed. Plan: docs/plans/newsletter-broader-sources.md.",
  "keep_days": 21,
- "translate": ["ja", "sw", "am"],
+ "translate": [
+  "ja",
+  "sw",
+  "am"
+ ],
  "keywords": {
   "en": [
    "marathon",
@@ -62,6 +66,219 @@
    "meia maratona",
    "corrida de rua",
    "10 km"
+  ]
+ },
+ "race_aliases": {
+  "Al Khobar": [
+   "Khobar",
+   "Sharqiyah",
+   "コバール"
+  ],
+  "Chon Buri": [
+   "Bangsaen",
+   "Chonburi"
+  ],
+  "Taipei City": [
+   "Taipei",
+   "台北"
+  ],
+  "New Taipei City": [
+   "Wan Jin Shi",
+   "新北"
+  ],
+  "New Delhi": [
+   "Delhi",
+   "デリー"
+  ],
+  "Kolkata": [
+   "Calcutta",
+   "Calcuta",
+   "コルカタ"
+  ],
+  "Mumbai": [
+   "Bombay",
+   "ムンバイ"
+  ],
+  "Bengaluru": [
+   "Bangalore"
+  ],
+  "Ciudad de México": [
+   "Mexico City",
+   "Ciudad de Mexico"
+  ],
+  "Lisboa": [
+   "Lisbon",
+   "Lisbonne",
+   "Lissabon",
+   "Lisbona"
+  ],
+  "Sevilla": [
+   "Seville",
+   "Siviglia"
+  ],
+  "New York": [
+   "Nueva York",
+   "Nova York",
+   "ニューヨーク",
+   "ኒውዮርክ"
+  ],
+  "London": [
+   "Londres",
+   "Londra",
+   "ロンドン",
+   "ለንደን"
+  ],
+  "Berlin": [
+   "Berlino",
+   "Berlim",
+   "ベルリン",
+   "በርሊን"
+  ],
+  "Tokyo": [
+   "Tokio",
+   "東京マラソン",
+   "ቶኪዮ"
+  ],
+  "Osaka": [
+   "大阪マラソン",
+   "大阪国際女子マラソン"
+  ],
+  "Nagoya": [
+   "名古屋ウィメンズマラソン"
+  ],
+  "Marugame": [
+   "丸亀"
+  ],
+  "Gifu": [
+   "岐阜"
+  ],
+  "Boston": [
+   "ボストン",
+   "ቦስተን"
+  ],
+  "Chicago": [
+   "シカゴ",
+   "ቺካጎ"
+  ],
+  "Sydney": [
+   "Sidney",
+   "シドニー",
+   "ሲድኒ"
+  ],
+  "Paris": [
+   "Parigi",
+   "パリ",
+   "ፓሪስ"
+  ],
+  "Hamburg": [
+   "Hamburgo",
+   "Amburgo",
+   "Hambourg",
+   "ハンブルク"
+  ],
+  "Frankfurt": [
+   "Francfort",
+   "Francoforte",
+   "フランクフルト"
+  ],
+  "Amsterdam": [
+   "アムステルダム",
+   "አምስተርዳም"
+  ],
+  "Rotterdam": [
+   "ロッテルダム"
+  ],
+  "Valencia": [
+   "バレンシア",
+   "ቫሌንሲያ",
+   "ቫሌንሺያ"
+  ],
+  "Barcelona": [
+   "Barcellona",
+   "バルセロナ",
+   "ባርሴሎና"
+  ],
+  "Istanbul": [
+   "Estambul",
+   "Istambul",
+   "イスタンブール"
+  ],
+  "Copenhagen": [
+   "Copenhague",
+   "Copenaghen",
+   "Kopenhagen"
+  ],
+  "Ljubljana": [
+   "Liubliana",
+   "Lubiana"
+  ],
+  "Beijing": [
+   "Pekin",
+   "Pequim",
+   "Pechino",
+   "Peking",
+   "北京"
+  ],
+  "Shanghai": [
+   "Xangai",
+   "Schanghai",
+   "上海",
+   "ሻንጋይ"
+  ],
+  "Hong Kong": [
+   "香港"
+  ],
+  "Shenzhen": [
+   "深圳",
+   "深セン"
+  ],
+  "Guangzhou": [
+   "Canton",
+   "広州"
+  ],
+  "Xiamen": [
+   "厦門",
+   "アモイ"
+  ],
+  "Seoul": [
+   "Seul",
+   "ソウル",
+   "ሴኡል"
+  ],
+  "Daegu": [
+   "大邱"
+  ],
+  "Singapore": [
+   "Singapur",
+   "Singapour",
+   "シンガポール"
+  ],
+  "Jakarta": [
+   "Yakarta",
+   "Giacarta"
+  ],
+  "Dubai": [
+   "ドバイ",
+   "ዱባይ"
+  ],
+  "Doha": [
+   "ドーハ",
+   "ዶሃ"
+  ],
+  "Abu Dhabi": [
+   "Abu Dabi",
+   "アブダビ",
+   "አቡዳቢ"
+  ],
+  "Ras Al Khaimah": [
+   "RAK Half",
+   "Ras el Jaima"
+  ],
+  "Larne": [
+   "Antrim Coast"
+  ],
+  "Brasov": [
+   "tRUNsylvania"
   ]
  },
  "sources": [
@@ -522,6 +739,100 @@
    "url": "https://www.monitor.co.ug/uganda/sports/athletics",
    "grade": "reported",
    "note": "403 (21 Dec 2026)."
+  },
+  {
+   "id": "germanroadraces",
+   "name": "German Road Races",
+   "country": "GER",
+   "language": "en",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://news.germanroadraces.de/",
+   "feed": "https://news.germanroadraces.de/feed/",
+   "grade": "reported",
+   "match": "running",
+   "note": "Detailed race reports in English and German, many by Joerg Wenig (25 Dec 2026)."
+  },
+  {
+   "id": "rrw",
+   "name": "Race Results Weekly",
+   "country": "USA",
+   "language": "en",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://rrm.com/",
+   "feed": "https://rrm.com/feed/",
+   "grade": "reported",
+   "match": "running",
+   "note": "Race reports and results; also a prize money source. The feed holds only its last 10 items (25 Dec 2026)."
+  },
+  {
+   "id": "aims",
+   "name": "AIMS, race news",
+   "country": "GBR",
+   "language": "en",
+   "kind": "specialist",
+   "access": "page",
+   "url": "https://aims-worldrunning.org/news.html",
+   "grade": "reported",
+   "note": "Association of International Marathons and Distance Races: detailed reports of member races. No feed; readable by the agents (25 Dec 2026)."
+  },
+  {
+   "id": "khaleejtimes",
+   "name": "Khaleej Times, local sports",
+   "country": "UAE",
+   "language": "en",
+   "kind": "national",
+   "access": "page",
+   "url": "https://www.khaleejtimes.com/sports/local-sports",
+   "grade": "reported",
+   "note": "For races in the Emirates; article pages readable by the agents (25 Dec 2026)."
+  },
+  {
+   "id": "thenational",
+   "name": "The National",
+   "country": "UAE",
+   "language": "en",
+   "kind": "national",
+   "access": "page",
+   "url": "https://www.thenationalnews.com/sport/",
+   "grade": "reported",
+   "note": "For races in the Emirates; article pages readable by the agents (25 Dec 2026)."
+  },
+  {
+   "id": "fatmarathoner",
+   "name": "FatMarathoner",
+   "country": "INT",
+   "language": "en",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://fatmarathoner.com/",
+   "feed": "https://fatmarathoner.com/feed/",
+   "grade": "unconfirmed",
+   "match": "names",
+   "note": "Aggregator: useful for Asian races, always graded unconfirmed; it may mix official and local-media figures (25 Dec 2026)."
+  },
+  {
+   "id": "watchathletics",
+   "name": "Watch Athletics",
+   "country": "INT",
+   "language": "en",
+   "kind": "specialist",
+   "access": "blocked",
+   "url": "https://www.watchathletics.com/",
+   "grade": "reported",
+   "note": "403 to scripts and to the agents (25 Dec 2026)."
+  },
+  {
+   "id": "dailysabah",
+   "name": "Daily Sabah, sports",
+   "country": "TUR",
+   "language": "en",
+   "kind": "national",
+   "access": "blocked",
+   "url": "https://www.dailysabah.com/sports",
+   "grade": "reported",
+   "note": "403 to scripts and to the agents (25 Dec 2026)."
   }
  ]
 }

@@ -31,6 +31,7 @@ import wa
 
 ROOT = wa.ROOT
 DATA = wa.DATA
+WA_URL = re.compile(r"^https?://([a-z0-9-]+\.)?worldathletics\.org/")
 RELIABILITY = ("official", "reported", "unconfirmed")
 CONFIDENCE = ("high", "medium", "low")
 MAX_PLACE_USD = 500000    # a place prize above this is a typo or a wrong currency
@@ -375,6 +376,17 @@ def check_reports(c):
         c.url(data.get("source"), "source", required=True)
         c.date(data.get("published"), "published")
         c.date(data.get("written"), "written")
+        # a report from anywhere but World Athletics says whose it is and how reliable
+        elsewhere = not WA_URL.match(str(data.get("source")))
+        c.text(data.get("publisher"), "publisher", required=elsewhere)
+        if elsewhere or data.get("reliability") is not None:
+            c.choice(data.get("reliability"), RELIABILITY, "reliability")
+        others = data.get("other_sources", [])
+        if not isinstance(others, list):
+            c.fail("other_sources must be a list of web addresses")
+            others = []
+        for u in others:
+            c.url(u, "other_sources", required=True)
         # an athlete the report says did not finish cannot be among the stored finishers
         try:
             with open(os.path.join(DATA, "results", rid + ".json"), encoding="utf-8") as f:
@@ -407,7 +419,7 @@ def check_reports(c):
                 c.text(p.get("note"), "%s note for %r" % (key, p.get("name")), required=True)
                 if p.get("athleteId") is not None:
                     c.digits(p["athleteId"], "%s athleteId" % key)
-    # races searched for without finding a World Athletics report (scripts/status.py
+    # races searched for without finding a report (scripts/status.py
     # waits before handing them out again)
     path = os.path.join(DATA, "reports_searched.json")
     if os.path.exists(path):
@@ -427,6 +439,8 @@ def check_reports(c):
             c.text(entry.get("name"), "%s name" % label, required=True)
             c.date(entry.get("checked"), "%s checked" % label)
             c.text(entry.get("note"), "%s note" % label, required=True)
+            if entry.get("scope") not in (None, "press"):  # none: World Athletics only (before 22 Dec 2026)
+                c.fail("%s: scope may only be 'press'" % label)
             tried = entry.get("sources_tried")
             if not isinstance(tried, list) or not tried:
                 c.fail("%s: list at least one page that was checked in sources_tried" % label)
@@ -812,8 +826,8 @@ def check_press(c):
                 c.fail("source %s: access must be one of %s" % (s["id"], ", ".join(PRESS_ACCESS)))
             if s.get("kind") not in PRESS_KINDS:
                 c.fail("source %s: kind must be one of %s" % (s["id"], ", ".join(PRESS_KINDS)))
-            if s.get("grade") not in ("official", "reported"):
-                c.fail("source %s: grade must be official or reported" % s["id"])
+            if s.get("grade") not in RELIABILITY:
+                c.fail("source %s: grade must be one of %s" % (s["id"], ", ".join(RELIABILITY)))
             if not LANGUAGE.match(str(s.get("language"))):
                 c.fail("source %s: language must be a two-letter code" % s["id"])
             c.url(s.get("url"), "source %s url" % s["id"], required=True)
@@ -824,6 +838,10 @@ def check_press(c):
         for lang, words in ((reg.get("keywords") or {}) if isinstance(reg, dict) else {}).items():
             if not LANGUAGE.match(lang) or not isinstance(words, list) or not all(isinstance(w, str) and w for w in words):
                 c.fail("keywords: %r must be a two-letter language with a list of words" % lang)
+        aliases = reg.get("race_aliases", {}) if isinstance(reg, dict) else {}
+        if not isinstance(aliases, dict) or not all(
+                isinstance(v, list) and v and all(isinstance(x, str) and x.strip() for x in v) for v in aliases.values()):
+            c.fail("race_aliases must be an object: city -> list of its other names")
         translate = reg.get("translate", []) if isinstance(reg, dict) else []
         if not isinstance(translate, list) or not all(LANGUAGE.match(str(x)) for x in translate):
             c.fail("translate must be a list of two-letter languages")

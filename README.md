@@ -83,9 +83,10 @@ Needs Python 3.7 or newer; no extra packages.
   - athlete profiles are no longer fetched: the stored ones are kept as they are, with
     the date they were read (`profiles.yml` is disabled). Rebuilding profiles from race
     results and other sources is a later project;
-  - World Athletics race reports and news are no longer read: the reports stage is paused
-    (`paused` in `pipeline/stages.json`) and the research agents do not open World
-    Athletics pages.
+  - World Athletics race reports and news are no longer read, and the research agents do
+    not open World Athletics pages. Race reports are summarised from organisers and the
+    press instead; the stage restarts when its `paused` line in `pipeline/stages.json` is
+    removed.
 - Before 22 Dec 2026 the site already refused bulk requests for athlete profiles. Profiles are collected in small
   batches (8 athletes, 40 pages, twice a day) for the **athletes in focus**: a yearly list of top finishers
   of the priority races and leaders of the season lists who beat last year's 20th mark
@@ -105,9 +106,9 @@ Needs Python 3.7 or newer; no extra packages.
   the weekly Claude run, not fetched automatically. The site shows them on the Running
   next page, on each race page and on each athlete's page.
 - Race reports: `data/reports/<raceId>.json` holds a short summary, written in our own
-  words, of the World Athletics race report: weather, how each race was won, notes on
-  key athletes and notable non-finishers. `scripts/fetch_reports.py` saves the report
-  texts to the local cache for reading; the texts themselves are never committed.
+  words, of a race report by the organiser or the press (World Athletics until 22 Dec 2026;
+  each names its publisher and reliability): weather, how each race was won, notes on
+  key athletes and notable non-finishers. The report texts themselves are never stored.
 - Seasons: `config/disciplines/road-running.json` lists the seasons followed. Calendars and top lists are
   stored per season; a season is fetched from the October before it until the end of the
   following January. Earlier seasons stay in the repository and in the dashboard's

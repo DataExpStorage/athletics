@@ -26,7 +26,8 @@ TEAM_NEW_PER_RUN = 15
 TEAM_VERIFY_PER_RUN = 5
 PRIZE_UPCOMING_PER_RUN = 8  # races of the next six weeks whose prize table may be out already
 PRIZE_RETRY_DAYS = 28       # a race whose prize table was searched for and not found waits this long
-REPORT_RETRY_DAYS = 28      # likewise a race whose World Athletics report was searched for and not found
+REPORT_ARTICLE_DAYS = 10    # press items up to this long after a race are offered as its report
+REPORT_RETRY_DAYS = 28      # likewise a race whose report was searched for and not found
 ENTRIES_SOON_DAYS = 14      # upcoming races this close are checked for entries every week...
 ENTRIES_RECHECK_DAYS = 14   # ...further ones only when their file was last checked this long ago
 ENTRIES_UPCOMING_PER_RUN = 8
@@ -118,7 +119,10 @@ def race_rows():
                          prize_waits=rid in searched and (searched[rid].get("checked") or "") >= retry_from,
                          prize_searched=(searched.get(rid) or {}).get("checked"),
                          has_report=os.path.exists(os.path.join(wa.DATA, "reports", rid + ".json")),
-                         report_waits=(report_searched.get(rid) or {}).get("checked", "") >= report_retry_from,
+                         # searches made before 22 Dec 2026 looked at World Athletics only (no
+                         # "scope"): they do not hold a race back from a search of the press
+                         report_waits=(report_searched.get(rid) or {}).get("scope") == "press"
+                         and (report_searched[rid].get("checked") or "") >= report_retry_from,
                          entries_checked=(wa.load_json(os.path.join(wa.DATA, "entries", rid + ".json")) or {}).get("checked"),
                          has_entries=os.path.exists(os.path.join(wa.DATA, "entries", rid + ".json")),
                          has_field=field_tracked(rid)))
@@ -206,16 +210,42 @@ def health(rows):
     return out
 
 
-def report_candidates(r, articles):
-    """World Athletics articles (data/reports_index.json) published around the race: the
-    reports stage opens these first instead of searching the web."""
+def press_items():
+    """The items of the press index and of every weekly press review, once each, with the
+    index's (fresher) tags. Reviews keep the items the index drops after 21 days."""
+    items = {}
+    for path in sorted(glob.glob(os.path.join(wa.DATA, "press", "*.json"))) + [os.path.join(wa.DATA, "press_index.json")]:
+        for i in (wa.load_json(path) or {}).get("items") or []:
+            items[i["url"]] = i
+    return list(items.values())
+
+
+def press_grades():
+    reg = wa.load_json(os.path.join(wa.DCONFIG, "press_sources.json")) or {}
+    return dict((s["id"], (s.get("name"), s.get("grade"))) for s in reg.get("sources") or [])
+
+
+def press_articles(r, items, grades, after):
+    """Press items tagged with the race: from its last day on (after: possible reports) or
+    before it starts (previews). The research stages open these before searching the web."""
     try:
-        start = datetime.date.fromisoformat(r["startDate"])
+        end = datetime.date.fromisoformat(r["endDate"])
     except ValueError:
         return []
-    lo, hi = (start - datetime.timedelta(days=3)).isoformat(), (start + datetime.timedelta(days=10)).isoformat()
-    return [{"title": a.get("title"), "kind": a.get("kind"), "date": a.get("date"), "url": a.get("url")}
-            for a in articles if lo <= (a.get("date") or "") <= hi][:8]
+    until = (end + datetime.timedelta(days=REPORT_ARTICLE_DAYS)).isoformat()
+    rank = {"official": 0, "reported": 1, "unconfirmed": 2}
+    out = []
+    for i in items:
+        date = i.get("date") or ""
+        if r["id"] not in (i.get("races") or []) or not (r["endDate"] <= date <= until if after else date < r["startDate"]):
+            continue
+        name, grade = grades.get(i.get("source"), (i.get("source"), None))
+        out.append({"title": i.get("title"), "publisher": name, "grade": grade, "language": i.get("language"),
+                    "date": date, "url": i["url"]})
+    # the best grade first; reports nearest the race first, previews newest first
+    out.sort(key=lambda a: a["date"], reverse=not after)
+    out.sort(key=lambda a: rank.get(a["grade"], 3))
+    return out[:8]
 
 
 def brief(r):
@@ -296,13 +326,16 @@ def work_list():
     # by the last day: a meeting over several days has its results only after it ends
     recent = [r for r in rows if r["followed"] and r["endDate"] >= day(-RECENT_DAYS)]
 
-    def backlog(flag, skip=None, only=lambda r: True):
+    def backlog(flag, skip=None, only=lambda r: True, item=brief):
         older = [r for r in rows if r["followed"] and not r[flag] and not (skip and r[skip])
                  and r["endDate"] < day(-RECENT_DAYS) and only(r)]
         older.sort(key=lambda r: (priority(r), -int(r["startDate"].replace("-", ""))))
-        return [brief(r) for r in older[:BACKLOG_PER_RUN]]
+        return [item(r) for r in older[:BACKLOG_PER_RUN]]
 
-    articles = (wa.load_json(os.path.join(wa.DATA, "reports_index.json")) or {}).get("articles") or []
+    press, grades = press_items(), press_grades()
+
+    def with_reports(r):
+        return dict(brief(r), articles=press_articles(r, press, grades, after=True))
     profiles = sorted(os.path.splitext(os.path.basename(f))[0] for f in glob.glob(os.path.join(wa.DATA, "athletes", "*.json")))
     no_team, unverified, to_research = [], [], []
     for aid in profiles:
@@ -345,10 +378,9 @@ def work_list():
         "seasons": [s for s, _ in wa.calendars()],
         "races_last_7_days": [brief(r) for r in recent],
         "races_next_10_days": [brief(r) for r in rows if r["upcoming"] and r["startDate"] <= day(NEXT_DAYS)],
-        "reports": {"this_week": [dict(brief(r), articles=report_candidates(r, articles)) for r in recent
+        "reports": {"this_week": [with_reports(r) for r in recent
                                   if not r["has_report"] and not r["report_waits"]],
-                    "backlog": [dict(b, articles=report_candidates(dict(b, startDate=b["date"]), articles))
-                                for b in backlog("has_report", "report_waits")]},
+                    "backlog": backlog("has_report", "report_waits", item=with_reports)},
         "prize-money": {"this_week": [brief(r) for r in recent if not r["has_prize"] and not r["prize_waits"]] if prize_on else [],
                         # organisers often publish the table before race day
                         "upcoming": [brief(r) for r in sorted(
@@ -359,7 +391,8 @@ def work_list():
         "entries": {
             # races close to race day every week; the rest of the six-week window only when
             # their file has not been checked for two weeks
-            "upcoming": [dict(brief(r), has_file=r["has_entries"]) for r in sorted(
+            "upcoming": [dict(brief(r), has_file=r["has_entries"],
+                              articles=press_articles(r, press, grades, after=False)) for r in sorted(
                 (r for r in rows if r["upcoming"] and r["startDate"] <= day(ENTRY_WINDOW_DAYS) and researched(r)
                  and (r["startDate"] <= day(ENTRIES_SOON_DAYS) or not r["has_entries"]
                       or (r["entries_checked"] or "") < day(-ENTRIES_RECHECK_DAYS))),

@@ -32,7 +32,8 @@ issue stays available. It should read in about three minutes.
      was thrown away; say in your final report which section is thinner for it;
    - `results`: the races of the last 7 days, top 5 per event with integrity decisions
      already applied (`annulled` lists struck-through lines; the athletes in `top` have
-     already moved up), prize money where known, and the race report's summary;
+     already moved up), prize money where known, and the race report's summary (with its `publisher` and
+     `reliability`: nothing from an `unconfirmed` report goes into the newsletter);
    - `results_missing`: priority races whose results the Monday World Athletics run could
      not obtain this week (`null` when that run left no report). Name them briefly under
      "Top results" ("results not yet available: ..."), without guessing any result;

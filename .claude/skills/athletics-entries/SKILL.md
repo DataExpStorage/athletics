@@ -32,7 +32,10 @@ below, wherever they are, is fine.
    work on the backlog with the time left. The work list holds only the tiers whose fields
    are researched (`entries_tiers` in the settings; race walking: Championship and Gold);
    do not research the races in `entries.not_researched`.
-2. For each upcoming race, find who is announced and who has withdrawn. Look at the race's
+2. For each upcoming race, find who is announced and who has withdrawn. The item's
+   `articles` are press items about the race found by the press reader (title, publisher,
+   grade, date, address): open those that look like a preview or an elite field
+   announcement first; they are leads, graded like any other page. Look at the race's
    official website and press releases first, then the athlete's own verified social media
    for withdrawals, then major or specialist press. World Athletics previews are no
    longer read (the site blocks automated access since 22 Dec 2026).

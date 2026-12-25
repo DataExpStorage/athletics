@@ -1,0 +1,26 @@
+{
+ "raceId": 7235596,
+ "title": "Türkiye Is Bankasi Istanbul Marathon: Philimon Kipchumba smashes course record in Istanbul",
+ "source": "https://rrm.com/2026/news/turkiye-is-bankasi-istanbul-marathon-philimon-kipchumba-smashes-course-record-in-istanbul/",
+ "publisher": "Race Results Weekly",
+ "reliability": "reported",
+ "published": "2026-11-02",
+ "written": "2026-12-25",
+ "weather": "Weather not stated. The course ends with a steep climb.",
+ "story": {
+  "W": "A large group ran at about 2:22 pace early (10 km 33:39, halfway 71:15) before slowing, and defending champion Bizuager Aderra was dropped after 25 km. Four Ethiopians were still in contention at 35 km; on the final climb towards Sultanahmet Square Kasanesh Baze moved ahead and won by seven seconds from Azmera Abreha.",
+  "M": "Shadrack Kenduiywo broke away after a slow first 5 km, passed halfway in 61:58, led by two minutes at 25 km and was still 1:14 clear at 35 km. Philimon Kipchumba, Sufaro Woliyi, Vincent Ronoh and Gemechu Yadesa passed him before 40 km, and Kipchumba pulled away on the last steep climb to win by 10 seconds in a course record."
+ },
+ "performances": [
+  {"name": "Kasanesh BAZE", "gender": "W", "note": "Won in 2:24:41 with her move on the final climb."},
+  {"name": "Azmera ABREHA", "gender": "W", "note": "Second in 2:24:48."},
+  {"name": "Diribe HİRKO", "gender": "W", "note": "Called Diribe Alemu in the report. Third in 2:25:01 on her marathon debut.", "athleteId": "15356108"},
+  {"name": "Alemtsehay ASEFA", "gender": "W", "note": "In the leading four at 35 km, dropped before 40 km and finished fourth in 2:26:54."},
+  {"name": "Bizuager ADERRA", "gender": "W", "note": "Defending champion; lost contact after 25 km and finished 10th in 2:34:43 (report: 2:34:42)."},
+  {"name": "Philimon Kiptoo KIPCHUMBA", "gender": "M", "note": "Won in 2:08:45, taking 59 seconds off the course record set in 2019."},
+  {"name": "Sufaro WOLIYI", "gender": "M", "note": "Second in 2:08:55."},
+  {"name": "Vincent RONOH", "gender": "M", "note": "Third in 2:08:58."},
+  {"name": "Shadrack Kipkurui KENDUIYWO", "gender": "M", "note": "Led alone for much of the race, was caught before 40 km and finished eighth in 2:11:20."}
+ ],
+ "dnf": []
+}

@@ -377,7 +377,7 @@
   function reportCard(r) {
     var d = (D.reports || {})[r.id];
     if (!d) {
-      return isRun(r) ? '<div class="card"><h2>Race report</h2><p class="muted" style="margin:0">No World Athletics race report has been summarised for this race yet.</p></div>' : '';
+      return isRun(r) ? '<div class="card"><h2>Race report</h2><p class="muted" style="margin:0">No race report has been summarised for this race yet.</p></div>' : '';
     }
     function people(list, g) {
       return list.filter(function (p) { return p.gender === g; }).map(function (p) {
@@ -390,7 +390,8 @@
         var ppl = people(d.performances || [], g[0]);
         return '<div><h3 style="margin-top:0">' + g[1] + '</h3>' + (d.story && d.story[g[0]] ? '<p style="margin:0 0 6px">' + esc(d.story[g[0]]) + '</p>' : '') + (ppl ? '<ul class="racelist">' + ppl + '</ul>' : '') + '</div>';
       }).join('') + '</div>' +
-      '<p class="muted cardnote">Summary of the World Athletics report: ' + (safeUrl(d.source) ? '<a href="' + esc(safeUrl(d.source)) + '" target="_blank" rel="noopener noreferrer">' + esc(d.title) + ' ↗</a>' : esc(d.title)) + '</p></div>';
+      '<p class="muted cardnote">Summary of the report by ' + esc(d.publisher) + ' ' + relTag(d.reliability) + ': ' + (safeUrl(d.source) ? '<a href="' + esc(safeUrl(d.source)) + '" target="_blank" rel="noopener noreferrer">' + esc(d.title) + ' ↗</a>' : esc(d.title)) +
+      ((d.other_sources || []).length ? '. Also used: ' + d.other_sources.filter(safeUrl).map(srcLink).join(', ') : '') + '</p></div>';
     return html;
   }
   function athleteNotesCard(id) {

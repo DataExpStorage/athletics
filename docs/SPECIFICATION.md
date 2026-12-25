@@ -257,7 +257,8 @@ Rules for fetching:
     (`fetch_all.py --no-wa`).
   - *Not fetched any more*: athlete profiles (`profiles.yml` disabled; stored profiles
     kept, frozen; a later project rebuilds them from results and other sources) and the
-    race report index (`fetch_reports.py`, kept but unused; the reports stage is paused).
+    race report index (`fetch_reports.py`, kept but unused). Race reports come from
+    organisers and the press since 25 Dec 2026 (DATA_GATHERING.md, section 4).
   - Non-legal courses in the top lists are recognised from the frozen profiles' flags and
     `toplist_source.not_legal`; a new course has to be added there by hand.
 - **Who gets a profile: the yearly lists of athletes in focus** (`data/focus/<season>.json`,
@@ -305,7 +306,7 @@ Specified in full in DATA_GATHERING.md. In summary:
 |---|---|---|
 | Prize money | `config/prize_money.json` | Place prizes per race, bonus rules, bonuses reported as paid, reliability grade, sources; races searched without a usable table (`searched`, with the pages checked) |
 | Announced entries | `data/entries/<raceId>.json` | One record per athlete with an append-only history: announced, confirmed, withdrawn (with reason), each graded official / reported / unconfirmed |
-| Race reports | `data/reports/<raceId>.json` | Weather, how each race was won, a note per key athlete, notable non-finishers; a summary in our own words of the World Athletics report |
+| Race reports | `data/reports/<raceId>.json` | Weather, how each race was won, a note per key athlete, notable non-finishers; a summary in our own words of a report by the organiser or the press (World Athletics until 22 Dec 2026), with its publisher and reliability |
 | Athlete teams | `data/team/<athleteId>.json`, `config/agencies.json` | Coach and shoe sponsor (researched); manager and agency (from the World Athletics profile where possible), each with reliability, source and a verified flag |
 | Integrity decisions | `data/integrity/cases.json` | Per decision: athlete, status (appealable, under appeal, final), ban, disqualification period, decision and press release links, appeal, history, and any result line World Athletics has already removed (`restored`, with its source) |
 | Newsletter | `newsletters/<week>.md` | Top results, news and stories, what's next |

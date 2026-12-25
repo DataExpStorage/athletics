@@ -22,7 +22,13 @@ below, wherever they are, is fine.
 
 1. Read `<root>pipeline/runs/<week>/worklist.json` for today's date, the races of the last 7
    days and of the next 10 days.
-2. Search the web for news from the **last 7 days** in the discipline:
+2. Start from the press reader's list, `<root>data/press_index.json` (when the discipline
+   has one): the items of the last 7 days that name athletes in focus (`athletes`) or
+   priority races (`races`), then the other titles that fit the topics below. They are
+   leads, not sources: open an item before you use it. Items graded `unconfirmed` in
+   `<root>config/press_sources.json` are not used for news. Then read the register's
+   `page` sources that fit the week, and search the web for what is still missing.
+   Collect news from the **last 7 days** in the discipline:
    - injuries, illnesses, retirements, comebacks;
    - doping cases and sanctions (Athletics Integrity Unit);
    - national team selections; changes of allegiance;

@@ -1,0 +1,245 @@
+{
+ "_about": "Press sources for race walking, read by scripts/fetch_press.py into RaceWalking/data/press_index.json. The fields are those of the road running register (config/press_sources.json; docs/DATA_GATHERING.md section 5c). The keywords are race walking words only: a general athletics feed gives its race walking items and those naming walkers in focus. A source with match 'all' covers race walking only, so a city it names is enough to recognise a meeting. Added 25 Dec 2026.",
+ "keep_days": 21,
+ "translate": [
+  "ja"
+ ],
+ "keywords": {
+  "en": [
+   "race walk",
+   "racewalk",
+   "race-walk"
+  ],
+  "es": [
+   "marcha atlética",
+   "marchador",
+   "maratón marcha",
+   "maratón de marcha",
+   "km marcha",
+   "km de marcha"
+  ],
+  "it": [
+   "marcia ",
+   "marciatore",
+   "marciatrice",
+   "marciatori"
+  ],
+  "ja": [
+   "競歩"
+  ],
+  "fr": [
+   "marche athlétique",
+   "marcheur"
+  ],
+  "de": [
+   "geher",
+   "gehsport",
+   "bahngehen",
+   "straßengehen"
+  ],
+  "pt": [
+   "marcha atlética",
+   "marchador"
+  ]
+ },
+ "race_aliases": {
+  "La Coruña": [
+   "A Coruña",
+   "Coruna"
+  ],
+  "Brasilia": [
+   "Brasília"
+  ],
+  "Warszawa": [
+   "Warsaw",
+   "Varsovia",
+   "Varsavia"
+  ],
+  "Dudince": [
+   "Dudinska"
+  ],
+  "Poděbrady": [
+   "Podebrady"
+  ],
+  "Kobe": [
+   "神戸"
+  ],
+  "Nomi": [
+   "能美"
+  ],
+  "Takahata": [
+   "高畠"
+  ],
+  "Nagoya": [
+   "名古屋"
+  ],
+  "Dublin": [
+   "Raheny",
+   "ダブリン"
+  ],
+  "Ciudad de México": [
+   "Mexico City"
+  ],
+  "Beijing": [
+   "Pekin"
+  ]
+ },
+ "sources": [
+  {
+   "id": "marciadalmondo",
+   "name": "Marcia dal Mondo",
+   "country": "ITA",
+   "language": "en",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://marciadalmondo.com/",
+   "feed": "https://marciadalmondo.com/feed/",
+   "grade": "reported",
+   "match": "all",
+   "note": "The race walking site: meeting reports and results in English, updated without a fixed schedule (25 Dec 2026)."
+  },
+  {
+   "id": "fidal",
+   "name": "FIDAL (Italian federation)",
+   "country": "ITA",
+   "language": "it",
+   "kind": "federation",
+   "access": "feed",
+   "url": "https://www.fidal.it/",
+   "feed": "http://feeds.feedburner.com/fidalit",
+   "grade": "official",
+   "match": "running",
+   "note": "The feed holds only its last 10 items (25 Dec 2026)."
+  },
+  {
+   "id": "marca",
+   "name": "Marca, athletics",
+   "country": "ESP",
+   "language": "es",
+   "kind": "national",
+   "access": "feed",
+   "url": "https://www.marca.com/atletismo.html",
+   "feed": "https://www.marca.com/rss/googlenews/atletismo.xml",
+   "grade": "reported",
+   "match": "running"
+  },
+  {
+   "id": "as",
+   "name": "AS, athletics",
+   "country": "ESP",
+   "language": "es",
+   "kind": "national",
+   "access": "feed",
+   "url": "https://as.com/masdeporte/atletismo/",
+   "feed": "https://feeds.as.com/mrss-s/pages/as/site/as.com/section/masdeporte/subsection/atletismo/",
+   "grade": "reported",
+   "match": "running"
+  },
+  {
+   "id": "atleticalive",
+   "name": "Atleticalive",
+   "country": "ITA",
+   "language": "it",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://www.atleticalive.it/",
+   "feed": "https://www.atleticalive.it/feed/",
+   "grade": "reported",
+   "match": "running"
+  },
+  {
+   "id": "queenatletica",
+   "name": "Queen Atletica",
+   "country": "ITA",
+   "language": "it",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://www.queenatletica.com/",
+   "feed": "https://www.queenatletica.com/feed/",
+   "grade": "reported",
+   "match": "running"
+  },
+  {
+   "id": "leichtathletik",
+   "name": "leichtathletik.de (German federation)",
+   "country": "GER",
+   "language": "de",
+   "kind": "federation",
+   "access": "feed",
+   "url": "https://www.leichtathletik.de/",
+   "feed": "https://www.leichtathletik.de/la-rss.xml",
+   "grade": "official",
+   "match": "running"
+  },
+  {
+   "id": "contrarelogio",
+   "name": "Contra-Relógio",
+   "country": "BRA",
+   "language": "pt",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://contrarelogio.com.br/",
+   "feed": "https://contrarelogio.com.br/feed/",
+   "grade": "reported",
+   "match": "running"
+  },
+  {
+   "id": "japanrunningnews",
+   "name": "Japan Running News",
+   "country": "JPN",
+   "language": "en",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://japanrunningnews.blogspot.com/",
+   "feed": "https://japanrunningnews.blogspot.com/feeds/posts/default",
+   "grade": "reported",
+   "match": "running"
+  },
+  {
+   "id": "rikujyokyogi",
+   "name": "Gekkan Rikujo (Monthly Athletics)",
+   "country": "JPN",
+   "language": "ja",
+   "kind": "specialist",
+   "access": "feed",
+   "url": "https://www.rikujyokyogi.co.jp/",
+   "feed": "https://www.rikujyokyogi.co.jp/feed",
+   "grade": "reported",
+   "match": "running",
+   "note": "Japanese; kept by 競歩 (race walking)."
+  },
+  {
+   "id": "usatf",
+   "name": "USA Track & Field, news",
+   "country": "USA",
+   "language": "en",
+   "kind": "federation",
+   "access": "page",
+   "url": "https://usatf.org/news",
+   "grade": "official",
+   "note": "Reports of US race walking championships and trials; article pages readable by the agents (25 Dec 2026)."
+  },
+  {
+   "id": "europeanathletics",
+   "name": "European Athletics",
+   "country": "EUR",
+   "language": "en",
+   "kind": "federation",
+   "access": "blocked",
+   "url": "https://www.european-athletics.com/news",
+   "grade": "official",
+   "note": "403 to scripts and to the agents (25 Dec 2026)."
+  },
+  {
+   "id": "watchathletics",
+   "name": "Watch Athletics",
+   "country": "INT",
+   "language": "en",
+   "kind": "specialist",
+   "access": "blocked",
+   "url": "https://www.watchathletics.com/",
+   "grade": "reported",
+   "note": "403 to scripts and to the agents (25 Dec 2026)."
+  }
+ ]
+}
