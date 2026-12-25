@@ -1,15 +1,19 @@
 """Test that the press reader (fetch_press.py) recognises races, and is not taken in by
-lookalike names. Uses the real registers with a small calendar of its own; reads no feed
+lookalike names; and that the work list (status.py) offers the right articles as possible
+race reports, whatever time zone their feed uses. Uses the real registers with a small calendar of its own; reads no feed
 and writes nothing. Add a case here when an article is matched to the wrong race.
 
 Usage: python scripts/test_press_matching.py   (exit code 1 when a case fails)
 """
+import contextlib
 import datetime
+import io
 import json
 import os
 import sys
 
 import fetch_press as fp
+import status
 import wa
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -69,10 +73,61 @@ def run(register, calendar, cases):
     return failed
 
 
+SYDNEY = {"id": 1, "name": "Sydney Marathon", "startDate": "2026-08-30", "endDate": "2026-08-30"}
+MEETING = {"id": 2, "name": "Championships", "startDate": "2026-08-10", "endDate": "2026-08-16"}
+GRADES = {"press": ("Press", "reported"), "blog": ("Blog", "unconfirmed")}
+
+
+def offered(race, articles, after=True):
+    """The dates of the articles offered; 'articles' are (publication date in the feed, source)."""
+    items = [{"url": "https://x.example/%d" % n, "title": "x", "source": source, "races": [race["id"]],
+              "date": fp.item_date(date) if " " in date else date} for n, (date, source) in enumerate(articles)]
+    return [a["date"][5:] for a in status.press_articles(race, items, GRADES, after)]
+
+
+def covered(race, date):
+    wa.today_date, wa.today = lambda: datetime.date(2026, 9, 1), lambda: "2026-09-01"
+    wa.all_races = lambda: [race]
+    out = io.StringIO()
+    with contextlib.redirect_stdout(out):
+        fp.coverage([{"races": [race["id"]], "date": date}])
+    return out.getvalue().strip()
+
+
+def article_cases():
+    """[(what is tested, result, expected)]"""
+    race_day = [("2026-08-30", "press")] * 7 + [("2026-08-31", "blog")]
+    return [
+        ("a report of a Sydney morning race in a feed in UTC",
+         offered(SYDNEY, [("Sat, 29 Aug 2026 23:40:00 +0000", "press")]), ["08-29"]),
+        ("the same report in a feed in Sydney time",
+         offered(SYDNEY, [("Sun, 30 Aug 2026 09:40:00 +1000", "press")]), ["08-30"]),
+        ("two days before is a preview", offered(SYDNEY, [("2026-08-28", "press")]), []),
+        ("eleven days after is too late", offered(SYDNEY, [("2026-09-10", "press")]), []),
+        ("a report of day one of a meeting", offered(MEETING, [("2026-08-10", "press")]), ["08-10"]),
+        ("the day before pushes out no later article, whatever its grade",
+         offered(SYDNEY, [("2026-08-29", "press")] * 3 + race_day), ["08-30"] * 7 + ["08-31"]),
+        ("after the meeting, then during it, then the day before",
+         offered(MEETING, [("2026-08-09", "press"), ("2026-08-12", "press"), ("2026-08-17", "blog")]),
+         ["08-17", "08-12", "08-09"]),
+        ("previews end before race day",
+         offered(SYDNEY, [("2026-08-29", "press"), ("2026-08-30", "press")], after=False), ["08-29"]),
+        ("coverage: race day counts", "1 of 1" in covered(SYDNEY, "2026-08-30"), True),
+        ("coverage: the day before is named apart",
+         "0 of 1" in covered(SYDNEY, "2026-08-29") and "only from the day before: Sydney" in covered(SYDNEY, "2026-08-29"), True),
+        ("coverage: an older item counts as none", "none for: Sydney" in covered(SYDNEY, "2026-08-20"), True),
+    ]
+
+
 def main():
     failed = (run("config/press_sources.json", ROAD, ROAD_CASES)
               + run("RaceWalking/config/press_sources.json", WALK, WALK_CASES))
-    total = len(ROAD_CASES) + len(WALK_CASES)
+    articles = article_cases()
+    for label, got, expected in articles:
+        if got != expected:
+            failed += 1
+            print("FAILED: %s: got %s, expected %s" % (label, got, expected))
+    total = len(ROAD_CASES) + len(WALK_CASES) + len(articles)
     print("Press matching: %d of %d cases passed." % (total - failed, total))
     return 1 if failed else 0
 

@@ -29,7 +29,9 @@ below, wherever they are, is fine.
    the women's and men's races were won, or when the list is done:
    1. the work-list item's `articles`: press items about the race found by the press reader
       (title, publisher, grade, language, date, address), best grade first. Skip titles
-      that are plainly about something else (amateur runners, gear, an interview);
+      that are plainly about something else (amateur runners, gear, an interview). One
+      dated before the race's last day may be a preview, or cover only the first days: use
+      it only for what it says has happened;
    2. one web search for the race with its year, in English, and one in the country's
       language where that is likely to help. From the results prefer the organiser's own
       site, then the specialist press (`kind` specialist in `<root>config/press_sources.json`:

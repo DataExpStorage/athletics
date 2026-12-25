@@ -226,10 +226,13 @@ def press_grades():
 
 
 def press_articles(r, items, grades, after):
-    """Press items tagged with the race: from its last day on (after: possible reports) or
-    before it starts (previews). The research stages open these before searching the web."""
+    """Press items tagged with the race: possible reports (after) or previews from before it
+    starts. The research stages open these before searching the web. Possible reports count
+    from the day before the start: a feed dates its items in its own time zone, so a report
+    of a morning race in Asia can carry the day before."""
     try:
         end = datetime.date.fromisoformat(r["endDate"])
+        since = (datetime.date.fromisoformat(r["startDate"]) - datetime.timedelta(days=1)).isoformat()
     except ValueError:
         return []
     until = (end + datetime.timedelta(days=REPORT_ARTICLE_DAYS)).isoformat()
@@ -237,7 +240,7 @@ def press_articles(r, items, grades, after):
     out = []
     for i in items:
         date = i.get("date") or ""
-        if r["id"] not in (i.get("races") or []) or not (r["endDate"] <= date <= until if after else date < r["startDate"]):
+        if r["id"] not in (i.get("races") or []) or not (since <= date <= until if after else date < r["startDate"]):
             continue
         name, grade = grades.get(i.get("source"), (i.get("source"), None))
         out.append({"title": i.get("title"), "publisher": name, "grade": grade, "language": i.get("language"),
@@ -245,6 +248,10 @@ def press_articles(r, items, grades, after):
     # the best grade first; reports nearest the race first, previews newest first
     out.sort(key=lambda a: a["date"], reverse=not after)
     out.sort(key=lambda a: rank.get(a["grade"], 3))
+    if after:
+        # earlier ones only fill the places left: during a meeting of several days, and last
+        # the day before, when most items are previews
+        out.sort(key=lambda a: 0 if a["date"] >= r["endDate"] else 1 if a["date"] >= r["startDate"] else 2)
     return out[:8]
 
 

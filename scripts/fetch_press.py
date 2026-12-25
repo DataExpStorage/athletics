@@ -293,13 +293,21 @@ def week_of(day):
 
 
 def coverage(items):
-    """Print which races of the window have a press item from race day on (a possible report)."""
+    """Print which races of the window have a press item from their first day on (a possible
+    report). An item of the day before may be a report too (the feed's time zone) but is
+    mostly a preview: races with nothing later are named apart."""
     lo = (wa.today_date() - datetime.timedelta(days=RACES_BACK)).isoformat()
     run = [r for r in wa.all_races() if lo <= r["startDate"] and r["endDate"] <= wa.today()]
-    without = [r["name"] for r in run
-               if not any(r["id"] in (i.get("races") or []) and i["date"] >= r["endDate"] for i in items)]
-    print("Race coverage: %d of %d races run in the last %d days have a press item%s" % (
-        len(run) - len(without), len(run), RACES_BACK, "; none for: " + ", ".join(without) if without else ""))
+    without, maybe = [], []
+    for r in run:
+        dates = [i["date"] for i in items if r["id"] in (i.get("races") or [])]
+        eve = (datetime.date.fromisoformat(r["startDate"]) - datetime.timedelta(days=1)).isoformat()
+        if not any(d >= r["startDate"] for d in dates):
+            (maybe if eve in dates else without).append(r["name"])
+    print("Race coverage: %d of %d races run in the last %d days have a press item%s%s" % (
+        len(run) - len(without) - len(maybe), len(run), RACES_BACK,
+        "; only from the day before: " + ", ".join(maybe) if maybe else "",
+        "; none for: " + ", ".join(without) if without else ""))
 
 
 def main():

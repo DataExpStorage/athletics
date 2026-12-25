@@ -294,7 +294,9 @@ From a report of each priority race:
 ### Where to look
 
 1. The press reader's items about the race (section 5c), which the work list gives as
-   `articles`: published from race day to ten days after, best grade first.
+   `articles`: published from the day before the start (a feed dates its items in its own
+   time zone) to ten days after the end; those from the last day on come first, then those
+   from during the meeting, then the day before, each by grade.
 2. One search per race, in English and where useful in the country's language: the
    organiser's site, then specialist press (Race Results Weekly, German Road Races, AIMS,
    LetsRun, Japan Running News; Marcia dal Mondo for race walking), then national press.
