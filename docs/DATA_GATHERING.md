@@ -646,7 +646,8 @@ newsletter. The newsletter itself does not change.
   English title from the `press` stage (`athletics-press`, run by the `athletics-translator`
   agent: files only, no web). They are kept in `data/press_translations.json`, keyed by
   the item's url, so a title is translated once. A title that reads like an instruction,
-  or cannot be translated with confidence, is recorded under `skipped` with the reason.
+  or cannot be translated with confidence, is recorded under `skipped` with the reason,
+  and is not offered again; to have it tried once more, delete its line there.
   The translation adds nothing to the title; the reviewer checks that.
 
 ## 6. Continuing into 2027 and later seasons

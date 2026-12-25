@@ -1,6 +1,6 @@
 """Test that the press reader (fetch_press.py) recognises races, and is not taken in by
 lookalike names; and that the work list (status.py) offers the right articles as possible
-race reports, whatever time zone their feed uses. Uses the real registers with a small calendar of its own; reads no feed
+race reports, whatever time zone their feed uses, and each title for translation once. Uses the real registers with a small calendar of its own; reads no feed
 and writes nothing. Add a case here when an article is matched to the wrong race.
 
 Usage: python scripts/test_press_matching.py   (exit code 1 when a case fails)
@@ -119,10 +119,30 @@ def article_cases():
     ]
 
 
+def to_translate(stored):
+    """The titles the work list offers for translation, given press_translations.json."""
+    files = {"press_sources.json": {"translate": ["ja"]}, "press_translations.json": stored,
+             "press_index.json": {"items": [{"url": u, "language": lang, "title": u}
+                                            for u, lang in (("a", "ja"), ("b", "ja"), ("c", "ja"), ("d", "en"))]}}
+    real, wa.load_json = wa.load_json, lambda path, *_: files.get(os.path.basename(path))
+    try:
+        return [i["url"] for i in status.press_work()["to_translate"]]
+    finally:
+        wa.load_json = real
+
+
+def translation_cases():
+    return [
+        ("titles translated or skipped are not offered again",
+         to_translate({"titles": {"a": {"en": "A"}}, "skipped": {"b": "a name only"}}), ["c"]),
+        ("without a translations file every title is offered", to_translate(None), ["a", "b", "c"]),
+    ]
+
+
 def main():
     failed = (run("config/press_sources.json", ROAD, ROAD_CASES)
               + run("RaceWalking/config/press_sources.json", WALK, WALK_CASES))
-    articles = article_cases()
+    articles = article_cases() + translation_cases()
     for label, got, expected in articles:
         if got != expected:
             failed += 1

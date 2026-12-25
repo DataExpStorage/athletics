@@ -311,12 +311,14 @@ def checks_for_owner():
 
 def press_work():
     """Press items in a language the register asks to translate (config/press_sources.json
-    'translate') whose title has no English translation yet (data/press_translations.json)."""
+    'translate') whose title has no English translation yet (data/press_translations.json).
+    A title the stage has skipped, with its reason, is not offered again."""
     reg = wa.load_json(os.path.join(wa.DCONFIG, "press_sources.json")) or {}
     langs = set(reg.get("translate") or [])
     if not langs:
         return {"to_translate": []}
-    done = (wa.load_json(os.path.join(wa.DATA, "press_translations.json")) or {}).get("titles") or {}
+    stored = wa.load_json(os.path.join(wa.DATA, "press_translations.json")) or {}
+    done = set(stored.get("titles") or {}) | set(stored.get("skipped") or {})
     items = (wa.load_json(os.path.join(wa.DATA, "press_index.json")) or {}).get("items") or []
     todo = [{"url": i["url"], "language": i.get("language"), "source": i.get("source"), "title": i.get("title")}
             for i in items if i.get("language") in langs and i.get("url") not in done]
