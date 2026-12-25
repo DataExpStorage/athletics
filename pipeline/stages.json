@@ -217,7 +217,6 @@
  },
  "disciplines": {},
  "paused": {
-  "_about": "Stages paused for every discipline, with the reason: check_stage.py start records them as skipped. Remove a line to bring the stage back.",
-  "reports": "Waiting for the owner to accept the pilot reports from organisers and the press (World Athletics reports cannot be read since its bot check of 22 Dec 2026)"
+  "_about": "Stages paused for every discipline: \"<stage>\": \"<reason>\". check_stage.py start records them as skipped. Put a stage's line above this one, so that deleting it again leaves valid JSON."
  }
 }

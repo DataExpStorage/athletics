@@ -106,7 +106,7 @@
    "kind": "federation",
    "access": "feed",
    "url": "https://www.fidal.it/",
-   "feed": "http://feeds.feedburner.com/fidalit",
+   "feed": "https://feeds.feedburner.com/fidalit",
    "grade": "official",
    "match": "running",
    "note": "The feed holds only its last 10 items (25 Dec 2026)."

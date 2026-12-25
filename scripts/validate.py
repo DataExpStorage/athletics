@@ -435,12 +435,16 @@ def check_reports(c):
                 c.fail("%s is not an object" % label)
                 continue
             if os.path.exists(os.path.join(DATA, "reports", "%s.json" % rid)):
-                c.fail("%s has a report in data/reports: remove it from this file" % label)
+                # harmless (the report counts), and a failure here would throw away good
+                # reports when the gate has put back an older version of this file
+                c.warn("%s has a report in data/reports: its entry here is out of date" % label)
             c.text(entry.get("name"), "%s name" % label, required=True)
             c.date(entry.get("checked"), "%s checked" % label)
             c.text(entry.get("note"), "%s note" % label, required=True)
             if entry.get("scope") not in (None, "press"):  # none: World Athletics only (before 22 Dec 2026)
                 c.fail("%s: scope may only be 'press'" % label)
+            if entry.get("scope") is None and str(entry.get("checked")) >= "2026-12-22":
+                c.fail("%s: scope is missing (it must be 'press')" % label)
             tried = entry.get("sources_tried")
             if not isinstance(tried, list) or not tried:
                 c.fail("%s: list at least one page that was checked in sources_tried" % label)
@@ -526,8 +530,9 @@ def check_newsletters(c):
         words = len(re.findall(r"[\w'’-]+", re.sub(r"\]\([^)]*\)", "]", text)))
         if words > MAX_NEWSLETTER_WORDS:
             c.fail("%d words; the limit is 450" % words)
-        if not text.startswith("# Road running weekly:"):
-            c.fail("must start with the title line '# Road running weekly: <dates>'")
+        title = wa.config().get("newsletter_title") or "Road running weekly"
+        if not text.startswith("# %s:" % title):
+            c.fail("must start with the title line '# %s: <dates>'" % title)
         for h in NEWSLETTER_HEADINGS:
             if h not in text.splitlines():
                 c.fail("the heading %r is missing" % h)
@@ -858,7 +863,8 @@ def check_press(c):
         snap = load(c, path)
         if isinstance(snap, dict) and snap.get("week") != name:
             c.fail("week %r does not match the file name" % snap.get("week"))
-        known_urls |= check_press_items(c, snap, ids)
+        # past reviews are kept for good: a source since removed from the register is fine
+        known_urls |= check_press_items(c, snap, set())
     path = os.path.join(DATA, "press_translations.json")
     if os.path.exists(path):
         c.where = wa.droot_path("data/press_translations.json")

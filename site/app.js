@@ -409,7 +409,7 @@
       (x.r.events || []).forEach(function (ev) { ev.results.forEach(function (y) { if (y.id === id) res = y; }); });
       return '<li><div>' + raceLink(x.r) + ' <span class="muted">' + fmtDate(x.r.startDate, true) + '</span></div><div class="meta"><span><b>' +
         (x.dnf ? 'Did not finish' : res ? (caseOf(res) ? '<s>Place ' + esc(res.place) + ' · ' + esc(res.mark) + '</s>' + dqTag(caseOf(res)) : 'Place ' + esc(res.place) + ' · ' + esc(res.mark)) : 'Outside the top 20') + '</b></span>' +
-        (x.d.weather ? '<span>Weather: ' + esc(x.d.weather) + '</span>' : '') + '</div><div class="win">' + esc(x.p.note) + ' <span>' + srcLink(x.d.source) + '</span></div></li>';
+        (x.d.weather ? '<span>Weather: ' + esc(x.d.weather) + '</span>' : '') + '</div><div class="win">' + esc(x.p.note) + ' <span>' + relTag(x.d.reliability) + ' ' + srcLink(x.d.source) + '</span></div></li>';
     }).join('') + '</ul></div>';
   }
 
@@ -1204,7 +1204,6 @@
     return pressWeeks().indexOf(n.id) >= 0
       ? '<p class="small" style="margin:14px 0 0"><a href="#/press/' + esc(n.id) + '">Press review for this week →</a> <span class="muted">what the specialist and national press wrote about our athletes and races</span></p>' : '';
   }
-  function safeUrl(u) { return /^https?:\/\//.test(u || '') ? u : null; }
   function viewPress(week) {
     var weeks = pressWeeks();
     if (!weeks.length) return Promise.resolve(notFound());

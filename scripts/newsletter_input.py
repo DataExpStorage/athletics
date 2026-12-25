@@ -64,7 +64,7 @@ def main():
                                    "top": [x for x in rows if not x.get("dq")][:TOP],
                                    "annulled": [x for x in rows if x.get("dq")]})
         rep = reports.get(str(r["id"]))
-        if rep:
+        if rep and rep.get("reliability") != "unconfirmed":  # those never reach the newsletter
             item["report"] = dict((k, rep.get(k)) for k in ("title", "publisher", "reliability", "source", "weather", "story", "performances", "dnf")
                                   if rep.get(k))
         if r.get("prize"):

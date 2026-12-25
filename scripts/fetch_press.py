@@ -49,6 +49,12 @@ MAX_BYTES = 5 * 1024 * 1024    # a feed larger than this is refused
 MAX_PER_SOURCE = 80            # newest items kept per source
 SUMMARY_CHARS = 400
 RACES_BACK, RACES_AHEAD = 21, 30
+FEED_SECONDS = 45              # one download, all its reads together: a server that trickles is cut off
+READER_SECONDS = 600           # the whole run: feeds not reached by then count as failed
+MAX_FRAGMENT = 20000           # characters of a title or summary that are cleaned (the rest is cut)
+MAX_URL = 2000                 # a longer link would fail validate.py
+MARKUP = re.compile(r"<\s*[A-Za-z/!]")           # what validate.py refuses as markup
+PLAIN_URL = re.compile(r"^https?://[^\s<>\"']+$")  # what it accepts as a link
 NEAR = 80                      # characters around a city in which its race's distance must be named
 ATOM = "{http://www.w3.org/2005/Atom}"
 # words for a race's distance, folded (no accents); "half" phrases are tested first, and a
@@ -77,11 +83,20 @@ def download(url):
             req = urllib.request.Request(url, headers={
                 "User-Agent": wa.USER_AGENT,
                 "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5"})
-            with _opener.open(req, timeout=30) as resp:
-                body = resp.read(MAX_BYTES + 1)
-            if len(body) > MAX_BYTES:
-                raise RuntimeError("larger than %d bytes" % MAX_BYTES)
-            return body
+            until = time.time() + FEED_SECONDS
+            body = b""
+            with _opener.open(req, timeout=20) as resp:
+                while True:
+                    part = resp.read1(65536)
+                    if not part:
+                        return body
+                    body += part
+                    if len(body) > MAX_BYTES:
+                        raise RuntimeError("larger than %d bytes" % MAX_BYTES)
+                    if time.time() > until:
+                        raise RuntimeError("not finished after %d seconds" % FEED_SECONDS)
+        except RuntimeError:
+            raise
         except urllib.error.HTTPError as e:
             raise RuntimeError("HTTP %s" % e.code)  # a refusal or a moved feed: no retry
         except Exception as e:  # noqa: BLE001 - a network error is tried once more
@@ -97,8 +112,23 @@ def fold(text):
 
 
 def plain(fragment, limit):
-    text = wa.clean(fragment or "")
+    """Plain text, never anything validate.py takes for markup: one such item would have
+    the whole discipline's download refused."""
+    text = wa.clean((fragment or "")[:MAX_FRAGMENT])
+    for _ in range(3):  # markup that was escaped twice shows only after unescaping
+        if not MARKUP.search(text):
+            break
+        text = wa.clean(text)
+    if MARKUP.search(text):
+        text = text.replace("<", "")
     return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + " ..."
+
+
+def clean_url(url):
+    """The item's link in the form validate.py accepts, or None. Only characters that may
+    not stand in a link are encoded, so the links already stored keep their spelling."""
+    url = re.sub(r"[\s<>\"']", lambda m: "".join("%%%02X" % b for b in m.group(0).encode("utf-8")), (url or "").strip())
+    return url if len(url) <= MAX_URL and PLAIN_URL.match(url) else None
 
 
 def item_date(text):
@@ -109,7 +139,7 @@ def item_date(text):
         if re.match(r"^\d{4}-\d{2}-\d{2}", text):
             return text[:10]
         return parsedate_to_datetime(text).date().isoformat()
-    except (TypeError, ValueError, IndexError):
+    except (TypeError, ValueError, IndexError, OverflowError):
         return None
 
 
@@ -117,11 +147,13 @@ def parse_feed(body):
     """RSS 2.0 or Atom -> [{title, url, date, summary}]. Feeds are untrusted: a document
     type declaration (entity tricks) is refused before parsing."""
     head = body[:4096].lower()
+    if b"\x00" in body[:4096]:
+        raise RuntimeError("the feed is in UTF-16 or UTF-32, or not text - refused")  # hides the next check
     if b"<!doctype" in head or b"<!entity" in body.lower():
         raise RuntimeError("the feed declares a document type or entities - refused")
     try:
         root = ET.fromstring(body.strip())
-    except ET.ParseError as e:
+    except (ET.ParseError, ValueError, LookupError) as e:  # the last two: an encoding expat cannot read
         raise RuntimeError("not a readable feed (%s)" % e)
     out = []
     for it in root.iter("item"):
@@ -265,26 +297,34 @@ def main():
     for it in stored.get("items") or []:
         if (it.get("date") or "") >= keep_from:
             by_url[it["url"]] = it
-    status, failed, read = {}, [], 0
+    status, failed, read, unusable = {}, [], 0, 0
+    until = time.time() + READER_SECONDS
     feeds = [s for s in reg["sources"] if s.get("access") == "feed"]
     for src in feeds:
         try:
+            if time.time() > until:
+                raise RuntimeError("not read: the reader's %d seconds were used up" % READER_SECONDS)
             entries = parse_feed(download(src["feed"]))
-        except RuntimeError as e:
+        except Exception as e:  # noqa: BLE001 - whatever is wrong with one feed, the others are read
             failed.append(src["id"])
             status[src["id"]] = {"status": "failed", "error": str(e)[:120], "checked": wa.today()}
             print("  ! %s: %s - its stored items are kept" % (src["id"], e))
             continue
         read += 1
         keywords = (reg.get("keywords") or {}).get(src.get("language"), [])
-        kept = 0
+        kept = bad = 0
         newest = max((e["date"] for e in entries if e["date"]), default=None)
         for e in sorted(entries, key=lambda e: e["date"] or "", reverse=True):
-            if kept >= MAX_PER_SOURCE or not e["url"].startswith(("http://", "https://")) or not e["title"]:
+            if kept >= MAX_PER_SOURCE:
+                break
+            url, title = clean_url(e["url"]), plain(e["title"], 300)
+            if not url or not title:
+                bad += 1
                 continue
+            stored_item = by_url.get(url) or {}
             item = {"source": src["id"], "language": src.get("language"),
-                    "title": plain(e["title"], 300), "url": e["url"],
-                    "date": e["date"] or wa.today(),  # no date in the feed: the day it was first seen
+                    "title": title, "url": url,
+                    "date": e["date"] or stored_item.get("date") or wa.today(),  # no date in the feed: the day it was first seen
                     "summary": plain(e["summary"], SUMMARY_CHARS)}
             if item["date"] < keep_from:
                 continue
@@ -292,9 +332,12 @@ def main():
             mode = src.get("match", "running")
             if mode == "all" or athletes or found or (mode == "running" and running):
                 item["athletes"], item["races"] = athletes, found
-                item["firstSeen"] = (by_url.get(item["url"]) or {}).get("firstSeen") or wa.today()
+                item["firstSeen"] = stored_item.get("firstSeen") or wa.today()
                 by_url[item["url"]] = item
                 kept += 1
+        if bad:
+            unusable += bad
+            print("  ! %s: %d item(s) without a usable link or title were left out" % (src["id"], bad))
         status[src["id"]] = {"status": "ok" if entries else "empty", "listed": len(entries),
                              "kept": kept, "newest": newest, "checked": wa.today()}
         if not entries:
@@ -305,6 +348,9 @@ def main():
                   % (src["id"], newest, reg.get("keep_days", 21)))
         else:
             print("  %-18s %3d listed, %3d kept, newest %s" % (src["id"], len(entries), kept, newest))
+    if feeds and not read:
+        print("WARNING: no press feed could be read - the stored index and weekly review are kept as they were.")
+        return 1
     # tags are refreshed for stored items too: the focus list and the calendar change
     for item in by_url.values():
         item.setdefault("firstSeen", wa.today())   # stored before 'firstSeen' existed
@@ -319,7 +365,10 @@ def main():
         "items": items,
     })
     week = week_of(wa.today_date())
-    new = [i for i in items if week_of(i["firstSeen"]) == week]
+    # the week's review only grows: an item that has left the 21-day index stays in it
+    review = dict((i["url"], i) for i in (wa.load_json(os.path.join(WEEKS, week + ".json")) or {}).get("items") or [])
+    review.update((i["url"], i) for i in items if week_of(i["firstSeen"]) == week)
+    new = sorted(review.values(), key=lambda i: (i.get("date") or "", i["source"]), reverse=True)
     wa.save_json(os.path.join(WEEKS, week + ".json"), {
         "week": week,
         "updated": wa.today(),
@@ -337,9 +386,8 @@ def main():
                                       ", failed: " + ", ".join(failed) if failed else "", len(new), week))
     if failed:
         print("WARNING: %d press feed(s) could not be read: %s" % (len(failed), ", ".join(failed)))
-    if feeds and not read:
-        print("No press feed could be read - the stored index is kept.")
-        return 1
+    if unusable:
+        print("WARNING: %d press item(s) left out (no usable link or title)" % unusable)
     return 0
 
 

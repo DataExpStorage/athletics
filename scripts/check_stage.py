@@ -273,7 +273,8 @@ def was_handled(stage, part, it, inside, since):
     i = item_id(it)
     if stage == "reports":
         searched = ((wa.load_json(os.path.join(wa.DATA, "reports_searched.json")) or {}).get("races") or {}).get(i) or {}
-        return wa.droot_path("data/reports/%s.json" % i) in inside or (searched.get("checked") or "") >= since
+        return wa.droot_path("data/reports/%s.json" % i) in inside or (
+            searched.get("scope") == "press" and (searched.get("checked") or "") >= since)
     if stage == "prize-money":
         prize = wa.load_json(os.path.join(wa.DCONFIG, "prize_money.json")) or {}
         e = (prize.get("races") or {}).get(i) or (prize.get("searched") or {}).get(i) or {}

@@ -85,8 +85,7 @@ Needs Python 3.7 or newer; no extra packages.
     results and other sources is a later project;
   - World Athletics race reports and news are no longer read, and the research agents do
     not open World Athletics pages. Race reports are summarised from organisers and the
-    press instead; the stage restarts when its `paused` line in `pipeline/stages.json` is
-    removed.
+    press instead (since 25 Dec 2026).
 - Before 22 Dec 2026 the site already refused bulk requests for athlete profiles. Profiles are collected in small
   batches (8 athletes, 40 pages, twice a day) for the **athletes in focus**: a yearly list of top finishers
   of the priority races and leaders of the season lists who beat last year's 20th mark

@@ -275,10 +275,9 @@ shown for a starter is the best grade among the events since their last withdraw
 
 ## 4. Race reports
 
-*Since 22 Dec 2026 World Athletics race reports cannot be read (bot check). From 25 Dec
-2026 the summaries come from organisers and the press. The stage stays listed under
-`paused` in `pipeline/stages.json` until the owner has accepted the pilot reports; removing
-that line restarts it. Stored World Athletics summaries stay on the dashboard.*
+*Since 22 Dec 2026 World Athletics race reports cannot be read (bot check). Since 25 Dec
+2026 the summaries come from organisers and the press; the owner accepted the pilot
+reports that day. Stored World Athletics summaries stay on the dashboard.*
 
 ### What to collect
 
@@ -617,6 +616,10 @@ State on 21 December 2026:
 Changed on 25 December 2026: German Road Races, Race Results Weekly, AIMS, Khaleej Times,
 The National and FatMarathoner added; Watch Athletics and Daily Sabah recorded as blocked.
 Of the 11 races of 6-20 December, the reader now recognises an item for 6 (2 before).
+
+Never delete a source from the register while the index holds its items: set its `access`
+to `blocked` instead. The reader leaves out items without a usable link or title and says
+how many; a feed it cannot read never stops the others.
 
 To add a source, test its feed with the reader and record what you found in `note`, with
 the date. A feed that fails, or a press outlet with nothing in the window, prints a

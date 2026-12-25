@@ -43,6 +43,8 @@ below, wherever they are, is fine.
      a wrong winner is a failure);
    - no result annulled by a case in `<root>data/integrity/cases.json` (its athlete, a race
      inside the disqualification period) is presented as standing;
+   - nothing rests on a race report graded `unconfirmed` in `<root>data/reports/`: that is
+     a failure;
    - every statement is supported by the data file its link or section draws on; nothing
      is added from outside the project's data.
 4. Answer in the exact verdict form from your instructions.
